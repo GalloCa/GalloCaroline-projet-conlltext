@@ -1,0 +1,17 @@
+<doc id="RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367" title="Robert Schuman : &quot;L'Europe se fera par des réalisations concrètes créant d'abord une solidarité de fait&quot; : épisode 3/10 du podcast À la recherche de l’esprit européen" series="Les nuits de France Culture" channel="France Culture" broadcaster="Radio France" country="France" genre="Radio / Histoire &amp; Archive" subgenre="Documentaire historique &amp; Archive" year="1950" decade="1950s" date="1950-05-09" subcorpus="Radio_Spoken_Verbatim" words="283" url="https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-09-05-1950-chaine-nationale-8898367" language="fr" frame_stripped="yes" rebroadcast_year="2022">
+C'est l'idée du ministre français des Affaires étrangères, Robert Schuman, qui énonce son projet en projet ambitieux le 9 mai 1950.
+La déclaration Schumann devient la base du projet d'unification du vieux continent et Robert Schumann devient, selon l'expression consacrée, l'un des pères de l'Europe, au même titre que Jean Monnet ou Paul-Henri Spack.
+Voici un court extrait de la déclaration Schumann diffusée en 1950 par la radiodiffusion nationale.
+L'Europe ne se fera pas d'un coup, ni dans une construction d'ensemble.
+Elle se fera par des réalisations concrètes, créant d'abord une solidarité de faits.
+Le rassemblement des nations européennes exige que l'opposition séculaire de la France et de l'Allemagne soit éliminée.
+L'action entreprise doit toucher au premier chef la France et l'Allemagne.
+Dans ce dessin, le gouvernement français propose de porter immédiatement l'action sur un point limité mais décisif.
+Le gouvernement français propose de placer l'ensemble de la production franco-allemande de charbon et d'acier sous une haute autorité commune, dans une organisation ouverte à la participation des autres pays de l'Europe.
+Cette production sera offerte à l'ensemble du monde, sans distinction ni exclusion, pour contribuer au relèvement du niveau de vie et au progrès des œuvres de paix.
+l'Europe pourra, avec des moyens accrus, poursuivre la réalisation de l'une de ses tâches essentielles, le développement du continent africain.
+Par la mise en commun des produits de base et l'institution d'une haute autorité nouvelle, dont les décisions lieront la France, l'Allemagne et les pays qui y adhéreront, cette proposition réalisera les premières assises concrètes
+une fédération européenne indispensable à la préservation de la paix.
+Vous venez d'entendre la voix de Robert Schumann dans les actualités de la radiodiffusion nationale.
+C'était le 9 mai 1950.
+</doc>
