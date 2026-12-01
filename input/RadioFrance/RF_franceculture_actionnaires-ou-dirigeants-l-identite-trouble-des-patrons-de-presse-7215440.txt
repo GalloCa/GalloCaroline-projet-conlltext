@@ -1,0 +1,474 @@
+<doc id="RF_franceculture_actionnaires-ou-dirigeants-l-identite-trouble-des-patrons-de-presse-7215440" title="Actionnaires ou dirigeants : l’identité trouble des patrons de presse : épisode 3/3 du podcast Dur dur d'être patron" series="Entendez vous l'éco" channel="France Culture" broadcaster="Radio France" country="France" genre="Radio / Information &amp; Politique" subgenre="Information, Débat &amp; Géopolitique" year="2023" decade="2020s" date="2023-04" subcorpus="Radio_Spoken_Verbatim" words="8643" url="https://www.radiofrance.fr/franceculture/podcasts/entendez-vous-l-eco/actionnaires-ou-dirigeants-l-identite-trouble-des-patrons-de-presse-7215440" language="fr">
+C'est le troisième épisode de notre série dédiée aux patrons.
+Après avoir parlé de management éthique et retracé l'histoire des femmes entrepreneurs, ce sont les patrons de presse qui vont nous intéresser.
+Des dirigeants dont l'indépendance semble menacée à mesure que les médias se concentrent dans les mains de quelques grands industriels venus du luxe ou des télécoms.
+Qui sont les dirigeants de médias et comment leur profil a-t-il évolué ?
+C'est ce que nous allons découvrir jusqu'à 15h.
+Bienvenue à tous dans Entendez-vous l'éco ?.
+Et pour nous guider dans le monde des patrons de presse, nous avons invité Julie Sedel, sociologue, maîtresse de conférences à l'université de Strasbourg et membre du laboratoire SAGE, autrice de ces deux ouvrages, dirigeante de médias sociologie d'un groupe patronal paru aux presses universitaires de Rennes et sociologie des dirigeants de presse publiés à la Découverte, une émission préparée par Aliette Hovine, Léa Sabourin, Diane de Vanssay, Anouk Milliot, Apolline Limosino et Emma Taillefer.
+Je suis ravi de vous annoncer que mon entreprise, News Corporation, va lancer une chaîne d'infos sur le table qui diffusera 24h sur 24 et qui sera en concurrence avec CNN et MSNBC.
+D'ici un an, Fox News Channel sera lancée et elle donnera aux Américains une parole nouvelle et influente dans le domaine de l'information.
+J'ai également la chance inouïe d'avoir pu obtenir les services de Monsieur Roger Haynes.
+Roger, vu vos états de service, comment les téléspectateurs peuvent être sûrs que Fox News sera impartial ?
+Soyez pas timide, Jim.
+J'ai quitté la politique il y a des années, alors aujourd'hui je me considère avant tout comme un homme de média.
+Chez Fox, notre but est de rester objectif.
+Comment comptez-vous rivaliser avec MSNBC qui, elle, possède le double soutien de Microsoft et de General Electric ?
+L'MSNBC au dirait le nom d'une maladie orpheline pour laquelle on ricote des fonds.
+Bonjour Julie Sedel.
+Bonjour.
+Merci beaucoup d'être avec nous en duplex de Strasbourg.
+Alors c'était un extrait de la série The Loudest Voice de Tom McCarthy et Alex Metcalfe qui raconte l'ascension et la chute de Roger Ailes, le fondateur en 1996 de la chaîne très conservatrice, Fox News.
+D'abord, comment est-ce que vous en êtes venue dans votre parcours de sociologue, Julie Sedel, à vous intéresser aux patrons de presse ?
+Alors j'en suis venue par une rencontre, enfin en fait un collègue américain qui s'appelle Ron Nebenson souhaitait m'inclure dans une équipe de recherche pour étudier les effets de la propriété de presse sur les contenus éditoriaux dans trois pays, donc une étude comparative.
+Suède, Etats-Unis et France, et il m'a demandé de faire des entretiens avec les dirigeants de presse en France.
+Alors cette démarche m'apparaissait un petit peu saugrenue, donc j'ai commencé à prendre des contacts, très naïvement, en envoyant des mails à des actionnaires de grands groupes, puis à des dirigeants de groupes de presse, puis à des directeurs éditoriaux, et puis au fil des rencontres et des entretiens que j'ai pu faire ou pas, puisque j'ai eu pas mal de refus de la part des actionnaires notamment,
+Eh bien j'ai rencontré un journaliste qui m'a dit mais finalement qu'est-ce que vous appelez patron de presse ?
+Et je suis partie de cette interrogation pour en faire finalement l'objet de ma recherche.
+Et j'ai décidé de me demander finalement, effectivement c'est une bonne question, qu'est-ce qu'on appelle le patron de presse ?
+Et oui, est-ce que c'est le propriétaire, l'actionnaire, est-ce que c'est le directeur de l'information ?
+Quelle définition en donneriez-vous aujourd'hui à Julie Sedel ?
+Alors effectivement c'est un petit peu tout ça à la fois et c'est pas une mince affaire.
+J'allais dire que répondre à cette question est déjà assez complexe parce que d'abord le terme même de propriétaire change.
+En fait les mots changent pour désigner ce groupe professionnel.
+On sait pas exactement si c'est un groupe professionnel.
+Parfois les auteurs vont
+Par exemple, Jeremy Turnstall et Michael Palmer vont utiliser l'expression de mania pour désigner à la fois les propriétaires d'empires médiatiques qu'ils vont distinguer des barons, qui peuvent être des chefs exécutifs mais qui restent des salariés.
+Dans un autre ouvrage, l'auteur Jeremy Turnstall va lui rassembler les actionnaires, les managers, les directeurs généraux et les rédacteurs en chef.
+Et si on continue à regarder la littérature qui a été faite sur ces patrons de presse, on voit que les termes changent.
+Monique Dagnaud et Dominique Mell vont s'intéresser aux patrons de chaîne dans un ouvrage qu'elles vont publier en 90, c'est-à-dire le personnel qui est en charge de l'administration.
+Et puis, à l'inverse, Rémy Riffel va plutôt, lui, utiliser l'expression élite des journalistes pour étudier les journalistes qui sont les plus en vue dans les médias, donc dans son livre publié en 1984.
+Donc on voit que les termes ne font pas l'unanimité.
+Et du coup, j'ai dû partir de cette diversité des définitions pour en faire un objet de recherche.
+Oui, sachant que c'est un milieu, celui des dirigeants de médias, qui a été peu étudié par la sociologie jusqu'ici, je lisais d'elle ?
+Alors effectivement, c'est un milieu qui a été étudié par les historiens, mais les historiens mettent plutôt l'accent sur des personnalités un peu exemplaires, si vous voulez, des parcours remarquables.
+moins par les sociologues.
+Je vous ai cité le travail de Rémy Riefeld sur l'élite des journalistes qui date de 1984, encore le travail de Monique Dagnaud et de Dominique Mell qui date de 1990.
+Et donc on a très peu d'études récentes, notamment en France, sur le personnel de direction.
+Alors cette situation contraste avec ce qui se passe aux Etats-Unis où là on a une longue tradition de recherche sur les managers de médias.
+Et comment est-ce que vous l'expliquez ?
+Alors, plusieurs éléments peuvent le comprendre.
+D'abord, je crois qu'il y a une forme, ce qu'on retrouve un petit peu chez les sociologues, enfin ce qui a pu être noté par les sociologues travaillant sur le patronat, comme Michel Offerlé, c'est-à-dire une forme de désintérêt des sociologues pour les élites.
+Alors même si aujourd'hui il y a un regain d'intérêt de la sociologie, puisqu'il y a un réseau, l'Association française de sociologie consacrée à l'étude des élites,
+Et puis on a aussi un accès au terrain qui n'est pas toujours très évident.
+C'est-à-dire que je vous parlais tout à l'heure des entretiens que j'ai essayé d'avoir avec des actionnaires, je n'ai eu aucune réponse positive.
+Donc j'ai dû me rabattre sur d'autres catégories de personnel.
+Enfin on pourra revenir sur ce point si vous voulez plus tard, sur l'aspect méthodologique justement.
+Oui, c'est un point intéressant qu'on peut évoquer tout de suite.
+Du coup, vous avez rencontré, Julie Sedal, davantage peut-être des directeurs de la rédaction plutôt que des managers qui prennent en charge les aspects plus budgétaires, administratifs de la production de l'information ?
+Oui, alors tout à fait.
+Je pense que ça s'explique par plusieurs raisons.
+D'abord, il y a une forme de
+de connivence un petit peu avec les directeurs éditoriaux qui eux aussi sont des intellectuels et donc effectivement ils sont plus à même de rencontrer des sociologues que le personnel en charge de la gestion qui a répondu à quelques demandes sollicitations mais a aussi mis des formes de barrières par exemple je vous reçois mais juste une demi-heure ou je
+ou encore, je recule l'entretien, enfin voilà, donc disons que c'était plus compliqué.
+L'accès à ce personnel en charge de la gestion de l'administration, les managers, les n+, si vous voulez, était plus difficile à joindre que les directeurs éditoriaux.
+Certains sont à la fois journalistes et managers.
+Julie Sedel, vous avez pu en rencontrer quelques-uns ?
+Oui, alors bien sûr, notamment dans la génération un peu plus ancienne, que l'on pense à Serge Julie qui s'est retrouvé effectivement manager journaliste ou journaliste manager, ou encore Laurent Joffrin qui, lui, endossait effectivement les deux casquettes.
+Aujourd'hui, on a plus une division sociale du travail entre un personnel chargé du management et puis un personnel chargé des directions, des rédactions, pardon, alors je parle au pluriel parce que j'avais en tête
+Par exemple, au monde Louis Dreyfus et puis Jérôme Fenoghio, typiquement.
+Mais on retrouve en fait cette division du travail dans d'autres types de structures.
+Et alors ce que vous évoquez dans votre ouvrage « Dirigeants de médias sociologiques d'un groupe patronal », Julie Saudel, c'est que lorsque l'on essaye d'observer les représentations des dirigeants de médias dans la presse, ce qu'on observe c'est que soit ils sont encensés, soit ils sont critiqués.
+Oui, alors tout à fait.
+Il y a une forme de fascination pour ce personnel.
+J'essaie, j'ai pris quelques notes de vous trouver quelques exemples.
+On a plutôt des portraits, soit des portraits hagiographiques, la plupart du temps d'ailleurs, qui vont mettre l'accent sur la grandeur du dirigeant par exemple.
+C'est notamment ce qui peut être évoqué par rapport à quelqu'un comme Jean Daniel, le fondateur du Nouvel Observateur.
+Julie Sedel, c'est un exemple que vous mobilisez.
+Voilà, effectivement.
+Alors en fait, c'est vrai que les biographies journalistiques des dirigeants de médias, elles procèdent d'un travail de production des grands hommes.
+Donc là, j'emprunte cette expression à l'anthropologue Maurice Gaudelier, qui avait travaillé sur les barouillas de Nouvelle-Guinée, qui montrait comment toute la société visait à reproduire ces grands hommes.
+Je vais vous donner 2-3 exemples.
+Par exemple, Nicolas Beytou, ex-directeur de la rédaction des Echos, était présenté par Libération en 2003 comme le Manitou.
+Autre exemple, Christopher Baldelli, ancien président du directoire du groupe RTL, était lui un sphinx à la tête d'RTL, comme le campait Lacroix dans son édition de 2009.
+Bertrand Méheu, l'alchimiste de Canal+.
+comme le titrait Télérama.
+Et donc on voit que l'usage des superlatives va contribuer à grandir la fonction et ce qui l'occupe.
+Je vais vous donner deux autres exemples.
+Donc Secret, costaud, surdoué, qui est vraiment Alain Veil, le patron d'Altice, titrait le magazine Economic Challenge en 2019.
+Ou encore plus récemment, Rodolphe Belmer de Canal+, ATF1, l'itinéraire d'un surdoué à la télé.
+Donc ça c'est le titre d'un article des Echos paru en 2023.
+Donc ça peut être extrêmement laudatif, on l'entend et en même temps il y a beaucoup de dirigeants de presse qui sont dénoncés pour leur proximité réelle ou supposée avec le pouvoir.
+Alors tout à fait, donc on a effectivement un deuxième groupe d'ouvrage qui va adopter un ton lui dénonciateur, qui va dépeindre les patrons comme des hommes de pouvoir qui œuvrent dans l'ombre par exemple.
+Donc là, le dirigeant flamboyant est contrebalancé par la figure de l'impétrant calculateur.
+Donc je vous donne un exemple, Mathieu Gallet, un jeune loup à la maison ronde, un petit trait Télérama.
+Et puis on a un troisième ensemble de discours qui appartient, lui, à une tradition critique et militante qui va plutôt porter sur la fraction intellectuelle des dirigeants.
+et qui va être qualifiée de médiaclatura par exemple, de nouveau chien de garde que l'on pense à l'ouvrage de Serge Halimi publié en 1997, des dictocrates.
+Alors ça c'est le titre d'un ouvrage publié par Mona Cholet et d'autres auteurs.
+Et donc, là, on a un troisième aperçu.
+Ce qui est intéressant, c'est qu'ils soient glorifiés ou décriés, finalement ces dirigeants, ils apparaissent dotés d'une sorte de pouvoir magique, qui serait celui d'orienter le débat public, mais aussi de faire et de défaire les réputations.
+J'évoquais Jean Daniel, je vous propose de l'écouter.
+Jean Daniel, vous êtes diplômé d'études supérieures, vous êtes licencié en philosophie.
+En 1946, vous étiez attaché au cabinet de la présidence du Conseil et puis, tout à coup, vous êtes dirigé vers le journalisme.
+Pour quelles raisons ?
+Oh, c'est simplement parce que...
+je pensais pouvoir m'affirmer plus rapidement, je pensais écrire à l'époque.
+Parce que c'était pas un véritable journaliste.
+Je suis rentré dans une agence très obscure où il y avait des gens qui sont devenus, depuis célèbres, Pierre Viançon, Léon Georges Picot, etc.
+Jean-Louis Guillot, d'ailleurs.
+Et puis, c'est la Société Générale de Presse qui publiait des bulletins ronéautés et anonymes.
+Et c'était pour moi un gagne-pain avec l'idée que j'allais écrire pour moi, comme on disait, quand on avait cet âge.
+Donc votre première ambition c'était de devenir écrivain ?
+Oui, je ne voulais pas faire de journalisme sauf complémentaire.
+Je voulais être un écrivain qui devienne journaliste, qui s'exprime aussi dans les journaux.
+Et vous êtes plutôt devenu un journaliste qui fait des livres.
+Vous écoutez France Culture, entendez-vous l'écho, nous parlons des patrons de presse avec la sociologue Julie Sedel.
+On vient d'entendre le fondateur du Nouvel Observateur sur le plateau d'Apostrophe, l'émission de Bernard Pivot, c'était en 1979.
+Julie Zedel, qu'est-ce qu'on peut dire de la sociologie des dirigeants de médias aujourd'hui ?
+Alors, la sociologie, vous voulez dire les portraits ?
+Les origines sociales et aussi leur parcours intellectuel.
+D'accord.
+Alors je tiens d'abord à préciser que moi j'ai construit une population de dirigeants à partir d'un ensemble de méthodes et donc ce que je vais vous dire n'est pas, comment dire, n'est pas 100% exhaustif.
+Voilà, elle n'est pas 100% exhaustive et que par ailleurs, loin de moi, l'idée de faire advenir un groupe.
+En fait, moi, c'est un groupe qui découle d'un ensemble d'opérations que j'ai faites.
+Alors, très concrètement, je suis partie des annuaires, des organigrammes de journaux et j'ai regardé qui occupaient les positions de N plus 1, N plus 2, N plus 3, en fonction de la taille des structures, bien sûr, puisque les niveaux de décision varient.
+Et donc j'ai obtenu une population de 187 personnes à peu près, en prenant les organigrammes des principaux médias nationaux.
+Donc je ne suis pas intéressée à la presse régionale ou locale par exemple.
+Et puis à l'intérieur de cette population, j'ai décidé de m'intéresser à ceux qui étaient en poste en 2016.
+Alors pourquoi ?
+Parce qu'en fait je me suis rendu compte que les postes variaient, bougeaient extrêmement rapidement.
+Si vous voulez en fait, certains dirigeants vont être en poste moins d'un an, d'autres cinq ans, d'autres vingt ans.
+Donc c'est d'ailleurs une caractéristique de cette profession que de rester très peu de temps souvent à son poste et notamment on pourra y revenir, notamment dans l'audiovisuel.
+Ça tient à plusieurs choses.
+Et donc cette population, j'ai obtenu un résultat qui est le suivant.
+Donc une population de 93 personnes.
+Donc moi je vais surtout vous parler des statistiques que j'ai menées.
+sur cet échantillon.
+Donc, ce qu'on remarque d'abord, c'est que ce qui frappe d'abord, c'est l'absence d'étrangers.
+En effet, on a affaire à un capitalisme très peu internationalisé en comparaison des dirigeants du CAC 40 qui regroupent environ 17% d'étrangers.
+Donc là, on n'a aucun étranger parmi la population des décisionnaires N+, 1, N+, 2, N+, 3 dans les médias nationaux.
+C'est aussi une population extrêmement masculine encore plus que dans d'autres secteurs de l'économie ?
+Oui, vous avez tout à fait raison de le préciser.
+Le deuxième aspect qui peut être frappant, c'est la part minoritaire des femmes dans cette population puisqu'elle représente entre 14 et 16% de mon échantillon.
+Donc ce taux est proche de celui des femmes dans le Who's Who, qui est le dictionnaire des élites.
+Mais il est deux fois moins élevé qu'à l'Assemblée nationale ou au Sénat, par exemple, si on compare avec les chiffres de 2017.
+Il est également moins élevé que dans les conseils d'administration des entreprises françaises de l'indice SBF 120, qui est l'indice qui regroupe les 120 premières capitalisations boursières sur la place de Paris.
+Donc effectivement, c'est une population extrêmement masculine.
+Par ailleurs, ce sont pour la plupart des enfants bien-nés qui sont plutôt issus de la bourgeoisie moyenne et supérieure.
+Puisque sur les 59 dirigeants pour lesquels j'avais des informations, 70% des pères sont cas de profession intellectuelle et supérieure.
+Et la plupart sont très diplômés, Julie Sedel, mais il y a aussi des autodidactes.
+Alors effectivement, tout à fait, vous avez raison de noter.
+Donc on est face à une forme de noblesse scolaire puisque 67% d'entre eux ont suivi une filière d'excellence.
+On note une surreprésentation de Sciences Po Paris dans les cursus de formation, mais on a aussi des autodidactes et des gens qui ont
+notamment un diplôme niveau licence, ce qui correspond plutôt aux anciennes générations puisque ça correspond à une période où on pouvait rentrer dans le journalisme sans passer par une école par exemple, sans avoir trop de diplômes.
+Donc je dirais que ces parcours de didactes caractérisent plutôt les anciennes générations.
+Vous avez observé une grande diversité de profils.
+Il y a des patrones de presse qui viennent du monde politique, d'autres qui viennent du monde des idées, d'autres encore qui viennent du monde des affaires.
+Qu'est-ce qu'on peut dire à propos de cette diversité ?
+Alors effectivement, ce qu'on peut voir, c'est que les personnes qui occupent les fonctions de N1, N2, qui sont à des postes clés dans la presse nationale française, viennent de différentes filières, ce que j'appelle des filières d'accès.
+Donc j'en ai dégagé cinq principales.
+Une première filière, qui est la filière journalistique, pour ceux qui restent journalistes et qui sont à la tête de
+de médias, qui est d'ailleurs la filière la plus représentée, mais ce qui tient aussi à la constitution de ma population, qui comprend les directeurs éditoriaux.
+Et puis on a une filière qui est une filière étatico-administrative, que l'on va surtout retrouver dans les grands groupes, les grands groupes audiovisuels.
+Alors c'est des anciens NARC, ce sont des anciens hauts fonctionnaires, qui parfois ont une expérience dans des ministères, dans des cabinets ministériels,
+et qui ont rejoint le secteur privé et les médias.
+Alors on les retrouve plutôt dans les grands groupes, de même qu'on retrouve une filière économique, donc ce sont tous ceux qui ont fait des écoles de commerce, qui ont une expérience à l'international en termes d'études, qui ont aussi travaillé à l'international, qui ont pu travailler dans des cabinets de conseils internationaux comme McKinsey par exemple, et eux on va les retrouver également dans les grands groupes tels que Canal+,
+Par exemple, Mackinsey, c'est vraiment... Voilà, c'est symptomatique du parcours des dirigeants de Canal+, à une certaine période.
+Et donc, on retrouve également une filière que j'ai appelée militante, dans aussi certains segments de la presse.
+Ce qui correspond aussi aux anciennes générations, puisqu'on voit dans les années 80 un basculement, c'est-à-dire beaucoup d'anciens militants se sont professionnalisés.
+ça c'est plutôt des journalistes.
+On a aussi une filière intellectuelle qui va rassembler des gens qui se destinent à l'enseignement, par exemple des normaliens, des gens qui ont passé des concours d'agrégation et qui ont des responsabilités dans le champ de l'édition.
+Ça c'est aussi important à souligner.
+Vous évoquez le basculement des années 80 et c'est important de revenir un petit peu en arrière, de retracer cette histoire du patronat de presse puisqu'il a évidemment beaucoup évolué au cours des 60 dernières années.
+Peut-être que vous pouvez nous rappeler, Julie Sedel, dans quel état est la presse française au lendemain de la Deuxième Guerre mondiale ?
+C'est un moment où il faut entièrement reconstruire cette presse.
+Oui, alors tout à fait, la presse, le sortir de la seconde guerre mondiale est marqué par la volonté de reconstruire la presse sur des bases nouvelles, donc avec la nomination d'un nouveau patronat.
+Vous savez que les entreprises de presse, les installations sont confisquées à ceux qui avaient collaboré et sont données à des résistants qui vont constituer finalement le noyau de ce nouveau patronat.
+Et c'est alors qu'est créée la Fédération Nationale de la Presse Française.
+Quel en était l'objectif, Julie Sedel ?
+Alors, l'objectif de la Fédération Nationale de la Presse Française, c'est de représenter finalement la presse auprès des pouvoirs publics.
+C'est finalement d'être le porte-parole de la presse, de la profession auprès des pouvoirs publics.
+Et ce qui est intéressant, c'est qu'elle est pilotée par d'anciens résistants, comme Albert Paillet, qui lui-même était un intellectuel, qui n'était pas véritablement un homme de presse.
+Et donc, l'enjeu c'est effectivement de réformer la presse, donc de nouer des relations avec l'État, bien sûr, et puis de défendre une certaine idée de la presse.
+Dans son roman Les Mandarins, Simone de Beauvoir met en scène le patron et fondateur d'un journal, L'Espoir, Henri Perron, qui est confronté à des pressions politiques et financières.
+Dubreuil, un intellectuel star, lui propose en effet d'inféoder son journal L'Espoir au parti qu'il est en train de créer.
+Ce qui lui ouvrirait les bourses des industriels qui soutiennent ce parti.
+Henri regarda le bureau, le fauteuil, les murs.
+Il écouta le ronron des rotatives et il lui sembla soudain qu'il s'éveillait d'un long rêve de futilité.
+L'espoir, il l'avait jusqu'ici considéré comme une espèce de jouet.
+L'attirail complet du petit imprimeur, grandeur nature, un joujou magnifique.
+Et c'était un instrument, une arme.
+On avait le droit de lui demander compte de l'usage qu'il en faisait.
+Il avait fondé l'espoir et ça l'amenait à se jeter corps et âme dans la foire politique.
+Il y maniginait déjà les coups de téléphone de Dubreuil, les colocs, les consultations, les disputes, les transactions.
+Il s'était promis, je ne me laisserai pas manger.
+Eh bien le sort en était jeté.
+Il allait être mangé.
+Des gens à voir, des choses à faire.
+Il vivait comme un ingénieur dans un univers d'instruments.
+Pas étonnant qu'il soit devenu plus sec qu'un caillou.
+Il tenait à ce journal et ses soucis à propos de la guerre, de la paix, de la justice n'étaient pas des fariboles.
+Pas question de jeter tout ça par-dessus bord.
+S'il cédait à Dubreuil, il ne s'en tirerait plus.
+Alors que faire ?
+Céder ?
+Ne pas céder ?
+Agir ?
+Écrire ?
+Il rentra se coucher.
+Julie Sedel, qu'est-ce que cet extrait des Mandarins de Simone de Beauvoir, qui a été publié en 1954, nous dit peut-être de la proximité dans l'après-guerre entre la presse et les partis politiques ?
+Qu'est-ce qu'on peut dire de la relation de la presse et des milieux politiques à cette période-là ?
+Alors cette presse est effectivement très liée au milieu partisan, puisque d'ailleurs on ne rentre pas en tant que journaliste, on n'a pas besoin de... C'est-à-dire que c'est un mode d'entrée dans la presse que d'être partisan ou d'être militant, c'est assez courant pour...
+cette génération de rentrer par le biais du militantisme dans le journalisme.
+Donc on voit bien à quel point les relations de ce secteur avec le champ partisan sont ténues.
+Je dirais qu'à cette époque, dans les années 50, la figure du patron de presse, elle est incarnée par le journaliste politique.
+Et cette fédération dont on a parlé, la fédération nationale de la presse, réclame la création d'une cour d'honneur de la presse chargée d'examiner tous les cas d'offense à la vérité et d'atteinte à la sincérité de l'information.
+les termes.
+Est-ce que cette cour va voir le jour, Julie Sedel ?
+Non, elle ne verra pas le jour.
+C'est effectivement la proposition de créer une instance qui permette de réguler le métier, la profession, et malheureusement elle ne débouchera pas sur des choses très concrètes.
+Le pouvoir de cette fédération nationale de la presse française va progressivement s'affaiblir.
+On a commencé à l'évoquer, ce tournant qui s'opère dans les années 80, c'est le tournant de la libéralisation de l'économie et il concerne aussi le secteur des médias.
+Comment est-ce que ça va se traduire Julie Sedel ?
+Alors ça va se traduire bien sûr par un mouvement de libéralisation des médias qui va s'incarner dans le vote d'une loi assouplissant les règles de concentration dans la presse d'information politique et générale.
+Et puis par la création de chaînes privées telles que Canal+, en 1984, le lancement de TV6, de la 5, la privatisation de TF1 en 1986.
+Et cette libéralisation du secteur va avoir pour effet de propulser à la direction des chaînes, des dirigeants qui sont originaires de secteurs très éloignés de l'industrie, par exemple comme Patrick Lelay, qui se retrouve PDG de TF1, alors qu'il a fait sa carrière dans le BTP, notamment dans le groupe Bouygues.
+Et donc ce mouvement de concentration des médias va s'accélérer dans les années 90 et il va entraîner une redéfinition à la fois de l'entreprise de presse, mais aussi de ses dirigeants.
+Mais l'État, qui perd le monopole qu'il exerçait sur la radio en 1981, puis sur la télévision en 1982, ne va se désengager que progressivement du secteur de l'audiovisuel privé, Julie Sodel ?
+Oui, alors l'État se désengage, mais il a toujours un pied dans le secteur en fait, puisque c'est lui qui va nommer les dirigeants, alors pas directement, mais par le biais du CSA, de la haute autorité.
+Ça c'est pour l'audiovisuel public ?
+Ça c'est pour l'audiovisuel public, effectivement.
+Et puis c'est aussi l'État qui attribue les chaînes, enfin les autorisations de fréquence, et l'État aussi qui donne des subventions à la presse écrite notamment.
+Donc l'État est toujours là, il n'a pas disparu.
+bien qu'il y ait effectivement une libéralisation du secteur.
+Et puis il y a aussi un contrôle public par le biais du régulateur qui est créé dans les années 80, la haute autorité de la communication audiovisuelle à l'époque, qui deviendra le CSA puis l'ARCOM, Julie Sedel.
+C'est ça, tout à fait.
+Donc on voit bien que l'État occupe une position quand même pivot dans ce secteur.
+Oui, à travers notamment effectivement cette régulation.
+Et comme vous commencez à le dire, les profils des dirigeants de presse se transforment alors avec cette libéralisation de la presse française ?
+Oui, alors tout à fait.
+Pour faire court, les profils littéraires qui dominaient dans les années 80 parmi les dirigeants de médias vont laisser la place progressivement à des profils plutôt de gens issus de la gestion, de l'administration, en amont du management.
+c'est-à-dire qu'ils vont être en fait capables d'entretenir la confiance des actionnaires comme des régulateurs.
+Donc très concrètement, dans les années 2000 en fait, on a donc ce personnel qui va remplacer finalement d'anciennes figures du journalisme, donc par exemple
+Louis Dreyfus, au moment du rachat du Monde par trois actionnaires, donc en 2010, va être nommé directeur de la publication, en remplacement de Eric Fautorino, qui est un journaliste qui a dirigé le service des grands reporters au Monde.
+Autre exemple, Duru à RTL va être remplacé par Christopher Baldeli, qui lui, donc, était
+un ancien haut fonctionnaire.
+Un troisième exemple peut-être El-Kabbash qui va être remplacé par Alexandre Bompard à Europe 1.
+Voilà donc on a en fait très progressivement une mise à l'écart des journalistes, des instances de direction des grands médias nationaux.
+Oui c'est véritablement à partir des années 80 qu'on peut désormais faire carrière dans les médias sans être journaliste Julie Sedel.
+Alors je dirais que ça commence effectivement en 1980 mais ça s'accélère dans les années 2000 et 2010 avec effectivement le rachat de médias, la concentration de médias par des actionnaires issus, originaires du monde de l'industrie, de l'énergie, de secteurs très éloignés du journalisme.
+Alors on connaît les médias publics, on connaît également les différents médias privés, mais il y a aussi des médias qui ne sont ni du côté de l'État ni du côté du marché, Julie Sedel, qui appartiennent à la société civile.
+Oui, on a ce qu'on appelle des médias indépendants, ou en tout cas des médias qui... En fait, on a différents modèles de formes de propriété de presse.
+On n'a pas simplement soit le marché, soit la puissance publique.
+On a une diversité de formes de contrôle et de formes d'actionnariat, donc depuis l'actionnariat employé jusqu'à la SCOP par exemple, ou encore en passant par les fondations, puisque c'est la forme que prennent maintenant des médias comme
+vers laquelle tendent des médias comme Mediapart, ou encore Libération.
+Donc, dans ces médias, les formes de régulation ne sont pas les mêmes.
+Et donc, effectivement...
+Ce qu'on appelle société civile sont en fait les journaux qui sont détenus par exemple par des groupes religieux, par des associations, par des fondations.
+C'est un peu une catégorie fourre-tout société civile mais ça permet de montrer qu'il y a aussi un troisième modèle finalement qui fait pendant aux actionnaires économiques et aux actionnaires publics.
+On va revenir sur ces évolutions.
+Julie Sedel vous restez avec nous, on continue à parler des patrons de presse dans un instant.
+On raconte l'histoire Du marchand de France Soir De Paris Presse l'intant Qui vendait dans le noir Tous les journaux du soir Aux passants du quartier Qui allaient se coucher Demandez France Soir, Paris Presse, le monde Demandez le Figaro littéraire Demandez Marie-Françoise
+Qu'est-ce que j'entends là ?
+Un écho à ma voix Je ne peux pas supporter Qu'on vienne dans mon quartier Me marcher sur les pieds Ah, surtout quand c'est une femme Ça, ça fait toujours des drames
+Demandez François Paris-Presse-Le Mans !
+Demandez le Figaro littéraire !
+Demandez Marie-Claire !
+Allez, s'armer ça !
+Oh, mais maintenant je la vois !
+Quelle est jolie cette fille !
+Elle a quinze ans au pire !
+Je vais lui faire un sourire !
+Bonjour, jolie petite fille.
+Alors, c'est dur ce métier-là, hein?
+Demandez François Paris Presse Le Monde.
+Demandez le Figaro littéraire.
+Allez, à toi.
+Eh bien, oh, t'en vas pas?
+Hé, t'as rien vendu?
+Ne pleure pas.
+Je te propose un marché, si tu veux t'associer, on aura tout le quartier.
+Hein ?
+Tu veux bien ?
+Allez, donne, je vais t'aider.
+Et puis après, on ira au ciné.
+Demandez François Paris-Presse-Le Mans !
+Demandez
+Le crieur de journaux de Marcel Hamon, un titre de 1957.
+Vous écoutez France Culture, entendez-vous l'écho ?
+Actionnaire ou dirigeant ?
+L'identité trouble des patrons de presse est notre sujet aujourd'hui.
+La sociologue Julie Sedel est toujours avec nous dans cette émission réalisée par François Richet et mise en onde par Anthony Thomasson.
+Alors dans l'actualité des médias, il y a cette crise au quotidien, les échos après l'éviction de Nicolas Barré de la direction de la rédaction, les journalistes
+ont estimé qu'il avait été écarté en raison d'articles qui auraient déplu à Bernard Arnault, patron de LVMH, actionnaire du journal.
+Julie, c'est-elle de quoi cette crise ?
+Est-elle le non, selon vous ?
+Alors en fait, c'est assez compliqué d'étudier la pression des actionnaires sur les contenus éditoriaux.
+Ce à quoi cette crise fait référence.
+Alors, pour plusieurs raisons.
+D'abord, cette question du rôle des actionnaires sur les contenus, elle a fait l'objet d'une abondante littérature aux États-Unis et en France, et elle est loin d'être résolue.
+C'est-à-dire que ce n'est pas si simple, en fait.
+L'actionnaire, je vais vous expliquer un petit peu pourquoi.
+En fait, l'administration de la preuve reste en fait le principal angle mort de cette question.
+Alors pour plusieurs raisons.
+D'abord parce qu'on a du mal à avoir des témoignages de dirigeants en raison notamment des clauses de confidentialité qui les lient à leur ancien employeur.
+On a également beaucoup de refus d'enquête de la part des actionnaires.
+Et du coup, les chercheurs ont tendance à se rabattre sur des données secondaires qui vont être accessibles au public, mais qui seront très partielles.
+Parce que les journaux en France n'ont pas l'obligation de rendre public ni l'identité de leurs actionnaires, ni l'identité des membres de leur conseil d'administration et de surveillance ?
+Alors là, vous avez tout à fait raison de pointer ce point-là, qui est le deuxième obstacle à l'étude de l'actionnariat et de son influence sur les contenus éditoriaux, c'est que contrairement à ce qui a été préconisé par les réformateurs justement du système de presse en 1944, les journaux n'ont pas l'obligation de rendre publique la liste nominative de leurs actionnaires, ni celle d'ailleurs des membres de leur conseil d'administration ou de surveillance, qui constituent pourtant des instances stratégiques.
+Alors, ce qui est intéressant, c'est que cette opacité du capitalisme de presse, elle tranche avec le capitalisme financier qui a fait l'objet de plusieurs recherches puisqu'il se doivent de rendre publique la liste des membres de leurs conseils d'administration.
+Alors, une autre limite qui est présente dans ces recherches est celle qui réside dans la confusion entre la propriété et l'actionnariat.
+En effet, en droit, la société par action n'est pas la propriété des actionnaires.
+Pour le dire autrement, et là je vais citer un collègue, François-Xavier Dudouin, l'actionnaire reçoit en échange des actions qui ne sont pas des titres de propriété mais des droits sur la société qui pour l'essentiel consistent à toucher des dividendes, à nommer la direction et à décider de son destin.
+Pour le dire autrement, les actionnaires ne sont pas autorisés à intervenir sur le fonctionnement général de l'entreprise en dehors de l'Assemblée Générale.
+Et du coup, ce n'est qu'une fois nommé administrateur que l'actionnaire peut utiliser les moyens légaux dont il dispose, l'allocation de ressources et la nomination des dirigeants.
+Alors bien sûr, et là on en vient à cette affaire des échos, cela n'empêche pas que les actionnaires majoritaires soient tentés de se comporter comme des propriétaires dans les médias dont ils font l'acquisition.
+Oui mais ils ne peuvent pas intervenir de façon trop visible, trop directe, ou alors ils risqueraient de saper la crédibilité de leurs médias, Julie Sedel.
+Alors effectivement, ils ne peuvent pas intervenir de façon trop directe, d'abord parce que cela contreviendrait aux droits français,
+mais également parce que cela mettrait à mal le crédit de l'institution, le crédit de la rédaction, et ce qui est un capital toujours très fragile.
+Alors comment peuvent-ils éventuellement influencer les contenus éditoriaux, Julie Sedel ?
+Alors il y a aussi une autre dimension qui est importante de rappeler, c'est que très souvent les actionnaires sont des actionnaires dormants, peu intéressés à s'impliquer dans l'entreprise, et que c'est assez rare en fait un actionnaire de presse qui souhaite, qui lit le journal quotidiennement,
+et qui souhaite avoir son mot à dire sur les contenus éditoriaux.
+Alors la question que vous vouliez poser, alors effectivement le recrutement me semble être un élément important pour saisir cette influence des actionnaires sur les contenus.
+En effet, bon là je peux citer un auteur qui s'appelle Daniel Chomsky et qui montre que finalement le mécanisme de contrôle des actionnaires le plus important c'est de loin le pouvoir d'embaucher, de promouvoir et de licencier.
+Ça me semble être un élément important qui permet d'appréhender la manière dont les actionnaires peuvent tenter d'agir sur les contenus.
+Est-ce que vous pouvez nous donner un exemple d'influence d'un actionnaire sur un journal, sur un média, par le biais du recrutement ?
+Alors, par le biais du recrutement, ce que je peux vous donner comme exemple, c'est les témoignages de dirigeants que j'ai rencontrés, qui m'expliquaient qu'ils partageaient avec leur employeur, donc l'actionnaire principal, une même vision du monde.
+Voilà, donc typiquement, Étienne Moujotte, qui était donc à la tête de TF1, avec Patrick Lehay, eh bien, m'expliquait qu'il était sur la même longueur d'onde avec
+avec le propriétaire du groupe BTP, actionnaire majoritaire de TF1, et donc qu'il avait une proximité très forte avec lui.
+Donc ça, c'est un élément qui permet de montrer que la proximité avec l'actionnaire, effectivement, c'est un moyen finalement pour l'actionnaire de peser sur les contenus, alors sans exercer de pression.
+C'est aussi Claude Perdriel, actionnaire majoritaire de Nouvelles Observateurs dans les années 80, qui avait recruté François-Olivier Gisbert, Julie Sedel.
+Alors, je ne connaissais pas les relations de Claude Perdriel avec François-Olivier Gisbert, mais oui, c'est tout à fait possible qu'il ait voulu, effectivement à cette époque, donner un coup de braquet un peu à droite au journal.
+Il était interprété comme ça ?
+Voilà, effectivement.
+Donc, François-Olivier Gisbert, qui à l'époque dirigeait le Figaro, de mémoire.
+Oui, il était le directeur éditorial du Figaro.
+Voilà.
+C'est ça, alors il me semble que le recrutement en fait c'est vraiment une séquence stratégique puisque à travers la personne recrutée ce sont aussi des réseaux et des savoir-faire qui sont captés par l'employeur.
+On a parlé de ce tournant des années 80, de la libéralisation du secteur des médias.
+Il y a deux phénomènes concomitants qu'il faut peut-être souligner Julie Sedel, c'est à la fois
+la concentration des médias aux mains de quelques-uns et puis dans le même temps le fait qu'effectivement de plus en plus de médias appartiennent à des grands industriels venus notamment, je le disais en introduction, de secteurs comme celui du luxe ou des télécoms.
+Oui, alors c'est un phénomène qui s'accélère à partir des années 2010, effectivement, la montée en puissance des industriels dans le capital des journaux et la fusion de titres qui, auparavant, enfin voilà, des fusions parfois contre nature, par exemple dans le groupe Altice, le fait de rassembler L'Express et Libération, voilà, ce ne sont pas des journaux qui sont complètement opposés sur le plan éditorial mais qui sont quand même assez éloignés.
+Donc ça produit aussi des effets assez étonnants sur les contenus éditoriaux finalement, indirects.
+Et comment expliquer justement cette accélération à partir des années 2010 ?
+Pourquoi les industriels ou des banquiers sont intéressés par le fait d'acquérir un groupe de presse, Julie Sedel ?
+Là encore, c'est un peu une énigme que moi, en tant que sociologue, je ne suis pas parvenue à résoudre parce qu'il faudrait les rencontrer, il faudrait comprendre leur motivation.
+Ce qui n'est pas simple, bien sûr.
+Alors moi, je ne peux que me rabattre sur la lecture de journaux de spécialistes du secteur qui vont plutôt souligner le fait qu'ils acquièrent de l'influence en acquérant ces journaux.
+Ça leur permet d'avoir une proximité aux acteurs politiques de premier plan, peser sur des réglementations concernant leur secteur, si on vient par exemple de l'énergie, pour un exemple, du secteur de l'énergie, et donc ça permet peut-être tout un ensemble de choses, mais là encore, comment dire, la preuve, l'administration de la preuve n'est pas toujours simple.
+à mettre à jour.
+Oui, c'est ce qu'on a pu entendre pour Vincent Bolloré, puisqu'en devenant, par le biais d'une prise de participation majoritaire dans le groupe Buzy Vindy, président du conseil de surveillance du groupe en 2014, après les directions, on le sait.
+de Canal+, l'année suivante.
+On a beaucoup parlé, effectivement, d'un agenda politique.
+Le magazine Stratégie a évoqué aussi la quête d'influence politique de Bernard Arnault, le patron de LVMH.
+Mais ce que vous nous dites, Julie Sedel, c'est qu'on en est réduit à faire des conjectures, finalement.
+Voilà, c'est ça, parce que, encore une fois, c'est un secteur qui se laisse peu abordé, peu approché, et du coup, voilà, on en est réduit, effectivement, à faire des supputations sans savoir véritablement les motivations réelles, en fait, de ces acteurs économiques.
+Et là encore, il y a cet enjeu peut-être de la recherche avec toujours cette difficulté d'accéder à ces industriels, Julie Sodel ?
+Oui, moi-même je n'y suis pas parvenue.
+Alors il y a des méthodes qui peuvent être utilisées.
+J'ai un collègue qui lui est parvenu à enquêter sur les conseils d'administration de journaux suédois par exemple.
+Donc il a récolté un matériau très précieux.
+Mais je peux juste vous dire que pour avoir demandé et sollicité des dirigeants pour participer à des conseils d'administration, je n'ai suivi que des refus.
+Vous imaginez bien que là on est dans le secteur économique, c'est pas un secteur qui est très ouvert en fait à toute forme d'enquête, quelle qu'elle soit, journalistique comme sociologique.
+Mais en tout cas le fait que la présence des industriels dans la presse est intensifiée, vous nous disiez depuis l'année 2010,
+disent que ça avait même commencé auparavant.
+Ça n'est pas lié ou assez peu à des considérations économiques, je lis ce d'elle, parce qu'il y a assez peu de rentabilité, en tout cas dans un certain nombre de médias en question.
+Alors moi je ne suis pas économiste, je peux plutôt parler du point de vue de la sociologue.
+Ça n'a pas l'air d'être des arguments mis en avant en tout cas par ces industriels qui s'emparent de ces groupes médiatiques.
+Certains industriels se présentent comme venant au secours de la presse.
+Il ne faut pas oublier aussi que les ressorts de leur investissement dans la presse, encore une fois, sont difficiles à percer.
+En Conseil de surveillance du monde, nous avons annoncé la création d'un fonds de dotation, donc d'une structure qui au départ aura l'ensemble des parts détenues par Xavier Niel dans le groupe Le Monde, dans l'Obs, mais aussi dans ses actifs de presse dans lesquels il est majoritaire, c'est-à-dire Nice Matin, Paris Turf et France Antille.
+Ce fonds d'otation aura vocation à veiller à ce que les parts dans le Monde et dans l'Obs soient incessibles.
+C'est-à-dire que, alors, au même moment, si vous regardez ce qui se passe dans les médias, et que vos éditeurs connaissent bien, c'est-à-dire que Europe 1 est sur le point d'être vendu, RTL est en vente, M6 est en vente, Prisma a été vendu.
+Vous avez des mouvements qui sont des mouvements très importants.
+Paris Match et le JDD sont probablement sur le point d'être vendus.
+Tous les magazines de Mondadori ont été vendus.
+A l'inverse, vous avez d'autres actionnaires, en l'occurrence Xavier Niel et je pense qu'il y en aura d'autres au sein de notre capitale, qui disent que pour la santé de la vie démocratique et pour la bonne santé du groupe Le Monde, il faut que ces parts soient incessibles.
+Donc ils renoncent à faire une plus-value, ils renoncent à pouvoir les vendre et donc ce fonds de dotation sera le propriétaire, le détenteur de ces parts.
+Le président du directoire du groupe Le Monde, Louis Dreyfus, il était l'invité de l'instant M de Sonia De Villers.
+C'était sur France Inter en avril 2021.
+Qu'est-ce que vous pensez Julie Sedel de ce type de structure ?
+Un fonds de dotation visant à garantir l'indépendance de la presse ?
+Ce sont des structures qui répondent à une demande de protection de la part des rédactions, qui veulent bien sûr défendre leur indépendance.
+Et donc certains entrepreneurs actionnaires de presse sont plus sensibles peut-être que d'autres à la mise en place à ce discours qui vise à protéger les rédactions de l'immixion
+possible de l'actionnaire.
+Je pense que ça montre bien qu'il y a une diversité aussi des motivations et des profils des actionnaires.
+Certains vont faire valoir justement leur sens de l'intérêt général.
+Là, c'est ce qui transparaît dans le discours.
+Voilà, on vole au secours finalement de la démocratie en mettant en place des SASS qui permettent à la rédaction de conserver son indépendance.
+Et je pense que ça fait partie de... Voilà, il faut le replacer dans le fait qu'on a affaire à un champ concurrentiel avec des logiques de compétition qui vont rouler pas seulement sur le terrain économique mais aussi sur le terrain symbolique.
+Voilà, on essaye de se grandir aussi en montrant qu'on protège des rédactions.
+Je crois que c'est aussi un enjeu dans la compétition que se livrent les actionnaires de médias.
+Et quel peut-être le rôle de l'ARCOM vis-à-vis de cette défiance croissante, dont on parle évidemment beaucoup, défiance à l'égard des médias et défiance qui est sans doute liée à cette mainmise croissante des industriels sur la presse française ?
+L'ARCOM a un rôle qui me semble important, mais je crois savoir que son action est peut-être plus symbolique.
+J'ai cru comprendre que les sanctions ne sont pas forcément très lourdes, mais je dois dire que je n'ai pas vraiment travaillé moi sur l'ARCOM.
+À l'époque où je faisais mon enquête, c'est vrai que
+J'ai plutôt laissé de côté les instances de régulation qui sont étudiées très finement par les économistes.
+Mais effectivement, vous vous êtes intéressés, et on le dit depuis le début de cette émission, à toutes ces figures de patrons de presse, figures vraiment extrêmement diverses.
+Et ce qui est intéressant pour illustrer cette diversité en guise de conclusion, puisqu'on approche du terme de cette émission,
+J'aimerais vous faire entendre Jean-Christophe Thiry qui en 2018 était auditionné par la commission du Sénat sur les mutations de la haute fonction publique et il expliquait que dans un secteur autant régulé que Canal+, il peut être utile de recruter
+un haut fonctionnaire.
+Alors on est en train d'être à la recherche de ce son du côté de la régie.
+Est-ce que vous pouvez nous parler, Julie Sedel, revenir sur cet aspect, cette importance des hauts fonctionnaires dans le patronat de presse aujourd'hui ?
+Oui, alors effectivement, comme je vous le disais, à travers les dirigeants qui sont recrutés, ce sont aussi des réseaux professionnels qui vont être captés par l'employeur.
+Et par exemple, placer un haut fonctionnaire à la tête d'un média privé permet non seulement de grandir l'institution, mais aussi de la faire bénéficier de ses soutiens à l'intérieur de l'appareil d'État.
+Donc c'est le cas pour Jean-Christophe Thiry-Berségole du Moulin, qui est un ancien inspecteur des finances, président du directoire de Canal+, de 2015 à 2018, et qui expliquait dans son audition, que vous avez peut-être retrouvé le son,
+par la commission du Sénat sur les mutations de l'autonomie publique en 2018, qu'il, dans un secteur très régulé tel que Canal+, les médias audiovisuels, recruter quelqu'un qui connaisse les rouages administratifs, évidemment c'était très utile.
+Donc on voit bien que l'avantage que peut représenter la nomination à ces postes de direction d'ancien haut fonctionnaire.
+Et le son a effectivement été retrouvé, on l'écoute.
+Je pense que quand je suis arrivé en 2001 dans le groupe,
+le groupe allait rentrer dans la télévision numérique terrestre.
+C'était des nouveaux interlocuteurs qu'il fallait voir.
+Il fallait voir le CSA, il fallait voir la commission des affaires culturelles du Sénat.
+C'était des nouveaux interlocuteurs, des nouvelles problématiques.
+Donc, recruter un fonctionnaire, un ancien fonctionnaire, pouvait avoir du sens.
+Voilà.
+Moi, ma vie de tous les jours depuis 3 ans, c'est en partie de voir le CSA, le gouvernement, les parlementaires.
+Mais ça représente quoi ?
+Ça représente 5% de mon temps.
+Le reste du temps, c'est comment on réinvente le modèle de Canal quand le groupe perd tous les ans 200 000 à 250 000 abonnés, qu'il gagnait 500 millions d'euros en 2012 et qu'il n'en gagnait plus que 50 sur la partie française en 2016.
+Comment on parle aux abonnés ?
+Comment on leur redonne envie de s'abonner à Canal ?
+C'est 95 % de mon temps.
+Alors, je suis désolé, mais les énarques à la tête d'entreprise, c'est une minorité, heureusement d'ailleurs.
+Je ne sais pas, si on fait un top 100, 200 des dirigeants en France, vous avez combien d'énarques ?
+Vous avez combien de gens qui sortent de Polytechnique ?
+Vous avez combien de gens qui sortent de l'INSEAD ?
+J'en sais rien, mais il n'y a pas que des énarques, heureusement.
+Julie Sadel, une réaction à ces propos ?
+Oui, c'est ce que je vous disais.
+C'est-à-dire qu'il incarne une filière d'accès à la direction de presse, que sont les anciens énarques, les anciens hauts fonctionnaires.
+qui vont être captés pour leur insertion au sein de l'appareil d'Etat par les employeurs.
+Je pense qu'ils ont eux-mêmes une valeur aux yeux des employeurs, ce qui peut permettre de comprendre pourquoi ils sont si présents dans ces entreprises.
+Ils sont d'ailleurs très présents dans les entreprises du CAC 40.
+C'est une dimension importante.
+Vous avez publié deux ouvrages consacrés aux patrons de presse, dirigeants de médias sociologiques d'un groupe patronal, aux presses universitaires de Rennes et sociologie des dirigeants de presse publiés à la Découverte.
+Est-ce que vous allez continuer à travailler sur ce sujet de recherche ?
+Alors je ne sais pas en fait.
+C'est une bonne question.
+Je voulais travailler peut-être sur, enfin creuser un sillon qui est l'absence de femmes à la direction de médias.
+Donc ça me semble être un point important que j'ai, dont je parle d'ailleurs dans mon ouvrage, mais qui me semble être important à creuser.
+Donc je continue à poursuivre des entretiens, notamment avec des femmes qui ont été nommées à la direction de quotidiens nationaux et d'hebdomadaires.
+Et je compte peut-être tirer sur ce fil, parce qu'il me semble qu'il y a beaucoup de choses à dire sur cette question-là, puisque c'est effectivement une profession qui a toujours été conjuguée au masculin, alors même qu'elle tend à se féminiser, et d'ailleurs sous l'impulsion des pouvoirs publics, puisque dans mon échantillon, la moitié des femmes qui ont été nommées à des postes de direction l'ont été dans l'audiovisuel public.
+Oui et puis en l'occurrence on se rend compte qu'effectivement il y a des progrès à faire sur ce point.
+Peut-être un mot de conclusion Julie Sedel sur les patrons de presse dont on a évoqué la grande diversité puisque quand on est patron de presse on peut être
+dirigeant d'un journal en ligne qui comprend moins de 20 salariés, c'est ce que vous évoquez dans votre livre, autant que d'un grand groupe audiovisuel de plus de 5000 personnes, on se heurte toujours à cet enjeu de la définition qui est particulièrement complexe, Julie Sedel.
+Oui, vous avez tout à fait raison.
+En fait, ce qu'on appelle patron de presse, ça désigne des profils très différents en termes de formation, en termes de salaire aussi, en termes de lieu de travail, en termes de rapport à l'information, de rapport aux actualités, de rapport au métier.
+Donc, c'est une catégorie qui, en fait, a géométrie variable.
+et sur laquelle il me semble important de devoir se pencher.
+J'espère que d'autres chercheurs continueront à travailler sur ces différents segments et à amener des éléments pour mieux comprendre cette profession.
+si tant est qu'on peut utiliser ce terme pour caractériser ceux qui occupent ces fonctions.
+Et bien merci beaucoup, Julie, de nous avoir éclairé sur cet univers dit dirigeant de médias.
+Je rappelle les titres de vos deux ouvrages, donc c'est dirigeant de médias sociologie d'un groupe patronal aux presses universitaires de Rennes.
+et sociologie des dirigeants de presse publiés à La Découverte.
+On mettra également des liens sur la page de l'émission, sur le site de franceculture.fr pour ceux qui aimeraient aller plus loin.
+C'était le dernier épisode d'une série consacrée aux patrons qu'on a intitulée « Dur dur d'être un patron ».
+Le premier épisode, c'était autour des difficultés du management dit éthique, c'est-à-dire ce management
+que l'on tente de mettre en place quand on ne poursuit pas que des objectifs économiques.
+Et puis, hier, nous avons retracé toute l'histoire des femmes entrepreneurs, un certain nombre de figures qui, au XVIe, au XVIIe et au XVIIe siècle, se sont lancées dans l'aventure entrepreneuriale et ont réussi, pour certaines d'entre elles, à faire fortune dans des secteurs extrêmement divers, notamment la mode et le transport maritime.
+des histoires absolument incroyables qu'on a évoquées hier.
+Tous ces épisodes sont à retrouver sur franceculture.fr, sur l'appli Radio France.
+Un grand grand merci Julie Sedal et merci aussi aux techniciens de France Bleu Alsace qui ont permis ce duplex.
+à la prochaine
+oui c'est bon
+C'est parti !
+aïe au couïe
+J'ai trop faim.
+C'est la fin d'Entendez-vous l'éco ?.
+Un grand merci à tous d'avoir été avec nous.
+On se quitte avec Coucou, l'extrait du nouveau excellent album de la chanteuse irlandaise Roisin Murphy qui a entrepris une carrière solo après avoir appartenu au groupe Moloko.
+On se retrouve demain.
+D'ici là, vous pouvez retrouver toutes nos émissions sur notre site franceculture.fr et sur l'appli Radio France.
+On vous attend également sur Twitter sur le compte d'Entendez-vous l'éco ?.
+</doc>
