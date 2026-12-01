@@ -1,1 +1,17 @@
 xpath - 
+
+'rb' => en octet - fichier binaire laisser lxml faire
+
+ne pas segmenter, que tokeniser
+
+adapter annotator (segmenter) pour gérer un paramètre no_seg = pour ne pas segmenter ou fusionner les segments en 1 seul 
+
+offset 
+
+
+ segment(text) = str
+ segment(phrases) = list[str]
+
+ récupérer timeline pour chaque toks voir format de sortie (t1 et t2)
+ et faire calcul pour les offset, calcuer les blancs
+ 

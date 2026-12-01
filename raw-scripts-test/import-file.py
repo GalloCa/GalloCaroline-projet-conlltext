@@ -35,6 +35,38 @@ def import_from(file_path, format):
 
 
 
+# lxml version 
+
+def import_from_lxml(file_path, format):
+    """"""
+    # pour format txt
+    if format == ".txt":
+        try:
+            with open(file_path, 'r', encoding="utf-8") as f:
+                sentences = [
+                    line.strip()
+                    for line in f
+                    if line.strip() and not line.strip().startswith(("<doc" , "</doc"))
+                ]
+            return print(f"{sentences}")
+        except FileNotFoundError:
+            print(f"Fichier .txt non trouvé")
+
+    # pour format TEI 
+    if format == ".tei":
+        try:
+            with open(file_path, 'rb') as f:
+                tree = etree.parse(f)
+            ns = {"tei" : "http://www.tei-c.org/ns/1.0"}
+            segs = tree.xpath("//tei:seg", namespaces=ns)
+
+            for seg in segs:
+                print(seg.text)
+
+        except FileNotFoundError:
+           print(f"fichier .tei non trouvé")
+
+
 # --------------------------------------------           
 # test 
 # dossier_rf = Path("projet-conll/input/RadioFrance")
@@ -48,7 +80,12 @@ def import_from(file_path, format):
 #     print(f"test : {fichier.name}")
 #     test = import_from(fichier, format=".tei")
 
-path_rf = "projet-conll/input/RadioFrance/RF_franceculture_1-5-1870-1914-la-republique-s-enracine-1986712.txt"
+# path_rf = "projet-conll/input/RadioFrance/RF_franceculture_1-5-1870-1914-la-republique-s-enracine-1986712.txt"
+# test = import_from(path_rf, format=".txt")
 
+dossier_ofrom = Path("projet-conll/input/OFROM")
+for fichier in dossier_ofrom.glob("*.tei"):
+     print(f"test : {fichier.name}")
+     test = import_from_lxml(fichier, format=".tei")
 
-test = import_from(path_rf, format=".txt")
+    
