@@ -2,6 +2,8 @@ import xml.etree.ElementTree as ET # built-in python
 from pathlib import Path
 from lxml import etree
 
+
+# TEST FONCTION 
 def import_from(file_path, format):
     """"""
     # pour format txt
