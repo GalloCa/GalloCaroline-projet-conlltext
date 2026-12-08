@@ -1,12 +1,12 @@
 #sent_id = cefc-ofrom-ilcf21a15-1
-# Timing=0.000000-1.333000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=0.000000-1.333000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ça	ça	PRON	_	PronType=Dem	3	dislocated	_	_
 2	ça	ça	PRON	_	PronType=Dem	3	nsubj	_	_
 3	fait	faire	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -14,28 +14,28 @@
 5	bruit	bruit	NOUN	_	_	3	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-2
-# Timing=1.531000-2.727000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=1.531000-2.727000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mets	mettre	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	peut-être	peut-être	ADV	_	_	1	advmod	_	_
 3	pas	pas	ADV	_	Polarity=Neg	1	advmod	_	_
 4	ça	ça	PRON	_	PronType=Dem	1	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-3
-# Timing=3.272000-5.025000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=3.272000-5.025000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	3	discourse	_	_
 2	ça	ça	PRON	_	PronType=Dem	3	nsubj	_	_
 3	ira	aoler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
@@ -46,51 +46,51 @@
 8	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-4
-# Timing=6.268000-6.668000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=6.268000-6.668000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	coup	coup	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-5
-# Timing=7.609000-7.989000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=7.609000-7.989000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
 2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
 3	-ce	ce	PRON	_	PronType=Dem	1	nsubj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-6
-# Timing=7.609000-7.989000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=7.609000-7.989000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-7
-# Timing=8.225000-9.478000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=8.225000-9.478000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	qu'	que	SCONJ	_	_	3	mark	_	SpaceAfter=No
 2	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	3	nsubj	_	_
 3	mange	manger	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -98,25 +98,25 @@
 5	soir	soir	NOUN	_	_	3	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-8
-# Timing=10.771000-11.352000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=10.771000-11.352000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-9
-# Timing=11.680000-13.128000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=11.680000-13.128000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	bah	bah	INTJ	_	_	3	discourse	_	_
 2	ça	ça	PRON	_	PronType=Dem	3	nsubj	_	_
 3	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -129,27 +129,27 @@
 10	dans	dans	ADP	_	_	3	punct	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-10
-# Timing=14.423000-15.484000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=14.423000-15.484000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	dans	dans	ADP	_	_	3	case	_	_
 2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
 3	armoires	armoire	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-11
-# Timing=17.107000-18.201000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=17.107000-18.201000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	j'	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	SpaceAfter=No
 2	aimerais	aimer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	manger	manger	VERB	_	VerbForm=Inf	2	xcomp	_	_
@@ -157,27 +157,27 @@
 5	bolo	bolo	NOUN	_	_	3	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-12
-# Timing=18.561000-19.354000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=18.561000-19.354000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mais	mais	CCONJ	_	_	3	cc	_	_
 2	euh	euh	INTJ	_	_	3	discourse	_	_
 3	mh	mh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-13
-# Timing=20.603000-23.927000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=20.603000-23.927000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	toi	toi	PRON	_	Emph=Yes|PronType=Prs	3	dislocated	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	13	reparandum	_	_
@@ -197,37 +197,37 @@
 17	expliques	expliquer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	13	ccomp	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-14
-# Timing=25.087000-25.649000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=25.087000-25.649000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-15
-# Timing=26.160000-26.734000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=26.160000-26.734000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	parce	parce	ADV	_	ExtPos=SCONJ	0	root	_	_
 2	que	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-16
-# Timing=27.282000-28.684000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=27.282000-28.684000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	c'	ce	PRON	_	PronType=Dem	4	nsubj	_	SpaceAfter=No
 2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
 3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
@@ -239,26 +239,26 @@
 9	bolo	bolo	NOUN	_	_	7	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-17
-# Timing=29.175000-29.876000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=29.175000-29.876000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-18
-# Timing=30.958000-32.957000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=30.958000-32.957000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
 2	-ce	ce	PRON	_	PronType=Dem	6	expl:subj	_	_
 3	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
@@ -272,25 +272,25 @@
 11	frigo	frigo	NOUN	_	_	6	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-19
-# Timing=33.269000-33.480000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=33.269000-33.480000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-20
-# Timing=34.208000-35.273000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=34.208000-35.273000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	3	expl:subj	_	_
 2	y	y	PRON	_	PronType=Prs	3	expl:comp	_	_
 3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -300,64 +300,64 @@
 7	paris	pari	NOUN	_	_	5	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-21
-# Timing=35.533000-35.984000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=35.533000-35.984000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-22
-# Timing=36.375000-36.469000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=36.375000-36.469000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-23
-# Timing=36.487000-37.490000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=36.487000-37.490000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ça	ça	PRON	_	PronType=Dem	4	dislocated	_	_
 2	c'	ce	PRON	_	PronType=Dem	4	nsubj	_	SpaceAfter=No
 3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
 4	bon	bon	ADJ	_	Gender=Masc	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-24
-# Timing=37.772000-38.792000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=37.772000-38.792000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	SpaceAfter=No
 2	-ce	ce	PRON	_	PronType=Dem	4	nsubj	_	_
 3	que	que	SCONJ	_	_	4	case	_	_
 4	i-	i-	X	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-25
-# Timing=38.944000-40.818000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=38.944000-40.818000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	3	expl:subj	_	_
 2	y	y	PRON	_	PronType=Prs	3	expl:comp	_	_
 3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -365,40 +365,40 @@
 5	poivrons	poivron	NOUN	_	_	3	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-26
-# Timing=41.731000-42.241000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=41.731000-42.241000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	poivrons	poivron	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
 2	oui	oui	INTJ	_	_	1	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-27
-# Timing=43.061000-43.934000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=43.061000-43.934000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	de	de	ADP	_	_	4	case	_	_
 2	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	4	amod	_	_
 3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
 4	couleurs	couleur	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-28
-# Timing=44.462000-46.058000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=44.462000-46.058000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	4	discourse	_	_
 2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	4	expl:subj	_	_
 3	y	y	PRON	_	PronType=Prs	4	expl:comp	_	_
@@ -410,61 +410,61 @@
 9	euh	euh	INTJ	_	_	7	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-29
-# Timing=46.269000-46.741000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=46.269000-46.741000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	jaune	jaune	ADJ	_	Number=Sing	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-30
-# Timing=46.936000-47.393000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=46.936000-47.393000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	vert	vert	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-31
-# Timing=47.781000-48.973000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=47.781000-48.973000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	2	advmod	_	_
 2	jaune	jaune	ADJ	_	_	0	root	_	_
 3	orange	orange	ADJ	_	_	2	amod	_	_
 4	rouge	rouge	ADJ	_	_	2	amod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-32
-# Timing=49.161000-49.340000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=49.161000-49.340000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-33
-# Timing=49.617000-52.073000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=49.617000-52.073000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	comme	comme	ADP	_	_	2	case	_	_
 2	ça	ça	PRON	_	PronType=Dem	5	obl:mod	_	_
 3	c'	ce	PRON	_	PronType=Dem	5	nsubj	_	SpaceAfter=No
@@ -477,14 +477,14 @@
 10	couleur	couleur	NOUN	_	_	7	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-34
-# Timing=52.875000-54.757000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=52.875000-54.757000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pis	pis	INTJ	_	_	4	discourse	_	_
 2	après	après	ADP	_	_	4	discourse	_	_
 3	ben	ben	INTJ	_	_	4	discourse	_	_
@@ -496,14 +496,14 @@
 9	quoi	quoi	INTJ	_	_	8	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-35
-# Timing=56.575000-57.958000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=56.575000-57.958000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	5	discourse	_	_
 2	pis	pis	INTJ	_	_	5	discourse	_	_
 3	de	de	ADP	_	ExtPos=DET	5	det	_	_
@@ -512,14 +512,14 @@
 6	aussi	aussi	ADV	_	_	5	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-36
-# Timing=58.221000-59.164000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=58.221000-59.164000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	oui	oui	INTJ	_	_	0	root	_	_
 2	oui	oui	INTJ	_	_	1	conj	_	_
 3	oui	oui	INTJ	_	_	4	discourse	_	_
@@ -527,14 +527,14 @@
 5	sûr	sûr	ADJ	_	_	4	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-37
-# Timing=59.530000-60.981000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=59.530000-60.981000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	de	de	ADP	_	_	5	case	_	_
 2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	reparandum	_	_
 3	de	de	ADP	_	_	5	case	_	_
@@ -543,26 +543,26 @@
 6	hachée	hacher	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	acl	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-38
-# Timing=62.031000-63.621000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=62.031000-63.621000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	ExtPos=CCONJ	0	root	_	_
 2	puis	puis	CCONJ	_	_	1	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-39
-# Timing=62.073000-63.410000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=62.073000-63.410000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	mettais	metter	VERB	_	Mood=Ind|Number=Sing|Tense=Imp|VerbForm=Fin	0	root	_	_
 3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	_
@@ -571,36 +571,36 @@
 6	aussi	aussi	ADV	_	_	2	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-40
-# Timing=63.884000-64.086000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=63.884000-64.086000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-41
-# Timing=64.384000-64.566000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=64.384000-64.566000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-42
-# Timing=64.683000-67.306000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=64.683000-67.306000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	mettre	mettre	VERB	_	VerbForm=Inf	2	xcomp	_	_
@@ -617,14 +617,14 @@
 14	carottes	carotte	NOUN	_	_	12	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-43
-# Timing=67.763000-69.477000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=67.763000-69.477000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	5	discourse	_	_
 2	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	5	nsubj	_	_
 3	en	en	PRON	_	PronType=Prs	5	obj	_	_
@@ -634,14 +634,14 @@
 7	euh	euh	INTJ	_	_	5	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-44
-# Timing=69.663000-70.818000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=69.663000-70.818000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	4	nsubj	_	_
 2	en	en	PRON	_	PronType=Prs	4	obj	_	_
 3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
@@ -651,74 +651,74 @@
 7	apéro	apéro	NOUN	_	_	4	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-45
-# Timing=71.372000-72.229000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=71.372000-72.229000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	ExtPos=CCONJ	4	cc	_	_
 2	puis	puis	CCONJ	_	_	1	fixed	_	_
 3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
 4	oignons	oignon	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-46
-# Timing=72.965000-73.339000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=72.965000-73.339000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-47
-# Timing=74.215000-74.903000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=74.215000-74.903000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pis	pis	ADV	_	_	3	advmod	_	_
 2	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	coup	coup	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-48
-# Timing=75.899000-76.714000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=75.899000-76.714000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-49
-# Timing=78.030000-78.702000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=78.030000-78.702000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-50
-# Timing=80.491000-83.153000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=80.491000-83.153000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	reparandum	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	reparandum	_	_
 3	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
@@ -728,14 +728,14 @@
 7	légumes	légume	NOUN	_	_	4	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-51
-# Timing=84.911000-87.626000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=84.911000-87.626000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	2	discourse	_	_
 2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	hacher	hacher	VERB	_	VerbForm=Inf	2	ccomp	_	_
@@ -745,37 +745,37 @@
 7	champignons	champignon	NOUN	_	_	3	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-52
-# Timing=88.618000-89.014000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=88.618000-89.014000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-53
-# Timing=89.218000-89.572000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=89.218000-89.572000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	2	expl:subj	_	_
 2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-54
-# Timing=90.621000-92.919000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=90.621000-92.919000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 2	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|PronType=Prs	3	obj	_	_
 3	laves	laver	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -786,14 +786,14 @@
 8	mh	mh	INTJ	_	_	3	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-55
-# Timing=94.000000-96.165000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=94.000000-96.165000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	bout	bout	NOUN	_	_	0	root	_	_
 3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
@@ -805,14 +805,14 @@
 9	très	très	ADV	_	_	7	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-56
-# Timing=96.314000-101.699000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=96.314000-101.699000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	bout	bout	NOUN	_	_	14	dislocated	_	_
 3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
@@ -838,25 +838,25 @@
 23	terre	terre	NOUN	_	_	19	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-57
-# Timing=100.112000-100.486000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=100.112000-100.486000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-58
-# Timing=102.648000-104.770000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=102.648000-104.770000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	poivrons	poivron	NOUN	_	_	5	dislocated	_	_
 3	ben	ben	INTJ	_	_	2	discourse	_	_
@@ -864,40 +864,40 @@
 5	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|PronType=Prs	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-59
-# Timing=104.966000-106.077000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=104.966000-106.077000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	coupes	coupe	NOUN	_	_	0	root	_	_
 2	soit	soit	CCONJ	_	_	1	dep	_	_
 3	en	en	ADP	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-60
-# Timing=107.493000-108.772000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=107.493000-108.772000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	en	en	ADP	_	_	3	case	_	_
 2	petites	petit	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	_
 3	lamelles	lamelle	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-61
-# Timing=109.861000-111.715000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=109.861000-111.715000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	_	7	cc	_	_
 2	pis	pis	ADV	_	_	7	advmod	_	_
 3	après	après	ADP	_	_	7	case	_	_
@@ -907,26 +907,26 @@
 7	morceaux	morceau	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-62
-# Timing=112.978000-113.604000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=112.978000-113.604000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	2	discourse	_	_
 2	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-63
-# Timing=114.155000-117.145000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=114.155000-117.145000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	l	le	X	_	_	4	reparandum	_	SpaceAfter=No
 2	-	-	PUNCT	_	_	1	punct	_	_
 3	ben	ben	INTJ	_	_	5	discourse	_	_
@@ -937,14 +937,14 @@
 8	haches	hache	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-64
-# Timing=117.670000-119.118000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=117.670000-119.118000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	3	discourse	_	_
 2	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	demanderai	demander	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
@@ -955,14 +955,14 @@
 8	ça	ça	PRON	_	PronType=Dem	7	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-65
-# Timing=119.620000-125.400000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=119.620000-125.400000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	après	après	ADP	_	_	2	case	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
@@ -991,26 +991,26 @@
 26	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|PronType=Prs	23	conj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-66
-# Timing=123.488000-124.261000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=123.488000-124.261000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	carottes	carotte	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-67
-# Timing=126.376000-127.964000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=126.376000-127.964000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	coupes	coupe	NOUN	_	_	0	root	_	_
 3	en	en	ADP	_	_	5	case	_	_
@@ -1019,47 +1019,47 @@
 6	aussi	aussi	ADV	_	_	5	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-68
-# Timing=130.249000-130.817000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=130.249000-130.817000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pardon	pardon	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-69
-# Timing=131.075000-131.354000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=131.075000-131.354000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	santé	santé	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-70
-# Timing=132.487000-132.919000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=132.487000-132.919000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	merci	merci	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-71
-# Timing=134.104000-136.146000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=134.104000-136.146000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	après	après	ADP	_	_	4	dep	_	_
 2	ben	ben	INTJ	_	_	4	discourse	_	_
 3	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
@@ -1069,64 +1069,64 @@
 7	mh	mh	INTJ	_	_	4	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-72
-# Timing=137.905000-139.028000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=137.905000-139.028000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 2	grande	grand	ADJ	_	Gender=Fem	3	amod	_	_
 3	casserole	casserole	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-73
-# Timing=139.368000-139.780000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=139.368000-139.780000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-74
-# Timing=142.022000-143.319000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=142.022000-143.319000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	2	discourse	_	_
 2	mh	mh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-75
-# Timing=144.573000-145.012000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=144.573000-145.012000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	fais	faire	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	r-	r-	X	_	_	2	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-76
-# Timing=144.606000-145.885000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=144.606000-145.885000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	commences	commencer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	à	à	ADP	_	_	5	mark	_	_
@@ -1135,14 +1135,14 @@
 6	quoi	quoi	INTJ	_	_	5	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-77
-# Timing=146.009000-147.097000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=146.009000-147.097000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	oignons	oignon	NOUN	_	Number=Plur	0	root	_	_
 3	avec	avec	ADP	_	_	5	case	_	_
@@ -1150,14 +1150,14 @@
 5	viande	viande	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-78
-# Timing=147.688000-148.691000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=147.688000-148.691000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ou	ou	CCONJ	_	_	3	cc	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	mets	mettre	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -1165,14 +1165,14 @@
 5	tout	tout	ADV	_	_	4	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-79
-# Timing=151.568000-153.421000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=151.568000-153.421000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	5	discourse	_	_
 2	en	en	ADP	_	ExtPos=ADV	5	discourse	_	_
 3	fait	fait	NOUN	_	_	2	fixed	_	_
@@ -1183,39 +1183,39 @@
 8	poêle	poêle	NOUN	_	_	5	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-80
-# Timing=153.754000-153.974000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=153.754000-153.974000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-81
-# Timing=154.875000-155.492000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=154.875000-155.492000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	_	2	cc	_	_
 2	pis	pis	ADV	_	_	0	root	_	_
 3	dans	dans	ADP	_	_	4	case	_	_
 4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-82
-# Timing=156.011000-159.335000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=156.011000-159.335000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	poêle	poêle	NOUN	_	_	6	dislocated	_	_
 2	à	à	ADP	_	_	1	advmod	_	_
 3	côté	côté	NOUN	_	_	2	fixed	_	_
@@ -1228,14 +1228,14 @@
 10	oignons	oignon	NOUN	_	_	8	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-83
-# Timing=160.023000-162.865000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=160.023000-162.865000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pis	pis	ADV	_	_	5	advmod	_	_
 2	après	après	ADV	_	_	5	advmod	_	_
 3	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	5	nsubj:caus	_	_
@@ -1247,51 +1247,51 @@
 9	dedans	dedans	ADV	_	_	8	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-84
-# Timing=163.366000-163.585000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=163.366000-163.585000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-85
-# Timing=164.264000-165.141000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=164.264000-165.141000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	comme	comme	ADP	_	_	2	case	_	_
 2	ça	ça	PRON	_	PronType=Dem	0	root	_	_
 3	euh	euh	INTJ	_	_	2	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-86
-# Timing=165.708000-166.208000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=165.708000-166.208000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	2	expl:subj	_	_
 2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	b-	b-	X	_	_	2	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-87
-# Timing=167.014000-169.575000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=167.014000-169.575000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	bien	bien	ADV	_	ExtPos=SCONJ	4	mark	_	_
 2	qu'	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No
 3	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	4	nsubj	_	_
@@ -1303,26 +1303,26 @@
 9	hein	hein	INTJ	_	_	7	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-88
-# Timing=169.703000-170.103000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=169.703000-170.103000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-89
-# Timing=171.153000-172.945000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=171.153000-172.945000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	_	5	cc	_	_
 2	pis	pis	ADV	_	_	5	advmod	_	_
 3	si	si	SCONJ	_	_	5	mark	_	_
@@ -1333,62 +1333,62 @@
 8	eau	eau	NOUN	_	_	6	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-90
-# Timing=174.349000-175.333000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=174.349000-175.333000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	jettes	jeter	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
 4	eau	eau	NOUN	_	_	2	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-91
-# Timing=176.386000-176.782000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=176.386000-176.782000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-92
-# Timing=177.375000-177.634000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=177.375000-177.634000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-93
-# Timing=178.278000-178.719000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=178.278000-178.719000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	vois	voir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-94
-# Timing=179.710000-184.843000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=179.710000-184.843000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pis	pis	ADV	_	_	9	advmod	_	_
 2	après	après	ADV	_	_	9	advmod	_	_
 3	dans	dans	ADP	_	_	6	case	_	_
@@ -1409,14 +1409,14 @@
 18	oignon	oignon	NOUN	_	_	15	obl	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-95
-# Timing=185.913000-189.646000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=185.913000-189.646000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	champignons	champignon	NOUN	_	Number=Plur	0	root	_	_
 3	l-	l-	X	_	_	2	appos	_	_
@@ -1424,88 +1424,88 @@
 5	poivrons	poivron	NOUN	_	Number=Plur	3	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-96
-# Timing=192.653000-193.510000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=192.653000-193.510000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
 2	carottes	carotte	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-97
-# Timing=194.194000-194.593000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=194.194000-194.593000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-98
-# Timing=197.525000-198.224000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=197.525000-198.224000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	ExtPos=CCONJ	3	cc	_	_
 2	puis	puis	CCONJ	_	_	1	fixed	_	_
 3	après	après	ADV	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-99
-# Timing=199.836000-200.422000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=199.836000-200.422000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	2	nsubj	_	_
 2	met	mettre	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-100
-# Timing=201.921000-203.222000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=201.921000-203.222000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	viande	viande	NOUN	_	_	0	root	_	_
 3	hachée	hacher	VERB	_	VerbForm=Part	2	acl	_	_
 4	dedans	dedans	ADV	_	_	3	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-101
-# Timing=203.611000-203.815000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=203.611000-203.815000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-102
-# Timing=205.000000-208.584000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=205.000000-208.584000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	ExtPos=CCONJ	10	cc	_	_
 2	puis	puis	CCONJ	_	_	1	fixed	_	_
 3	de	de	ADP	_	_	5	case	_	_
@@ -1518,14 +1518,14 @@
 10	boîte	boîte	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-103
-# Timing=209.006000-210.912000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=209.006000-210.912000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	soit	soit	CCONJ	_	_	4	cc	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
 3	as	avoir	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
@@ -1536,14 +1536,14 @@
 8	tomate	tomate	NOUN	_	_	7	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-104
-# Timing=211.269000-213.149000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=211.269000-213.149000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	3	discourse	_	_
 2	j'	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	SpaceAfter=No
 3	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -1555,27 +1555,27 @@
 9	maison	maison	NOUN	_	_	8	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-105
-# Timing=214.109000-214.625000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=214.109000-214.625000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	à	à	ADP	_	_	3	case	_	_
 2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
 3	cave	cave	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-106
-# Timing=214.823000-215.911000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=214.823000-215.911000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mais	mais	CCONJ	_	_	4	cc	_	_
 2	j-	j-	INTJ	_	_	4	discourse	_	_
 3	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
@@ -1586,14 +1586,14 @@
 8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-107
-# Timing=216.421000-217.680000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=216.421000-217.680000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	trop	trop	ADV	_	_	2	advmod	_	_
 2	liquide	liquide	ADJ	_	_	0	root	_	_
 3	pour	pour	ADP	_	_	4	mark	_	_
@@ -1601,14 +1601,14 @@
 5	ça	ça	PRON	_	PronType=Dem	4	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-108
-# Timing=218.416000-219.562000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=218.416000-219.562000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	3	discourse	_	_
 2	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	3	nsubj	_	_
 3	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -1616,28 +1616,28 @@
 5	mh	mh	INTJ	_	_	3	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-109
-# Timing=220.121000-221.179000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=220.121000-221.179000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	2	nsubj	_	_
 2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	se	soi	PRON	_	PronType=Prs|Reflex=Yes	4	dep:comp	_	_
 4	mh	mh	INTJ	_	_	2	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-110
-# Timing=223.788000-224.723000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=223.788000-224.723000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	comment	comment	ADV	_	PronType=Int	6	advmod	_	_
 2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
 3	-ce	ce	PRON	_	PronType=Dem	1	expl:subj	_	_
@@ -1647,48 +1647,48 @@
 7	déjà	déjà	ADV	_	_	6	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-111
-# Timing=225.113000-225.759000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=225.113000-225.759000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	s'	soi	PRON	_	PronType=Prs|Reflex=Yes	2	expl:pass	_	SpaceAfter=No
 2	évaporer	évaporer	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-112
-# Timing=226.909000-227.725000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=226.909000-227.725000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	réduire	réduire	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-113
-# Timing=227.708000-228.140000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=227.708000-228.140000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	réduire	réduire	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-114
-# Timing=229.074000-230.782000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=229.074000-230.782000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	euh	euh	INTJ	_	_	4	discourse	_	_
 2	petit	petit	ADJ	_	Gender=Masc	4	amod	_	_
 3	à	à	ADP	_	_	2	fixed	_	_
@@ -1697,14 +1697,14 @@
 6	que	que	SCONJ	_	_	5	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-115
-# Timing=231.181000-234.083000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=231.181000-234.083000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	sauce	sauce	NOUN	_	_	0	root	_	_
 3	bolo	bolo	NOUN	_	_	2	nmod	_	_
@@ -1720,26 +1720,26 @@
 13	pas	pas	ADV	_	Polarity=Neg	12	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-116
-# Timing=235.960000-236.570000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=235.960000-236.570000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
 2	heures	heure	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-117
-# Timing=236.791000-238.771000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=236.791000-238.771000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	mets	mettre	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
@@ -1752,14 +1752,14 @@
 10	s-	s-	X	_	ExtPos=NOUN	7	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-118
-# Timing=238.364000-239.653000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=238.364000-239.653000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	après	après	ADP	_	_	3	mark	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	mets	mettre	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -1768,37 +1768,37 @@
 6	herbes	herbe	NOUN	_	_	4	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-119
-# Timing=240.782000-241.389000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=240.782000-241.389000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
 2	herbes	herbe	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-120
-# Timing=242.968000-243.439000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=242.968000-243.439000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	%	%	SYM	_	ExtPos=NOUN|Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-121
-# Timing=244.316000-247.315000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=244.316000-247.315000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	mettre	mettre	VERB	_	VerbForm=Inf	2	xcomp	_	_
@@ -1813,14 +1813,14 @@
 12	bien	bien	ADV	_	_	11	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-122
-# Timing=247.552000-249.081000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=247.552000-249.081000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	mettais	metter	VERB	_	Mood=Ind|Number=Sing|Tense=Imp|VerbForm=Fin	0	root	_	_
 3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	_
@@ -1829,58 +1829,58 @@
 6	aussi	aussi	ADV	_	_	2	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-123
-# Timing=249.376000-249.613000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=249.376000-249.613000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-124
-# Timing=249.879000-250.103000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=249.879000-250.103000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-125
-# Timing=250.724000-250.912000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=250.724000-250.912000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-126
-# Timing=250.724000-250.912000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=250.724000-250.912000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-127
-# Timing=251.032000-252.165000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=251.032000-252.165000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	mettais	metter	VERB	_	Mood=Ind|Number=Sing|Tense=Imp|VerbForm=Fin	0	root	_	_
 3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	_
@@ -1888,14 +1888,14 @@
 5	paprika	paprika	NOUN	_	_	2	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-128
-# Timing=254.035000-259.141000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=254.035000-259.141000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mais	mais	CCONJ	_	_	3	cc	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 3	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -1916,27 +1916,27 @@
 18	bien	bien	ADV	_	_	17	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-129
-# Timing=259.876000-261.100000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=259.876000-261.100000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	_
 2	basilic	basilic	NOUN	_	_	1	dep	_	_
 3	thym	thym	NOUN	_	_	2	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-130
-# Timing=260.525000-264.037000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=260.525000-264.037000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	thym	thym	NOUN	_	Number=Sing	6	dislocated	_	_
 3	basilic	basilic	NOUN	_	Number=Sing	2	nmod	_	_
@@ -1946,14 +1946,14 @@
 7	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-131
-# Timing=265.247000-266.098000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=265.247000-266.098000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	2	nsubj	_	_
 2	verra	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
 3	ce	ce	PRON	_	PronType=Dem	2	obj	_	_
@@ -1962,49 +1962,49 @@
 6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-132
-# Timing=267.579000-267.907000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=267.579000-267.907000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-133
-# Timing=269.541000-269.944000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=269.541000-269.944000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	d'	de	ADP	_	ExtPos=ADP	0	root	_	SpaceAfter=No
 2	accord	accord	NOUN	_	_	1	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-134
-# Timing=270.337000-271.087000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=270.337000-271.087000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	poivre	poivre	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-135
-# Timing=271.958000-273.602000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=271.958000-273.602000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	sel	sel	NOUN	_	Number=Sing	0	root	_	_
 2	poivre	poivre	NOUN	_	Number=Sing	1	nmod	_	_
 3	de	de	ADP	_	_	5	case	_	_
@@ -2012,25 +2012,25 @@
 5	façon	façon	NOUN	_	Number=Sing	1	nmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-136
-# Timing=272.620000-273.266000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=272.620000-273.266000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	sel	sel	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-137
-# Timing=274.604000-277.775000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=274.604000-277.775000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	ExtPos=CCONJ	13	cc	_	_
 2	puis	puis	CCONJ	_	_	1	fixed	_	_
 3	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	advmod	_	_
@@ -2047,25 +2047,25 @@
 14	aussi	aussi	ADV	_	_	13	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-138
-# Timing=278.207000-278.789000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=278.207000-278.789000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	goûter	goûter	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-139
-# Timing=279.248000-281.367000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=279.248000-281.367000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mais	mais	CCONJ	_	_	3	cc	_	_
 2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	3	expl:subj	_	_
 3	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -2077,14 +2077,14 @@
 9	puis	puis	CCONJ	_	_	8	fixed	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-140
-# Timing=281.987000-284.662000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=281.987000-284.662000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	_
 2	viens	venir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	quand	quand	SCONJ	_	ExtPos=ADV	2	advmod	_	_
@@ -2098,37 +2098,37 @@
 11	mh	mh	INTJ	_	_	2	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-141
-# Timing=286.698000-287.931000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=286.698000-287.931000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
 2	sauce	sauce	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-142
-# Timing=289.504000-289.698000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=289.504000-289.698000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-143
-# Timing=289.798000-295.859000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=289.798000-295.859000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	souvent	souvent	ADV	_	_	4	advmod	_	_
 2	ben	ben	INTJ	_	_	1	discourse	_	_
 3	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
@@ -2153,40 +2153,40 @@
 22	congélateur	congélateur	NOUN	_	_	20	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-144
-# Timing=296.779000-298.181000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=296.779000-298.181000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pour	pour	ADP	_	_	3	mark	_	_
 2	euh	euh	INTJ	_	_	3	discourse	_	_
 3	garder	garder	VERB	_	VerbForm=Inf	0	root	_	_
 4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-145
-# Timing=298.758000-299.589000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=298.758000-299.589000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
 2	portions	portion	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-146
-# Timing=300.775000-302.613000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=300.775000-302.613000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	_	5	cc	_	_
 2	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
 3	coup	coup	NOUN	_	_	5	discourse	_	_
@@ -2197,14 +2197,14 @@
 8	temps	temps	NOUN	_	_	5	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-147
-# Timing=302.738000-304.150000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=302.738000-304.150000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	de	de	ADP	_	_	3	mark	_	_
 2	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	3	obj	_	_
 3	faire	faire	VERB	_	VerbForm=Inf	0	root	_	_
@@ -2212,61 +2212,61 @@
 5	matin	matin	NOUN	_	_	3	obl:mod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-148
-# Timing=305.436000-305.871000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=305.436000-305.871000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ah	ah	INTJ	_	_	2	discourse	_	_
 2	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-149
-# Timing=305.680000-306.469000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=305.680000-306.469000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	pour	pour	ADP	_	_	3	case	_	_
 2	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
 3	soir	soir	NOUN	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-150
-# Timing=307.233000-307.420000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=307.233000-307.420000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	bien	bien	ADV	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-151
-# Timing=307.420000-307.792000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=307.420000-307.792000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	%	%	SYM	_	ExtPos=NOUN|Number=Plur	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-152
-# Timing=309.104000-310.175000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=309.104000-310.175000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	soit	soit	CCONJ	_	_	4	cc	_	_
 2	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	4	nsubj	_	_
 3	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	4	obj	_	_
@@ -2274,28 +2274,28 @@
 5	m-	m-	X	_	_	4	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-153
-# Timing=310.774000-311.432000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=310.774000-311.432000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 2	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|PronType=Prs	3	obj	_	_
 3	fais	faire	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 4	r-	r-	X	_	_	3	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-154
-# Timing=312.134000-314.130000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=312.134000-314.130000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	tu	toi	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
 2	la	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|PronType=Prs	3	obj	_	_
 3	remets	remettre	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
@@ -2305,39 +2305,39 @@
 7	mh	mh	INTJ	_	_	3	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-155
-# Timing=315.634000-316.488000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=315.634000-316.488000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
 2	moment	moment	NOUN	_	_	0	root	_	_
 3	avant	avant	ADV	_	_	2	advmod	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-156
-# Timing=316.709000-317.175000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=316.709000-317.175000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-157
-# Timing=319.577000-322.686000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=319.577000-322.686000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	non	non	ADV	_	Polarity=Neg	6	discourse	_	_
 2	mais	mais	CCONJ	_	_	6	cc	_	_
 3	ça	ça	PRON	_	PronType=Dem	6	dislocated	_	_
@@ -2355,47 +2355,47 @@
 15	euh	euh	INTJ	_	_	6	discourse	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-158
-# Timing=322.839000-323.089000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=322.839000-323.089000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-159
-# Timing=323.771000-324.154000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=323.771000-324.154000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	ouais	ouais	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-160
-# Timing=326.561000-326.798000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=326.561000-326.798000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	okay	okay	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-161
-# Timing=327.261000-329.040000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=327.261000-329.040000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	j'	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	2	nsubj	_	SpaceAfter=No
 2	espère	espérer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No
@@ -2408,76 +2408,76 @@
 10	tienne	tenir	NOUN	_	_	6	obj	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-162
-# Timing=331.625000-332.063000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=331.625000-332.063000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-163
-# Timing=332.359000-332.696000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=332.359000-332.696000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-164
-# Timing=333.615000-334.352000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=333.615000-334.352000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	beaucoup	beaucoup	ADV	_	ExtPos=PRON	0	root	_	_
 2	de	de	ADP	_	_	3	case	_	_
 3	champignons	champignon	NOUN	_	Number=Plur	1	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-165
-# Timing=335.072000-335.796000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=335.072000-335.796000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	beaucoup	beaucoup	ADV	_	ExtPos=PRON	0	root	_	_
 2	de	de	ADP	_	_	3	case	_	_
 3	tout	tout	PRON	_	Gender=Masc|PronType=Ind	1	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-166
-# Timing=336.947000-338.167000
-# Loc=ilcf21-017
-# Occupation=Étudiante
-# Age=NR
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=336.947000-338.167000
+#Loc=ilcf21-016
+#Occupation=Étudiante
+#Age=NR
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	et	et	CCONJ	_	_	2	cc	_	_
 2	beaucoup	beaucoup	ADV	_	ExtPos=PRON	0	root	_	_
 3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
 4	amour	amour	NOUN	_	_	2	obl:arg	_	SpaceAfter=No
 
 #sent_id = cefc-ofrom-ilcf21a15-167
-# Timing=338.419000-338.858000
-# Loc=ilcf21-017
-# Occupation=enseignante retraitée
-# Age=63
-# LieuNaissance=Suisse
-# NiveauEtudes=Formation supérieure
-# Sexe=F
-# FrançaisLangMat=Français L1
+#Timing=338.419000-338.858000
+#Loc=ilcf21-017
+#Occupation=enseignante retraitée
+#Age=63
+#LieuNaissance=Suisse
+#NiveauEtudes=Formation supérieure
+#Sexe=F
+#FrançaisLangMat=Français L1
 1	mh	mh	INTJ	_	_	0	root	_	_
 2	mh	mh	INTJ	_	_	1	dep	_	SpaceAfter=No

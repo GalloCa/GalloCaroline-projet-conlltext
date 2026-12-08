@@ -2,7 +2,8 @@ import os
 import csv
 from pathlib import Path
 from Annotator import StanzaAnnotator
-from ConllText import ConllText
+# from ConllText import ConllText
+from ConllText2 import ConllText
 
 
 if __name__ == "__main__":
