@@ -161,6 +161,7 @@ class ConllText():
         objet._raw_text = []
 
         # lecture ofrom
+        # revoir pour ne pas faire d'appel xpath à chaque fois
         if format == "OFROM-TEI":
             with open(filepath, mode="rb") as f:
                 tree = etree.parse(f)
@@ -170,6 +171,7 @@ class ConllText():
             title = tree.xpath("//tei:titleStmt/tei:title/tei:desc/text()", namespaces=ns)
             id_doc = title[0].strip() if title else os.path.splitext(os.path.basename(filepath))[0]
             objet.metadata_doc["doc_id"] = id_doc
+            objet.metadata_doc["corpus"] = "OFROM"
 
             for note in tree.xpath("//tei:note[@type='METADATA']/tei:note", namespaces=ns):
                 note_type = note.get("type")
@@ -211,7 +213,7 @@ class ConllText():
                         if xml_id:
                             speakers[f"#{xml_id}"]["Loc"] = code
 
-                # tours de parole <annotationBlock> => <seg>
+            # tours de parole <annotationBlock> => <seg>
             index_sent = 1
             for block in tree.xpath("//tei:annotationBlock", namespaces=ns):
                 who = block.get("who", "")
@@ -302,12 +304,6 @@ class ConllText():
 
     def to_conllu(self):
         lines = []
-
-        # Métadonnées de document 
-        for key, val in self.metadata_doc.items():
-            lines.append(f"# global.{key} = {val}")
-        if self.metadata_doc:
-            lines.append("")
 
         # Métadonnées de phrase
         for i, sent in enumerate(self._sentences):
