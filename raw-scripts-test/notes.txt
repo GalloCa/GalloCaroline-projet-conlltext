@@ -20,3 +20,12 @@ offset
  re.search(regex, seg, start) - attention metacaractère - re.escape(regex)
 
  récupérer la segmentation qui existe - segment token, pour créer list de list de dict 
+
+
+ pour chaque annotation block => lire métadonnées de phrases 
+
+ préalable lire métadonnées de docs => construire 2 dict - SPK2 il faut traduire - connait age / sex / région origine 
+ T309 => voir tableau au début pour métadonnées de phrases 
+
+ définir liste attribue sur ce qui nous intéresse
+ 

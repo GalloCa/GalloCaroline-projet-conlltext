@@ -50,7 +50,7 @@ class ConllText():
         else:
             self._sentences, self._raw_text = ConllText._default_segmentor(text)
 
-        self.metadata_sent = [{"sent_id" : str(i + 1) for i in range(len(self._sentences))}]
+        self.metadata_sent = [{"sent_id" : str(i + 1)} for i in range(len(self._sentences))]
         
     @property
     def nb_texts(self):
@@ -86,7 +86,7 @@ class ConllText():
             sentence_offset += len(sentence)
         return sentences, raw_sentences
     
- # On garde ou pas ? 
+ # On garde ou pas ? est ce que avec ajout à modifier ? 
     def __str__(self):
         """
         redéfini la sortie print
@@ -151,7 +151,7 @@ class ConllText():
             )
 
     @classmethod
-    def importFrom(cls, filepath, format, annotator=None):
+    def importFrom(cls, filepath, format, annotator=None, tei_toks=False):
         # création des instances
         objet = cls.__new__(cls)
         objet.annotator = annotator
@@ -162,54 +162,141 @@ class ConllText():
 
         # lecture ofrom
         if format == "OFROM-TEI":
-            try:
-                with open(filepath, mode="rb") as f:
-                    tree = etree.parse(f)
-                ns = {"tei" : "http://www.tei-c.org/ns/1.0"}
-
-                title = tree.xpath("//tei:titleStmt/tei:title/tei:desc/text()", namespaces=ns)
-                id_doc = title[0].strip() if title else os.path.splitext(os.path.basename(filepath))[0]
-                objet.metadata_doc["doc_id"] = id_doc
-
-                for note in tree.xpath("//tei:note[@type='METADATA']/tei:note", namespace=ns):
-                    note_type = note.get("type")
-                    if note_type and note.text:
-                        objet.metadata_doc[note_type] = note.text.strip()
-
-                # <timeline> en seconde
-                timeline = {time.get("{http://www.w3.org/XML/1998/namespace}id") : float(time.get("interval", 0))/ 1000
-                            for time in tree.xpath("//tei:timeline/tei:when", namespace=ns)
-                            }
+            with open(filepath, mode="rb") as f:
+                tree = etree.parse(f)
+            ns = {"tei" : "http://www.tei-c.org/ns/1.0"}
                 
-                # locuteur => <listPerson>/<person>
-                speakers = {}
-                for person in tree.xpath("//tei:partiDesc//tei:person", namespace=ns):
-                    notes = {
-                        n.get("type"): (n.text.strip() if n.text else "NR")
-                        for n in person.xpath(".//tei:noteGrp/tei:note", namespace=ns)
+            # Meta doc
+            title = tree.xpath("//tei:titleStmt/tei:title/tei:desc/text()", namespaces=ns)
+            id_doc = title[0].strip() if title else os.path.splitext(os.path.basename(filepath))[0]
+            objet.metadata_doc["doc_id"] = id_doc
+
+            for note in tree.xpath("//tei:note[@type='METADATA']/tei:note", namespaces=ns):
+                note_type = note.get("type")
+                if note_type and note.text:
+                    objet.metadata_doc[note_type] = note.text.strip()
+
+            # <timeline> en seconde
+            timeline = {time.get("{http://www.w3.org/XML/1998/namespace}id") : float(time.get("interval", 0))/ 1000
+                        for time in tree.xpath("//tei:timeline/tei:when", namespaces=ns)
+                           }
+                
+            # locuteur => <listPerson>/<person>
+            speakers = {}
+            for person in tree.xpath("//tei:particDesc//tei:person", namespaces=ns):
+                xml_id = person.get("{http://www.w3.org/XML/1998/namespace}id", "")
+
+                # <note> dans <noteGrp>
+                notes = {
+                    n.get("type"): (n.text.strip() if n.text else "NR")
+                    for n in person.xpath(".//tei:noteGrp/tei:note", namespaces=ns)
+                }
+                # demander pour lieu de naissance 
+                profil = {
+                    "Occupation": notes.get("metier", "NR"),
+                    "Age" : notes.get("age", person.get("age", "NR")),
+                    "LieuNaissance" : notes.get("pays", "NR"),
+                    "NiveauEtudes" : notes.get("niveau_socioeducatif", "NR"),
+                    "Sexe" : notes.get("sexe", "NR"),
+                    "FrançaisLangMat" : notes.get("langage", "NR") # ?
                     }
-                    # demander pour lieu de naissance 
-                    profil = {
-                        "Occupation": notes.get("metier", "NR"),
-                        "Ages" : notes.get("age", person.get("age", "NR")),
-                        "LieuNaissance" : notes.get("pays", "NR"),
-                        "NiveauEtudes" : notes.get("niveau_socioeducatif", "NR"),
-                        "Sexe" : notes.get("sexe", "NR"),
-                        "FrançaisLangMat" : note.get("langaga", "NR") # ?
-                    }
-                    for alt in person.xpath("//tei:altGrp/tei:alt", namespace=ns):
-                        code = alt.get("type", "")
-                        if code and "[" not in code :
-                            speakers[code] = {"Loc" : code, **profil}
+
+                if xml_id:
+                    speakers[f"#{xml_id}"] = {"Loc" : xml_id, **profil}
+
+                for alt in person.xpath("//tei:altGrp/tei:alt", namespaces=ns):
+                    code = alt.get("type", "")
+                    if code and "[" not in code :
+                        speakers[code] = {"Loc" : code, **profil}
+                        if xml_id:
+                            speakers[f"#{xml_id}"]["Loc"] = code
 
                 # tours de parole <annotationBlock> => <seg>
+            index_sent = 1
+            for block in tree.xpath("//tei:annotationBlock", namespaces=ns):
+                who = block.get("who", "")
+                ana = block.get("ana", "")
+                t1 = timeline.get((block.get("start") or "").lstrip("#"), 0.0)
+                t2 = timeline.get((block.get("end") or "").lstrip("#"), 0.0)
 
-                # tokenisation sans re segmenter
-                              
-        
-            except Exception:
-                print(f"echec")  
-        pass
+                speaker_infos = speakers.get(who) or speakers.get(ana) or {
+                "Loc": who or "NR", "Occupation" : "NR", "Age" : "NR", 
+                "LieuNaissance" : "NR", "NiveauEtudes" : "NR", "Sexe" : "NR",
+                "FrançaisLangMat" : "NR" }
+
+                segs = block.xpath("./tei:u//tei:seg", namespaces=ns)
+                if not segs:
+                    continue
+                seg_text = "".join(segs[0].itertext()).strip()
+                if not seg_text or seg_text == "_":
+                    continue
+                
+                # span group de la phrase => réutilise toks du fichier
+                spans = block.xpath("./tei:spanGrp[contains(@type, '[tok_min]')]/tei:span", namespaces=ns)
+                if tei_toks and spans:
+                    tokens = []
+                    start_pos = 0
+
+                    for i, span in enumerate(spans, start=1):
+                        txt = "".join(span.itertext()).strip()
+                        if not txt or txt == "_":
+                            continue
+
+                        # traduire avec récup dans timeline
+                        tok1 = timeline.get(span.get("from").lstrip("#"), t1)
+                        tok2 = timeline.get(span.get("to").lstrip("#"), t2)
+
+                        match_toks = re.search(re.escape(txt), seg_text[start_pos:])
+                        if match_toks:
+                            absolute_start = start_pos + match_toks.start()
+                            absolute_end = start_pos + match_toks.end()
+                            space_after = "Yes" if seg_text[absolute_end:absolute_end+1] == " " else "No"
+                            start_pos = absolute_end
+                        else: 
+                            absolute_start = start_pos
+                            absolute_end = start_pos + len(txt)
+                            space_after = "Yes"
+
+                        tokens.append({
+                               "ID" : i,
+                                "FORM" : txt,
+                                "Offset" : (absolute_start, absolute_end),
+                                "SpaceAfter" : space_after,
+                                "t1" : f"{tok1:.6f}",
+                                "t2" : f"{tok2:.6f}"
+                        })
+                    if tokens:
+                        objet._sentences.append(tokens)
+                        objet._raw_text.append(seg_text)
+                        objet.metadata_sent.append({
+                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing" : f"{t1:.6f}-{t2:.6f}",
+                            **speaker_infos
+                        })
+                        index_sent +=1
+
+                # tokenisation par Annotator - sans re segmenter
+                else:
+                    if objet.annotator is not None:
+                        tok_sents, raw_sents = objet.annotator.segmenter(seg_text, no_seg=True)
+                    else:
+                        tok_sents, raw_sents = ConllText._default_segmentor(seg_text)
+
+                    for toks, r_sent in zip(tok_sents, raw_sents):
+                        objet._sentences.append(toks)
+                        objet._raw_text.append(r_sent)
+                        objet.metadata_sent.append({
+                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing" : f"{t1:.6f}-{t2:.6f}",
+                            **speaker_infos
+                        })
+                        index_sent +=1
+
+        if objet.annotator is not None and objet._sentences:
+            objet.annotator.annotator(objet._sentences)
+
+        return objet
+
 
 
 
@@ -217,6 +304,10 @@ class ConllText():
         lines = []
 
         # Métadonnées de document 
+        for key, val in self.metadata_doc.items():
+            lines.append(f"# global.{key} = {val}")
+        if self.metadata_doc:
+            lines.append("")
 
         # Métadonnées de phrase
         for i, sent in enumerate(self._sentences):
@@ -244,4 +335,4 @@ class ConllText():
                 lines.append("\t".join(colums))
             lines.append("")
                 
-            return "\n".join(lines)
+        return "\n".join(lines)

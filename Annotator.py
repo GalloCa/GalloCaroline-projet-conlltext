@@ -39,7 +39,7 @@ class Annotator:
 
     def preprocess(self, text):
         """application prétraitement texte avant pipeline spacy ou stanza"""
-        return self.normaliser(self.strip_markup(text))
+        return self.normaliser(self.strip_markup(self, text))
 
     def post_process_lemma(self, sentences, lemma_dict):
         pass
@@ -51,11 +51,17 @@ class StanzaAnnotator(Annotator):
         self.segmenter_model= stanza.Pipeline(
                     lang=language,
                     processors="tokenize",
-                    tokenize_no_ssplit=True,
+                    tokenize_no_ssplit=False,
                     verbose=False               # pour enlever message de progression
                 )
+        self.segmenter_no_ssplit = stanza.Pipeline(
+                                lang=language,
+                                processors="tokenize",
+                                tokenize_no_ssplit=True,
+                                verbose=False  
+                                )
         
-    def _load_complete_model(self):
+    def load_complete_model(self):
         """Chargement du modèle"""
         self.complete_model = stanza.Pipeline(
             lang=self.language, 
