@@ -1,0 +1,88 @@
+-----------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------
+IA.LOG - PROJET PROGRAMMATION ORIENTÉE OBJET
+Archive des interactions avec le LLM (Gemini / Gemini Notebook)
+-----------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------
+User :
+A partir de mes notes, dis moi de ce qui me reste à faire dans le projet ConllText.
+
+Gemini :
+D'après tes notes et la consigne officielle du projet, voici comment organiser ce qui te reste à faire :
+1. Code (Annotator.py, ConllText.py, run.py) :
+   - Régularisation des lemmes dans Annotator.py : implémenter post_process_lemma(sentences) avec le dictionnaire tronqué dans data/.
+   - Format Radio France : alignement temporel / diarisation en bonus (non obligatoire), à expliquer dans readme.md.
+   - Export des métadonnées : métadonnées de phrase dans .conllu, métadonnées document en CSV via run.py.
+   - Renommage : renommer ConllText2.py en ConllText.py.
+2. Arborescence finale à zipper (NomPrenom.zip) : ConllText.py, Annotator.py, run.py, data/, input/, output/, readme.md, IA.log.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+User:
+Reformate mes commentaires afin qu'ils soient plus lisibles / compréhensible
+
+Gemini :
+Proposition de docstrings concises et précises pour chacune de ces méthodes de ConllText (raw_text, raw_text.setter, nb_texts, nb_toks, 
+sentences, _default_segmentor, __add__, importFrom, to_conllu).
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+User :
+Donne moi une liste avec tous ce qu'on peut faire comme méthodes spéciales en programmation orientée objet.
+
+Gemini :
+Récapitulatif des mécanismes de création, initialisation et cycle de vie en Python (__new__, __init__, super(), __del__, 
+@classmethod, Factory Pattern, @staticmethod, @dataclass, NamedTuple, métaclasses, __init_subclass__, __slots__, sérialisation).
+
+User :
+Et le repr ? Str etc ?
+
+Gemini :
+Présentation des méthodes de représentation (__repr__, __str__, __format__), 
+de conversion (__bytes__, __bool__, __int__, __float__, __complex__, __index__) et d'empreinte (__hash__).
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+User :
+J'ai plusieurs fichiers TEI ou RF, comment procéder pour le nommage avec pathlib ?
+
+Gemini :
+Utilisation de `fichier.stem` (avec pathlib) pour conserver le nom de base du fichier d'entrée 
+et ajouter l'extension `.conllu` dans le dossier output/.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+User : 
+L'utilisation du module glob() pour trouver des fichers marche comment avec pathlib ?
+
+Gemini :
+En Python, `glob` (qui signifie global) est un outil qui permet de rechercher des fichiers et des dossiers 
+en utilisant des motifs (jokers), un peu comme dans un terminal.
+
+Avec le module pathlib, glob() est une méthode directement intégrée aux objets Path : tu n'as même pas besoin d'importer le module glob.
+
+Ce qu'il retourne : 
+Un générateur d'objets Path, ce qui te permet d'enchaîner directement avec des attributs comme .stem 
+pour nommer tes fichiers de sortie (output_dir / f"{tei_file.stem}.conllu") ou .exists().
+ 
+Le tri (sorted) : L'ordre renvoyé par glob() dépend du système d'exploitation. 
+L'entourer de sorted(...), garantit un traitement dans l'ordre alphabétique
+
+Conversion en str si besoin : Si une fonction attend une chaîne de caractères (et non un objet Path), il suffit de passer str(tei_file)
+ 
+Sous-dossiers : .glob("*.tei") ne cherche que dans le dossier ciblé.
+Pour chercher aussi dans tous les sous-dossiers de manière récursive, utilise .rglob("*.tei") (équivalent de .glob("**/*.tei")).
+
+Précision du motif : Pense toujours à mettre le point ("*.tei" plutôt que "*tei") pour éviter de capturer un fichier qui 
+finirait simplement par tei sans extension.
+
+.glob() n'accepte qu'un seul motif à la fois. Si tu veux récupérer à la fois des fichiers .tei et .xml, 
+tu peux convertir les générateurs en listes et les additionner.
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+User :
+Du coup comment faire la méthode importFrom avec mes morceaux de codes ?
+
+Gemini :
+Explication de l'assemblage des morceaux de code de l'utilisateur dans @classmethod def importFrom (création de l'objet via __new__, 
+branche OFROM-TEI avec lxml et timeline/speakers, branche RadioFrance avec filtre <doc>, annotation Stanza et régularisation des lemmes).
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------------------------
+
