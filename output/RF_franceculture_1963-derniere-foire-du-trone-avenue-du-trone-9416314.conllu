@@ -1,0 +1,1525 @@
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Inter	Inter	PROPN	_	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	actualité	actualité	NOUN	_	Number=Sing	1	nmod	_	_
+4	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Si	si	SCONJ	_	_	4	mark	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	ne	ne	ADV	_	Polarity=Neg	4	advmod	_	_
+4	savez	savoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+5	trop	trop	ADV	_	_	4	advmod	_	_
+6	que	que	ADV	_	Polarity=Neg	7	advmod	_	_
+7	faire	faire	VERB	_	VerbForm=Inf	4	xcomp	_	_
+8	ces	ce	DET	_	Number=Plur|PronType=Dem	9	det	_	_
+9	journées	journée	NOUN	_	Number=Plur	7	obj	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Pâques	Pâques	PROPN	_	_	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	4	punct	_	_
+13	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	_
+14	voudrais	vouloir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+15	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	16	iobj	_	_
+16	signaler	signaler	VERB	_	VerbForm=Inf	14	xcomp	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	foire	foire	NOUN	_	Number=Sing	16	obj	_	_
+19	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	trône	trône	NOUN	_	Number=Sing	18	nmod	_	_
+21	à	à	ADP	_	_	22	case	_	_
+22	Paris	Paris	PROPN	_	_	18	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	pour	pour	ADP	_	_	25	case	_	_
+25	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	18	nmod	_	_
+26	d'	de	ADP	_	ExtPos=ADP	28	case	_	SpaceAfter=No
+27	entre	entre	ADP	_	_	28	case	_	_
+28	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	25	nmod	_	_
+29	qui	qui	PRON	_	PronType=Rel	30	nsubj	_	_
+30	viennent	venir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	capitale	capitale	NOUN	_	Number=Sing	30	obl:arg	_	_
+34	et	et	CCONJ	_	_	36	cc	_	_
+35	pour	pour	ADP	_	_	36	case	_	_
+36	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	33	conj	_	_
+37	qui	qui	PRON	_	PronType=Rel	38	nsubj	_	_
+38	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	36	acl:relcl	_	_
+39	dans	dans	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	capitale	capitale	NOUN	_	Number=Sing	38	obl:arg	_	SpaceAfter=No
+42	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	4	iobj	_	_
+3	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	signale	signaler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	tout	tout	ADV	_	_	6	advmod	_	_
+6	particulièrement	particulièrement	ADV	_	_	4	advmod	_	_
+7	parce	parce	ADV	_	ExtPos=SCONJ	13	mark	_	_
+8	que	que	SCONJ	_	_	7	fixed	_	_
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+12	1006e	1006e	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+13	foire	foire	NOUN	_	Number=Sing	4	advcl	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	trône	trône	NOUN	_	Number=Sing	13	nmod	_	_
+16	d'	de	ADP	_	ExtPos=ADV	13	advmod	_	SpaceAfter=No
+17	abord	abord	NOUN	_	Number=Sing	16	fixed	_	_
+18	et	et	CCONJ	_	_	25	cc	_	_
+19	parce	parce	ADV	_	ExtPos=SCONJ	25	mark	_	_
+20	que	que	SCONJ	_	_	19	fixed	_	_
+21	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	nsubj	_	SpaceAfter=No
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	_
+23	aussi	aussi	ADV	_	_	25	advmod	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	13	conj	_	_
+26	telle	tel	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+27	qu'	que	SCONJ	_	_	30	mark	_	SpaceAfter=No
+28	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+29	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	30	expl:pv	_	_
+30	tient	tenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	ccomp	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	33	det	_	_
+33	cadre	cadre	NOUN	_	Number=Sing	30	obl:arg	_	_
+34	actuel	actuel	ADJ	_	Gender=Masc|Number=Sing	33	amod	_	_
+35	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	côté	côté	NOUN	_	Number=Sing	30	obl:mod	_	_
+37	de	de	ADP	_	_	39	case	_	_
+38	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	39	det	_	_
+39	nation	nation	NOUN	_	Number=Sing	36	nmod	_	_
+40	pour	pour	ADP	_	_	41	case	_	_
+41	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	36	nmod	_	_
+42	qui	qui	PRON	_	PronType=Rel	43	nsubj	_	_
+43	connaissent	connaître	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	41	acl:relcl	_	_
+44	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	45	det	_	_
+45	capitale	capitale	NOUN	_	Number=Sing	43	obj	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	matin	matin	NOUN	_	Number=Sing	9	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	en	en	ADP	_	_	6	case	_	_
+5	quelque	quelque	DET	_	Number=Sing|PronType=Ind	6	det	_	_
+6	sorte	sorte	NOUN	_	Number=Sing	9	obl:mod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+9	fêtait	fêter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	fin	fin	NOUN	_	Number=Sing	9	obj	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	14	det	_	_
+14	foire	foire	NOUN	_	Number=Sing	11	nmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	trône	trône	NOUN	_	Number=Sing	11	nmod	_	_
+17	traditionnelle	traditionnel	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	obj	_	_
+3	fêtait	fêter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	avec	avec	ADP	_	_	5	case	_	_
+5	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	3	obl:mod	_	_
+6	peu	peu	NOUN	_	_	5	fixed	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	tristesse	tristesse	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	sans	sans	ADP	_	ExtPos=ADV	13	advmod	_	_
+10	doute	doute	NOUN	_	Number=Sing	9	fixed	_	_
+11	pour	pour	ADP	_	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	exposants	exposant	NOUN	_	Number=Plur	3	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	mais	mais	CCONJ	_	_	17	cc	_	_
+16	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	17	nsubj	_	_
+17	essayait	essayer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	conj	_	_
+18	tout	tout	ADV	_	ExtPos=ADV	17	advmod	_	_
+19	de	de	ADP	_	_	18	fixed	_	_
+20	même	même	ADV	_	_	18	fixed	_	_
+21	de	de	ADP	_	_	22	mark	_	_
+22	communiquer	communiquer	VERB	_	VerbForm=Inf	17	xcomp	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	joie	joie	NOUN	_	Number=Sing	22	obj	_	_
+25	traditionnelle	traditionnel	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	fête	fête	NOUN	_	Number=Sing	24	nmod	_	_
+29	foraine	forain	ADJ	_	Gender=Fem|Number=Sing	28	amod	_	_
+30	à	à	ADP	_	_	34	case	_	_
+31	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	34	det	_	_
+32	très	très	ADV	_	_	33	advmod	_	_
+33	nombreux	nombreux	ADJ	_	Gender=Masc	34	amod	_	_
+34	enfants	enfant	NOUN	_	Number=Plur	22	obl:arg	_	_
+35	qui	qui	PRON	_	PronType=Rel	37	nsubj	_	_
+36	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	37	aux:tense	_	_
+37	venus	venir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	34	acl:relcl	_	_
+38	là	là	ADV	_	_	37	obl:arg	_	_
+39	et	et	CCONJ	_	_	41	cc	_	_
+40	qui	qui	PRON	_	PronType=Rel	41	nsubj	_	_
+41	profitaient	profiter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	37	conj	_	_
+42	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	43	det	_	_
+43	manèges	manège	NOUN	_	Number=Plur	41	obj	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	46	punct	_	_
+45	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	46	det	_	_
+46	distractions	distraction	NOUN	_	Number=Plur	43	conj	_	_
+47	et	et	CCONJ	_	_	49	cc	_	_
+48	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	49	det	_	_
+49	plaisirs	plaisir	NOUN	_	Number=Plur	43	conj	_	SpaceAfter=No
+50	,	,	PUNCT	_	_	52	punct	_	_
+51	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	52	nsubj	_	_
+52	pourrait	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	49	discourse	_	_
+53	dire	dire	VERB	_	VerbForm=Inf	52	xcomp	_	SpaceAfter=No
+54	,	,	PUNCT	_	_	55	punct	_	_
+55	gastronomiques	gastronomique	ADJ	_	Number=Plur	53	conj	_	_
+56	de	de	ADP	_	_	58	case	_	_
+57	toute	tout	DET	_	Gender=Fem|Number=Sing|PronType=Ind	58	det	_	_
+58	foire	foire	NOUN	_	Number=Sing	55	obl:mod	_	_
+59	foraine	forain	ADJ	_	Gender=Fem|Number=Sing	58	amod	_	_
+60	aussi	aussi	ADV	_	_	55	advmod	_	SpaceAfter=No
+61	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	3	iobj	_	_
+3	profitaient	profiter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	gratuitement	gratuitement	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Jacques	Jacques	PROPN	_	_	3	nsubj	_	_
+2	Février	Février	PROPN	_	_	1	flat:name	_	_
+3	était	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	là	là	ADV	_	_	3	obl:arg	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+4	véritable	véritable	ADJ	_	Number=Sing	5	amod	_	_
+5	ruée	ruée	NOUN	_	Number=Sing	0	root	_	_
+6	vers	vers	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	or	or	NOUN	_	Number=Sing	5	nmod	_	_
+9	car	car	CCONJ	_	_	18	cc	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	direction	direction	NOUN	_	Number=Sing	18	nsubj	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	Foire	foire	NOUN	_	Number=Sing	11	nmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	Trône	Trône	PROPN	_	Gender=Masc|Number=Sing	14	nmod	_	_
+17	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	invité	inviter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	conj	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+20	petits	petit	ADJ	_	Gender=Masc|Number=Plur	21	amod	_	_
+21	enfants	enfant	NOUN	_	Number=Plur	18	obj	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	Paris	Paris	PROPN	_	_	21	nmod	_	_
+24	à	à	ADP	_	_	25	mark	_	_
+25	venir	venir	VERB	_	VerbForm=Inf	18	xcomp	_	_
+26	gratuitement	gratuitement	ADV	_	_	27	advmod	_	_
+27	faire	faire	VERB	_	VerbForm=Inf	25	xcomp	_	_
+28	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	29	det	_	_
+29	tours	tour	NOUN	_	Number=Plur	27	obj	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	manèges	manège	NOUN	_	Number=Plur	29	nmod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	34	punct	_	_
+33	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	matin	matin	NOUN	_	Number=Sing	27	obl:mod	_	_
+35	seulement	seulement	ADV	_	_	34	advmod	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	40	punct	_	_
+37	d'	de	ADP	_	_	38	case	_	SpaceAfter=No
+38	où	où	PRON	_	PronType=Rel	40	obl:arg	_	_
+39	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	40	nsubj	_	_
+40	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	34	parataxis	_	SpaceAfter=No
+41	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	40	expl:subj	_	_
+42	?	?	PUNCT	_	_	40	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	Porte	porte	NOUN	_	Number=Sing	0	root	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	Ivry	Ivry	PROPN	_	_	2	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	6	nsubj	_	_
+4	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	quartier	quartier	NOUN	_	_	0	root	_	_
+7	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	ExtPos=INTJ	9	discourse	_	_
+2	oui	oui	INTJ	_	_	9	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	alors	alors	ADV	_	_	9	advmod	_	_
+5	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	9	nsubj:pass	_	_
+6	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+7	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	9	aux:pass	_	_
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+9	laissé	laisser	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+10	à	à	ADP	_	_	11	mark	_	_
+11	voir	voir	VERB	_	VerbForm=Inf	9	xcomp	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	2	advmod	_	_
+2	dites	dire	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	cop	_	SpaceAfter=No
+3	-moi	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	2	obj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	SpaceAfter=No
+7	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	_
+8	que	que	PRON	_	PronType=Rel	11	obj	_	_
+9	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	11	nsubj	_	_
+10	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	vu	voir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	advcl:cleft	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	remarquable	remarquable	ADJ	_	Number=Sing	11	xcomp	_	_
+14	?	?	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	_
+3	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	manèges	manège	NOUN	_	Number=Plur	6	obj	_	_
+9	particuliers	particulier	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+10	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+11	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	13	iobj	_	_
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	plu	pleuvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	acl:relcl	_	_
+14	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	0	root	_	_
+2	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Là	là	ADV	_	_	10	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	là-bas	là-bas	ADV	_	_	10	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	où	où	PRON	_	PronType=Rel	10	obl:mod	_	_
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+8	que	que	SCONJ	_	_	10	case	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	gens	gens	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+11	...	...	PUNCT	_	_	13	punct	_	_
+12	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	rotor	rotor	NOUN	_	Number=Sing	10	appos	_	_
+14	?	?	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	3	reparandum	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	là-bas	là-bas	ADV	_	_	31	reparandum	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	rond	rond	NOUN	_	Number=Sing	16	dislocated	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	là-bas	là-bas	ADV	_	_	6	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	8	punct	_	_
+10	où	où	ADV	_	PronType=Rel	16	advmod	_	_
+11	c'	ce	PRON	_	PronType=Dem	16	nsubj	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+13	qu'	que	SCONJ	_	_	16	mark	_	SpaceAfter=No
+14	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	16	expl:subj	_	_
+15	y	y	PRON	_	PronType=Prs	16	expl:comp	_	_
+16	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	gens	gens	NOUN	_	_	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	où	où	ADV	_	PronType=Rel	25	advmod	_	_
+21	c'	ce	PRON	_	PronType=Dem	25	nsubj:outer	_	SpaceAfter=No
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	_
+23	qu'	que	SCONJ	_	_	25	mark	_	SpaceAfter=No
+24	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|PronType=Prs	25	nsubj	_	_
+25	montrent	montrer	VERB	_	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	_
+26	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	27	det	_	_
+27	moto	moto	NOUN	_	_	25	obj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	29	punct	_	_
+29	tout	tout	ADV	_	_	31	reparandum	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	31	punct	_	_
+31	là-bas	là-bas	ADV	_	_	16	advmod	_	_
+32	?	?	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	8	discourse	_	_
+2	oui	oui	INTJ	_	_	8	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	là-bas	là-bas	ADV	_	_	8	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	8	expl:subj	_	_
+7	y	y	PRON	_	PronType=Prs	8	expl:comp	_	_
+8	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	rotor	rotor	NOUN	_	_	8	obj	_	_
+11	avec	avec	ADP	_	_	13	case	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	motos	moto	NOUN	_	_	8	obl:mod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	rotor	rotor	NOUN	_	Number=Sing	15	dislocated	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	7	dislocated	_	_
+5	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	SpaceAfter=No
+6	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	vu	voir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	15	advcl	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	manège	manège	NOUN	_	Number=Sing	7	obj	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	vieux	vieux	ADJ	_	Gender=Masc	12	amod	_	_
+12	teuf-teuf	teuf-teuf	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	7	punct	_	_
+14	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	SpaceAfter=No
+15	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	impression	impression	NOUN	_	Number=Sing	15	obj:lvc	_	_
+18	que	que	SCONJ	_	_	20	mark	_	_
+19	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	nsubj	_	_
+20	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	ccomp	_	_
+21	beaucoup	beaucoup	ADV	_	ExtPos=PRON	20	obj	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	succès	succès	NOUN	_	_	21	obl:arg	_	_
+24	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	dislocated	_	_
+25	!	!	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	5	mark	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	5	nsubj	_	_
+3	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	5	iobj	_	SpaceAfter=No
+4	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	parlé	parler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	manèges	manège	NOUN	_	Number=Plur	5	obj	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	confiseries	confiserie	NOUN	_	Number=Plur	7	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	15	punct	_	_
+12	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	15	nsubj	_	_
+13	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	15	obj	_	_
+14	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+15	acheté	acheter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	conj	_	_
+16	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	15	advmod	_	_
+17	peu	peu	NOUN	_	_	16	fixed	_	_
+18	?	?	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	barbe	barbe	NOUN	_	Number=Sing	0	root	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	papa	papa	NOUN	_	Number=Sing	4	nmod	_	_
+7	!	!	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	roudoudou	roudoudou	NOUN	_	Number=Sing	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	roudoudou	roudoudou	NOUN	_	Number=Sing	9	dislocated	_	_
+4	aussi	aussi	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+8	très	très	ADV	_	_	9	advmod	_	_
+9	bon	bon	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	dislocated	_	_
+11	!	!	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	guimauve	guimauve	NOUN	_	Number=Sing	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	guimauve	guimauve	NOUN	_	Number=Sing	0	root	_	_
+3	aussi	aussi	ADV	_	_	2	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	barbe	barbe	NOUN	_	Number=Sing	2	conj	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	papa	papa	NOUN	_	Number=Sing	6	nmod	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	crêpes	crêpe	NOUN	_	Number=Plur	2	conj	_	_
+12	!	!	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	2	cc	_	_
+2	cacahuètes	cacahuète	NOUN	_	Number=Plur	0	root	_	_
+3	!	!	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	0	root	_	_
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	manège	manège	NOUN	_	Number=Sing	1	obj	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+6	beaucoup	beaucoup	ADV	_	ExtPos=PRON	5	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	succès	succès	NOUN	_	_	6	obl:arg	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	13	punct	_	_
+10	comment	comment	ADV	_	PronType=Int	13	advmod	_	_
+11	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	_
+12	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	13	expl:pv	_	SpaceAfter=No
+13	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+14	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	obj	_	_
+15	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	rigolarium	rigolarium	NOUN	_	Number=Sing	0	root	_	_
+3	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	_
+4	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+6	trouve	trouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	advcl:cleft	_	_
+7	là-dedans	là-dedans	ADV	_	_	6	advmod	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	intérieur	intérieur	NOUN	_	Number=Sing	6	obl:mod	_	_
+11	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	3	expl:comp	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	trucs	truc	NOUN	_	Number=Plur	3	obj	_	_
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+7	remuent	remuer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	discourse	_	SpaceAfter=No
+10	...	...	PUNCT	_	_	12	punct	_	_
+11	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	trucs	truc	NOUN	_	Number=Plur	5	conj	_	_
+13	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+14	remuent	remuer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+15	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	D'	de	ADP	_	ExtPos=ADV	8	advmod	_	SpaceAfter=No
+2	abord	abord	NOUN	_	Number=Sing	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	première	premier	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	_
+8	fois	fois	NOUN	_	_	0	root	_	_
+9	que	que	SCONJ	_	_	11	mark	_	_
+10	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
+11	viens	venir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	advcl:cleft	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	4	iobj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	plu	pleuvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	4	iobj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	plu	pleuvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	intérieur	intérieur	NOUN	_	Number=Sing	4	obl:mod	_	_
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	bien	bien	ADV	_	ExtPos=ADV	1	conj	_	_
+4	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	3	fixed	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pv	_	SpaceAfter=No
+3	amuse	amuser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bien	bien	ADV	_	ExtPos=ADV	0	root	_	_
+2	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	0	root	_	_
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	manège	manège	NOUN	_	Number=Sing	1	obj	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	connaît	connaître	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+7	certain	certain	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+8	succès	succès	NOUN	_	_	5	obj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	version	version	NOUN	_	Number=Sing	0	root	_	_
+5	moderne	moderne	ADJ	_	Number=Sing	4	amod	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	assiette	assiette	NOUN	_	Number=Sing	4	nmod	_	_
+9	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	case	_	_
+10	beurre	beurre	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	appos	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	3	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	monsieur	monsieur	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	3	advmod	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	expl:pv	_	_
+3	appelez	appeler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	rotor	rotor	NOUN	_	Number=Sing	0	root	_	_
+5	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	rotor	rotor	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	oui	oui	INTJ	_	_	2	discourse	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voyez	voir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	tous	tout	ADJ	_	Gender=Masc|Number=Plur	4	amod	_	_
+3	ces	ce	DET	_	Number=Plur|PronType=Dem	4	det	_	_
+4	gens	gens	NOUN	_	Number=Plur	1	obj	_	_
+5	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+6	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+7	à	à	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	intérieur	intérieur	NOUN	_	Number=Sing	6	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	quelques	quelque	DET	_	Number=Plur|PronType=Ind	13	det	_	_
+13	instants	instant	NOUN	_	Number=Plur	16	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	16	nsubj	_	_
+16	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	_
+17	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	18	iobj	_	_
+18	rester	rester	VERB	_	VerbForm=Inf	16	xcomp	_	_
+19	collés	coller	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	18	xcomp	_	_
+20	sur	sur	ADP	_	_	22	case	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	paroi	paroi	NOUN	_	Number=Sing	19	obl:mod	_	_
+23	verticale	vertical	ADJ	_	Gender=Fem|Number=Sing	22	amod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	cylindre	cylindre	NOUN	_	Number=Sing	3	nsubj	_	_
+3	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	tourner	tourner	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	vitesse	vitesse	NOUN	_	Number=Sing	4	obl:arg	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+10	double	double	ADJ	_	Number=Sing	11	amod	_	_
+11	poids	poids	NOUN	_	_	3	conj	_	_
+12	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	tourneur	tourneur	NOUN	_	Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Puis	puis	CCONJ	_	_	15	cc	_	_
+2	tous	tout	ADJ	_	Gender=Masc|Number=Plur	4	amod	_	_
+3	ces	ce	DET	_	Number=Plur|PronType=Dem	4	det	_	_
+4	gens	gens	NOUN	_	Number=Plur	15	dislocated	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
+7	trouvent	trouver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	intérieur	intérieur	NOUN	_	Number=Sing	7	obl:arg	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	4	punct	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	plancher	plancher	NOUN	_	Number=Sing	15	nsubj	_	_
+14	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	15	obj	_	_
+15	monte	monter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Actuellement	actuellement	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	plancher	plancher	NOUN	_	Number=Sing	6	nsubj	_	_
+5	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	6	obj	_	_
+6	monte	monter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	13	cc	_	_
+2	quand	quand	SCONJ	_	_	6	mark	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	cylindre	cylindre	NOUN	_	Number=Sing	6	nsubj	_	_
+5	aura	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	6	aux:tense	_	_
+6	atteint	atteindre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	13	advcl	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	vitesse	vitesse	NOUN	_	Number=Sing	6	obj	_	_
+9	voulue	vouloir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	acl	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	6	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	plancher	plancher	NOUN	_	Number=Sing	13	nsubj	_	_
+13	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	redescendre	redescendre	VERB	_	VerbForm=Inf	13	xcomp	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	gens	gens	NOUN	_	Number=Plur	4	nsubj	_	_
+4	restent	rester	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	collés	coller	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	4	xcomp	_	_
+6	contre	contre	ADP	_	_	8	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	vent	vent	NOUN	_	Number=Sing	5	obl:mod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-50
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	rester	rester	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	collés	coller	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	3	xcomp	_	_
+5	contre	contre	ADP	_	_	7	case	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	vent	vent	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-51
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	ensembles	ensemble	NOUN	_	Number=Plur	0	root	_	_
+3	pour	pour	ADP	_	_	4	mark	_	_
+4	aller	aller	VERB	_	VerbForm=Inf	2	acl	_	_
+5	plus	plus	ADV	_	_	6	advmod	_	_
+6	vite	vite	ADV	_	_	4	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-52
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Easy	Easy	X	_	Foreign=Yes	0	root	_	_
+2	deep	deep	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-53
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	train	train	NOUN	_	Number=Sing	0	root	_	_
+5	fantôme	fantôme	ADJ	_	Number=Sing	4	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	_
+8	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	retenu	retenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+10	à	à	ADP	_	_	12	mark	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	essayer	essayer	VERB	_	VerbForm=Inf	9	xcomp	_	_
+13	nous-mêmes	nous-mêmes	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	12	obj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	voyez	voir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	9	conj	_	SpaceAfter=No
+16	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	15	nsubj	_	_
+17	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-54
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	ExtPos=INTJ	0	root	_	_
+2	la	la	INTJ	_	_	1	fixed	_	_
+3	la	la	INTJ	_	_	1	fixed	_	_
+4	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-55
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	absolument	absolument	ADV	_	_	4	advmod	_	_
+4	merveilleux	merveilleux	ADJ	_	Gender=Masc	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	20	punct	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+7	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	expl:comp	_	_
+8	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	reparandum	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	grandes	grand	ADJ	_	Gender=Fem|Number=Plur	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	8	punct	_	_
+12	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	expl:subj	_	_
+13	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	14	expl:comp	_	_
+14	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	reparandum	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	tibias	tibia	NOUN	_	Number=Plur	14	obj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	14	punct	_	_
+18	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	expl:subj	_	_
+19	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	20	expl:comp	_	_
+20	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	gorilles	gorille	NOUN	_	Number=Plur	20	obj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	Oh	oh	INTJ	_	_	22	discourse	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	fixed	_	_
+26	la	la	INTJ	_	_	24	fixed	_	_
+27	!	!	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-56
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	absolument	absolument	ADV	_	_	6	advmod	_	_
+6	affreux	affreux	ADJ	_	Gender=Masc	0	root	_	_
+7	!	!	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-57
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	affreux	affreux	ADJ	_	Gender=Masc	0	root	_	_
+6	!	!	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-58
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	_	0	root	_	_
+2	là	là	ADV	_	_	1	fixed	_	_
+3	là	là	ADV	_	_	2	advmod	_	_
+4	là	là	ADV	_	_	3	advmod	_	_
+5	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-59
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quelles	quel	ADJ	_	Gender=Fem|Number=Plur|PronType=Int	0	root	_	_
+2	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	_
+3	vos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	4	det	_	_
+4	impressions	impression	NOUN	_	Number=Plur	1	nsubj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	petits-enfants	petit-enfant	NOUN	_	Number=Plur	4	conj	_	_
+8	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-60
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	peur	peur	NOUN	_	Number=Sing	2	obj:lvc	_	_
+4	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-61
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-62
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Juste	juste	ADV	_	_	4	advmod	_	_
+2	à	à	ADP	_	_	4	case	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	fin	fin	NOUN	_	Number=Sing	0	root	_	_
+5	!	!	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-63
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	_
+4	qu'	que	SCONJ	_	_	8	dep:comp	_	SpaceAfter=No
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	expl:comp	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	1	advcl:cleft	_	_
+9	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-64
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+2	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	4	iobj	_	SpaceAfter=No
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	touché	toucher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	cheveux	cheveu	NOUN	_	Number=Plur	4	obj	_	_
+7	!	!	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-65
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	0	root	_	_
+2	aussi	aussi	ADV	_	_	1	advmod	_	_
+3	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-66
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Maman	Maman	PROPN	_	_	0	root	_	_
+2	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-67
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No
+2	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	impression	impression	NOUN	_	Number=Sing	2	obj:lvc	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	Jacques	Jacques	PROPN	_	_	8	nsubj	_	_
+7	Février	Février	PROPN	_	_	6	flat:name	_	_
+8	retombe	retomber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl	_	_
+9	en	en	ADP	_	_	10	case	_	_
+10	enfance	enfance	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-68
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	NOUN	_	Number=Sing	0	root	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	1	nmod	_	_
+4	et	et	CCONJ	_	_	5	cc	_	_
+5	bon	bon	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
+6	week-end	week-end	NOUN	_	Number=Sing	1	conj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	Pascal	Pascal	PROPN	_	_	1	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	15	punct	_	_
+10	parce	parce	ADV	_	ExtPos=SCONJ	15	mark	_	_
+11	qu'	que	SCONJ	_	_	10	fixed	_	SpaceAfter=No
+12	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+14	déjà	déjà	ADV	_	_	15	advmod	_	_
+15	commencé	commencer	VERB	_	VerbForm=Part|Voice=Pass	1	acl	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-69
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	expl:subj	_	_
+2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	obj	_	_
+4	poursuivre	poursuivre	VERB	_	VerbForm=Inf	2	ccomp	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	mieux	mieux	NOUN	_	_	4	obl:mod	_	_
+7	possible	possible	ADJ	_	Number=Sing	6	amod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	14	punct	_	_
+9	puisque	puisque	SCONJ	_	_	14	mark	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	temps	temps	NOUN	_	_	14	nsubj	_	_
+12	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	14	iobj	_	_
+13	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	obj	_	_
+14	permet	permettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	advcl	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-70
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Inter-actualité	inter-actualité	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1963-derniere-foire-du-trone-avenue-du-trone-9416314-71
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	extrait	extrait	NOUN	_	Number=Sing	7	nsubj:pass	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	Inter-actualité	Inter-actualité	PROPN	_	_	2	nmod	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	7	aux:pass	_	_
+7	diffusé	diffuser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	12	12	NUM	_	_	7	obl:mod	_	_
+10	avril	avril	NOUN	_	Number=Sing	9	nmod	_	_
+11	1963	1963	NUM	_	_	10	nmod	_	_
+12	sur	sur	ADP	_	_	13	case	_	_
+13	France	France	PROPN	_	_	7	obl:mod	_	_
+14	1	1	NUM	_	_	13	nmod	_	_
+15	Paris	Paris	PROPN	_	_	13	nmod	_	_
+16	Inter	Inter	PROPN	_	_	15	flat:name	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No

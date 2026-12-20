@@ -152,7 +152,7 @@ class ConllText():
 
     @classmethod
     def importFrom(cls, filepath, format, annotator=None, tei_toks=False):
-        # création de l'instance
+        # création des instances
         objet = cls.__new__(cls)
         objet.annotator = annotator
         objet.metadata_doc = {}
@@ -160,139 +160,124 @@ class ConllText():
         objet._sentences = []
         objet._raw_text = []
 
-        # lecture OFROM
+        # lecture ofrom
+        # revoir pour ne pas faire d'appel xpath à chaque fois
         if format == "OFROM-TEI":
             with open(filepath, mode="rb") as f:
-                root = etree.parse(f).getroot()
-
-            TEI = "{http://www.tei-c.org/ns/1.0}"
-            XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
-
-            timeline = {}
-            speakers = {}
-            blocks = []
-
-            # méta doc
-            for elem in root.iter():
-                tag = elem.tag
-
-                if tag == f"{TEI}desc" and elem.getparent() is not None and elem.getparent().tag == f"{TEI}title":
-                    if elem.text and elem.text.strip():
-                        objet.metadata_doc["doc_id"] = elem.text.strip()
-
-                elif tag == f"{TEI}note" and elem.getparent() is not None and elem.getparent().get("type") == "METADATA":
-                    note_type = elem.get("type")
-                    if note_type and elem.text:
-                        objet.metadata_doc[note_type] = elem.text.strip()
-
-                # <timeline> traduit en seconde 
-                elif tag == f"{TEI}when":
-                    w_id = elem.get(XML_ID)
-                    if w_id:
-                        timeline[w_id] = float(elem.get("interval", 0)) / 1000
-                # locuteur => <listPerson>/<person>
-                elif tag == f"{TEI}person":
-                    xml_id = elem.get(XML_ID, "")
-                    if not xml_id:
-                        continue
-
-                    # <note> dans <noteGrp>
-                    notes = {}
-                    loc_code = xml_id
-                    for child in elem.iter():
-                        if child.tag == f"{TEI}note":
-                            ntype = child.get("type")
-                            if ntype:
-                                notes[ntype] = child.text.strip() if child.text else "NR"
-                        elif child.tag == f"{TEI}alt":
-                            code = child.get("type", "")
-                            if code and "[" not in code:
-                                loc_code = code
-
-                    speakers[f"#{xml_id}"] = {
-                        "Loc": loc_code,
-                        "Occupation": notes.get("metier", "NR"),
-                        "Age": notes.get("age", elem.get("age", "NR")),
-                        "LieuNaissance": notes.get("pays", "NR"),
-                        "NiveauEtudes": notes.get("niveau_socioeducatif", "NR"),
-                        "Sexe": notes.get("sexe", "NR"),
-                        "FrançaisLangMat": notes.get("langage", "NR")
-                    }
-
-                elif tag == f"{TEI}annotationBlock":
-                    blocks.append(elem)
-
-            id_doc = objet.metadata_doc.setdefault(
-                "doc_id", os.path.splitext(os.path.basename(filepath))[0]
-            )
+                tree = etree.parse(f)
+            ns = {"tei" : "http://www.tei-c.org/ns/1.0"}
+                
+            # Meta doc
+            title = tree.xpath("//tei:titleStmt/tei:title/tei:desc/text()", namespaces=ns)
+            id_doc = title[0].strip() if title else os.path.splitext(os.path.basename(filepath))[0]
+            objet.metadata_doc["doc_id"] = id_doc
             objet.metadata_doc["corpus"] = "OFROM"
 
-            default_speaker = {
-                "Loc": "NR", "Occupation": "NR", "Age": "NR",
-                "LieuNaissance": "NR", "NiveauEtudes": "NR", "Sexe": "NR",
-                "FrançaisLangMat": "NR"
-            }
+            for note in tree.xpath("//tei:note[@type='METADATA']/tei:note", namespaces=ns):
+                note_type = note.get("type")
+                if note_type and note.text:
+                    objet.metadata_doc[note_type] = note.text.strip()
 
-            # tours de paroles <annotationBlocks> => <seg>
+            # <timeline> en seconde
+            timeline = {time.get("{http://www.w3.org/XML/1998/namespace}id") : float(time.get("interval", 0))/ 1000
+                        for time in tree.xpath("//tei:timeline/tei:when", namespaces=ns)
+                           }
+                
+            # locuteur => <listPerson>/<person>
+            speakers = {}
+            for person in tree.xpath("//tei:particDesc//tei:person", namespaces=ns):
+                xml_id = person.get("{http://www.w3.org/XML/1998/namespace}id", "")
+
+                # <note> dans <noteGrp>
+                notes = {
+                    n.get("type"): (n.text.strip() if n.text else "NR")
+                    for n in person.xpath(".//tei:noteGrp/tei:note", namespaces=ns)
+                }
+                # demander pour lieu de naissance 
+                profil = {
+                    "Occupation": notes.get("metier", "NR"),
+                    "Age" : notes.get("age", person.get("age", "NR")),
+                    "LieuNaissance" : notes.get("pays", "NR"),
+                    "NiveauEtudes" : notes.get("niveau_socioeducatif", "NR"),
+                    "Sexe" : notes.get("sexe", "NR"),
+                    "FrançaisLangMat" : notes.get("langage", "NR") # ?
+                    }
+
+                if xml_id:
+                    speakers[f"#{xml_id}"] = {"Loc" : xml_id, **profil}
+
+                for alt in person.xpath("//tei:altGrp/tei:alt", namespaces=ns):
+                    code = alt.get("type", "")
+                    if code and "[" not in code :
+                        speakers[code] = {"Loc" : code, **profil}
+                        if xml_id:
+                            speakers[f"#{xml_id}"]["Loc"] = code
+
+            # tours de parole <annotationBlock> => <seg>
             index_sent = 1
-            global_offset = 0
-
-            for block in blocks:
+            for block in tree.xpath("//tei:annotationBlock", namespaces=ns):
+                who = block.get("who", "")
                 ana = block.get("ana", "")
                 t1 = timeline.get((block.get("start") or "").lstrip("#"), 0.0)
                 t2 = timeline.get((block.get("end") or "").lstrip("#"), 0.0)
 
-                speaker_infos = speakers.get(ana) or {**default_speaker, "Loc": block.get("who") or "NR"}
+                speaker_infos = speakers.get(who) or speakers.get(ana) or {
+                "Loc": who or "NR", "Occupation" : "NR", "Age" : "NR", 
+                "LieuNaissance" : "NR", "NiveauEtudes" : "NR", "Sexe" : "NR",
+                "FrançaisLangMat" : "NR" }
 
-                if len(block) == 0 or len(block[0]) == 0:
+                segs = block.xpath("./tei:u//tei:seg", namespaces=ns)
+                if not segs:
                     continue
-
-                seg = block[0][0]
-                if not seg.tag.endswith("seg"):
-                    continue
-
-                seg_text = "".join(seg.itertext()).strip()
+                seg_text = "".join(segs[0].itertext()).strip()
                 if not seg_text or seg_text == "_":
                     continue
-
-                # option A => réutilisation des tokens tei dans <spanGrp>
-                if tei_toks and len(block) > 1:
-                    toks_str = [
-                        "".join(span.itertext()).strip()
-                        for span in block[1]
-                        if "".join(span.itertext()).strip() and "".join(span.itertext()).strip() != "_"
-                    ]
-
+                
+                # span group de la phrase => réutilise toks du fichier
+                spans = block.xpath("./tei:spanGrp[contains(@type, '[tok_min]')]/tei:span", namespaces=ns)
+                if tei_toks and spans:
                     tokens = []
                     start_pos = 0
-                    i = 1
-                    for token in toks_str:
-                        m = re.search(re.escape(token), seg_text[start_pos:])
-                        if m:
-                            tok = {
-                                "ID": i,
-                                "FORM": token,
-                                "Offset": (global_offset + start_pos + m.start(), global_offset + start_pos + m.end()),
-                                "SpaceAfter": "Yes" if seg_text[start_pos + m.end():start_pos + m.end() + 1] == " " else "No"
-                            }
-                            tokens.append(tok)
-                            start_pos += m.end()
-                            i += 1
-                        else:
-                            print(f"Problème : le token '{token}' ne correspond pas au segment '{seg_text}'")
 
+                    for i, span in enumerate(spans, start=1):
+                        txt = "".join(span.itertext()).strip()
+                        if not txt or txt == "_":
+                            continue
+
+                        # traduire avec récup dans timeline
+                        tok1 = timeline.get(span.get("from").lstrip("#"), t1)
+                        tok2 = timeline.get(span.get("to").lstrip("#"), t2)
+
+                        match_toks = re.search(re.escape(txt), seg_text[start_pos:])
+                        if match_toks:
+                            absolute_start = start_pos + match_toks.start()
+                            absolute_end = start_pos + match_toks.end()
+                            space_after = "Yes" if seg_text[absolute_end:absolute_end+1] == " " else "No"
+                            start_pos = absolute_end
+                        else: 
+                            absolute_start = start_pos
+                            absolute_end = start_pos + len(txt)
+                            space_after = "Yes"
+
+                        tokens.append({
+                               "ID" : i,
+                                "FORM" : txt,
+                                "Offset" : (absolute_start, absolute_end),
+                                "SpaceAfter" : space_after,
+                                "t1" : f"{tok1:.6f}",
+                                "t2" : f"{tok2:.6f}"
+                        })
                     if tokens:
                         objet._sentences.append(tokens)
                         objet._raw_text.append(seg_text)
                         objet.metadata_sent.append({
-                            "sent_id": f"cefc-ofrom-{id_doc}-{index_sent}",
-                            "Timing": f"{t1:.6f}-{t2:.6f}",
+                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing" : f"{t1:.6f}-{t2:.6f}",
                             **speaker_infos
                         })
-                        index_sent += 1
-                        global_offset += len(seg_text) + 1
+                        index_sent +=1
 
-                # option B : tokenisation par Annotator sans re-segmenter
+                # tokenisation par Annotator - sans re segmenter
                 else:
                     if objet.annotator is not None:
                         tok_sents, raw_sents = objet.annotator.segmenter(seg_text, no_seg=True)
@@ -303,12 +288,11 @@ class ConllText():
                         objet._sentences.append(toks)
                         objet._raw_text.append(r_sent)
                         objet.metadata_sent.append({
-                            "sent_id": f"cefc-ofrom-{id_doc}-{index_sent}",
-                            "Timing": f"{t1:.6f}-{t2:.6f}",
+                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing" : f"{t1:.6f}-{t2:.6f}",
                             **speaker_infos
                         })
-                        index_sent += 1
-                    global_offset += len(seg_text) + 1
+                        index_sent +=1
 
         if objet.annotator is not None and objet._sentences:
             objet.annotator.annotator(objet._sentences)

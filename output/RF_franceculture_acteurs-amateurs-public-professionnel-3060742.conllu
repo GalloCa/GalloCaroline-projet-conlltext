@@ -1,0 +1,1351 @@
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	NOUN	_	Number=Sing	0	root	_	_
+2	Jérémy	Jérémy	PROPN	_	_	1	appos	_	_
+3	Lille	Lille	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	NOUN	_	Number=Sing	0	root	_	_
+2	Arnaud	Arnaud	PROPN	_	_	1	nmod:appos	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	bonsoir	bonsoir	NOUN	_	Number=Sing	2	conj	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Peut-être	peut-être	ADV	_	_	4	advmod	_	_
+2	que	que	SCONJ	_	_	1	fixed	_	_
+3	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+4	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	m'	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	7	iobj	_	SpaceAfter=No
+6	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	11	nummod	_	_
+7	vouloir	vouloir	VERB	_	VerbForm=Inf	4	xcomp	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+9	tout	tout	ADV	_	_	10	advmod	_	_
+10	petit	petit	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	_
+11	peu	peu	NOUN	_	_	7	obl:mod	_	_
+12	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	13	det	_	_
+13	soir	soir	NOUN	_	Number=Sing	7	obl:mod	_	_
+14	de	de	ADP	_	_	15	mark	_	_
+15	commencer	commencer	VERB	_	VerbForm=Inf	7	xcomp	_	_
+16	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	18	det	_	_
+17	nouvelle	nouveau	ADJ	_	Gender=Fem|Number=Sing	18	amod	_	_
+18	semaine	semaine	NOUN	_	Number=Sing	15	obj	_	_
+19	avec	avec	ADP	_	_	21	case	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	marronnier	marronnier	NOUN	_	Number=Sing	15	obl:mod	_	_
+22	de	de	ADP	_	_	24	case	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	actualité	actualité	NOUN	_	Number=Sing	21	nmod	_	_
+25	culturelle	culturel	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	28	punct	_	_
+27	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	28	det	_	_
+28	sujet	sujet	NOUN	_	Number=Sing	21	appos	_	_
+29	inépuisable	inépuisable	ADJ	_	Number=Sing	28	amod	_	_
+30	et	et	CCONJ	_	_	33	cc	_	_
+31	maintes	maint	DET	_	Number=Sing|PronType=Ind	32	det	_	_
+32	fois	fois	NOUN	_	_	33	obl:mod	_	_
+33	traité	traiter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	29	conj	_	_
+34	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	théâtre	théâtre	NOUN	_	Number=Sing	33	obj	_	_
+36	pour	pour	ADP	_	_	37	case	_	_
+37	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	35	nmod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	41	punct	_	_
+39	de	de	ADP	_	_	41	case	_	_
+40	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	41	det	_	_
+41	démocratisation	démocratisation	NOUN	_	Number=Sing	37	conj	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	45	punct	_	_
+43	de	de	ADP	_	_	45	case	_	_
+44	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	45	det	_	_
+45	accessibilité	accessibilité	NOUN	_	Number=Sing	35	conj	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No
+4	impose	imposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	là	là	ADV	_	_	4	advmod	_	_
+7	encore	encore	ADV	_	_	6	advmod	_	_
+8	et	et	CCONJ	_	_	11	cc	_	_
+9	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+10	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	manière	manière	NOUN	_	Number=Sing	16	obl:mod	_	_
+12	inattendue	inattendu	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	11	punct	_	_
+14	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+15	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	obj	_	SpaceAfter=No
+16	impose	imposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+17	comme	comme	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	voix	voix	NOUN	_	_	16	obl:mod	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	Isra	Isra	PROPN	_	_	19	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	jeune	jeune	ADJ	_	Number=Sing	24	amod	_	_
+24	réfugié	réfugié	NOUN	_	Number=Sing	21	appos	_	_
+25	syrienne	syrien	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	23	23	NUM	_	_	28	nummod	_	_
+28	ans	an	NOUN	_	Number=Plur	24	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	31	punct	_	_
+30	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	voix	voix	NOUN	_	_	21	appos	_	_
+32	aiguisée	aiguiser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	31	amod	_	_
+33	comme	comme	ADP	_	_	35	case	_	_
+34	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	sabre	sabre	NOUN	_	Number=Sing	32	obl:mod	_	_
+36	et	et	CCONJ	_	_	38	cc	_	_
+37	qui	qui	PRON	_	PronType=Rel	38	nsubj	_	_
+38	déchire	déchirer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	conj	_	_
+39	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
+40	silence	silence	NOUN	_	Number=Sing	38	obj	_	_
+41	sur	sur	ADP	_	_	43	case	_	_
+42	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	43	det	_	_
+43	scène	scène	NOUN	_	Number=Sing	38	obl:mod	_	_
+44	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	45	det	_	_
+45	théâtre	théâtre	NOUN	_	Number=Sing	43	nmod	_	_
+46	Madinat	Madinat	PROPN	_	_	45	appos	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	48	punct	_	_
+48	écrit	écrire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis:insert	_	_
+49	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	_	_
+50	journaliste	journaliste	NOUN	_	Number=Sing	48	nsubj	_	_
+51	Delphine	Delphine	PROPN	_	_	50	appos	_	_
+52	Minoui	Minoui	PROPN	_	_	51	flat:name	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	54	punct	_	_
+54	correspondante	correspondante	NOUN	_	Number=Sing	50	appos	_	_
+55	à	à	ADP	_	_	56	case	_	_
+56	Beyrouth	Beyrouth	PROPN	_	_	54	nmod	_	_
+57	pour	pour	ADP	_	_	59	case	_	_
+58	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	59	det	_	_
+59	Figaro	Figaro	PROPN	_	Gender=Masc|Number=Sing	54	nmod	_	SpaceAfter=No
+60	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	raconte	raconter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	comment	comment	ADV	_	PronType=Int	15	advmod	_	_
+4	une	un	NUM	_	Gender=Fem	5	nummod	_	_
+5	vingtaine	vingtaine	NOUN	_	Number=Sing	15	nsubj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	femmes	femme	NOUN	_	Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	10	obl:mod	_	_
+10	originaires	originaire	ADJ	_	Number=Plur	5	amod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Syrie	Syrie	PROPN	_	_	10	obl:arg	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	10	punct	_	_
+14	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+15	trouvé	trouver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	ccomp	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	moyen	moyen	NOUN	_	Number=Sing	15	obj	_	_
+18	de	de	ADP	_	_	19	mark	_	_
+19	poser	poser	VERB	_	VerbForm=Inf	17	acl	_	_
+20	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+21	mots	mot	NOUN	_	Number=Plur	19	obj	_	_
+22	sur	sur	ADP	_	_	24	case	_	_
+23	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	24	det	_	_
+24	histoire	histoire	NOUN	_	Number=Sing	19	obl:mod	_	_
+25	à	à	ADP	_	ExtPos=ADP	27	case	_	_
+26	travers	travers	NOUN	_	_	25	fixed	_	_
+27	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	19	obl:mod	_	_
+28	d'	de	ADP	_	_	29	case	_	SpaceAfter=No
+29	Antigone	Antigone	PROPN	_	_	27	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Isra	Isra	PROPN	_	_	15	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	Aïcha	Aïcha	PROPN	_	_	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Fadoua	Fadoua	PROPN	_	_	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	Intisar	Intisar	PROPN	_	_	1	conj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	journaliste	journaliste	NOUN	_	Number=Sing	1	appos	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Beyrouth	Beyrouth	PROPN	_	_	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	10	punct	_	_
+14	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	15	iobj	_	_
+15	trace	tracer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	portrait	portrait	NOUN	_	Number=Sing	15	obj	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	ces	ce	DET	_	Number=Plur|PronType=Dem	20	det	_	_
+20	femmes	femme	NOUN	_	Number=Plur	17	nmod	_	_
+21	âgées	âgé	ADJ	_	Gender=Fem|Number=Plur	20	amod	_	_
+22	de	de	ADP	_	_	26	case	_	_
+23	23	23	NUM	_	_	26	nummod	_	_
+24	à	à	ADP	_	_	25	case	_	_
+25	60	60	NUM	_	_	23	obl:arg	_	_
+26	ans	an	NOUN	_	Number=Plur	21	obl:arg	_	_
+27	et	et	CCONJ	_	_	28	cc	_	_
+28	devenues	devenir	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	21	conj	_	_
+29	actrices	acteur	NOUN	_	Number=Plur	28	xcomp	_	_
+30	par	par	ADP	_	_	31	case	_	_
+31	nécessité	nécessité	NOUN	_	Number=Sing	28	obl:mod	_	_
+32	entre	entre	ADP	_	_	33	case	_	_
+33	thérapie	thérapie	NOUN	_	Number=Sing	31	nmod	_	_
+34	et	et	CCONJ	_	_	35	cc	_	_
+35	biographie	biographie	NOUN	_	Number=Sing	33	conj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	37	punct	_	_
+37	écrit	écrire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	parataxis:insert	_	SpaceAfter=No
+38	-elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	37	nsubj	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	"	"	PUNCT	_	_	7	punct	_	_
+2	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	_
+3	ne	ne	ADV	_	Polarity=Neg	7	advmod	_	_
+4	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	_
+5	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	princesses	princesse	NOUN	_	Number=Plur	0	root	_	_
+8	"	"	PUNCT	_	_	7	punct	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	disent	dire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	parataxis:insert	_	_
+11	sur	sur	ADP	_	_	12	case	_	_
+12	scène	scène	NOUN	_	Number=Sing	10	obl:mod	_	_
+13	ces	ce	DET	_	Number=Plur|PronType=Dem	14	det	_	_
+14	réfugiés	réfugié	NOUN	_	Number=Plur	10	nsubj	_	_
+15	syriennes	syrien	ADJ	_	Gender=Fem|Number=Plur	14	amod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	"	"	PUNCT	_	_	8	punct	_	_
+2	Si	si	SCONJ	_	_	4	mark	_	_
+3	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	_
+4	mourrons	mourir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	advcl	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	8	nsubj	_	_
+7	ne	ne	ADV	_	Polarity=Neg	8	advmod	_	_
+8	parlera	parler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	8	obl:arg	_	_
+11	"	"	PUNCT	_	_	8	punct	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	dramaturges	dramaturge	NOUN	_	Number=Plur	15	nsubj	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	metteurs	metteur	NOUN	_	Number=Plur	2	conj	_	_
+5	en	en	ADP	_	_	6	case	_	_
+6	scène	scène	NOUN	_	Number=Sing	4	nmod	_	_
+7	syriens	syrien	ADJ	_	Gender=Masc|Number=Plur	4	amod	_	_
+8	Omar	Omar	PROPN	_	_	2	appos	_	_
+9	Abu	Abu	PROPN	_	_	8	flat:name	_	_
+10	Saadah	Saadah	PROPN	_	_	8	flat:name	_	_
+11	et	et	CCONJ	_	_	12	cc	_	_
+12	Mohammed	Mohammed	PROPN	_	_	8	conj	_	_
+13	Benatar	Benatar	PROPN	_	_	12	flat:name	_	_
+14	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+15	adapté	adapter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	tragédie	tragédie	NOUN	_	Number=Sing	15	obj	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	Sophocle	Sophocle	PROPN	_	_	17	nmod	_	_
+20	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+21	réalités	réalité	NOUN	_	Number=Plur	17	nmod	_	_
+22	qu'	que	PRON	_	PronType=Rel	25	obj	_	SpaceAfter=No
+23	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|Person=3|PronType=Prs	25	nsubj	_	_
+24	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+25	subies	subir	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	21	acl:relcl	_	_
+26	ces	ce	DET	_	Number=Plur|PronType=Dem	29	det	_	_
+27	quatre	quatre	NUM	_	_	29	nummod	_	_
+28	dernières	dernier	ADJ	_	Gender=Fem|Number=Plur	29	amod	_	_
+29	années	année	NOUN	_	Number=Plur	25	obl:mod	_	_
+30	dans	dans	ADP	_	_	32	case	_	_
+31	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	32	det	_	_
+32	pays	pays	NOUN	_	_	25	obl:mod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	36	punct	_	_
+34	depuis	depuis	ADP	_	_	36	case	_	_
+35	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	36	det	_	_
+36	emprisonnements	emprisonnement	NOUN	_	Number=Plur	25	obl:mod	_	_
+37	arbitraires	arbitraire	ADJ	_	Number=Plur	36	amod	_	_
+38	jusqu'	jusque	ADP	_	_	41	case	_	SpaceAfter=No
+39	à	à	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	perte	perte	NOUN	_	Number=Sing	36	nmod	_	_
+42	de	de	ADP	_	_	44	case	_	_
+43	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	44	det	_	_
+44	proches	proche	NOUN	_	Number=Plur	41	nmod	_	SpaceAfter=No
+45	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Certaines	certain	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	3	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	3	advmod	_	_
+3	savaient	savoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	même	même	ADV	_	_	5	advmod	_	_
+5	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+6	lire	lire	VERB	_	VerbForm=Inf	3	xcomp	_	_
+7	avant	avant	ADV	_	_	6	advmod	_	_
+8	de	de	ADP	_	_	9	mark	_	_
+9	monter	monter	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	sur	sur	ADP	_	_	11	case	_	_
+11	scène	scène	NOUN	_	Number=Sing	9	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	mais	mais	CCONJ	_	_	16	cc	_	_
+14	toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	16	nsubj	_	_
+15	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	appris	apprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+17	à	à	ADP	_	_	19	mark	_	_
+18	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	19	expl:pv	_	SpaceAfter=No
+19	exprimer	exprimer	VERB	_	VerbForm=Inf	16	xcomp	_	_
+20	à	à	ADP	_	ExtPos=ADP	23	case	_	_
+21	travers	travers	NOUN	_	_	20	fixed	_	_
+22	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	23	det	_	SpaceAfter=No
+23	histoire	histoire	NOUN	_	Number=Sing	19	obl:mod	_	_
+24	d'	de	ADP	_	_	27	case	_	SpaceAfter=No
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+26	jeune	jeune	ADJ	_	Number=Sing	27	amod	_	_
+27	femme	femme	NOUN	_	Number=Sing	23	nmod	_	_
+28	qui	qui	PRON	_	PronType=Rel	29	nsubj	_	_
+29	préfère	préférer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	acl:relcl	_	_
+30	mourir	mourir	VERB	_	VerbForm=Inf	29	xcomp	_	_
+31	d'	de	ADP	_	_	33	mark	_	SpaceAfter=No
+32	avoir	avoir	AUX	_	VerbForm=Inf	33	aux:tense	_	_
+33	désobéi	désober	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	30	xcomp	_	_
+34	plutôt	plutôt	ADV	_	_	33	advmod	_	_
+35	que	que	SCONJ	_	_	37	mark	_	_
+36	de	de	ADP	_	_	37	mark	_	_
+37	vivre	vivre	VERB	_	VerbForm=Inf	34	ccomp	_	_
+38	dans	dans	ADP	_	_	40	case	_	_
+39	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	40	det	_	SpaceAfter=No
+40	injustice	injustice	NOUN	_	Number=Sing	37	obl:mod	_	SpaceAfter=No
+41	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	3	nsubj	_	_
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	appris	apprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	à	à	ADP	_	_	5	mark	_	_
+5	parler	parler	VERB	_	VerbForm=Inf	3	xcomp	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	elle	lui	PRON	_	Emph=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	obl:arg	_	_
+8	à	à	ADP	_	_	11	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+10	première	premier	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	_
+11	personne	personne	NOUN	_	Number=Sing	5	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	18	punct	_	_
+13	même	même	ADV	_	_	18	advmod	_	_
+14	si	si	SCONJ	_	_	18	mark	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	jeune	jeune	NOUN	_	Number=Sing	18	nsubj	_	_
+17	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	18	iobj	_	_
+18	sera	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	advcl	_	_
+19	à	à	ADP	_	_	20	case	_	_
+20	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	18	obl:arg	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Au	Au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	début	début	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+5	m'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	6	expl:pv	_	SpaceAfter=No
+6	exprimais	exprimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+7	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	case	_	_
+8	pluriel	pluriel	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	sans	sans	ADP	_	_	12	mark	_	_
+11	m'	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs	12	iobj	_	SpaceAfter=No
+12	encombrer	encombrer	VERB	_	VerbForm=Inf	6	advcl	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	détails	détail	NOUN	_	Number=Plur	12	obl:arg	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	_
+17	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	18	expl:pv	_	_
+18	disais	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	6	conj	_	_
+19	que	que	SCONJ	_	_	25	mark	_	_
+20	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	25	nsubj	_	_
+21	ne	ne	ADV	_	Polarity=Neg	25	advmod	_	_
+22	serais	être	AUX	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	25	cop	_	_
+23	jamais	jamais	ADV	_	Polarity=Neg	25	advmod	_	_
+24	aussi	aussi	ADV	_	_	25	advmod	_	_
+25	forte	fort	ADJ	_	Gender=Fem|Number=Sing	18	ccomp	_	_
+26	qu'	que	SCONJ	_	_	27	case	_	SpaceAfter=No
+27	antigone	antigone	NOUN	_	Number=Sing	24	obj	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+29	"	"	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	sentiment	sentiment	NOUN	_	Number=Sing	0	root	_	_
+3	que	que	SCONJ	_	_	21	mark	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+5	8	8	NUM	_	_	6	nummod	_	_
+6	acteurs	acteur	NOUN	_	Number=Plur	21	nsubj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	tout	tout	ADV	_	_	9	advmod	_	_
+9	aussi	aussi	ADV	_	_	10	advmod	_	_
+10	amateurs	amateur	NOUN	_	Number=Plur	6	appos	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	spectacle	spectacle	NOUN	_	Number=Sing	10	nmod	_	_
+13	81	81	NUM	_	_	12	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	avenue	avenue	NOUN	_	Number=Sing	12	appos	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	Victor	Victor	PROPN	_	_	15	nmod	_	_
+18	Hugo	Hugo	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	10	punct	_	_
+20	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	aux:tense	_	_
+21	expérimenté	expérimenté	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	acl	_	_
+22	jusqu'	jusque	ADP	_	_	24	case	_	SpaceAfter=No
+23	à	à	ADP	_	_	24	case	_	_
+24	hier	hier	ADV	_	_	21	advmod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	28	punct	_	_
+26	qui	qui	PRON	_	PronType=Rel	28	nsubj	_	_
+27	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+28	raconté	raconter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	24	acl:relcl	_	_
+29	sur	sur	ADP	_	_	30	case	_	_
+30	scène	scène	NOUN	_	Number=Sing	28	obl:mod	_	_
+31	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	32	det	_	_
+32	traversée	traversée	NOUN	_	Number=Sing	28	obj	_	_
+33	de	de	ADP	_	_	35	case	_	_
+34	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
+35	Côte	Côte	PROPN	_	Gender=Fem|Number=Sing	32	nmod	_	_
+36	d'	de	ADP	_	_	37	case	_	SpaceAfter=No
+37	Ivoire	Ivoire	PROPN	_	_	35	nmod	_	_
+38	jusqu'	jusque	ADP	_	_	41	case	_	SpaceAfter=No
+39	à	à	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	France	France	PROPN	_	Gender=Fem|Number=Sing	32	nmod	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	45	punct	_	_
+43	dans	dans	ADP	_	_	45	case	_	_
+44	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	45	det	_	_
+45	pièce	pièce	NOUN	_	Number=Sing	28	obl:mod	_	_
+46	mise	mettre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	45	acl	_	_
+47	en	en	ADP	_	_	48	case	_	_
+48	scène	scène	NOUN	_	Number=Sing	46	obl:mod	_	_
+49	par	par	ADP	_	_	50	case	_	_
+50	Olivier	Olivier	PROPN	_	_	46	obl:agent	_	_
+51	Coulon-Jablonca	Coulon-Jablonca	PROPN	_	_	50	flat:name	_	_
+52	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	53	case	_	_
+53	théâtre	théâtre	NOUN	_	Number=Sing	46	obl:mod	_	_
+54	de	de	ADP	_	_	56	case	_	_
+55	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	56	det	_	_
+56	commune	commune	NOUN	_	Number=Sing	53	nmod	_	_
+57	à	à	ADP	_	_	58	case	_	_
+58	Aubert-Villiers	Aubert-Villiers	PROPN	_	_	53	nmod	_	SpaceAfter=No
+59	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	journaliste	journaliste	NOUN	_	Number=Sing	0	root	_	_
+5	Judith	Judith	PROPN	_	_	4	appos	_	_
+6	Sibony	Sibony	PROPN	_	_	5	flat:name	_	_
+7	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+8	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	11	nmod	_	_
+9	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	compte-rendu	compte-rendu	NOUN	_	Number=Sing	9	obj	_	_
+12	sur	sur	ADP	_	_	14	case	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	blog	blog	NOUN	_	Number=Sing	11	nmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	monde.fr	monde.fr	NOUN	_	Number=Sing	14	appos	_	_
+17	Coup	coup	NOUN	_	Number=Sing	14	appos	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	théâtre	théâtre	NOUN	_	Number=Sing	17	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	29	punct	_	_
+21	800	800	NUM	_	_	22	nummod	_	_
+22	papiers	papiers	NOUN	_	Number=Plur	29	nsubj	_	_
+23	donc	donc	ADV	_	_	25	advmod	_	_
+24	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	_
+25	donnent	donner	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	acl:relcl	_	_
+26	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	27	det	_	_
+27	mots	mot	NOUN	_	Number=Plur	25	obj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	22	punct	_	_
+29	empruntent	emprunter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	_
+30	aussi	aussi	ADV	_	_	29	advmod	_	_
+31	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	29	obj	_	_
+32	de	de	ADP	_	_	33	case	_	_
+33	Kafka	Kafka	PROPN	_	_	31	nmod	_	_
+34	parfois	parfois	ADV	_	_	37	advmod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	37	punct	_	_
+36	pour	pour	ADP	_	_	37	mark	_	_
+37	raconter	raconter	VERB	_	VerbForm=Inf	29	advcl	_	_
+38	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	39	det	_	_
+39	passeports	passeport	NOUN	_	Number=Plur	37	obj	_	_
+40	déchirés	déchirer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	39	amod	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	43	punct	_	_
+42	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	43	det	_	_
+43	bateaux	bateau	NOUN	_	Number=Plur	39	conj	_	_
+44	qui	qui	PRON	_	PronType=Rel	45	nsubj	_	_
+45	flottent	flotter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	43	acl:relcl	_	_
+46	à	à	ADP	_	ExtPos=ADV	45	advmod	_	_
+47	peine	peine	NOUN	_	Number=Sing	46	fixed	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	50	punct	_	_
+49	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	50	det	_	_
+50	cachettes	cachette	NOUN	_	Number=Plur	39	conj	_	_
+51	dans	dans	ADP	_	_	53	case	_	_
+52	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	53	det	_	_
+53	WC	WC	NOUN	_	Number=Plur	50	nmod	_	_
+54	d'	de	ADP	_	_	55	case	_	SpaceAfter=No
+55	aéroports	aéroport	NOUN	_	Number=Plur	53	nmod	_	SpaceAfter=No
+56	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Judith	Judith	PROPN	_	_	3	nsubj	_	_
+2	Sibony	Sibony	PROPN	_	_	1	flat:name	_	_
+3	raconte	raconter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	aussi	aussi	ADV	_	_	3	advmod	_	_
+5	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	6	det	_	_
+6	souvenir	souvenir	NOUN	_	Number=Sing	3	obj	_	_
+7	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	voyageur	voyageur	NOUN	_	Number=Sing	6	nmod	_	_
+10	américain	américain	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+11	croisé	croiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	acl	_	_
+12	à	à	ADP	_	_	13	case	_	_
+13	Paris	Paris	PROPN	_	_	11	obl:mod	_	_
+14	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	milieu	milieu	NOUN	_	Number=Sing	11	obl:mod	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	années	année	NOUN	_	Number=Plur	15	nmod	_	_
+18	90	90	NUM	_	_	17	nmod	_	_
+19	et	et	CCONJ	_	_	22	cc	_	_
+20	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+21	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	22	iobj	_	_
+22	confia	confier	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	conj	_	_
+23	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	24	det	_	_
+24	étonnement	étonnement	NOUN	_	Number=Sing	22	obj	_	_
+25	de	de	ADP	_	_	26	mark	_	_
+26	voir	voir	VERB	_	VerbForm=Inf	24	acl	_	_
+27	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	théâtre	théâtre	NOUN	_	Number=Sing	26	obj	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	blancs	blanc	NOUN	_	Number=Plur	28	nmod	_	_
+31	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	case	_	_
+32	milieu	milieu	NOUN	_	Number=Sing	26	obl:mod	_	_
+33	d'	de	ADP	_	_	35	case	_	SpaceAfter=No
+34	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
+35	ville	ville	NOUN	_	Number=Sing	32	nmod	_	_
+36	noire	noir	ADJ	_	Gender=Fem|Number=Sing	35	amod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	choses	chose	NOUN	_	Number=Plur	4	nsubj	_	_
+4	changent	changer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
+7	félicite	féliciter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis:insert	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	journaliste	journaliste	NOUN	_	Number=Sing	7	nsubj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	19	punct	_	_
+11	et	et	CCONJ	_	_	19	cc	_	_
+12	avec	avec	ADP	_	_	14	case	_	_
+13	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	comédiens	comédien	NOUN	_	Number=Plur	19	obl:mod	_	_
+15	amateurs	amateur	ADJ	_	Number=Plur	14	amod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	14	punct	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	théâtre	théâtre	NOUN	_	Number=Sing	19	nsubj	_	_
+19	redevient	redevenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	parataxis:insert	_	SpaceAfter=No
+22	-elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	21	nsubj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	19	obj	_	_
+25	qu'	que	PRON	_	PronType=Rel	30	obj	_	SpaceAfter=No
+26	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	nsubj	_	_
+27	ne	ne	ADV	_	Polarity=Neg	28	advmod	_	_
+28	devrait	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	_
+29	jamais	jamais	ADV	_	Polarity=Neg	28	advmod	_	_
+30	cesser	cesser	VERB	_	VerbForm=Inf	28	xcomp	_	_
+31	d'	de	ADP	_	_	32	mark	_	SpaceAfter=No
+32	être	être	AUX	_	VerbForm=Inf	30	xcomp	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	35	punct	_	_
+34	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	lieu	lieu	NOUN	_	Number=Sing	24	conj	_	_
+36	où	où	PRON	_	PronType=Rel	39	obl:mod	_	_
+37	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	39	nsubj	_	_
+38	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	39	expl:pv	_	SpaceAfter=No
+39	adresse	adresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+40	à	à	ADP	_	_	42	case	_	_
+41	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	42	det	_	_
+42	assemblée	assemblée	NOUN	_	Number=Sing	39	obl:arg	_	_
+43	pour	pour	ADP	_	_	45	mark	_	_
+44	être	être	AUX	_	VerbForm=Inf	45	aux:pass	_	_
+45	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	39	advcl	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	constatent	constater	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	victoire	victoire	NOUN	_	Number=Sing	1	obj	_	_
+3	peut-être	peut-être	ADV	_	_	6	advmod	_	_
+4	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	6	advmod	_	_
+5	peu	peu	NOUN	_	_	4	fixed	_	_
+6	rapide	rapide	ADJ	_	Number=Sing	2	amod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	selon	selon	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	avis	avis	NOUN	_	_	1	obl:mod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	13	det	_	_
+13	acteurs	acteur	NOUN	_	Number=Plur	10	nmod	_	_
+14	culturels	culturel	ADJ	_	Gender=Masc|Number=Plur	13	amod	_	_
+15	cités	citer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	13	acl	_	_
+16	dans	dans	ADP	_	_	18	case	_	_
+17	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	enquête	enquête	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No
+20	Eve	Eve	PROPN	_	_	18	nmod	_	_
+21	Beauvalet	Beauvalet	PROPN	_	_	20	flat:name	_	_
+22	dans	dans	ADP	_	_	23	case	_	_
+23	Libération	Libération	PROPN	_	_	15	obl:mod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	25	punct	_	_
+25	enquête	enquête	NOUN	_	Number=Sing	20	appos	_	_
+26	qui	qui	PRON	_	PronType=Rel	27	nsubj	_	_
+27	questionne	questionner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	_
+28	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	29	det	_	_
+29	floraison	floraison	NOUN	_	Number=Sing	27	obj	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	création	création	NOUN	_	Number=Sing	29	nmod	_	_
+32	récente	récent	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	_
+33	qui	qui	PRON	_	PronType=Rel	34	nsubj	_	_
+34	mettent	mettre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	29	acl:relcl	_	_
+35	en	en	ADP	_	_	36	case	_	_
+36	scène	scène	NOUN	_	Number=Sing	34	obl:mod	_	_
+37	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	38	det	_	_
+38	acteurs	acteur	NOUN	_	Number=Plur	34	obj	_	_
+39	non	non	ADV	_	Polarity=Neg	40	advmod	_	_
+40	professionnels	professionnel	ADJ	_	Gender=Masc|Number=Plur	38	amod	_	SpaceAfter=No
+41	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	retrouve	retrouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	dans	dans	ADP	_	_	5	case	_	_
+4	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	article	article	NOUN	_	Number=Sing	2	obl:mod	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	exemple	exemple	NOUN	_	Number=Sing	2	obj	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	police	police	NOUN	_	Number=Sing	7	nmod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Rachido	Rachido	PROPN	_	_	9	nmod	_	_
+12	Ramdan	Ramdan	PROPN	_	_	11	flat:name	_	_
+13	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	case	_	_
+14	théâtre	théâtre	NOUN	_	Number=Sing	11	appos	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	ville	ville	NOUN	_	Number=Sing	14	nmod	_	_
+18	ou	ou	CCONJ	_	_	20	cc	_	_
+19	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	projet	projet	NOUN	_	Number=Sing	9	conj	_	_
+21	Atlas	Atlas	PROPN	_	_	20	appos	_	_
+22	d'	de	ADP	_	_	23	case	_	SpaceAfter=No
+23	Anna	Anna	PROPN	_	_	20	nmod	_	_
+24	Boraglio	Boraglio	PROPN	_	_	23	flat:name	_	_
+25	et	et	CCONJ	_	_	26	cc	_	_
+26	Joao	Joao	PROPN	_	_	23	conj	_	_
+27	Gallante	Gallante	PROPN	_	_	26	flat:name	_	_
+28	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	case	_	_
+29	CDN	CDN	PROPN	_	_	26	nmod	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	Montpellier	Montpellier	PROPN	_	_	29	nmod	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Même	même	ADV	_	_	5	advmod	_	_
+2	si	si	SCONJ	_	_	5	mark	_	_
+3	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+4	dispositif	dispositif	NOUN	_	Number=Sing	5	nsubj	_	_
+5	permet	permettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	advcl	_	_
+6	certes	certes	ADV	_	_	5	advmod	_	_
+7	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	acteurs	acteur	NOUN	_	Number=Plur	5	obj	_	_
+9	éphémères	éphémère	ADJ	_	Number=Plur	8	amod	_	_
+10	de	de	ADP	_	_	12	mark	_	_
+11	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	obj	_	SpaceAfter=No
+12	impliquer	impliquer	VERB	_	VerbForm=Inf	5	xcomp	_	_
+13	plus	plus	ADV	_	_	14	advmod	_	_
+14	fortement	fortement	ADV	_	_	12	advmod	_	_
+15	par	par	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	suite	suite	NOUN	_	Number=Sing	12	obl:mod	_	_
+18	en	en	ADP	_	ExtPos=ADP	21	case	_	_
+19	tant	tant	ADV	_	_	18	fixed	_	_
+20	que	que	SCONJ	_	_	18	fixed	_	_
+21	public	public	NOUN	_	Number=Sing	12	obl:mod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	5	punct	_	_
+23	"	"	PUNCT	_	_	26	punct	_	_
+24	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	expl:subj	_	_
+25	ne	ne	ADV	_	Polarity=Neg	26	advmod	_	_
+26	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+27	pas	pas	ADV	_	Polarity=Neg	26	advmod	_	_
+28	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	26	advmod	_	_
+29	plus	plus	ADV	_	Polarity=Neg	28	fixed	_	_
+30	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	expl:pv	_	SpaceAfter=No
+31	attendre	attendre	VERB	_	VerbForm=Inf	26	ccomp	_	_
+32	à	à	ADP	_	_	34	case	_	_
+33	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	34	det	_	_
+34	opérations	opération	NOUN	_	Number=Plur	31	obl:arg	_	_
+35	magiques	magique	ADJ	_	Number=Plur	34	amod	_	_
+36	"	"	PUNCT	_	_	26	punct	_	SpaceAfter=No
+37	,	,	PUNCT	_	_	26	punct	_	_
+38	observe	observer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	parataxis:insert	_	_
+39	Zineb	Zineb	PROPN	_	_	38	nsubj	_	_
+40	Sulaïmani	Sulaïmani	PROPN	_	_	39	flat:name	_	_
+41	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	Théâtre	théâtre	NOUN	_	Number=Sing	39	appos	_	_
+43	des	un	PROPN	_	_	42	appos	_	_
+44	Amandis	Amandis	PROPN	_	_	43	flat:name	_	_
+45	à	à	ADP	_	_	46	case	_	_
+46	Nanterre	Nanterre	PROPN	_	_	42	nmod	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	48	punct	_	_
+48	consta	consta	NOUN	_	Number=Sing	39	appos	_	_
+49	tout	tout	ADV	_	_	50	advmod	_	_
+50	aussi	aussi	ADV	_	_	51	advmod	_	_
+51	sceptique	sceptique	ADJ	_	Number=Sing	48	amod	_	_
+52	et	et	CCONJ	_	_	53	cc	_	_
+53	désabusé	désabuser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	51	conj	_	_
+54	de	de	ADP	_	_	55	case	_	_
+55	Frédéric	Frédéric	PROPN	_	_	48	nmod	_	_
+56	Mazelli	Mazelli	PROPN	_	_	55	flat:name	_	_
+57	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	58	det	_	_
+58	festival	festival	NOUN	_	Number=Sing	55	appos	_	_
+59	Esprit	esprit	NOUN	_	Number=Sing	58	appos	_	_
+60	de	de	ADP	_	_	61	case	_	_
+61	groupe	groupe	NOUN	_	Number=Sing	59	nmod	_	_
+62	à	à	ADP	_	_	64	case	_	_
+63	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	64	det	_	_
+64	Villette	Villette	PROPN	_	Gender=Fem|Number=Sing	58	nmod	_	SpaceAfter=No
+65	.	.	PUNCT	_	_	26	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sur	sur	ADP	_	_	4	case	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+3	230	230	NUM	_	_	4	nummod	_	_
+4	personnes	personne	NOUN	_	Number=Plur	26	obl:mod	_	_
+5	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
+7	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	présentées	présenter	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	4	acl:relcl	_	_
+9	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	casting	casting	NOUN	_	Number=Sing	8	obj	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	création	création	NOUN	_	Number=Sing	10	nmod	_	_
+14	chorégraphique	chorégraphique	ADJ	_	Number=Sing	13	amod	_	_
+15	The	The	PROPN	_	_	13	appos	_	_
+16	Record	Record	PROPN	_	_	15	flat:name	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	4	punct	_	_
+18	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	parataxis:insert	_	SpaceAfter=No
+19	-il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	18	punct	_	_
+21	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	majorité	majorité	NOUN	_	Number=Sing	26	nsubj	_	_
+23	d'	de	ADP	_	ExtPos=ADP	25	case	_	SpaceAfter=No
+24	entre	entre	ADP	_	_	23	fixed	_	_
+25	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	22	nmod	_	_
+26	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+27	déjà	déjà	ADV	_	_	26	advmod	_	_
+28	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	pratique	pratique	NOUN	_	Number=Sing	26	obj	_	_
+30	culturelle	culturel	ADJ	_	Gender=Fem|Number=Sing	29	amod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	26	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	problématique	problématique	NOUN	_	Number=Sing	3	nsubj	_	_
+3	reste	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	donc	donc	ADV	_	_	3	advmod	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	même	même	ADJ	_	Number=Sing	3	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	que	que	SCONJ	_	_	10	mark	_	_
+9	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	aille	aller	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
+11	chercher	chercher	VERB	_	VerbForm=Inf	10	xcomp	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	acteur	acteur	NOUN	_	Number=Sing	11	obj	_	_
+14	amateur	amateur	ADJ	_	Number=Sing	13	amod	_	_
+15	ou	ou	CCONJ	_	_	17	cc	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	spectateur	spectateur	NOUN	_	Number=Sing	13	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	22	punct	_	_
+19	avec	avec	ADP	_	_	22	case	_	_
+20	toujours	toujours	ADV	_	_	22	advmod	_	_
+21	en	en	ADP	_	_	22	case	_	_
+22	toile	toile	NOUN	_	Number=Sing	11	obl:mod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	fond	fond	NOUN	_	Number=Sing	22	nmod	_	_
+25	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	29	det	_	_
+26	évidente	évident	ADJ	_	Gender=Fem|Number=Sing	29	amod	_	_
+27	et	et	CCONJ	_	_	28	cc	_	_
+28	éternelle	éternel	ADJ	_	Gender=Fem|Number=Sing	26	conj	_	_
+29	dimension	dimension	NOUN	_	Number=Sing	22	nmod	_	_
+30	socio-culturelle	socio-culturel	ADJ	_	Gender=Fem|Number=Sing	29	amod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	20	cc	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+3	nouvelles	nouveau	ADJ	_	Gender=Fem|Number=Plur	4	amod	_	_
+4	tentatives	tentative	NOUN	_	Number=Plur	20	nsubj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	certaines	certain	DET	_	Gender=Fem|Number=Plur|PronType=Ind	7	det	_	_
+7	troupes	troupe	NOUN	_	Number=Plur	4	nmod	_	_
+8	pour	pour	ADP	_	_	10	mark	_	_
+9	faire	faire	AUX	_	VerbForm=Inf	10	aux:caus	_	_
+10	sortir	sortir	VERB	_	VerbForm=Inf	4	acl	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	théâtre	théâtre	NOUN	_	Number=Sing	10	obj:agent	_	_
+13	de	de	ADP	_	_	16	case	_	_
+14	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+15	propres	propre	ADJ	_	Number=Plur	16	amod	_	_
+16	murs	mur	NOUN	_	Number=Plur	12	nmod	_	_
+17	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
+18	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+19	plus	plus	ADV	_	_	20	advmod	_	_
+20	radicales	radical	ADJ	_	Gender=Fem|Number=Plur	0	root	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Marie-Agnès	Marie-Agnès	PROPN	_	_	4	nsubj	_	_
+2	Joubert	Joubert	PROPN	_	_	1	flat:name	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	allée	aller	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	rencontre	rencontre	NOUN	_	Number=Sing	4	obl:arg	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	compagnie	compagnie	NOUN	_	Number=Sing	7	nmod	_	_
+10	professionnelle	professionnel	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	13	iobj	_	_
+13	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+14	de	de	ADP	_	_	15	mark	_	_
+15	jouer	jouer	VERB	_	VerbForm=Inf	13	xcomp	_	_
+16	directement	directement	ADV	_	_	15	advmod	_	_
+17	dans	dans	ADP	_	_	19	case	_	_
+18	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	19	det	_	_
+19	salon	salon	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	de	ADP	_	ExtPos=ADV	5	advmod	_	_
+2	même	même	ADV	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+5	apprend	apprendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	dans	dans	ADP	_	_	8	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	journal	journal	NOUN	_	Number=Sing	5	obl:mod	_	_
+9	Dijonais	Dijonais	PROPN	_	_	8	amod	_	_
+10	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	Bien	bien	NOUN	_	Number=Sing	8	appos	_	_
+12	public	public	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	_
+13	que	que	SCONJ	_	_	18	mark	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Festival	festival	NOUN	_	Number=Sing	18	nsubj	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	Caves	Caves	PROPN	_	Number=Plur	15	appos	_	_
+18	débute	débuter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	ccomp	_	_
+19	de	de	ADP	_	_	22	case	_	_
+20	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	22	det	_	_
+21	dixième	dixième	ADJ	_	Number=Sing	22	amod	_	_
+22	édition	édition	NOUN	_	Number=Sing	18	obl:arg	_	_
+23	dans	dans	ADP	_	_	25	case	_	_
+24	quelques	quelque	DET	_	Number=Plur|PronType=Ind	25	det	_	_
+25	jours	jour	NOUN	_	Number=Plur	18	obl:mod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	28	punct	_	_
+27	trois	trois	NUM	_	_	28	nummod	_	_
+28	semaines	semaine	NOUN	_	Number=Plur	18	conj	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	représentation	représentation	NOUN	_	Number=Sing	28	nmod	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	33	det	_	_
+33	sous-sols	sous-sol	NOUN	_	Number=Plur	28	nmod	_	_
+34	et	et	CCONJ	_	_	36	cc	_	_
+35	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	36	det	_	_
+36	caves	cave	NOUN	_	Number=Plur	33	conj	_	_
+37	de	de	ADP	_	_	38	case	_	_
+38	particuliers	particulier	NOUN	_	Number=Plur	36	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	configurations	configuration	NOUN	_	Number=Plur	0	root	_	_
+3	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	_
+4	changent	changer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	rapport	rapport	NOUN	_	Number=Sing	4	obj	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	acteurs	acteur	NOUN	_	Number=Plur	6	nmod	_	_
+9	et	et	CCONJ	_	_	10	cc	_	_
+10	metteurs	metteur	NOUN	_	Number=Plur	8	conj	_	_
+11	en	en	ADP	_	_	12	case	_	_
+12	scène	scène	NOUN	_	Number=Sing	10	nmod	_	_
+13	avec	avec	ADP	_	_	15	case	_	_
+14	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	_
+15	public	public	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	mais	mais	CCONJ	_	_	19	cc	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	changent	changer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+20	aussi	aussi	ADV	_	_	19	advmod	_	_
+21	à	à	ADP	_	_	19	advmod	_	_
+22	terme	terme	NOUN	_	Number=Sing	21	fixed	_	_
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	rapport	rapport	NOUN	_	Number=Sing	19	obj	_	_
+25	à	à	ADP	_	_	27	case	_	_
+26	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	27	det	_	SpaceAfter=No
+27	écriture	écriture	NOUN	_	Number=Sing	24	nmod	_	_
+28	Alain	Alain	PROPN	_	_	27	appos	_	_
+29	Grasset	Grasset	PROPN	_	_	28	flat:name	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Directeur	directeur	NOUN	_	Number=Sing	17	nsubj	_	_
+2	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	théâtre	théâtre	NOUN	_	Number=Sing	1	nmod	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	Poudrerie	poudrerie	NOUN	_	Number=Sing	3	nmod	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	Sevran	Sevran	PROPN	_	_	1	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	cité	citer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	acl	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	magazine	magazine	NOUN	_	Number=Sing	10	obl:arg	_	_
+14	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	Seine	Seine	PROPN	_	Gender=Fem|Number=Sing	13	appos	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	10	punct	_	_
+17	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+18	que	que	SCONJ	_	_	30	mark	_	_
+19	depuis	depuis	ADP	_	_	21	case	_	_
+20	40	40	NUM	_	_	21	nummod	_	_
+21	ans	an	NOUN	_	Number=Plur	30	obl:mod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	21	punct	_	_
+23	certaines	certain	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	30	nsubj:pass	_	_
+24	de	de	ADP	_	_	26	case	_	_
+25	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	26	det	_	_
+26	pièces	pièce	NOUN	_	Number=Plur	23	nmod	_	_
+27	d'	de	ADP	_	_	28	case	_	SpaceAfter=No
+28	appartement	appartement	NOUN	_	Number=Sing	26	nmod	_	_
+29	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux:pass	_	_
+30	réécrites	réécrire	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	17	ccomp	_	_
+31	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	case	_	_
+32	gré	gré	NOUN	_	Number=Sing	30	obl:mod	_	_
+33	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	34	det	_	_
+34	échanges	échange	NOUN	_	Number=Plur	30	obj	_	_
+35	et	et	CCONJ	_	_	37	cc	_	_
+36	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	37	det	_	_
+37	entretiens	entretien	NOUN	_	Number=Plur	34	conj	_	_
+38	avec	avec	ADP	_	_	40	case	_	_
+39	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	40	det	_	_
+40	habitants	habitant	NOUN	_	Number=Plur	30	obl:mod	_	_
+41	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	42	det	_	_
+42	lieux	lieu	NOUN	_	Number=Plur	40	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Théâtre	théâtre	NOUN	_	Number=Sing	11	dislocated	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	Or	or	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	travail	travail	NOUN	_	Number=Sing	11	nsubj	_	_
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+9	de	de	ADP	_	_	11	mark	_	_
+10	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	réveiller	réveiller	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	déclarait	déclarer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	parataxis:insert	_	_
+14	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	case	_	_
+15	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	14	fixed	_	_
+16	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	fixed	_	_
+17	quelques	quelque	DET	_	Number=Plur|PronType=Ind	18	det	_	_
+18	mois	mois	NOUN	_	_	13	obl:mod	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	directrice	directrice	NOUN	_	Number=Sing	13	nsubj	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	case	_	_
+22	théâtre	théâtre	NOUN	_	Number=Sing	20	nmod	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	commune	commune	NOUN	_	Number=Sing	22	nmod	_	_
+26	Marie-José	Marie-José	PROPN	_	_	25	appos	_	_
+27	Solis	Solis	PROPN	_	_	26	flat:name	_	_
+28	dans	dans	ADP	_	_	30	case	_	_
+29	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	journal	journal	NOUN	_	Number=Sing	13	obl:mod	_	_
+31	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	SpaceAfter=No
+32	Humanité	Humanité	PROPN	_	Number=Sing	30	appos	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	mais	mais	CCONJ	_	_	4	cc	_	_
+4	reste	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	à	à	ADP	_	_	6	mark	_	_
+6	savoir	savoir	VERB	_	VerbForm=Inf	4	ccomp	_	_
+7	comment	comment	ADV	_	PronType=Int	6	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	interview	interview	NOUN	_	Number=Sing	17	obl:mod	_	_
+4	donnée	donner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	3	acl	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	Clarisse	Clarisse	PROPN	_	Number=Sing	4	obl:arg	_	_
+7	Fabre	Fabre	PROPN	_	Number=Sing	6	flat:name	_	_
+8	du	du	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	Monde	Monde	PROPN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	3	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	metteur	metteur	NOUN	_	Number=Sing	17	nsubj	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	scène	scène	NOUN	_	Number=Sing	12	nmod	_	_
+15	Rodrigo	Rodrigo	PROPN	_	Gender=Masc|Number=Sing	12	appos	_	_
+16	Garcia	Garcia	PROPN	_	_	15	flat:name	_	_
+17	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+18	aller	aller	VERB	_	VerbForm=Inf	17	xcomp	_	_
+19	chercher	chercher	VERB	_	VerbForm=Inf	18	xcomp	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	22	det	_	_
+21	nouveaux	nouveau	ADJ	_	Gender=Masc|Number=Plur	22	amod	_	_
+22	publics	public	NOUN	_	Number=Plur	19	obj	_	_
+23	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	CDN	CDN	NOUN	_	Number=Sing	22	nmod	_	_
+25	de	de	ADP	_	_	26	case	_	_
+26	Montpellier	Montpellier	PROPN	_	Gender=Masc|Number=Sing	24	nmod	_	_
+27	jusque	jusque	ADP	_	_	30	case	_	_
+28	sur	sur	ADP	_	_	30	case	_	_
+29	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	30	det	_	_
+30	réseaux	réseau	NOUN	_	Number=Plur	19	obl:mod	_	_
+31	sociaux	social	ADJ	_	Gender=Masc|Number=Plur	30	amod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	42	punct	_	_
+33	et	et	CCONJ	_	_	42	cc	_	_
+34	récemment	récemment	ADV	_	_	42	advmod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	34	punct	_	_
+36	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
+37	théâtre	théâtre	NOUN	_	Number=Sing	42	nsubj	_	_
+38	de	de	ADP	_	_	40	case	_	_
+39	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	40	det	_	SpaceAfter=No
+40	Odéon	Odéon	PROPN	_	Number=Sing	37	nmod	_	_
+41	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	42	aux:tense	_	_
+42	lancé	lancer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	17	conj	_	_
+43	sur	sur	ADP	_	_	44	case	_	_
+44	Internet	Internet	PROPN	_	_	42	obl:mod	_	_
+45	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	46	det	_	_
+46	campagne	campagne	NOUN	_	Number=Sing	42	obj	_	_
+47	de	de	ADP	_	_	48	case	_	_
+48	financement	financement	NOUN	_	Number=Sing	46	nmod	_	_
+49	participatif	participatif	ADJ	_	Gender=Masc|Number=Sing	48	amod	_	_
+50	auprès	auprès	ADV	_	_	46	advmod	_	_
+51	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	52	det	_	_
+52	public	public	NOUN	_	Number=Sing	50	obl:arg	_	_
+53	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	54	iobj	_	_
+54	apprend	apprendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	parataxis:insert	_	_
+55	Libération	Libération	PROPN	_	_	54	obj	_	SpaceAfter=No
+56	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	pour	pour	ADP	_	_	2	mark	_	_
+2	monter	monter	VERB	_	VerbForm=Inf	0	root	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	programme	programme	NOUN	_	Number=Sing	2	obj	_	_
+5	d'	de	ADP	_	_	6	case	_	SpaceAfter=No
+6	éducation	éducation	NOUN	_	Number=Sing	4	nmod	_	_
+7	théâtrale	théâtral	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	à	à	ADP	_	_	9	case	_	_
+9	destination	destination	NOUN	_	Number=Sing	2	obl:mod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	collégiens	collégien	NOUN	_	Number=Plur	9	nmod	_	_
+12	scolarisés	scolariser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	11	acl	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	zone	zone	NOUN	_	Number=Sing	11	nmod	_	_
+15	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+16	éducation	éducation	NOUN	_	Number=Sing	14	nmod	_	_
+17	prioritaire	prioritaire	ADJ	_	Number=Sing	16	amod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_acteurs-amateurs-public-professionnel-3060742-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	à	ADP	_	_	3	case	_	_
+2	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	stade	stade	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+6	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	difficilement	difficilement	ADV	_	_	6	advmod	_	_
+8	faire	faire	VERB	_	VerbForm=Inf	6	xcomp	_	_
+9	mieux	mieux	ADV	_	_	8	advmod	_	_
+10	en	en	ADP	_	_	11	case	_	_
+11	termes	terme	NOUN	_	Number=Plur	8	obl:mod	_	_
+12	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+13	implication	implication	NOUN	_	Number=Sing	11	nmod	_	_
+14	vue	voir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+15	publique	public	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+16	quand	quand	SCONJ	_	_	19	mark	_	_
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	nsubj	_	_
+18	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	19	obj	_	_
+19	retrouve	retrouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	advcl	_	_
+20	lui-même	lui-même	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	19	obl:mod	_	_
+21	à	à	ADP	_	_	22	mark	_	_
+22	chercher	chercher	VERB	_	VerbForm=Inf	19	xcomp	_	_
+23	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+24	nouveaux	nouveau	ADJ	_	Gender=Masc|Number=Plur	25	amod	_	_
+25	spectateurs	spectateur	NOUN	_	Number=Plur	22	obj	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No

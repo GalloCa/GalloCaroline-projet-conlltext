@@ -1,0 +1,1061 @@
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mattéo	Mattéo	PROPN	_	_	0	root	_	_
+2	Caranta	Caranta	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	7	punct	_	_
+4	qui	qui	PRON	_	PronType=Int	7	nsubj	_	_
+5	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	7	aux:tense	_	SpaceAfter=No
+6	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	expl:subj	_	_
+7	rencontré	rencontrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	1	acl:relcl	_	_
+8	pour	pour	ADP	_	_	10	case	_	_
+9	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	10	det	_	_
+10	Madeleine	madeleine	NOUN	_	Number=Sing	7	obl:mod	_	_
+11	?	?	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	iobj	_	_
+3	parliez	parlier	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	chanteur	chanteur	NOUN	_	Number=Sing	3	obj	_	_
+6	Abdelmalik	Abdelmalik	PROPN	_	_	5	appos	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	8	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	Caroline	Caroline	PROPN	_	_	8	vocative	_	_
+4	Brouet	Brouet	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	SpaceAfter=No
+7	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	rencontré	rencontrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	chanteur	chanteur	NOUN	_	Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	rappeur	rappeur	NOUN	_	Number=Sing	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	metteur	metteur	NOUN	_	Number=Sing	10	appos	_	_
+15	en	en	ADP	_	_	16	case	_	_
+16	scène	scène	NOUN	_	Number=Sing	14	nmod	_	_
+17	Abdelmalik	Abdelmalik	PROPN	_	_	10	appos	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	fêtait	fêter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	acl:relcl	_	_
+20	hier	hier	ADV	_	_	19	advmod	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	19	obj	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	25	det	_	_
+25	adaptation	adaptation	NOUN	_	Number=Sing	22	nmod	_	_
+26	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	det	_	_
+27	Justes	juste	NOUN	_	Number=Plur	25	appos	_	_
+28	d'	de	ADP	_	_	29	case	_	SpaceAfter=No
+29	Albert	Albert	PROPN	_	_	27	nmod	_	_
+30	Camus	Camus	PROPN	_	_	29	flat:name	_	_
+31	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	case	_	_
+32	Théâtre	théâtre	NOUN	_	Number=Sing	27	nmod	_	_
+33	du	du	PROPN	_	_	34	case	_	_
+34	Châtelet	Châtelet	PROPN	_	_	32	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Abdelmalik	Abdelmalik	PROPN	_	_	0	root	_	_
+2	qui	qui	PRON	_	PronType=Rel	3	nsubj	_	_
+3	sera	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	1	acl:relcl	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	jours	jour	NOUN	_	Number=Plur	3	obl:arg	_	_
+7	à	à	ADP	_	_	8	mark	_	_
+8	venir	venir	VERB	_	VerbForm=Inf	6	acl	_	_
+9	sur	sur	ADP	_	_	10	case	_	_
+10	scène	scène	NOUN	_	Number=Sing	8	obl:mod	_	_
+11	pour	pour	ADP	_	_	14	case	_	_
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+13	autre	autre	ADJ	_	Number=Sing	14	amod	_	_
+14	spectacle	spectacle	NOUN	_	Number=Sing	3	obl:mod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+17	Jeune	jeune	ADJ	_	Number=Sing	18	amod	_	_
+18	Noir	Noir	NOUN	_	Number=Sing	14	appos	_	_
+19	à	à	ADP	_	_	21	case	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	épée	épée	NOUN	_	Number=Sing	18	nmod	_	_
+22	à	à	ADP	_	_	23	case	_	_
+23	Bruxelles	Bruxelles	PROPN	_	_	18	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	29	punct	_	_
+25	puis	puis	CCONJ	_	_	29	cc	_	_
+26	plus	plus	ADV	_	_	27	advmod	_	_
+27	tard	tard	ADV	_	_	29	advmod	_	_
+28	à	à	ADP	_	_	29	case	_	_
+29	Draguignan	Draguignan	PROPN	_	_	14	conj	_	_
+30	ou	ou	CCONJ	_	_	32	cc	_	_
+31	à	à	ADP	_	_	32	case	_	_
+32	Amiens	Amiens	PROPN	_	_	29	conj	_	_
+33	en	en	ADP	_	_	34	case	_	_
+34	novembre	novembre	NOUN	_	Number=Sing	29	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	justes	juste	NOUN	_	Number=Plur	15	obl:mod	_	_
+4	comme	comme	SCONJ	_	_	8	cc	_	_
+5	dans	dans	ADP	_	_	8	case	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+7	Jeune	jeune	ADJ	_	Number=Sing	8	amod	_	_
+8	Noir	Noir	NOUN	_	Number=Sing	3	conj	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	épée	épée	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	3	punct	_	_
+13	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
+14	slameur	slameur	NOUN	_	Number=Sing	15	nsubj	_	_
+15	questionne	questionner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	toujours	toujours	ADV	_	_	15	advmod	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	poésie	poésie	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	et	et	CCONJ	_	_	21	cc	_	_
+20	en	en	ADP	_	_	21	case	_	_
+21	musique	musique	NOUN	_	Number=Sing	18	conj	_	_
+22	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	23	det	_	SpaceAfter=No
+23	identité	identité	NOUN	_	Number=Sing	15	obj	_	_
+24	à	à	ADP	_	_	26	case	_	_
+25	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	26	det	_	SpaceAfter=No
+26	heure	heure	NOUN	_	Number=Sing	23	nmod	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	mondialisation	mondialisation	NOUN	_	Number=Sing	26	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Saint-Madeleine	Saint-Madeleine	PROPN	_	_	6	nsubj	_	_
+2	aussi	aussi	ADV	_	_	1	advmod	_	_
+3	à	à	ADP	_	_	5	case	_	_
+4	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	5	det	_	_
+5	manière	manière	NOUN	_	Number=Sing	1	nmod	_	_
+6	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	pont	pont	NOUN	_	Number=Sing	6	obj	_	_
+9	entre	entre	ADP	_	_	11	case	_	_
+10	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	racines	racine	NOUN	_	Number=Plur	6	obl:mod	_	_
+12	congolaises	congolais	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	_
+13	et	et	CCONJ	_	_	15	cc	_	_
+14	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	_
+15	enfance	enfance	NOUN	_	Number=Sing	11	conj	_	_
+16	strasbourgeoise	strasbourgeois	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	madeleine	madeleine	NOUN	_	Number=Sing	7	dislocated	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	feuilles	feuille	NOUN	_	Number=Plur	0	root	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	manioc	manioc	NOUN	_	Number=Sing	7	nmod	_	_
+10	avec	avec	ADP	_	_	12	case	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	riz	riz	NOUN	_	_	7	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	parents	parent	NOUN	_	Number=Plur	4	nsubj	_	_
+3	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	originaires	originaire	ADJ	_	Number=Plur	0	root	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	Congo	Congo	PROPN	_	Gender=Masc|Number=Sing	4	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	au	au	ADP	_	_	9	case	_	_
+9	Razaville	Razaville	PROPN	_	_	4	obl:mod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	14	cc	_	_
+2	à	à	ADP	_	_	4	case	_	_
+3	chaque	chaque	DET	_	Number=Sing|PronType=Ind	4	det	_	_
+4	fois	fois	NOUN	_	_	14	obl:mod	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	mère	mère	NOUN	_	Number=Sing	8	nsubj	_	_
+8	prépare	préparer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl	_	_
+9	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
+10	plat	plat	NOUN	_	Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	4	punct	_	_
+12	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	_
+13	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	14	obj	_	_
+14	ramène	ramener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+15	à	à	ADP	_	ExtPos=ADV	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	fois	fois	NOUN	_	_	14	obl:mod	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	enfance	enfance	NOUN	_	Number=Sing	14	obl:mod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	23	punct	_	_
+21	dans	dans	ADP	_	_	23	case	_	_
+22	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	23	det	_	_
+23	quartier	quartier	NOUN	_	Number=Sing	19	conj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	26	det	_	_
+26	cité	cité	NOUN	_	Number=Sing	14	obl:mod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	grandi	grandir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	Neof	Neof	PROPN	_	Gender=Masc|Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	Strasbourg	Strasbourg	PROPN	_	_	3	obl:mod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+3	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	4	obj	_	_
+4	ramène	ramener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	8	det	_	_
+8	racines	racine	NOUN	_	Number=Plur	4	obl:arg	_	_
+9	africaines	africain	ADJ	_	Gender=Fem|Number=Plur	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	racines	racine	NOUN	_	Number=Plur	8	appos	_	_
+13	congolaises	congolais	ADJ	_	Gender=Fem|Number=Plur	12	amod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	10	cc	_	_
+2	quand	quand	SCONJ	_	_	4	mark	_	_
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+4	mange	manger	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+5	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	plat	plat	NOUN	_	Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	4	punct	_	_
+8	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
+9	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	10	iobj	_	_
+10	revois	revoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	enfants	enfant	NOUN	_	Number=Plur	10	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	famille	famille	NOUN	_	Number=Sing	11	conj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	cousins	cousin	NOUN	_	Number=Plur	11	conj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	19	det	_	_
+19	cousines	cousine	NOUN	_	Number=Plur	11	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	hyper	hyper	ADV	_	_	4	advmod	_	_
+4	important	important	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+5	parce	parce	ADV	_	ExtPos=SCONJ	8	mark	_	_
+6	que	que	SCONJ	_	_	5	fixed	_	_
+7	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+8	pars	partir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+9	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	principe	principe	NOUN	_	Number=Sing	8	obj	_	_
+11	qu'	que	SCONJ	_	_	16	mark	_	SpaceAfter=No
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	être	être	NOUN	_	Number=Sing	16	dislocated	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+16	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	acl	_	_
+17	à	à	ADP	_	ExtPos=ADV	16	advmod	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	fixed	_	_
+19	fois	fois	NOUN	_	_	17	fixed	_	_
+20	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	racines	racine	NOUN	_	Number=Plur	16	obj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	25	punct	_	_
+23	mais	mais	CCONJ	_	_	25	cc	_	_
+24	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nsubj	_	_
+25	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	_
+26	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	27	det	_	_
+27	tronc	tronc	NOUN	_	Number=Sing	25	obj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	30	punct	_	_
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+30	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	conj	_	_
+31	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	32	det	_	_
+32	branches	branche	NOUN	_	Number=Plur	30	obj	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	35	punct	_	_
+34	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	35	det	_	_
+35	fruits	fruit	NOUN	_	Number=Plur	32	conj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	38	punct	_	_
+37	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	38	det	_	_
+38	feuilles	feuille	NOUN	_	Number=Plur	32	conj	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	14	cc	_	_
+2	pour	pour	ADP	_	_	10	mark	_	_
+3	que	que	SCONJ	_	_	10	mark	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	racines	racine	NOUN	_	Number=Plur	10	nsubj	_	_
+6	ne	ne	ADV	_	Polarity=Neg	10	advmod	_	_
+7	soient	être	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+8	pas	pas	ADV	_	Polarity=Neg	10	advmod	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	racines	racine	NOUN	_	Number=Plur	14	advcl	_	_
+11	amères	amère	ADJ	_	Gender=Fem|Number=Plur	10	amod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	10	punct	_	_
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	expl:subj	_	_
+14	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+15	profiter	profiter	VERB	_	VerbForm=Inf	14	ccomp	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	fruit	fruit	NOUN	_	Number=Sing	15	obj	_	_
+18	finalement	finalement	ADV	_	_	15	advmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	7	dislocated	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	fruit	fruit	NOUN	_	Number=Sing	7	nsubj	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	français	français	ADJ	_	Gender=Masc	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	européen	européen	ADJ	_	Gender=Masc|Number=Sing	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	15	punct	_	_
+11	mais	mais	CCONJ	_	_	15	cc	_	_
+12	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	13	det	_	_
+13	racines	racine	NOUN	_	Number=Plur	15	nsubj	_	_
+14	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+15	africaines	africain	ADJ	_	Gender=Fem|Number=Plur	7	conj	_	_
+16	et	et	CCONJ	_	_	17	cc	_	_
+17	congolaises	congolais	ADJ	_	Gender=Fem|Number=Plur	15	conj	_	_
+18	et	et	CCONJ	_	_	21	cc	_	_
+19	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	21	nsubj	_	SpaceAfter=No
+20	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	23	nmod	_	_
+21	prends	prendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	7	conj	_	_
+22	extrêmement	extrêmement	ADV	_	_	23	advmod	_	_
+23	soin	soin	NOUN	_	Number=Sing	21	obj	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	5	advmod	_	_
+2	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	coup	coup	NOUN	_	Number=Sing	10	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	manger	manger	VERB	_	VerbForm=Inf	10	advcl	_	_
+6	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	plat	plat	NOUN	_	Number=Sing	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	5	punct	_	_
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	_
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	12	amod	_	_
+12	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	obj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+3	à	à	ADP	_	ExtPos=ADV	7	advmod	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	fixed	_	_
+5	fois	fois	NOUN	_	_	3	fixed	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	souvenir	souvenir	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	_
+10	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	11	obj	_	_
+11	ramène	ramener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+12	à	à	ADP	_	_	14	case	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	enfance	enfance	NOUN	_	Number=Sing	11	obl:arg	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	cité	cité	NOUN	_	Number=Sing	14	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	29	punct	_	_
+19	mais	mais	CCONJ	_	_	29	cc	_	_
+20	en	en	ADP	_	_	22	case	_	_
+21	même	même	ADJ	_	Number=Sing	22	amod	_	_
+22	temps	temps	NOUN	_	_	29	obl:mod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	22	punct	_	_
+24	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	29	nsubj	_	SpaceAfter=No
+25	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	cop	_	_
+26	presque	presque	ADV	_	_	27	advmod	_	_
+27	aussi	aussi	ADV	_	_	29	advmod	_	_
+28	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	sensation	sensation	NOUN	_	Number=Sing	7	conj	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	32	punct	_	_
+31	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	32	nsubj	_	_
+32	dirais	dire	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	29	conj	_	_
+33	presque	presque	ADV	_	_	34	advmod	_	_
+34	métaphysique	métaphysique	ADJ	_	Number=Sing	32	xcomp	_	_
+35	en	en	ADP	_	_	36	case	_	_
+36	termes	terme	NOUN	_	Number=Plur	32	obl:mod	_	_
+37	d'	de	ADP	_	_	38	case	_	SpaceAfter=No
+38	identité	identité	NOUN	_	Number=Sing	36	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	vert	vert	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	11	punct	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+7	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	11	advmod	_	_
+8	peu	peu	NOUN	_	_	7	fixed	_	_
+9	comme	comme	ADP	_	_	11	case	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	épinards	épinard	NOUN	_	Number=Plur	3	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	16	advmod	_	_
+14	peu	peu	NOUN	_	_	13	fixed	_	_
+15	comme	comme	ADP	_	_	16	case	_	_
+16	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	mais	mais	CCONJ	_	_	19	cc	_	_
+19	coupé	couper	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	11	conj	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	manière	manière	NOUN	_	Number=Sing	19	obl:mod	_	_
+22	plus	plus	ADV	_	_	23	advmod	_	_
+23	fine	fin	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	_
+2	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	goût	goût	NOUN	_	Number=Sing	2	obj	_	_
+5	relevé	relever	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	acl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	12	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+9	souvent	souvent	ADV	_	_	12	advmod	_	_
+10	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	12	advmod	_	_
+11	peu	peu	NOUN	_	_	10	fixed	_	_
+12	salé	saler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	conj	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	1	fixed	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	advcl	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	certaine	certain	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	époque	époque	NOUN	_	Number=Sing	10	obl:mod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+9	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	_
+10	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+11	avec	avec	ADP	_	_	14	case	_	_
+12	de	de	ADP	_	ExtPos=DET	14	det	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	fixed	_	SpaceAfter=No
+14	huile	huile	NOUN	_	Number=Sing	10	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	palme	palme	NOUN	_	Number=Sing	14	nmod	_	_
+17	également	également	ADV	_	_	10	advmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	met	mettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	souvent	souvent	ADV	_	_	2	advmod	_	_
+4	aussi	aussi	ADV	_	_	2	advmod	_	_
+5	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	2	obj	_	_
+6	peu	peu	NOUN	_	_	5	fixed	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	piment	piment	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	avec	avec	ADP	_	_	12	case	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	pas	pas	ADV	_	Polarity=Neg	12	advmod	_	_
+12	trop	trop	ADV	_	_	2	advmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	sinon	sinon	CCONJ	_	_	16	cc	_	_
+15	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	_
+16	enlève	enlever	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	goût	goût	NOUN	_	Number=Sing	16	obj	_	_
+19	fatalement	fatalement	ADV	_	_	16	advmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	3	case	_	_
+2	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	3	det	_	_
+3	cas	cas	NOUN	_	_	8	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	plat	plat	NOUN	_	Number=Sing	0	root	_	_
+9	salé	saler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	légume	légume	NOUN	_	Number=Sing	8	conj	_	_
+15	en	en	ADP	_	ExtPos=ADV	14	discourse	_	_
+16	fait	fait	NOUN	_	Number=Sing	15	fixed	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	bouilli	bouilli	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	comme	comme	ADP	_	_	5	case	_	_
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+9	cuit	cuire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	_
+10	généralement	généralement	ADV	_	_	9	advmod	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	sortes	sorte	NOUN	_	Number=Plur	9	obl:mod	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	grandes	grand	ADJ	_	Gender=Fem|Number=Plur	16	amod	_	_
+16	casseroles	casserole	NOUN	_	Number=Plur	13	nmod	_	_
+17	comme	comme	ADP	_	_	18	case	_	_
+18	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	aussi	aussi	ADV	_	_	2	advmod	_	_
+4	mettre	mettre	VERB	_	VerbForm=Inf	2	xcomp	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	intérieur	intérieur	NOUN	_	Number=Sing	4	obl:arg	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	expl:subj	_	_
+10	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	expl:comp	_	_
+11	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	13	nmod	_	_
+12	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+13	certains	certain	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	12	obj	_	_
+14	qui	qui	PRON	_	PronType=Rel	15	nsubj	_	_
+15	mettent	mettre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+16	directement	directement	ADV	_	_	15	advmod	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	poisson	poisson	NOUN	_	Number=Sing	15	obj	_	_
+19	à	à	ADP	_	_	21	case	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	intérieur	intérieur	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	mère	mère	NOUN	_	Number=Sing	0	root	_	_
+6	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+7	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj	_	_
+8	cuisinait	cuiriner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	advcl:cleft	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	11	det	_	_
+11	tantes	tante	NOUN	_	Number=Plur	5	conj	_	_
+12	aussi	aussi	ADV	_	_	11	advmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	quelques	quelque	DET	_	Number=Plur|PronType=Ind	15	det	_	_
+15	fois	fois	NOUN	_	_	5	obl:mod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	cop	_	_
+4	souvent	souvent	ADV	_	_	6	advmod	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	dimanche	dimanche	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	lorsqu'	lorsque	SCONJ	_	_	5	mark	_	SpaceAfter=No
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+4	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+5	avait	avoir	VERB	_	Mood=Ind|Tense=Imp|VerbForm=Fin	0	root	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	fêtes	fête	NOUN	_	Number=Plur	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	anniversaires	anniversaire	NOUN	_	Number=Plur	7	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	13	det	_	_
+13	genre	genre	NOUN	_	Number=Sing	7	conj	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	choses	chose	NOUN	_	Number=Plur	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	15	cc	_	_
+2	lorsqu'	lorsque	SCONJ	_	_	4	mark	_	SpaceAfter=No
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+4	prépare	préparer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
+5	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	plat	plat	NOUN	_	Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	4	punct	_	_
+8	si	si	SCONJ	_	_	11	mark	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+10	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	obj	_	_
+11	laisse	laisser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+12	reposer	reposer	VERB	_	VerbForm=Inf	11	xcomp	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	4	punct	_	_
+14	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	_
+15	prend	prendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	encore	encore	ADV	_	_	15	advmod	_	_
+17	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+18	autre	autre	ADJ	_	Number=Sing	19	amod	_	_
+19	saveur	saveur	NOUN	_	Number=Sing	15	obj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	3	advmod	_	_
+2	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	det	_	_
+3	fois	fois	NOUN	_	_	6	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	obj	_	_
+6	préparer	préparer	VERB	_	VerbForm=Inf	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	samedi	samedi	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	6	punct	_	_
+10	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	12	nsubj	_	_
+11	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	_
+12	mangeait	manger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	conj	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	samedi	samedi	NOUN	_	Number=Sing	12	obl:mod	_	_
+15	soir	soir	NOUN	_	Number=Sing	14	nmod	_	_
+16	ou	ou	CCONJ	_	_	17	cc	_	_
+17	pas	pas	ADV	_	Polarity=Neg	15	conj	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	dimanche	dimanche	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+6	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obj	_	_
+7	mangeait	manger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+8	également	également	ADV	_	_	7	advmod	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	_
+11	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	conj	_	_
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+13	autre	autre	ADJ	_	Number=Sing	14	amod	_	_
+14	goût	goût	NOUN	_	Number=Sing	11	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	en	en	ADP	_	ExtPos=ADV	7	discourse	_	_
+17	fait	fait	NOUN	_	Number=Sing	16	fixed	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Lorsque	lorsque	SCONJ	_	_	5	mark	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+3	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	5	obj	_	_
+4	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	marié	marier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+10	première	premier	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	choses	chose	NOUN	_	Number=Plur	0	root	_	_
+13	que	que	PRON	_	PronType=Rel	16	obj	_	_
+14	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	SpaceAfter=No
+15	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	acl:relcl	_	_
+17	à	à	ADP	_	_	19	case	_	_
+18	mon	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	19	det	_	_
+19	épouse	épouse	NOUN	_	Number=Sing	16	obl:arg	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	vraiment	vraiment	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	_
+7	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+8	que	que	SCONJ	_	_	10	mark	_	_
+9	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	10	nsubj	_	_
+10	apprennes	apprendre	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	7	ccomp	_	_
+11	à	à	ADP	_	_	12	mark	_	_
+12	faire	faire	VERB	_	VerbForm=Inf	10	xcomp	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	feuilles	feuille	NOUN	_	Number=Plur	12	obj	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	manioc	manioc	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	8	cc	_	_
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	jour	jour	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+6	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	8	iobj	_	SpaceAfter=No
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	feuilles	feuille	NOUN	_	Number=Plur	8	obj	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	manioc	manioc	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comme	comme	ADP	_	_	2	case	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+5	mange	manger	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	et	et	CCONJ	_	_	9	cc	_	_
+7	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	_
+8	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	9	iobj	_	_
+9	dis	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	14	det	_	_
+14	mère	mère	NOUN	_	Number=Sing	5	conj	_	_
+15	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+16	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	18	obj	_	_
+17	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	14	advcl:cleft	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	4	det	_	_
+4	mère	mère	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	amené	amener	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	advcl:cleft	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	me	moi	PRON	_	Case=Dat|Emph=No|Person=1|PronType=Prs	3	iobj	_	_
+3	dit	dire	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	non	non	ADV	_	Polarity=Neg	9	discourse	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|PronType=Dem	9	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+9	moi	moi	PRON	_	Emph=Yes|PronType=Prs	3	ccomp	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abd-al-malik-pour-que-les-racines-ne-soient-pas-ameres-il-faut-profiter-du-fruit-2141743-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	là	là	ADV	_	_	0	root	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	SpaceAfter=No
+7	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	compris	comprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	advcl:cleft	_	_
+9	que	que	SCONJ	_	_	12	mark	_	_
+10	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	SpaceAfter=No
+11	étais	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	12	aux:tense	_	_
+12	devenu	devenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	ccomp	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	adulte	adulte	NOUN	_	Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No

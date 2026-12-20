@@ -1,3 +1,12 @@
+"""
+Module ConllText : définit la classe ConllText, qui représente un document
+annoté (phrases tokenisées, métadonnées de niveau document et de niveau phrase),
+gère l'importation de corpus oraux aux formats OFROM-TEI et Radio France via
+importFrom(), l'indexation/concaténation des textes et l'export au format
+CoNLL-U / Lexicoscope (to_conllu).
+Ce module est importé par run.py ; il ne se lance pas tout seul.
+"""
+
 import os
 import re
 import regex
@@ -5,17 +14,36 @@ from lxml import etree
 
 class ConllText():
     """
-    Propriété publiques :
-        raw_text : lecture / écriture 
-        nb_texts : read only
-        nb_toks : read only
+    Un objet qui représente un document segmenté, tokenisé et annoté au format CoNLL-U / Lexicoscope.
+
+    Propriétés publiques :
+        raw_text  : texte brut du document (str) en lecture / écriture ;
+                    son setter déclenche la segmentation et la tokenisation
+        nb_texts  : nombre de phrases du document (int) en lecture seule
+        nb_toks   : nombre total de tokens du document (int) en lecture seule
+        sentences : liste des phrases tokenisées (list[list[dict]]) en lecture seule
 
     Méthodes publiques :
-        to_conll
+        importFrom : (@classmethod) reçoit un chemin de fichier (filepath), un format
+                     ("OFROM-TEI" ou "RadioFrance"), un annotateur optionnel (annotator) et
+                     un booléen tei_toks (False par défaut) ; importe les phrases et les
+                     métadonnées (document + phrases), lance l'annotation et la régularisation
+                     des lemmes, puis renvoie l'instance ConllText
+        to_conllu  : ne reçoit rien ; renvoie le document complet au format CoNLL-U (str)
+                     avec les métadonnées de phrase en commentaires et les 10 colonnes
+                     tabulées par token
+        __getitem__: reçoit un index ou un slice ; renvoie la phrase correspondante sous la
+                     forme (tokens, text) ou une liste de ces tuples
+        __add__    : reçoit un autre objet ConllText ; renvoie un nouveau ConllText concaténé
+                     en décalant les offsets et en fusionnant les métadonnées
+        __str__    : ne reçoit rien ; renvoie la représentation CoNLL-U via to_conllu()
+        __repr__   : ne reçoit rien ; renvoie un résumé affichant le nombre de phrases,
+                     le nombre de tokens et le texte brut phrase par phrase
 
     Attributs privés :
-        _raw_text 
-        _sentences
+        _raw_text  : liste des phrases brutes (list[str])
+        _sentences : liste des phrases structurées (list[list[dict]])
+
     """
 
     fr_token_regex=r"""
@@ -28,17 +56,19 @@ class ConllText():
     def __init__(self, text, annotator=None):
         self.annotator = annotator
         self.metadata_doc = {}
-        self.metadata_sent = {}
+        self.metadata_sent = []
         self.raw_text = text
      
     @property
     def raw_text(self):
+        """Retourne la liste des phrases brutes du document."""
         return self._raw_text
     
     @raw_text.setter
     def raw_text(self, text):
         """
-        segmentation + tokenization => alimente _sentences et _raw_text
+        Segmente, tokenise (et annote si un annotateur est fourni) 
+        le texte brut pour alimenter _sentences, _raw_text et metadata_sent.
         """
         if not text:
             self._sentences, self._raw_text = [], []
@@ -46,7 +76,10 @@ class ConllText():
             return
         
         if self.annotator is not None :
-            self._sentences, self._raw_text = self.annotator.annotate(text)
+            self._sentences, self._raw_text = self.annotator.segmenter(text)
+            self.annotator.annotator(self._sentences)
+            if hasattr(self.annotator, "post_process_lemma") :
+                self.annotator.post_process_lemma(self._sentences)
         else:
             self._sentences, self._raw_text = ConllText._default_segmentor(text)
 
@@ -54,18 +87,22 @@ class ConllText():
         
     @property
     def nb_texts(self):
+        """Retourne le nombre total de phrases du document (int)."""
         return len(self._sentences)
     
     @property
     def nb_toks(self):
+        """Retourne le nombre total de tokens présents dans le document (int)."""
         return sum(len(sent) for sent in self._sentences)
     
     @property
     def sentences(self):
+        """Retourne la liste des phrases structurées sous forme de listes de dictionnaires de tokens."""
         return self._sentences
 
     @staticmethod  
     def _default_segmentor(text, token_re=fr_token_re):
+        """Segmente et tokenise un texte brut par expressions régulières (sans modèle externe), en calculant les offsets et SpaceAfter."""
         raw_sentences =[]
         sentences = []
         sentence_offset = 0
@@ -86,23 +123,20 @@ class ConllText():
             sentence_offset += len(sentence)
         return sentences, raw_sentences
     
- # On garde ou pas ? est ce que avec ajout à modifier ? 
     def __str__(self):
-        """
-        redéfini la sortie print
-        """
+        """Rédéfinit la sortie print"""
         return self.to_conllu()
  
     def __getitem__(self,i):
-        """
-        rendre l'objet ConllText itérable et indexable avec la notation crochet/slice (en lecture). 
-        On considérera que t[i] ramène la phrase numéro i, sous la forme d'un tuple (tokens,text) de structure (list[dict],str)
-        """
+        """Rend l'objet ConllText itérable et indexable avec la notation crochet/slice (en lecture)"""
         if isinstance(i, slice):
             return list(zip(self._sentences[i], self._raw_text[i]))
         return (self._sentences[i], self._raw_text[i])
         
     def __add__(self, other):
+        """Concatène deux instances de ConllText en fusionnant les métadonnées 
+        et en décalant les offsets du second document.
+        """
         if not isinstance(other, ConllText):
             raise NotImplementedError
         
@@ -133,9 +167,7 @@ class ConllText():
         return t
     
     def __repr__(self):
-        """
-        affiche une instance de  ConllText en affichant : le nombre de phrases, le nombre de tokens, puis le texte brut avec une phrase par ligne
-        """
+        """Affiche le nombre de phrases, le nombre de tokens et le texte brut phrase par phrase"""
         nb_sent = len(self._sentences)
         nb_toks = self.nb_toks
 
@@ -152,7 +184,11 @@ class ConllText():
 
     @classmethod
     def importFrom(cls, filepath, format, annotator=None, tei_toks=False):
-        # création des instances
+        """
+        Importe un document au format 'OFROM-TEI' ou 'RadioFrance', 
+        extrait les métadonnées (document et phrases), lance l'annotation et régularise les lemmes.
+        """
+        # Création de l'instance
         objet = cls.__new__(cls)
         objet.annotator = annotator
         objet.metadata_doc = {}
@@ -160,124 +196,138 @@ class ConllText():
         objet._sentences = []
         objet._raw_text = []
 
-        # lecture ofrom
-        # revoir pour ne pas faire d'appel xpath à chaque fois
+        # Lecture fichier OFROM-TEI
         if format == "OFROM-TEI":
             with open(filepath, mode="rb") as f:
-                tree = etree.parse(f)
-            ns = {"tei" : "http://www.tei-c.org/ns/1.0"}
-                
-            # Meta doc
-            title = tree.xpath("//tei:titleStmt/tei:title/tei:desc/text()", namespaces=ns)
-            id_doc = title[0].strip() if title else os.path.splitext(os.path.basename(filepath))[0]
-            objet.metadata_doc["doc_id"] = id_doc
-            objet.metadata_doc["corpus"] = "OFROM"
+                root = etree.parse(f).getroot()
 
-            for note in tree.xpath("//tei:note[@type='METADATA']/tei:note", namespaces=ns):
-                note_type = note.get("type")
-                if note_type and note.text:
-                    objet.metadata_doc[note_type] = note.text.strip()
+            TEI = "{http://www.tei-c.org/ns/1.0}"
+            XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 
-            # <timeline> en seconde
-            timeline = {time.get("{http://www.w3.org/XML/1998/namespace}id") : float(time.get("interval", 0))/ 1000
-                        for time in tree.xpath("//tei:timeline/tei:when", namespaces=ns)
-                           }
-                
-            # locuteur => <listPerson>/<person>
+            timeline = {}
             speakers = {}
-            for person in tree.xpath("//tei:particDesc//tei:person", namespaces=ns):
-                xml_id = person.get("{http://www.w3.org/XML/1998/namespace}id", "")
+            blocks = []
 
-                # <note> dans <noteGrp>
-                notes = {
-                    n.get("type"): (n.text.strip() if n.text else "NR")
-                    for n in person.xpath(".//tei:noteGrp/tei:note", namespaces=ns)
-                }
-                # demander pour lieu de naissance 
-                profil = {
-                    "Occupation": notes.get("metier", "NR"),
-                    "Age" : notes.get("age", person.get("age", "NR")),
-                    "LieuNaissance" : notes.get("pays", "NR"),
-                    "NiveauEtudes" : notes.get("niveau_socioeducatif", "NR"),
-                    "Sexe" : notes.get("sexe", "NR"),
-                    "FrançaisLangMat" : notes.get("langage", "NR") # ?
+            # Métadonnées niveau du document
+            for elem in root.iter():
+                tag = elem.tag
+
+                if tag == f"{TEI}desc" and elem.getparent() is not None and elem.getparent().tag == f"{TEI}title":
+                    if elem.text and elem.text.strip():
+                        objet.metadata_doc["doc_id"] = elem.text.strip()
+
+                elif tag == f"{TEI}note" and elem.getparent() is not None and elem.getparent().get("type") == "METADATA":
+                    note_type = elem.get("type")
+                    if note_type and elem.text:
+                        objet.metadata_doc[note_type] = elem.text.strip()
+
+                # <timeline> convertie en secondes 
+                elif tag == f"{TEI}when":
+                    w_id = elem.get(XML_ID)
+                    if w_id:
+                        timeline[w_id] = float(elem.get("interval", 0)) / 1000
+                # Locuteurs : <listPerson>/<person>
+                elif tag == f"{TEI}person":
+                    xml_id = elem.get(XML_ID, "")
+                    if not xml_id:
+                        continue
+
+                    notes = {}
+                    loc_code = xml_id
+                    for child in elem.iter():
+                        if child.tag == f"{TEI}note":
+                            ntype = child.get("type")
+                            if ntype:
+                                notes[ntype] = child.text.strip() if child.text else "NR"
+                        elif child.tag == f"{TEI}alt":
+                            code = child.get("type", "")
+                            if code and "[" not in code:
+                                loc_code = code
+
+                    speakers[f"#{xml_id}"] = {
+                        "Loc": loc_code,
+                        "Occupation": notes.get("metier", "NR"),
+                        "Age": notes.get("age", elem.get("age", "NR")),
+                        "LieuNaissance": notes.get("pays", "NR"),
+                        "NiveauEtudes": notes.get("niveau_socioeducatif", "NR"),
+                        "Sexe": notes.get("sexe", "NR"),
+                        "FrançaisLangMat": notes.get("langage", "NR")
                     }
 
-                if xml_id:
-                    speakers[f"#{xml_id}"] = {"Loc" : xml_id, **profil}
+                elif tag == f"{TEI}annotationBlock":
+                    blocks.append(elem)
 
-                for alt in person.xpath("//tei:altGrp/tei:alt", namespaces=ns):
-                    code = alt.get("type", "")
-                    if code and "[" not in code :
-                        speakers[code] = {"Loc" : code, **profil}
-                        if xml_id:
-                            speakers[f"#{xml_id}"]["Loc"] = code
+            id_doc = objet.metadata_doc.setdefault(
+                "doc_id", os.path.splitext(os.path.basename(filepath))[0]
+            )
+            objet.metadata_doc["corpus"] = "OFROM"
 
-            # tours de parole <annotationBlock> => <seg>
+            default_speaker = {
+                "Loc": "NR", "Occupation": "NR", "Age": "NR",
+                "LieuNaissance": "NR", "NiveauEtudes": "NR", "Sexe": "NR",
+                "FrançaisLangMat": "NR"
+            }
+
+            # Tours de paroles <annotationBlocks> : <seg>
             index_sent = 1
-            for block in tree.xpath("//tei:annotationBlock", namespaces=ns):
-                who = block.get("who", "")
+            global_offset = 0
+
+            for block in blocks:
                 ana = block.get("ana", "")
                 t1 = timeline.get((block.get("start") or "").lstrip("#"), 0.0)
                 t2 = timeline.get((block.get("end") or "").lstrip("#"), 0.0)
 
-                speaker_infos = speakers.get(who) or speakers.get(ana) or {
-                "Loc": who or "NR", "Occupation" : "NR", "Age" : "NR", 
-                "LieuNaissance" : "NR", "NiveauEtudes" : "NR", "Sexe" : "NR",
-                "FrançaisLangMat" : "NR" }
+                speaker_infos = speakers.get(ana) or {**default_speaker, "Loc": block.get("who") or "NR"}
 
-                segs = block.xpath("./tei:u//tei:seg", namespaces=ns)
-                if not segs:
+                if len(block) == 0 or len(block[0]) == 0:
                     continue
-                seg_text = "".join(segs[0].itertext()).strip()
+
+                seg = block[0][0]
+                if not seg.tag.endswith("seg"):
+                    continue
+
+                seg_text = "".join(seg.itertext()).strip()
                 if not seg_text or seg_text == "_":
                     continue
-                
-                # span group de la phrase => réutilise toks du fichier
-                spans = block.xpath("./tei:spanGrp[contains(@type, '[tok_min]')]/tei:span", namespaces=ns)
-                if tei_toks and spans:
+
+                # Option A : réutilisation des tokens TEI dans <spanGrp>
+                if tei_toks and len(block) > 1:
+                    toks_str = [
+                        "".join(span.itertext()).strip()
+                        for span in block[1]
+                        if "".join(span.itertext()).strip() and "".join(span.itertext()).strip() != "_"
+                    ]
+
                     tokens = []
                     start_pos = 0
+                    i = 1
+                    for token in toks_str:
+                        m = re.search(re.escape(token), seg_text[start_pos:])
+                        if m:
+                            tok = {
+                                "ID": i,
+                                "FORM": token,
+                                "Offset": (global_offset + start_pos + m.start(), global_offset + start_pos + m.end()),
+                                "SpaceAfter": "Yes" if seg_text[start_pos + m.end():start_pos + m.end() + 1] == " " else "No"
+                            }
+                            tokens.append(tok)
+                            start_pos += m.end()
+                            i += 1
+                        else:
+                            print(f"Problème : le token '{token}' ne correspond pas au segment '{seg_text}'")
 
-                    for i, span in enumerate(spans, start=1):
-                        txt = "".join(span.itertext()).strip()
-                        if not txt or txt == "_":
-                            continue
-
-                        # traduire avec récup dans timeline
-                        tok1 = timeline.get(span.get("from").lstrip("#"), t1)
-                        tok2 = timeline.get(span.get("to").lstrip("#"), t2)
-
-                        match_toks = re.search(re.escape(txt), seg_text[start_pos:])
-                        if match_toks:
-                            absolute_start = start_pos + match_toks.start()
-                            absolute_end = start_pos + match_toks.end()
-                            space_after = "Yes" if seg_text[absolute_end:absolute_end+1] == " " else "No"
-                            start_pos = absolute_end
-                        else: 
-                            absolute_start = start_pos
-                            absolute_end = start_pos + len(txt)
-                            space_after = "Yes"
-
-                        tokens.append({
-                               "ID" : i,
-                                "FORM" : txt,
-                                "Offset" : (absolute_start, absolute_end),
-                                "SpaceAfter" : space_after,
-                                "t1" : f"{tok1:.6f}",
-                                "t2" : f"{tok2:.6f}"
-                        })
                     if tokens:
                         objet._sentences.append(tokens)
                         objet._raw_text.append(seg_text)
                         objet.metadata_sent.append({
-                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
-                            "Timing" : f"{t1:.6f}-{t2:.6f}",
+                            "sent_id": f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing": f"{t1:.6f}-{t2:.6f}",
                             **speaker_infos
                         })
-                        index_sent +=1
+                        index_sent += 1
+                        global_offset += len(seg_text) + 1
 
-                # tokenisation par Annotator - sans re segmenter
+                # Option B : tokenisation par Annotator sans re-segmenter
                 else:
                     if objet.annotator is not None:
                         tok_sents, raw_sents = objet.annotator.segmenter(seg_text, no_seg=True)
@@ -288,24 +338,73 @@ class ConllText():
                         objet._sentences.append(toks)
                         objet._raw_text.append(r_sent)
                         objet.metadata_sent.append({
-                            "sent_id" : f"cefc-ofrom-{id_doc}-{index_sent}",
-                            "Timing" : f"{t1:.6f}-{t2:.6f}",
+                            "sent_id": f"cefc-ofrom-{id_doc}-{index_sent}",
+                            "Timing": f"{t1:.6f}-{t2:.6f}",
                             **speaker_infos
                         })
-                        index_sent +=1
+                        index_sent += 1
+                    global_offset += len(seg_text) + 1
+        
+        # Lecture fichier Radio France          
+        elif format == "RadioFrance" :
+            lines_text = []
+            objet.metadata_doc["corpus"] = "RadioFrance"
 
+            with open(filepath, mode='r', encoding="utf-8") as f :
+                for line in f : 
+                    current_l = line.strip()
+                    if not current_l : 
+                        continue
+                    # Récupération des attribus XML de la balise <doc ...>
+                    if current_l.startswith("<doc "):
+                        for attribut in re.finditer(r'(\w+)="([^"]*)"', current_l):
+                            objet.metadata_doc[attribut.group(1)] = attribut.group(2)
+                    # Ignore la balise fermante ; ne garde que le texte
+                    elif not current_l.startswith("</doc") :
+                        lines_text.append(current_l.lstrip(":").strip())
+            
+            id_doc = objet.metadata_doc.get(
+                "id", os.path.splitext(os.path.basename(filepath))[0]
+            )
+            objet.metadata_doc.setdefault("doc_id", id_doc)
+
+            full_text = "\n".join(lines_text)
+            if objet.annotator is not None : 
+                objet._sentences, objet._raw_text = objet.annotator.segmenter(full_text)
+            else :
+                objet._sentences, objet._raw_text = ConllText._default_segmentor(full_text)
+
+            # Pas d'alignement temporel no locuteur -> "NR"
+            objet.metadata_sent = [
+                {
+                "sent_id" : f"{id_doc}-{i}",
+                "Timing": "NR",
+                "Loc": "NR",
+                "Occupation" : "NR",
+                "Age": "NR",
+                "LieuNaissance" : "NR",
+                "NiveauEtudes" : "NR",
+                "Sexe" : "NR",
+                "FrançaisLangMat" : "NR",
+                }
+                for i in range(1, len(objet._sentences) + 1)
+            ]
+        # Annotation Stanza + régularisation des lemmes
         if objet.annotator is not None and objet._sentences:
             objet.annotator.annotator(objet._sentences)
+            if hasattr(objet.annotator, "post_process_lemma"):
+                objet.annotator.post_process_lemma(objet._sentences)
 
         return objet
 
-
-
-
     def to_conllu(self):
+        """
+        Exporte les phrases annotées et leurs métadonnées 
+        au format CoNLL-U / Lexicoscope (10 colonnes séparées par des tabulations).
+        """
         lines = []
 
-        # Métadonnées de phrase
+        # Métadonnées de phrase 
         for i, sent in enumerate(self._sentences):
             s_meta = self.metadata_sent[i] if i < len(self.metadata_sent) else {"sent_id" : str(i+1)}
             if "sent_id" in s_meta:

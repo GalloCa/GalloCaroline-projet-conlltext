@@ -1,0 +1,479 @@
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	idée	idée	NOUN	_	Number=Sing	0	root	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	ministre	ministre	NOUN	_	Number=Sing	4	nmod	_	_
+7	français	français	ADJ	_	Gender=Masc	6	amod	_	_
+8	des	de	ADP	_	_	9	case	_	_
+9	Affaires	affaire	NOUN	_	Number=Plur	6	nmod	_	_
+10	étrangères	étranger	ADJ	_	Gender=Fem|Number=Plur	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Robert	Robert	PROPN	_	Gender=Masc|Number=Sing	6	appos	_	_
+13	Schuman	Schuman	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+16	énonce	énoncer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+17	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	projet	projet	NOUN	_	Number=Sing	16	obj	_	_
+19	en	en	ADP	_	_	20	case	_	_
+20	projet	projet	NOUN	_	Number=Sing	16	obl:mod	_	_
+21	ambitieux	ambitieux	ADJ	_	Gender=Masc	20	amod	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	9	9	NUM	_	NumType=Card	16	obl:mod	_	_
+24	mai	mai	NOUN	_	Number=Sing	23	nmod	_	_
+25	1950	1950	NUM	_	NumType=Card	24	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	déclaration	déclaration	NOUN	_	Number=Sing	4	nsubj	_	_
+3	Schumann	Schumann	PROPN	_	_	2	appos	_	_
+4	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	base	base	NOUN	_	Number=Sing	4	xcomp	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	projet	projet	NOUN	_	Number=Sing	6	nmod	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	unification	unification	NOUN	_	Number=Sing	8	nmod	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+12	vieux	vieux	ADJ	_	Gender=Masc	13	amod	_	_
+13	continent	continent	NOUN	_	Number=Sing	8	nmod	_	_
+14	et	et	CCONJ	_	_	17	cc	_	_
+15	Robert	Robert	PROPN	_	_	17	nsubj	_	_
+16	Schumann	Schumann	PROPN	_	_	15	flat:name	_	_
+17	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	21	punct	_	_
+19	selon	selon	ADP	_	_	21	case	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	expression	expression	NOUN	_	Number=Sing	17	obl:mod	_	_
+22	consacrée	consacrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	21	acl	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	21	punct	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	17	xcomp	_	_
+26	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	det	_	_
+27	pères	père	NOUN	_	Number=Plur	25	nmod	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	30	det	_	SpaceAfter=No
+30	Europe	Europe	PROPN	_	Number=Sing	27	nmod	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	34	punct	_	_
+32	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	case	_	_
+33	même	même	ADJ	_	Number=Sing	34	amod	_	_
+34	titre	titre	NOUN	_	Number=Sing	17	obl:mod	_	_
+35	que	que	SCONJ	_	_	36	case	_	_
+36	Jean	Jean	PROPN	_	_	33	obj	_	_
+37	Monnet	Monnet	PROPN	_	_	36	flat:name	_	_
+38	ou	ou	CCONJ	_	_	39	cc	_	_
+39	Paul-Henri	Paul-Henri	PROPN	_	_	36	conj	_	_
+40	Spack	Spack	PROPN	_	_	39	flat:name	_	SpaceAfter=No
+41	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voici	voici	VERB	_	_	0	root	_	_
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+3	court	court	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	_
+4	extrait	extrait	NOUN	_	Number=Sing	1	obj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	déclaration	déclaration	NOUN	_	Number=Sing	4	nmod	_	_
+8	Schumann	Schumann	PROPN	_	_	7	appos	_	_
+9	diffusée	diffuser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	7	acl	_	_
+10	en	en	ADP	_	_	11	case	_	_
+11	1950	1950	NUM	_	_	9	obl:mod	_	_
+12	par	par	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	radiodiffusion	radiodiffusion	NOUN	_	Number=Sing	9	obl:agent	_	_
+15	nationale	national	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	Europe	Europe	PROPN	_	Number=Sing	5	nsubj:pass	_	_
+3	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+4	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pass	_	_
+5	fera	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	_
+7	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	coup	coup	NOUN	_	Number=Sing	5	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	ni	ni	CCONJ	_	_	14	cc	_	_
+12	dans	dans	ADP	_	_	14	case	_	_
+13	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	construction	construction	NOUN	_	Number=Sing	9	conj	_	_
+15	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+16	ensemble	ensemble	ADV	_	_	14	advmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj:pass	_	_
+2	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pass	_	_
+3	fera	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	par	par	ADP	_	_	6	case	_	_
+5	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	_
+6	réalisations	réalisation	NOUN	_	Number=Plur	3	obl:arg	_	_
+7	concrètes	concret	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	créant	créer	VERB	_	VerbForm=Part	3	advcl	_	_
+10	d'	de	ADP	_	ExtPos=ADV	9	advmod	_	SpaceAfter=No
+11	abord	abord	NOUN	_	Number=Sing	10	fixed	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	solidarité	solidarité	NOUN	_	Number=Sing	9	obj	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	faits	fait	NOUN	_	Number=Plur	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	rassemblement	rassemblement	NOUN	_	Number=Sing	6	nsubj	_	_
+3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
+4	nations	nation	NOUN	_	Number=Plur	2	nmod	_	_
+5	européennes	européen	ADJ	_	Gender=Fem|Number=Plur	4	amod	_	_
+6	exige	exiger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	que	que	SCONJ	_	_	19	mark	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	opposition	opposition	NOUN	_	Number=Sing	19	nsubj:pass	_	_
+10	séculaire	séculaire	ADJ	_	Number=Sing	9	amod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	France	France	PROPN	_	Gender=Fem|Number=Sing	9	nmod	_	_
+14	et	et	CCONJ	_	_	17	cc	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	Allemagne	Allemagne	PROPN	_	Gender=Fem|Number=Sing	13	conj	_	_
+18	soit	être	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux:pass	_	_
+19	éliminée	éliminer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	ccomp	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	action	action	NOUN	_	Number=Sing	4	nsubj	_	_
+3	entreprise	entreprendre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+4	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	toucher	toucher	VERB	_	VerbForm=Inf	4	xcomp	_	_
+6	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+7	premier	premier	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+8	chef	chef	NOUN	_	Number=Sing	5	obl:mod	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	France	France	PROPN	_	Gender=Fem|Number=Sing	5	obj	_	_
+11	et	et	CCONJ	_	_	13	cc	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	Allemagne	Allemagne	PROPN	_	Number=Sing	10	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	dessin	dessin	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	gouvernement	gouvernement	NOUN	_	Number=Sing	8	nsubj	_	_
+7	français	français	ADJ	_	Gender=Masc	6	amod	_	_
+8	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	de	de	ADP	_	_	10	mark	_	_
+10	porter	porter	VERB	_	VerbForm=Inf	8	xcomp	_	_
+11	immédiatement	immédiatement	ADV	_	_	10	advmod	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	action	action	NOUN	_	Number=Sing	10	obj	_	_
+14	sur	sur	ADP	_	_	16	case	_	_
+15	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	point	point	NOUN	_	Number=Sing	10	obl:mod	_	_
+17	limité	limiter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	16	acl	_	_
+18	mais	mais	CCONJ	_	_	19	cc	_	_
+19	décisif	décisif	ADJ	_	Gender=Masc|Number=Sing	17	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	gouvernement	gouvernement	NOUN	_	Number=Sing	4	nsubj	_	_
+3	français	français	ADJ	_	Gender=Masc	2	amod	_	_
+4	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	de	de	ADP	_	_	6	mark	_	_
+6	placer	placer	VERB	_	VerbForm=Inf	4	ccomp	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	ensemble	ensemble	NOUN	_	Number=Sing	6	obj	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	production	production	NOUN	_	Number=Sing	8	nmod	_	_
+12	franco-allemande	franco-allemand	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	charbon	charbon	NOUN	_	Number=Sing	11	nmod	_	_
+15	et	et	CCONJ	_	_	17	cc	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	acier	acier	NOUN	_	Number=Sing	14	conj	_	_
+18	sous	sous	ADP	_	_	21	case	_	_
+19	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+20	haute	haut	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	_
+21	autorité	autorité	NOUN	_	Number=Sing	6	obl:mod	_	_
+22	commune	commun	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	dans	dans	ADP	_	_	26	case	_	_
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	organisation	organisation	NOUN	_	Number=Sing	6	obl:mod	_	_
+27	ouverte	ouvert	ADJ	_	Gender=Fem|Number=Sing	26	amod	_	_
+28	à	à	ADP	_	_	30	case	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	participation	participation	NOUN	_	Number=Sing	27	obl:arg	_	_
+31	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	33	det	_	_
+32	autres	autre	ADJ	_	Number=Plur	33	amod	_	_
+33	pays	pays	NOUN	_	_	30	nmod	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	36	det	_	SpaceAfter=No
+36	Europe	Europe	PROPN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	production	production	NOUN	_	Number=Sing	4	nsubj:pass	_	_
+3	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	4	aux:pass	_	_
+4	offerte	offrir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	ensemble	ensemble	NOUN	_	Number=Sing	4	obl:arg	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	monde	monde	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	sans	sans	ADP	_	_	12	case	_	_
+12	distinction	distinction	NOUN	_	Number=Sing	4	obl:mod	_	_
+13	ni	ni	CCONJ	_	_	14	cc	_	_
+14	exclusion	exclusion	NOUN	_	Number=Sing	12	conj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	pour	pour	ADP	_	_	17	mark	_	_
+17	contribuer	contribuer	VERB	_	VerbForm=Inf	4	advcl	_	_
+18	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	case	_	_
+19	relèvement	relèvement	NOUN	_	Number=Sing	17	obj	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	niveau	niveau	NOUN	_	Number=Sing	19	nmod	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	vie	vie	NOUN	_	Number=Sing	21	nmod	_	_
+24	et	et	CCONJ	_	_	26	cc	_	_
+25	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	case	_	_
+26	progrès	progrès	NOUN	_	_	19	conj	_	_
+27	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	28	det	_	_
+28	œuvres	œuvre	NOUN	_	Number=Plur	26	nmod	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	paix	paix	NOUN	_	_	28	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	Europe	Europe	PROPN	_	Number=Sing	3	nsubj	_	_
+3	pourra	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	avec	avec	ADP	_	_	7	case	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	moyens	moyen	NOUN	_	Number=Plur	3	obl:mod	_	_
+8	accrus	accru	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	7	amod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	poursuivre	poursuivre	VERB	_	VerbForm=Inf	3	xcomp	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	réalisation	réalisation	NOUN	_	Number=Sing	10	obj	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	12	nmod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	tâches	tâche	NOUN	_	Number=Plur	15	nmod	_	_
+19	essentielles	essentiel	ADJ	_	Gender=Fem|Number=Plur	18	amod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	développement	développement	NOUN	_	Number=Sing	12	conj	_	_
+23	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	continent	continent	NOUN	_	Number=Sing	22	nmod	_	_
+25	africain	africain	ADJ	_	Gender=Masc|Number=Sing	24	amod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Par	par	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	mise	mise	NOUN	_	Number=Sing	37	obl:mod	_	_
+4	en	en	ADP	_	_	5	case	_	_
+5	commun	commun	NOUN	_	Number=Sing	3	nmod	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	produits	produit	NOUN	_	Number=Plur	3	nmod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	base	base	NOUN	_	Number=Sing	7	nmod	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	institution	institution	NOUN	_	Number=Sing	3	conj	_	_
+13	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+15	haute	haut	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	_
+16	autorité	autorité	NOUN	_	Number=Sing	12	nmod	_	_
+17	nouvelle	nouveau	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	22	punct	_	_
+19	dont	dont	PRON	_	PronType=Rel	21	nmod	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	décisions	décision	NOUN	_	Number=Plur	22	nsubj	_	_
+22	lieront	lier	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	France	France	PROPN	_	Gender=Fem|Number=Sing	22	obj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	27	punct	_	_
+26	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	27	det	_	SpaceAfter=No
+27	Allemagne	Allemagne	PROPN	_	Number=Sing	24	conj	_	_
+28	et	et	CCONJ	_	_	30	cc	_	_
+29	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	30	det	_	_
+30	pays	pays	NOUN	_	_	24	conj	_	_
+31	qui	qui	PRON	_	PronType=Rel	33	nsubj	_	_
+32	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	33	iobj	_	_
+33	adhéreront	adhérer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	30	acl:relcl	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	3	punct	_	_
+35	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	36	det	_	_
+36	proposition	proposition	NOUN	_	Number=Sing	37	nsubj	_	_
+37	réalisera	réaliser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+38	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	40	det	_	_
+39	premières	premier	ADJ	_	Gender=Fem|Number=Plur	40	amod	_	_
+40	assises	assises	NOUN	_	Number=Plur	37	obj	_	_
+41	concrètes	concret	ADJ	_	Gender=Fem|Number=Plur	40	amod	_	_
+42	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	43	det	_	_
+43	fédération	fédération	NOUN	_	Number=Sing	40	appos	_	_
+44	européenne	européen	ADJ	_	Gender=Fem|Number=Sing	43	amod	_	_
+45	indispensable	indispensable	ADJ	_	Number=Sing	43	amod	_	_
+46	à	à	ADP	_	_	48	case	_	_
+47	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	48	det	_	_
+48	préservation	préservation	NOUN	_	Number=Sing	45	obl:arg	_	_
+49	de	de	ADP	_	_	51	case	_	_
+50	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	51	det	_	_
+51	paix	paix	NOUN	_	_	48	nmod	_	SpaceAfter=No
+52	.	.	PUNCT	_	_	37	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	venez	venir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	d'	de	ADP	_	_	4	mark	_	SpaceAfter=No
+4	entendre	entendre	VERB	_	VerbForm=Inf	2	xcomp	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	voix	voix	NOUN	_	_	4	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	Robert	Robert	PROPN	_	_	6	nmod	_	_
+9	Schumann	Schumann	PROPN	_	_	8	flat:name	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	actualités	actualité	NOUN	_	Number=Plur	4	obl:mod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	radiodiffusion	radiodiffusion	NOUN	_	Number=Sing	12	nmod	_	_
+16	nationale	national	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1950-declaration-de-robert-schuman-appel-a-la-creation-de-la-communaute-europeenne-du-charbon-et-de-l-8898367-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	9	9	NUM	_	_	0	root	_	_
+5	mai	mai	NOUN	_	Number=Sing	4	nmod	_	_
+6	1950	1950	NUM	_	_	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No

@@ -1,0 +1,3546 @@
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	12	12	NUM	_	_	15	obl:mod	_	_
+3	septembre	septembre	NOUN	_	Number=Sing	2	nmod	_	_
+4	1944	1944	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	ville	ville	NOUN	_	Number=Sing	15	nsubj:pass	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	port	port	NOUN	_	Number=Sing	7	conj	_	_
+11	du	du	ADP	_	_	12	case	_	_
+12	Havre	Havre	PROPN	_	_	10	nmod	_	_
+13	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+14	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	15	aux:pass	_	_
+15	libérés	libérer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	26	punct	_	_
+17	mais	mais	CCONJ	_	_	26	cc	_	_
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	prix	prix	NOUN	_	_	26	nsubj	_	_
+20	de	de	ADP	_	_	22	case	_	_
+21	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	22	det	_	_
+22	délivrance	délivrance	NOUN	_	Number=Sing	19	nmod	_	_
+23	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	aux:tense	_	_
+24	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	26	cop	_	_
+25	très	très	ADV	_	_	26	advmod	_	_
+26	lourd	lourd	ADJ	_	Gender=Masc|Number=Sing	15	conj	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+4	beaucoup	beaucoup	ADV	_	_	5	advmod	_	_
+5	perdu	perdre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	caractère	caractère	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	autrefois	autrefois	ADV	_	_	8	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	18	punct	_	_
+12	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	18	nsubj	_	_
+13	n'	ne	ADV	_	Polarity=Neg	18	advmod	_	SpaceAfter=No
+14	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	_
+15	plus	plus	ADV	_	Polarity=Neg	18	advmod	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+17	grand	grand	ADJ	_	Gender=Masc|Number=Sing	18	amod	_	_
+18	port	port	NOUN	_	Number=Sing	5	conj	_	_
+19	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	quai	quai	NOUN	_	Number=Sing	18	nmod	_	_
+21	noyé	noyer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	20	acl	_	_
+22	dans	dans	ADP	_	_	24	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	brume	brume	NOUN	_	Number=Sing	21	obl:arg	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	33	punct	_	_
+26	car	car	CCONJ	_	_	33	cc	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	plupart	plupart	NOUN	_	Number=Sing	33	nsubj:pass	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	quais	quai	NOUN	_	Number=Plur	28	nmod	_	_
+31	malheureusement	malheureusement	ADV	_	_	33	advmod	_	_
+32	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	33	aux:pass	_	_
+33	dévastés	dévaster	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	5	conj	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Autour	autour	ADV	_	_	9	advmod	_	_
+2	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	det	_	_
+3	installations	installation	NOUN	_	Number=Plur	1	obj	_	_
+4	portuaires	portuaire	ADJ	_	Number=Plur	3	amod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	1	punct	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+7	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	9	expl:comp	_	_
+9	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	plus	plus	ADV	_	Polarity=Neg	9	advmod	_	_
+11	de	de	ADP	_	_	14	case	_	_
+12	ces	ce	DET	_	Number=Plur|PronType=Dem	14	det	_	_
+13	petits	petit	ADJ	_	Gender=Masc|Number=Plur	14	amod	_	_
+14	bistrots	bistrot	NOUN	_	Number=Plur	9	obl:arg	_	_
+15	où	où	PRON	_	PronType=Rel	21	obl:mod	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	accordéonistes	accordéoniste	NOUN	_	Number=Plur	21	nsubj	_	_
+18	et	et	CCONJ	_	_	20	cc	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	filles	fille	NOUN	_	Number=Plur	17	conj	_	_
+21	berçaient	bercevoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	nostalgie	nostalgie	NOUN	_	Number=Sing	21	obj	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	dockers	docker	NOUN	_	Number=Plur	23	appos	_	_
+26	et	et	CCONJ	_	_	28	cc	_	_
+27	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	28	det	_	_
+28	marins	marin	NOUN	_	Number=Plur	25	conj	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Plus	plus	ADV	_	ExtPos=PRON	0	root	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	caboulos	caboulo	NOUN	_	Number=Plur	1	obl:arg	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	plus	plus	ADV	_	ExtPos=PRON	1	conj	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	hôtels	hôtel	NOUN	_	Number=Plur	5	obl:arg	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	plus	plus	ADV	_	ExtPos=PRON	1	conj	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	éclairages	éclairage	NOUN	_	Number=Plur	9	obl:arg	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	soir	soir	NOUN	_	Number=Sing	9	nmod	_	_
+14	dans	dans	ADP	_	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	rues	rue	NOUN	_	Number=Plur	9	nmod	_	_
+17	où	où	PRON	_	PronType=Rel	20	obl:mod	_	_
+18	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	20	nsubj	_	_
+19	ne	ne	ADV	_	Polarity=Neg	20	advmod	_	_
+20	rencontre	rencontrer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	_
+21	que	que	ADV	_	Polarity=Neg	23	advmod	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	soldats	soldat	NOUN	_	Number=Plur	20	obj	_	_
+24	américains	américain	ADJ	_	Gender=Masc|Number=Plur	23	amod	_	_
+25	attendant	attendre	VERB	_	VerbForm=Part	23	acl	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	moment	moment	NOUN	_	Number=Sing	25	obj	_	_
+28	de	de	ADP	_	_	30	mark	_	_
+29	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	30	expl:pv	_	SpaceAfter=No
+30	embarquer	embarquer	VERB	_	VerbForm=Inf	27	acl	_	_
+31	pour	pour	ADP	_	_	32	mark	_	_
+32	gagner	gagner	VERB	_	VerbForm=Inf	30	advcl	_	_
+33	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	34	det	_	_
+34	pays	pays	NOUN	_	_	32	obj	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	parcouru	parcourir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	rapidement	rapidement	ADV	_	_	3	advmod	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	ville	ville	NOUN	_	Number=Sing	3	obj	_	_
+7	et	et	CCONJ	_	_	9	cc	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	port	port	NOUN	_	Number=Sing	6	conj	_	_
+10	pour	pour	ADP	_	_	11	mark	_	_
+11	avoir	avoir	VERB	_	VerbForm=Inf	3	advcl	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	première	premier	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	impression	impression	NOUN	_	Number=Sing	11	obj	_	_
+15	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+16	ensemble	ensemble	ADV	_	_	14	advmod	_	_
+17	et	et	CCONJ	_	_	20	cc	_	_
+18	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	SpaceAfter=No
+19	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	constaté	constater	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+21	que	que	SCONJ	_	_	26	mark	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	avrets	avret	NOUN	_	Number=Plur	26	nsubj	_	_
+24	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	26	expl:pv	_	SpaceAfter=No
+25	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	26	aux:tense	_	_
+26	remis	remettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	20	ccomp	_	_
+27	courageusement	courageusement	ADV	_	_	26	advmod	_	_
+28	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+29	travail	travail	NOUN	_	Number=Sing	26	obj	_	_
+30	pour	pour	ADP	_	_	31	mark	_	_
+31	relever	relever	VERB	_	VerbForm=Inf	26	advcl	_	_
+32	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	33	det	_	_
+33	ruines	ruine	NOUN	_	Number=Plur	31	obj	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Partout	partout	ADV	_	_	9	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	deux	deux	NUM	_	_	5	nummod	_	_
+4	petites	petit	ADJ	_	Gender=Fem|Number=Plur	5	amod	_	_
+5	maisons	maison	NOUN	_	Number=Plur	9	nsubj:pass	_	_
+6	en	en	ADP	_	_	7	case	_	_
+7	briques	brique	NOUN	_	Number=Plur	5	nmod	_	_
+8	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux:pass	_	_
+9	construites	construire	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+10	avec	avec	ADP	_	_	12	case	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	matériaux	matériau	NOUN	_	Number=Plur	9	obl:mod	_	_
+13	récupérés	récupérer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	12	acl	_	_
+14	sur	sur	ADP	_	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	chantiers	chantier	NOUN	_	Number=Plur	13	obl:mod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	débléement	débléement	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
+4	n'	ne	ADV	_	Polarity=Neg	5	advmod	_	SpaceAfter=No
+5	existe	exister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	que	que	ADV	_	Polarity=Neg	9	advmod	_	_
+7	par	par	ADP	_	_	9	case	_	_
+8	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	port	port	NOUN	_	Number=Sing	5	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	et	et	CCONJ	_	_	14	cc	_	_
+12	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	SpaceAfter=No
+13	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	demandé	demander	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	conj	_	_
+15	à	à	ADP	_	_	16	case	_	_
+16	M.	monsieur	NOUN	_	Number=Sing	14	obl:arg	_	_
+17	Calais	Calais	PROPN	_	Number=Sing	16	flat:name	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	19	punct	_	_
+19	directeur	directeur	NOUN	_	Number=Sing	16	appos	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	port	port	NOUN	_	Number=Sing	19	nmod	_	_
+22	autonome	autonome	ADJ	_	Number=Sing	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	de	de	ADP	_	_	25	mark	_	_
+25	dresser	dresser	VERB	_	VerbForm=Inf	14	xcomp	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	bilan	bilan	NOUN	_	Number=Sing	25	obj	_	_
+28	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	29	det	_	_
+29	destructions	destruction	NOUN	_	Number=Plur	27	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Écoutez	écoutre	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	-le	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	obj	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	4	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	subi	subir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	117	117	NUM	_	_	6	nummod	_	_
+6	bombardements	bombardement	NOUN	_	Number=Plur	4	obj	_	_
+7	aériens	aérien	ADJ	_	Gender=Masc|Number=Plur	6	amod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	ville	ville	NOUN	_	Number=Sing	14	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	sur	sur	ADP	_	_	7	case	_	_
+6	19 500	19 500	NUM	_	_	7	nummod	_	_
+7	maisons	maison	NOUN	_	Number=Plur	14	obl:mod	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	habitation	habitation	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	_	_
+11	12 500	12 500	NUM	_	_	14	nsubj:pass	_	_
+12	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	_
+13	totalement	totalement	ADV	_	_	14	advmod	_	_
+14	détruites	détruire	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	19	punct	_	_
+16	2500	2500	NUM	_	_	19	nsubj:pass	_	_
+17	seulement	seulement	ADV	_	_	19	advmod	_	_
+18	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux:pass	_	_
+19	atteints	atteindre	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	14	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	6	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	port	port	NOUN	_	Number=Sing	6	nsubj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	surtout	surtout	ADV	_	_	6	advmod	_	_
+6	souffert	souffer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	destructions	destruction	NOUN	_	Number=Plur	6	obj	_	_
+9	que	que	PRON	_	PronType=Rel	13	obj	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	Allemands	allemand	NOUN	_	Number=Plur	13	nsubj	_	_
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	effectuées	effectuer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	8	acl:relcl	_	_
+14	avant	avant	ADP	_	_	16	case	_	_
+15	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+16	édition	édition	NOUN	_	Number=Sing	13	obl:mod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	8	nsubj	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+4	sur	sur	ADP	_	_	6	case	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	continent	continent	NOUN	_	Number=Sing	8	obl:mod	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	port	port	NOUN	_	Number=Sing	0	root	_	_
+9	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+10	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	subi	subir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	acl:relcl	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+13	plus	plus	ADV	_	_	14	advmod	_	_
+14	graves	grave	ADJ	_	Number=Plur	15	amod	_	_
+15	dommages	dommage	NOUN	_	Number=Plur	11	obj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ceux-ci	celui-ci	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	2	nsubj	_	_
+2	peuvent	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	être	être	AUX	_	VerbForm=Inf	4	aux:pass	_	_
+4	évalués	évaluer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	2	xcomp	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	10	10	NUM	_	_	7	nummod	_	_
+7	milliards	milliard	NOUN	_	Number=Plur	4	obl:arg	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	francs	franc	NOUN	_	Number=Plur	7	nmod	_	_
+10	environ	environ	ADV	_	_	7	advmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+2	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+3	bien	bien	ADV	_	_	4	advmod	_	_
+4	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	10	10	NUM	_	_	6	nummod	_	_
+6	milliards	milliard	NOUN	_	Number=Plur	4	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	dégâts	dégât	NOUN	_	Number=Plur	6	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	chenal	chenal	NOUN	_	Number=Sing	7	nsubj:pass	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	accès	accès	NOUN	_	_	2	nmod	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	7	aux:pass	_	_
+7	obstrué	obstruer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	par	par	ADP	_	_	10	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	sabordage	sabordage	NOUN	_	Number=Sing	7	obl:agent	_	_
+11	ou	ou	CCONJ	_	_	13	cc	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	coulage	coulage	NOUN	_	Number=Sing	10	conj	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	300	300	NUM	_	_	16	nummod	_	_
+16	navires	navire	NOUN	_	Number=Plur	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	28	punct	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+19	presque	presque	ADJ	_	Number=Sing	20	amod	_	_
+20	totalité	totalité	NOUN	_	Number=Sing	28	nsubj:pass	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	ponts	pont	NOUN	_	Number=Plur	20	appos	_	_
+23	et	et	CCONJ	_	_	25	cc	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	écluses	écluse	NOUN	_	Number=Plur	22	conj	_	_
+26	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+27	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	28	aux:pass	_	_
+28	détruite	détruire	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	7	conj	_	_
+29	ou	ou	CCONJ	_	_	30	cc	_	_
+30	endommagée	endommager	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	28	conj	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tous	tout	ADJ	_	Gender=Masc|Number=Plur	3	amod	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	quais	quai	NOUN	_	Number=Plur	8	nsubj:pass	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	marée	marée	NOUN	_	Number=Sing	3	nmod	_	_
+6	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+7	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	8	aux:pass	_	_
+8	rendus	rendre	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+9	inutilisables	inutilisable	ADJ	_	Number=Plur	8	xcomp	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	sur	sur	ADP	_	_	14	case	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+13	260	260	NUM	_	_	14	nummod	_	_
+14	grues	grue	NOUN	_	Number=Plur	8	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	quai	quai	NOUN	_	Number=Sing	14	nmod	_	_
+17	et	et	CCONJ	_	_	20	cc	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+19	17	17	NUM	_	_	20	nummod	_	_
+20	grues	grue	NOUN	_	Number=Plur	14	conj	_	_
+21	flottantes	flottant	ADJ	_	Gender=Fem|Number=Plur	20	amod	_	_
+22	que	que	PRON	_	PronType=Rel	23	obj	_	_
+23	comportait	comporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	20	acl:relcl	_	_
+24	avant	avant	ADP	_	_	26	case	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	guerre	guerre	NOUN	_	Number=Sing	23	obl:mod	_	_
+27	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	28	det	_	SpaceAfter=No
+28	outillage	outillage	NOUN	_	Number=Sing	23	nsubj	_	_
+29	public	public	ADJ	_	Gender=Masc|Number=Sing	28	amod	_	_
+30	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	port	port	NOUN	_	Number=Sing	28	nmod	_	_
+32	du	du	ADP	_	_	33	case	_	_
+33	Havre	Havre	PROPN	_	_	31	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	37	punct	_	_
+35	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	37	expl:subj	_	_
+36	ne	ne	ADV	_	Polarity=Neg	37	advmod	_	_
+37	subsistait	subsister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	parataxis	_	_
+38	plus	plus	ADV	_	Polarity=Neg	37	advmod	_	_
+39	à	à	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	Libération	Libération	PROPN	_	Gender=Fem|Number=Sing	37	obl:arg	_	_
+42	qu'	que	ADV	_	Polarity=Neg	44	advmod	_	SpaceAfter=No
+43	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	44	det	_	_
+44	ponton-gru	ponton-gru	NOUN	_	Number=Sing	37	nsubj	_	_
+45	de	de	ADP	_	_	47	case	_	_
+46	2	2	NUM	_	_	47	nummod	_	_
+47	tonnes	tonne	NOUN	_	Number=Plur	44	nmod	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+2	deux	deux	NUM	_	_	3	nummod	_	_
+3	tiers	tiers	NOUN	_	_	14	nsubj:pass	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	hangars	hangar	NOUN	_	Number=Plur	3	nmod	_	_
+6	et	et	CCONJ	_	_	8	cc	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	gares	gare	NOUN	_	Number=Plur	5	conj	_	_
+9	maritimes	maritime	ADJ	_	Number=Plur	8	amod	_	_
+10	à	à	ADP	_	_	11	case	_	_
+11	passager	passager	NOUN	_	Number=Sing	8	nmod	_	_
+12	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:pass	_	_
+13	totalement	totalement	ADV	_	_	14	advmod	_	_
+14	détruits	détruire	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	18	nsubj	_	_
+18	pensez	penser	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	14	conj	_	_
+19	bien	bien	ADV	_	_	18	advmod	_	_
+20	que	que	SCONJ	_	_	26	mark	_	_
+21	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	22	det	_	_
+22	travaux	travail	NOUN	_	Number=Plur	26	nsubj	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	restauration	restauration	NOUN	_	Number=Sing	22	nmod	_	_
+25	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	aux:tense	_	_
+26	rencontré	rencontrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	18	ccomp	_	_
+27	jusqu'	jusque	ADP	_	_	29	case	_	SpaceAfter=No
+28	à	à	ADP	_	ExtPos=ADV	29	case	_	_
+29	présent	présent	NOUN	_	Number=Sing	26	obl:mod	_	_
+30	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	32	det	_	SpaceAfter=No
+31	énormes	énorme	ADJ	_	Number=Plur	32	amod	_	_
+32	difficultés	difficulté	NOUN	_	Number=Plur	26	obj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	6	cc	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	période	période	NOUN	_	Number=Sing	6	nsubj	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	reconstruction	reconstruction	NOUN	_	Number=Sing	3	nmod	_	_
+6	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	de	de	ADP	_	_	9	mark	_	_
+8	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	expl:pass	_	SpaceAfter=No
+9	ouvrir	ouvrir	VERB	_	VerbForm=Inf	6	xcomp	_	_
+10	et	et	CCONJ	_	_	15	cc	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	centaines	centaine	NOUN	_	Number=Plur	15	nsubj	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	ouvriers	ouvrier	NOUN	_	Number=Plur	12	nmod	_	_
+15	travaillent	travailler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	conj	_	_
+16	dans	dans	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	immensité	immensité	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	port	port	NOUN	_	Number=Sing	18	nmod	_	_
+21	sur	sur	ADP	_	_	23	case	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	chantiers	chantier	NOUN	_	Number=Plur	15	obl:mod	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	débléement	débléement	NOUN	_	Number=Sing	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	28	punct	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	renflouement	renflouement	NOUN	_	Number=Sing	25	conj	_	_
+29	et	et	CCONJ	_	_	31	cc	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	reconstruction	reconstruction	NOUN	_	Number=Sing	25	conj	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Déjà	déjà	ADV	_	_	7	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	90	90	NUM	_	_	4	nummod	_	_
+4	épaves	épave	NOUN	_	Number=Plur	7	nsubj:pass	_	_
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	7	aux:pass	_	_
+7	relevés	relever	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	représentant	représenter	VERB	_	VerbForm=Part	7	advcl	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	tiers	tiers	NOUN	_	_	9	obj	_	_
+12	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	nombre	nombre	NOUN	_	Number=Sing	11	nmod	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	dixième	dixième	ADJ	_	Number=Sing	11	conj	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	tonnage	tonnage	NOUN	_	Number=Sing	16	orphan	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	bateaux	bateau	NOUN	_	Number=Plur	16	orphan	_	_
+21	coulés	couler	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	20	acl	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	à	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	fin	fin	NOUN	_	Number=Sing	20	obl:mod	_	_
+4	du	du	ADP	_	_	5	case	_	_
+5	mois	mois	NOUN	_	_	3	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	travaux	travail	NOUN	_	Number=Plur	20	nsubj:pass	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+10	plus	plus	ADV	_	_	11	advmod	_	_
+11	urgents	urgent	ADJ	_	Gender=Masc|Number=Plur	8	nmod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	rétablissement	rétablissement	NOUN	_	Number=Sing	8	nmod	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	écluses	écluse	NOUN	_	Number=Plur	13	nmod	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	18	det	_	_
+18	ponts	pont	NOUN	_	Number=Plur	15	conj	_	_
+19	seront	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	20	aux:pass	_	_
+20	achevés	achever	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	27	punct	_	_
+22	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	24	det	_	_
+23	nombreuses	nombreux	ADJ	_	Gender=Fem|Number=Plur	24	amod	_	_
+24	brèches	brèche	NOUN	_	Number=Plur	27	nsubj:pass	_	_
+25	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+26	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	27	aux:pass	_	_
+27	comblées	combler	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	20	conj	_	_
+28	dans	dans	ADP	_	_	30	case	_	_
+29	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	30	det	_	_
+30	quais	quai	NOUN	_	Number=Plur	27	obl:mod	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	48	punct	_	_
+32	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	poste	poste	NOUN	_	Number=Sing	48	nsubj:pass	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	300	300	NUM	_	_	36	nummod	_	_
+36	mètres	mètre	NOUN	_	Number=Plur	33	nmod	_	_
+37	de	de	ADP	_	_	38	case	_	_
+38	longueur	longueur	NOUN	_	Number=Sing	36	nmod	_	_
+39	permettant	permettre	VERB	_	VerbForm=Part	33	acl	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	réception	réception	NOUN	_	Number=Sing	39	obj	_	_
+42	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+43	grands	grand	ADJ	_	Gender=Masc|Number=Plur	44	amod	_	_
+44	paquets	paquet	NOUN	_	Number=Plur	41	nmod	_	_
+45	transatlantiques	transatlantique	ADJ	_	Number=Plur	44	amod	_	_
+46	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	48	aux:tense	_	_
+47	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	48	aux:pass	_	_
+48	reconstitué	reconstituer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	27	conj	_	SpaceAfter=No
+49	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	port	port	NOUN	_	Number=Sing	5	nsubj	_	_
+3	du	du	ADP	_	_	4	case	_	_
+4	Havre	Havre	PROPN	_	_	2	nmod	_	_
+5	dispose	disposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	actuellement	actuellement	ADV	_	_	5	advmod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	10 500	10 500	NUM	_	_	9	nummod	_	_
+9	mètres	mètre	NOUN	_	Number=Plur	5	obl:arg	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	quais	quai	NOUN	_	Number=Plur	9	nmod	_	_
+12	à	à	ADP	_	_	14	case	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	État	État	NOUN	_	Number=Sing	5	obl:mod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	2	cc	_	_
+2	quel	quel	ADJ	_	Gender=Masc|Number=Sing|PronType=Int	0	root	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	trafic	trafic	NOUN	_	Number=Sing	2	nsubj	_	_
+6	actuel	actuel	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	port	port	NOUN	_	Number=Sing	5	nmod	_	_
+9	du	du	ADP	_	_	10	case	_	_
+10	Havre	Havre	PROPN	_	_	8	nmod	_	_
+11	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Laissons	laisser	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	encore	encore	ADV	_	_	1	advmod	_	_
+3	une	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	fois	fois	NOUN	_	_	1	obl:mod	_	_
+5	parler	parler	VERB	_	VerbForm=Inf	1	xcomp	_	_
+6	M.	monsieur	NOUN	_	Number=Sing	5	obj	_	_
+7	Calais	Calais	PROPN	_	_	6	flat:name	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Actuellement	actuellement	ADV	_	_	16	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	port	port	NOUN	_	Number=Sing	16	nsubj	_	_
+5	du	du	ADP	_	_	6	case	_	_
+6	Havre	Havre	PROPN	_	_	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	désigné	désigner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	acl	_	_
+9	pour	pour	ADP	_	_	11	case	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	redéploiement	redéploiement	NOUN	_	Number=Sing	8	obl:mod	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	armées	armée	NOUN	_	Number=Plur	11	nmod	_	_
+14	américaines	américain	ADJ	_	Gender=Fem|Number=Plur	13	amod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	8	punct	_	_
+16	assure	assurer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	trafic	trafic	NOUN	_	Number=Sing	16	obj	_	_
+19	intense	intense	ADJ	_	Number=Sing	18	amod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	personnel	personnel	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Depuis	depuis	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	Libération	Libération	PROPN	_	Gender=Fem|Number=Sing	14	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	2	2	NUM	_	_	6	nummod	_	_
+6	millions	million	NOUN	_	Number=Plur	14	nsubj:pass	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	tonnes	tonne	NOUN	_	Number=Plur	6	nmod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	marchandises	marchandise	NOUN	_	Number=Plur	8	nmod	_	_
+11	militaires	militaire	ADJ	_	Number=Plur	10	amod	_	_
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+13	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	14	aux:pass	_	_
+14	déchargées	décharger	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	22	punct	_	_
+16	1	1	NUM	_	_	17	nummod	_	_
+17	million	million	NOUN	_	Number=Sing	22	nsubj:pass	_	_
+18	200 000	200 000	NUM	_	_	19	nummod	_	_
+19	hommes	homme	NOUN	_	Number=Plur	17	appos	_	_
+20	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	_
+21	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	22	aux:pass	_	_
+22	débarqués	débarquer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	14	conj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	27	punct	_	_
+24	Et	et	CCONJ	_	_	27	cc	_	_
+25	autant	autant	ADV	_	_	27	advmod	_	_
+26	en	en	ADP	_	_	27	case	_	_
+27	partie	partie	NOUN	_	Number=Sing	22	conj	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	à	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	fin	fin	NOUN	_	Number=Sing	12	obl:mod	_	_
+4	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	mois	mois	NOUN	_	_	3	nmod	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	février	février	NOUN	_	Number=Sing	5	nmod	_	_
+8	dernier	dernier	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	3	punct	_	_
+10	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	_
+11	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	reçu	recevoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+14	premiers	premier	ADJ	_	Gender=Masc|Number=Plur	15	amod	_	_
+15	navires	navire	NOUN	_	Number=Plur	12	obj	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	trafic	trafic	NOUN	_	Number=Sing	15	nmod	_	_
+18	civil	civil	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	dernier	dernier	ADJ	_	Gender=Masc|Number=Sing	6	nsubj	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	expl:pass	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	rapidement	rapidement	ADV	_	_	6	advmod	_	_
+6	accru	accroître	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	et	et	CCONJ	_	_	17	cc	_	_
+8	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	cours	cours	NOUN	_	_	17	obl:mod	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	mois	mois	NOUN	_	_	9	nmod	_	_
+12	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+13	octobre	octobre	NOUN	_	Number=Sing	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	9	punct	_	_
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+16	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	dépassé	dépasser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	conj	_	_
+18	250 000	250 000	NUM	_	_	19	nummod	_	_
+19	tonnes	tonne	NOUN	_	Number=Plur	17	obj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	25	punct	_	_
+21	c'est-à-dire	c'est-à-dire	CCONJ	_	_	25	cc	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	sixième	sixième	ADJ	_	Number=Sing	25	amod	_	_
+24	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	trafic	trafic	NOUN	_	Number=Sing	19	conj	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	28	det	_	SpaceAfter=No
+28	ensemble	ensemble	NOUN	_	Number=Sing	25	nmod	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	ports	port	NOUN	_	Number=Plur	28	nmod	_	_
+31	français	français	ADJ	_	Gender=Masc	30	amod	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	certain	certain	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+4	que	que	SCONJ	_	_	8	mark	_	_
+5	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+6	activité	activité	NOUN	_	Number=Sing	8	nsubj:pass	_	_
+7	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pass	_	SpaceAfter=No
+8	accroîtra	accroître	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	3	csubj	_	_
+9	notablement	notablement	ADV	_	_	8	advmod	_	_
+10	lorsque	lorsque	SCONJ	_	_	11	mark	_	_
+11	prendront	prendre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	8	advcl	_	_
+12	fin	fin	NOUN	_	Number=Sing	11	obj:lvc	_	_
+13	prochainement	prochainement	ADV	_	_	11	advmod	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	opérations	opération	NOUN	_	Number=Plur	11	obj	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	armée	armée	NOUN	_	Number=Sing	15	nmod	_	_
+19	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	18	amod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	32	punct	_	_
+21	auquel	auquel	PRON	_	PronType=Rel	32	obl:mod	_	_
+22	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+23	grande	grand	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	_
+24	partie	partie	NOUN	_	Number=Sing	32	nsubj:pass	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	installations	installation	NOUN	_	Number=Plur	24	nmod	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	29	det	_	_
+29	établissement	établissement	NOUN	_	Number=Sing	26	nmod	_	_
+30	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux:pass	_	_
+31	actuellement	actuellement	ADV	_	_	32	advmod	_	_
+32	affectée	affecter	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	15	acl:relcl	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	56	punct	_	_
+34	car	car	CCONJ	_	_	56	cc	_	_
+35	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	port	port	NOUN	_	Number=Sing	56	nsubj	_	_
+37	du	du	ADP	_	_	38	case	_	_
+38	Havre	Havre	PROPN	_	_	36	nmod	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	42	punct	_	_
+40	par	par	ADP	_	_	42	case	_	_
+41	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	42	det	_	_
+42	situation	situation	NOUN	_	Number=Sing	36	nmod	_	_
+43	géographique	géographique	ADJ	_	Number=Sing	42	amod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	47	punct	_	_
+45	par	par	ADP	_	_	47	case	_	_
+46	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	47	det	_	_
+47	profondeurs	profondeur	NOUN	_	Number=Plur	42	nmod	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	51	punct	_	_
+49	par	par	ADP	_	_	51	case	_	_
+50	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	51	det	_	_
+51	qualité	qualité	NOUN	_	Number=Sing	42	conj	_	_
+52	de	de	ADP	_	_	54	case	_	_
+53	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	54	det	_	_
+54	travail	travail	NOUN	_	Number=Sing	51	nmod	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	42	punct	_	_
+56	conserve	conserver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	conj	_	_
+57	tout	tout	ADJ	_	Gender=Masc|Number=Sing	59	amod	_	_
+58	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	59	det	_	_
+59	pouvoir	pouvoir	NOUN	_	Number=Sing	56	obj	_	_
+60	d'	de	ADP	_	_	61	case	_	SpaceAfter=No
+61	attraction	attraction	NOUN	_	Number=Sing	59	nmod	_	_
+62	sur	sur	ADP	_	_	64	case	_	_
+63	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	64	det	_	_
+64	trafic	trafic	NOUN	_	Number=Sing	56	obl:mod	_	_
+65	maritime	maritime	ADJ	_	Number=Sing	64	amod	_	SpaceAfter=No
+66	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	3	iobj	_	_
+3	reste	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	question	question	NOUN	_	Number=Sing	3	obj	_	_
+7	à	à	ADP	_	_	9	mark	_	_
+8	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	9	obj	_	_
+9	poser	poser	VERB	_	VerbForm=Inf	6	acl	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourriez	pouvoir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	1	nsubj	_	_
+3	m'	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No
+4	autoriser	autoriser	VERB	_	VerbForm=Inf	1	xcomp	_	_
+5	à	à	ADP	_	_	6	mark	_	_
+6	pénétrer	pénétrer	VERB	_	VerbForm=Inf	4	xcomp	_	_
+7	avec	avec	ADP	_	_	9	case	_	_
+8	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	9	det	_	_
+9	micro	micro	NOUN	_	Number=Sing	6	obl:mod	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	intérieur	intérieur	NOUN	_	Number=Sing	6	obl:mod	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	port	port	NOUN	_	Number=Sing	12	nmod	_	_
+15	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	reparandum	_	_
+2	certainement	certainement	ADV	_	_	6	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	et	et	CCONJ	_	_	6	cc	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	appeler	appeler	VERB	_	VerbForm=Inf	6	xcomp	_	_
+8	tout	tout	ADV	_	ExtPos=ADV	10	advmod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	suite	suite	NOUN	_	Number=Sing	7	obl:mod	_	_
+11	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	obj	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	14	det	_	_
+14	ingénieurs	ingénieur	NOUN	_	Number=Plur	11	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	M.	monsieur	NOUN	_	Number=Sing	11	appos	_	_
+17	Pouyol	Pouyol	PROPN	_	_	16	flat:name	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	21	punct	_	_
+19	qui	qui	PRON	_	PronType=Rel	21	nsubj	_	_
+20	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	21	obj	_	_
+21	pilotera	piloter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	11	acl:relcl	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+2	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	commencé	commencer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	visite	visite	NOUN	_	Number=Sing	3	obj	_	_
+6	en	en	ADP	_	_	7	mark	_	_
+7	venant	venir	VERB	_	VerbForm=Part	3	advcl	_	_
+8	devant	devant	ADP	_	_	10	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	bassin	bassin	NOUN	_	Number=Sing	7	obl:arg	_	_
+11	de	de	ADP	_	_	14	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	Grande	grand	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	Marée	marée	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	non	non	ADV	_	Polarity=Neg	17	advmod	_	_
+17	loin	loin	ADV	_	_	7	advmod	_	_
+18	de	de	ADP	_	_	21	case	_	_
+19	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+20	ancienne	ancien	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	_
+21	gare	gare	NOUN	_	Number=Sing	17	obl:arg	_	_
+22	transatlantique	transatlantique	ADJ	_	Number=Sing	21	amod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sur	sur	ADP	_	_	3	case	_	_
+2	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	droite	droite	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	_
+6	avons	avoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	large	large	NOUN	_	Number=Sing	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	en	en	ADP	_	ExtPos=ADV	11	case	_	_
+11	face	face	NOUN	_	Number=Sing	6	obl:mod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	11	nmod	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	estuaire	estuaire	NOUN	_	Number=Sing	8	appos	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	Seine	Seine	PROPN	_	Gender=Fem|Number=Sing	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+2	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	franchi	franchir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	avec	avec	ADP	_	_	7	case	_	_
+5	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+6	petit	petit	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+7	canneau	canneau	NOUN	_	Number=Sing	3	obl:mod	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+9	quelques	quelque	DET	_	Number=Plur|PronType=Ind	10	det	_	_
+10	mètres	mètre	NOUN	_	Number=Plur	3	obj	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	13	obj	_	_
+13	séparent	séparer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	bord	bord	NOUN	_	Number=Sing	13	obl:mod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	bord	bord	NOUN	_	Number=Sing	13	obl:mod	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	quais	quai	NOUN	_	Number=Plur	18	nmod	_	_
+21	et	et	CCONJ	_	_	22	cc	_	_
+22	boulets	boulet	NOUN	_	Number=Plur	20	conj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	et	et	CCONJ	_	_	26	cc	_	_
+25	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	26	nsubj	_	_
+26	sommes	être	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	_
+27	sur	sur	ADP	_	_	29	case	_	_
+28	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+29	ponton	ponton	NOUN	_	Number=Sing	26	obl:arg	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	32	punct	_	_
+31	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	ponton	ponton	NOUN	_	Number=Sing	26	obl:arg	_	_
+33	de	de	ADP	_	_	34	case	_	_
+34	chantier	chantier	NOUN	_	Number=Sing	32	nmod	_	_
+35	de	de	ADP	_	_	36	case	_	_
+36	renflouement	renflouement	NOUN	_	Number=Sing	34	nmod	_	_
+37	d'	de	ADP	_	_	38	case	_	SpaceAfter=No
+38	épaves	épave	NOUN	_	Number=Plur	36	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	demandons	demander	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	immédiatement	immédiatement	ADV	_	_	2	advmod	_	_
+4	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	chef	chef	NOUN	_	Number=Sing	2	obj	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
+8	chantier	chantier	NOUN	_	Number=Sing	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+12	M.	monsieur	NOUN	_	Number=Sing	5	acl:relcl	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	ingénieur	ingénieur	NOUN	_	Number=Sing	12	appos	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	Vogue	Vogue	PROPN	_	_	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	12	punct	_	_
+18	de	de	ADP	_	_	20	mark	_	_
+19	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	20	iobj	_	_
+20	dire	dire	VERB	_	VerbForm=Inf	2	xcomp	_	_
+21	à	à	ADP	_	_	22	case	_	_
+22	quoi	quoi	PRON	_	PronType=Int	23	obl:arg	_	_
+23	consiste	consister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	ccomp	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	travail	travail	NOUN	_	Number=Sing	23	nsubj	_	_
+26	qu'	que	PRON	_	PronType=Rel	29	obj	_	SpaceAfter=No
+27	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	29	nsubj	_	_
+28	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	29	aux:tense	_	_
+29	entrepris	entreprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	25	acl:relcl	_	_
+30	en	en	ADP	_	_	32	case	_	_
+31	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	32	det	_	_
+32	moment	moment	NOUN	_	Number=Sing	29	obl:mod	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	principalement	principalement	ADV	_	_	5	advmod	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	dégager	dégager	VERB	_	VerbForm=Inf	0	root	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	épave	épave	NOUN	_	Number=Sing	5	obj	_	_
+8	qui	qui	PRON	_	PronType=Rel	11	nsubj:pass	_	_
+9	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:pass	_	_
+10	complètement	complètement	ADV	_	_	11	advmod	_	_
+11	couvert	couvert	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	7	acl:relcl	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	débris	débris	NOUN	_	Number=Plur	11	obl:arg	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	quai	quai	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	de	de	ADP	_	_	19	case	_	_
+18	ces	ce	DET	_	Number=Plur|PronType=Dem	19	det	_	_
+19	débris	débris	NOUN	_	Number=Plur	13	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	épave	épave	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj:pass	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
+7	formée	former	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	4	acl:relcl	_	_
+8	par	par	ADP	_	_	9	case	_	_
+9	quoi	quoi	PRON	_	PronType=Int	7	obl:arg	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	chalutier	chalutier	NOUN	_	Number=Sing	0	root	_	_
+6	transformé	transformer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	acl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+9	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+10	à	à	ADP	_	ExtPos=ADV	13	advmod	_	_
+11	peu	peu	ADV	_	_	10	fixed	_	_
+12	près	près	ADV	_	_	10	fixed	_	_
+13	50	50	NUM	_	_	14	nummod	_	_
+14	mètres	mètre	NOUN	_	Number=Plur	9	obj	_	_
+15	longs	long	ADJ	_	Gender=Masc|Number=Plur	14	amod	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	8	8	NUM	_	_	18	nummod	_	_
+18	mètres	mètre	NOUN	_	Number=Plur	14	conj	_	_
+19	larges	large	ADJ	_	Number=Plur	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	qui	qui	PRON	_	PronType=Int	4	nsubj:pass	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	coulé	couler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	par	par	ADP	_	_	7	case	_	_
+6	quelle	quel	DET	_	Gender=Fem|Number=Sing|PronType=Int	7	det	_	_
+7	profondeur	profondeur	NOUN	_	Number=Sing	4	obl:mod	_	_
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Qui	qui	PRON	_	PronType=Int	3	nsubj:pass	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:pass	_	_
+3	coulé	couler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	profondeur	profondeur	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	20	20	NUM	_	_	9	nummod	_	_
+9	mètres	mètre	NOUN	_	Number=Plur	6	nmod	_	_
+10	environ	environ	ADV	_	_	14	advmod	_	_
+11	à	à	ADP	_	_	14	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	pleine	plein	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	mer	mer	NOUN	_	Number=Sing	3	obl:mod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	20	20	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	advmod	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+3	essayez	essayer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	maintenant	maintenant	ADV	_	_	3	advmod	_	_
+5	de	de	ADP	_	_	7	mark	_	_
+6	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	7	obj	_	SpaceAfter=No
+7	élinguer	élinguer	VERB	_	VerbForm=Inf	3	xcomp	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	c'est-à-dire	c'est-à-dire	CCONJ	_	_	12	cc	_	_
+10	de	de	ADP	_	_	12	mark	_	_
+11	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	12	obj	_	SpaceAfter=No
+12	accrocher	accrocher	VERB	_	VerbForm=Inf	7	conj	_	_
+13	par	par	ADP	_	_	15	case	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	front	front	NOUN	_	Number=Sing	12	obl:arg	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	d'	de	ADP	_	_	4	mark	_	SpaceAfter=No
+4	approcher	approcher	VERB	_	VerbForm=Inf	0	root	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	cage	cage	NOUN	_	Number=Sing	4	obj	_	_
+7	d'	de	ADP	_	_	8	case	_	SpaceAfter=No
+8	hélisse	hélisse	NOUN	_	Number=Sing	6	nmod	_	_
+9	pour	pour	ADP	_	_	10	mark	_	_
+10	passer	passer	VERB	_	VerbForm=Inf	4	advcl	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	élingues	élingue	NOUN	_	Number=Plur	10	obj	_	_
+13	là-dedans	là-dedans	ADV	_	_	10	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	pour	pour	ADP	_	_	16	mark	_	_
+16	soulager	soulager	VERB	_	VerbForm=Inf	10	conj	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	arrière	arrière	NOUN	_	Number=Sing	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	21	punct	_	_
+20	pour	pour	ADP	_	_	21	mark	_	_
+21	passer	passer	VERB	_	VerbForm=Inf	10	conj	_	_
+22	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	24	det	_	SpaceAfter=No
+23	autres	autre	ADJ	_	Number=Plur	24	amod	_	_
+24	élingues	élingue	NOUN	_	Number=Plur	21	obj	_	_
+25	pour	pour	ADP	_	_	26	mark	_	_
+26	élinguer	élinguer	VERB	_	VerbForm=Inf	21	advcl	_	_
+27	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	bateau	bateau	NOUN	_	Number=Sing	26	obj	_	_
+29	entier	entier	ADJ	_	Gender=Masc|Number=Sing	28	amod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dites	dire	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	reparandum	_	SpaceAfter=No
+2	-moi	moi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	1	iobj	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+5	vois	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No
+7	à	à	ADP	_	_	8	case	_	_
+8	côté	côté	NOUN	_	Number=Sing	13	obl:mod	_	_
+9	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	ponton	ponton	NOUN	_	Number=Sing	8	nmod:appos	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	8	punct	_	_
+12	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	13	nsubj	_	_
+13	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	ccomp	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	barcasses	barcasse	NOUN	_	Number=Plur	13	obj	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	scaphandriers	scaphandrier	NOUN	_	Number=Plur	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	combien	combien	ADV	_	PronType=Int	2	obj	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	scaphandriers	scaphandrier	NOUN	_	Number=Plur	3	obl:arg	_	_
+6	avec	avec	ADP	_	_	7	case	_	_
+7	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	5	nmod	_	_
+8	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	3	expl:comp	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	4	4	NUM	_	_	5	nummod	_	_
+5	scaphandriers	scaphandrier	NOUN	_	Number=Plur	3	obj	_	_
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+7	travaillent	travailler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+8	ici	ici	ADV	_	_	7	advmod	_	_
+9	actuellement	actuellement	ADV	_	_	7	advmod	_	_
+10	et	et	CCONJ	_	_	13	cc	_	_
+11	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj:pass	_	_
+12	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	aux:pass	_	_
+13	obligé	obliger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	conj	_	_
+14	de	de	ADP	_	_	15	mark	_	_
+15	dégager	dégager	VERB	_	VerbForm=Inf	13	xcomp	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	pont	pont	NOUN	_	Number=Sing	15	obj	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	bateau	bateau	NOUN	_	Number=Sing	17	nmod	_	_
+20	à	à	ADP	_	_	22	case	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	main	main	NOUN	_	Number=Sing	15	obl:mod	_	_
+23	à	à	ADP	_	ExtPos=ADV	15	advmod	_	_
+24	cause	cause	NOUN	_	Number=Sing	23	fixed	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	munitions	munition	NOUN	_	Number=Plur	23	obl:arg	_	_
+27	qui	qui	PRON	_	PronType=Rel	28	nsubj	_	_
+28	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	acl:relcl	_	_
+29	dessus	dessus	ADV	_	_	28	advmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	comment	comment	ADV	_	PronType=Int	4	advmod	_	_
+3	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	présentent	présenter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	épave	épave	NOUN	_	Number=Sing	4	nsubj	_	_
+7	par	par	ADP	_	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	fond	fond	NOUN	_	Number=Sing	4	obl:mod	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	couché	coucher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	droit	droit	ADJ	_	Gender=Masc|Number=Sing	4	obj	_	_
+6	dessus	dessus	ADV	_	_	4	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj:pass	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	recouvert	recouvrir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	par	par	ADP	_	_	6	case	_	_
+6	quoi	quoi	PRON	_	PronType=Int	4	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	par	par	ADP	_	_	9	case	_	_
+9	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	4	obl:mod	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-50
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	ExtPos=INTJ	6	discourse	_	_
+2	non	non	ADV	_	Polarity=Neg	6	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj:pass	_	_
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	_
+6	recouvert	recouvrir	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+7	par	par	ADP	_	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	quai	quai	NOUN	_	Number=Sing	6	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	par	par	ADP	_	_	13	case	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	débris	débris	NOUN	_	_	6	obl:arg	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	quai	quai	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-51
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Par	par	ADP	_	_	3	case	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	débris	débris	NOUN	_	_	24	obl:mod	_	_
+4	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	quai	quai	NOUN	_	Number=Sing	3	nmod	_	_
+6	qui	qui	PRON	_	PronType=Rel	9	reparandum	_	SpaceAfter=No
+7	...	...	PUNCT	_	_	6	punct	_	_
+8	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	quai	quai	NOUN	_	Number=Sing	5	appos	_	_
+10	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	tombé	tomber	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	acl:relcl	_	_
+13	dessus	dessus	ADV	_	_	12	advmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	24	punct	_	_
+15	et	et	CCONJ	_	ExtPos=CCONJ	24	cc	_	_
+16	puis	puis	CCONJ	_	_	15	fixed	_	_
+17	en	en	ADP	_	ExtPos=ADV	18	case	_	_
+18	plus	plus	ADV	_	_	24	advmod	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	18	obl:arg	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	18	punct	_	_
+22	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	24	expl:subj	_	_
+23	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	24	expl:comp	_	_
+24	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	rampe	rampe	NOUN	_	Number=Sing	24	obj	_	_
+27	à	à	ADP	_	_	28	case	_	_
+28	canard	canard	NOUN	_	Number=Sing	26	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	31	punct	_	_
+30	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	rampe	rampe	NOUN	_	Number=Sing	26	conj	_	_
+32	pour	pour	ADP	_	_	34	case	_	_
+33	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	débarquement	débarquement	NOUN	_	Number=Sing	31	nmod	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	24	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-52
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	autoramphibiens	autoramphibien	NOUN	_	_	27	dislocated	_	_
+3	américains	américain	ADJ	_	Gender=Masc	2	amod	_	_
+4	qu'	que	PRON	_	PronType=Rel	7	obj	_	SpaceAfter=No
+5	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	7	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	mis	mettre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+8	dessus	dessus	ADV	_	_	7	advmod	_	_
+9	et	et	CCONJ	_	_	12	cc	_	_
+10	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+11	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	tombés	tomber	VERB	_	VerbForm=Part|Voice=Act	7	conj	_	_
+13	en	en	ADP	_	_	15	case	_	_
+14	plein	plein	ADJ	_	Gender=Masc	15	amod	_	_
+15	justement	justement	ADV	_	_	12	advmod	_	_
+16	sur	sur	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	épave	épave	NOUN	_	_	12	obl:mod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	2	punct	_	_
+20	alors	alors	ADV	_	_	23	advmod	_	_
+21	tous	tout	ADJ	_	Gender=Masc	23	amod	_	_
+22	ces	ce	DET	_	Number=Plur|PronType=Dem	23	det	_	_
+23	déblés	déblé	NOUN	_	_	27	dislocated	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	23	punct	_	_
+25	nous	nous	PRON	_	Case=Nom|Emph=No|PronType=Prs	27	nsubj:pass	_	_
+26	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	27	aux:pass	_	_
+27	obligés	obliger	VERB	_	VerbForm=Part|Voice=Pass	0	root	_	_
+28	de	de	ADP	_	_	30	mark	_	_
+29	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|PronType=Prs	30	obj	_	_
+30	enlever	enlever	VERB	_	VerbForm=Inf	27	xcomp	_	_
+31	à	à	ADP	_	_	33	case	_	_
+32	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	33	det	_	SpaceAfter=No
+33	air	air	NOUN	_	_	30	obl:arg	_	_
+34	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	35	det	_	_
+35	Nîmes	Nîmes	PROPN	_	_	30	obl:mod	_	_
+36	Susson	Susson	PROPN	_	_	35	flat:name	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	27	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-53
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	expl:subj	_	_
+2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	5	mark	_	_
+4	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+5	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+6	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No
+7	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	rampe	rampe	NOUN	_	Number=Sing	13	nsubj	_	_
+9	à	à	ADP	_	_	10	case	_	_
+10	canard	canard	NOUN	_	Number=Sing	8	nmod	_	_
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	sorte	sorte	NOUN	_	Number=Sing	5	ccomp	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	route	route	NOUN	_	Number=Sing	13	nmod	_	_
+16	en	en	ADP	_	_	17	case	_	_
+17	pente	pente	NOUN	_	Number=Sing	15	nmod	_	_
+18	douce	doux	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	partant	partir	VERB	_	VerbForm=Part	13	acl:relcl	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	niveau	niveau	NOUN	_	Number=Sing	20	obj	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	eau	eau	NOUN	_	Number=Sing	22	nmod	_	_
+26	aboutit	aboutir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+27	en	en	ADP	_	ExtPos=ADV	28	case	_	_
+28	face	face	NOUN	_	Number=Sing	26	obl:mod	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	28	nmod	_	_
+31	à	à	ADP	_	_	33	case	_	_
+32	une	un	NUM	_	Gender=Fem	33	nummod	_	_
+33	cinquantaine	cinquantaine	NOUN	_	Number=Sing	26	obl:mod	_	_
+34	de	de	ADP	_	_	35	case	_	_
+35	mètres	mètre	NOUN	_	Number=Plur	33	nmod	_	_
+36	jusqu'	jusque	ADP	_	_	38	case	_	SpaceAfter=No
+37	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	38	det	_	_
+38	terres	terre	NOUN	_	Number=Plur	33	nmod	_	_
+39	pleins	plein	ADJ	_	Gender=Masc|Number=Plur	38	amod	_	_
+40	où	où	PRON	_	PronType=Rel	42	iobj	_	_
+41	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	42	expl:pv	_	_
+42	trouvait	trouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	acl:relcl	_	_
+43	autrefois	autrefois	ADV	_	_	42	advmod	_	_
+44	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	45	det	_	_
+45	hangars	hangar	NOUN	_	Number=Plur	42	nsubj:pass	_	SpaceAfter=No
+46	,	,	PUNCT	_	_	48	punct	_	_
+47	mais	mais	CCONJ	_	_	48	cc	_	_
+48	terres	terre	NOUN	_	Number=Plur	45	conj	_	_
+49	pleins	plein	ADJ	_	Gender=Masc|Number=Plur	48	amod	_	_
+50	qui	qui	PRON	_	PronType=Rel	54	nsubj:pass	_	_
+51	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	aux:pass	_	_
+52	aujourd'hui	aujourd'hui	ADV	_	_	54	advmod	_	_
+53	totalement	totalement	ADV	_	_	54	advmod	_	_
+54	dévastée	dévaster	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	48	acl:relcl	_	SpaceAfter=No
+55	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-54
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	_
+4	que	que	SCONJ	_	_	6	mark	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	pourrais	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	voir	voir	VERB	_	VerbForm=Inf	6	xcomp	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	M.	monsieur	NOUN	_	Number=Sing	7	obj	_	_
+10	de	de	PROPN	_	_	9	flat:name	_	_
+11	Vogue	Vogue	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	appos	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	vos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	17	det	_	_
+17	scaphandriers	scaphandrier	NOUN	_	Number=Plur	14	nmod	_	_
+18	lorsqu'	lorsque	SCONJ	_	_	20	mark	_	SpaceAfter=No
+19	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	_
+20	sort	sortir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	_
+21	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-55
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-56
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	8	cc	_	_
+2	auparavant	auparavant	ADV	_	_	8	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	dites-moi	dites-moi	INTJ	_	_	8	discourse	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	en	en	ADP	_	_	7	case	_	_
+7	quoi	quoi	PRON	_	PronType=Int	8	obl:arg	_	_
+8	consiste	consister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
+10	jet	jet	NOUN	_	Number=Sing	8	nsubj	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	matériaux	matériau	NOUN	_	Number=Plur	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	vases	vase	NOUN	_	Number=Plur	12	conj	_	_
+16	qui	qui	PRON	_	PronType=Rel	17	nsubj	_	_
+17	sortent	sortir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
+18	par	par	ADP	_	_	20	case	_	_
+19	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	20	det	_	_
+20	espèce	espèce	NOUN	_	Number=Sing	17	obl:arg	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	gros	gros	ADJ	_	Gender=Masc	23	amod	_	_
+23	duyau	duyau	NOUN	_	Number=Sing	20	nmod	_	_
+24	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-57
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	suisson	suisson	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+6	enlève	enlever	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	briques	brique	NOUN	_	Number=Plur	6	obj	_	_
+9	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+10	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+11	sur	sur	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	épave	épave	NOUN	_	Number=Sing	10	obl:arg	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	à	à	ADP	_	ExtPos=ADV	16	case	_	_
+16	côté	côté	NOUN	_	Number=Sing	10	obl:mod	_	_
+17	de	de	ADP	_	_	19	case	_	_
+18	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	épave	épave	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	23	punct	_	_
+21	qui	qui	PRON	_	PronType=Rel	23	nsubj	_	_
+22	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	23	iobj	_	_
+23	permet	permettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	_
+24	d'	de	ADP	_	_	25	mark	_	SpaceAfter=No
+25	atteindre	atteindre	VERB	_	VerbForm=Inf	23	xcomp	_	_
+26	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+27	cage	cage	NOUN	_	Number=Sing	25	obj	_	_
+28	d'	de	ADP	_	_	29	case	_	SpaceAfter=No
+29	Élysse	Élysse	PROPN	_	_	27	nmod	_	_
+30	pour	pour	ADP	_	_	31	mark	_	_
+31	mettre	mettre	VERB	_	VerbForm=Inf	25	advcl	_	_
+32	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	33	det	_	_
+33	élingues	élingue	NOUN	_	Number=Plur	31	obj	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-58
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+3	aspirez	aspirer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ces	ce	DET	_	Number=Plur|PronType=Dem	5	det	_	_
+5	matériaux	matériau	NOUN	_	Number=Plur	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	ces	ce	DET	_	Number=Plur|PronType=Dem	8	det	_	_
+8	débris	débris	NOUN	_	Number=Plur	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	moyen	moyen	NOUN	_	Number=Sing	3	obl:mod	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	air	air	NOUN	_	Number=Sing	11	nmod	_	_
+15	comprimé	comprimé	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	_
+16	que	que	PRON	_	PronType=Rel	18	obj	_	_
+17	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	18	nsubj	_	_
+18	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+19	là	là	ADV	_	_	18	advmod	_	_
+20	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-59
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	de	de	ADP	_	ExtPos=DET	5	det	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	3	fixed	_	SpaceAfter=No
+5	air	air	NOUN	_	Number=Sing	0	root	_	_
+6	comprimé	comprimé	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+9	chasse	chasser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	eau	eau	NOUN	_	Number=Sing	9	obj	_	_
+12	et	et	CCONJ	_	_	14	cc	_	_
+13	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+14	aspirent	aspirer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	briques	brique	NOUN	_	Number=Plur	14	obj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-60
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	voulez	vouloir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+5	me	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	6	obj	_	_
+6	conduire	conduire	VERB	_	VerbForm=Inf	3	xcomp	_	_
+7	auprès	auprès	ADV	_	_	6	advmod	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	10	det	_	_
+10	scaphandrier	scaphandrier	NOUN	_	Number=Sing	7	obl:arg	_	_
+11	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-61
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No
+2	aimerais	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	15	reparandum	_	_
+3	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	obj	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	sort	sortir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	15	punct	_	_
+7	là	là	ADV	_	_	15	advmod	_	_
+8	précisément	précisément	ADV	_	_	7	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	tenez	tenir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	15	discourse	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	10	punct	_	_
+12	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	15	nsubj	_	SpaceAfter=No
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	moment	moment	NOUN	_	Number=Sing	0	root	_	_
+16	d'	de	ADP	_	_	18	mark	_	SpaceAfter=No
+17	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	18	iobj	_	_
+18	profiter	profiter	VERB	_	VerbForm=Inf	15	acl	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-62
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	voici	voici	NOUN	_	Number=Sing	0	root	_	_
+3	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+5	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	6	det	_	_
+6	casque	casque	NOUN	_	Number=Sing	4	obj	_	_
+7	sur	sur	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	tête	tête	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-63
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	_
+2	monsieur	monsieur	NOUN	_	Number=Sing	1	dep	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-64
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-65
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dites	dire	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	-moi	moi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	1	iobj	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	quelle	quel	ADJ	_	Gender=Fem|Number=Sing|PronType=Int	1	conj	_	_
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+6	d'	de	ADP	_	ExtPos=ADV	4	advmod	_	SpaceAfter=No
+7	abord	abord	NOUN	_	Number=Sing	6	fixed	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	sensation	sensation	NOUN	_	Number=Sing	4	nsubj	_	_
+10	que	que	PRON	_	PronType=Rel	12	obj	_	_
+11	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	12	nsubj	_	_
+12	éprouvez	éprouver	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+13	quand	quand	SCONJ	_	_	15	mark	_	_
+14	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	15	nsubj	_	_
+15	rentrez	rentrer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	12	advcl	_	_
+16	dans	dans	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	eau	eau	NOUN	_	Number=Sing	15	obl:arg	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	24	punct	_	_
+20	puis	puis	CCONJ	_	_	24	cc	_	_
+21	quand	quand	SCONJ	_	_	24	mark	_	_
+22	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	24	nsubj	_	_
+23	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	24	iobj	_	_
+24	sortez	sortir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	15	conj	_	_
+25	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-66
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quand	quand	SCONJ	_	_	3	mark	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+3	rentre	rentrer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	advcl	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	eau	eau	NOUN	_	Number=Sing	3	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	3	punct	_	_
+8	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	_
+9	sens	sentir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	que	que	SCONJ	_	_	14	mark	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	eau	eau	NOUN	_	Number=Sing	14	nsubj	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	9	ccomp	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	22	punct	_	_
+16	seulement	seulement	ADV	_	_	22	advmod	_	_
+17	quand	quand	SCONJ	_	_	19	mark	_	_
+18	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	_
+19	sors	sortir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	22	advcl	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	19	punct	_	_
+21	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	22	nsubj	_	SpaceAfter=No
+22	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	conj	_	_
+23	très	très	ADV	_	_	24	advmod	_	_
+24	fort	fort	ADV	_	_	22	advmod	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	main	main	NOUN	_	Number=Sing	22	obj	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-67
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	9	discourse	_	_
+2	oui	oui	INTJ	_	_	9	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	parce	parce	ADV	_	ExtPos=SCONJ	9	mark	_	_
+5	que	que	SCONJ	_	_	4	fixed	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	eau	eau	NOUN	_	_	9	nsubj	_	_
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+9	froide	froid	ADJ	_	Gender=Fem	0	root	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	évidemment	évidemment	ADV	_	_	9	discourse	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-68
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	eau	eau	NOUN	_	Number=Sing	6	nsubj	_	_
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	12	punct	_	_
+8	seulement	seulement	ADV	_	_	12	advmod	_	_
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	SpaceAfter=No
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	air	air	NOUN	_	Number=Sing	6	conj	_	_
+13	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+14	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+15	plus	plus	ADV	_	_	16	advmod	_	_
+16	fort	fort	ADJ	_	Gender=Masc|Number=Sing	12	advcl:cleft	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-69
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	7	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	aujourd'hui	aujourd'hui	ADV	_	_	7	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	7	expl:comp	_	_
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	bise	bise	NOUN	_	Number=Sing	7	obj	_	_
+10	assez	assez	ADV	_	_	11	advmod	_	_
+11	fraîche	frais	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	n'	ne	ADV	_	Polarity=Neg	14	advmod	_	SpaceAfter=No
+14	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	parataxis	_	SpaceAfter=No
+15	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	_
+16	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	_
+17	?	?	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-70
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	_
+4	que	que	SCONJ	_	_	6	mark	_	_
+5	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	6	nsubj	_	_
+6	voyez	voir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	1	advcl:cleft	_	_
+7	par	par	ADP	_	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	fond	fond	NOUN	_	Number=Sing	6	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	exactement	exactement	ADV	_	_	1	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	en	en	ADP	_	_	15	case	_	_
+14	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	15	det	_	_
+15	moment	moment	NOUN	_	Number=Sing	1	obl:mod	_	_
+16	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-71
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	3	case	_	_
+2	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	moment	moment	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	vois	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	page	page	NOUN	_	Number=Sing	6	obj	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
+11	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	conj	_	_
+12	passer	passer	VERB	_	VerbForm=Inf	11	xcomp	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	élingues	élingue	NOUN	_	Number=Plur	12	obj	_	_
+15	dedans	dedans	ADV	_	_	14	advmod	_	_
+16	pour	pour	ADP	_	_	17	mark	_	_
+17	permettre	permettre	VERB	_	VerbForm=Inf	12	advcl	_	_
+18	de	de	ADP	_	_	20	mark	_	_
+19	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	_
+20	relever	relever	VERB	_	VerbForm=Inf	17	xcomp	_	_
+21	avec	avec	ADP	_	_	23	case	_	_
+22	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	chalon	chalon	NOUN	_	Number=Sing	20	obl:mod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-72
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	que	que	SCONJ	_	_	5	mark	_	_
+2	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	3	det	_	_
+3	amours	amour	NOUN	_	_	5	nsubj	_	_
+4	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	disponible	disponible	ADJ	_	_	0	root	_	_
+6	spécialement	spécialement	ADV	_	_	5	advmod	_	_
+7	vous	vous	PRON	_	Case=Acc|Emph=No|PronType=Prs	5	obl:mod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-73
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	3	obj	_	_
+3	remercie	remercier	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	8	punct	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+6	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	8	obj	_	_
+7	haï	haïr	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs	8	obl:mod	_	_
+8	tremble	trembler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	pauvre	pauvre	NOUN	_	Number=Sing	3	dislocated	_	_
+12	malheureux	malheureux	ADJ	_	Gender=Masc	11	orphan	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-74
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dites	dire	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	-moi	moi	PRON	_	Emph=No|Number=Sing|Person=2|PronType=Prs	1	iobj	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	monsieur	monsieur	NOUN	_	Number=Sing	1	vocative	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	Vogue	Vogue	PROPN	_	_	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	combien	combien	ADV	_	PronType=Int	9	advmod	_	_
+9	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	parataxis	_	SpaceAfter=No
+10	-il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	temps	temps	NOUN	_	_	9	obl:arg	_	_
+13	pour	pour	ADP	_	_	16	mark	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	combien	combien	ADV	_	PronType=Int	16	advmod	_	_
+16	pensez	penser	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	9	parataxis:insert	_	SpaceAfter=No
+17	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	16	nsubj	_	_
+18	qu'	que	SCONJ	_	_	21	mark	_	SpaceAfter=No
+19	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	expl:subj	_	_
+20	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	21	iobj	_	_
+21	faudra	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	16	ccomp	_	_
+22	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	23	det	_	_
+23	temps	temps	NOUN	_	_	21	obj	_	_
+24	pour	pour	ADP	_	_	25	mark	_	_
+25	sortir	sortir	VERB	_	VerbForm=Inf	21	advcl	_	_
+26	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	27	det	_	_
+27	épave	épave	NOUN	_	Number=Sing	25	obj	_	_
+28	?	?	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-75
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	travaillez	travailler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	là	là	ADV	_	_	2	advmod	_	_
+4	depuis	depuis	ADP	_	_	5	case	_	_
+5	combien	combien	ADV	_	PronType=Int	2	obl:mod	_	_
+6	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-76
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	_
+2	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	cop	_	_
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	6	obl:mod	_	_
+4	depuis	depuis	ADP	_	_	6	case	_	_
+5	deux	deux	NUM	_	_	6	nummod	_	_
+6	mois	mois	NOUN	_	_	0	root	_	_
+7	environ	environ	ADV	_	_	6	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-77
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	que	que	SCONJ	_	_	4	mark	_	_
+3	temps	temps	NOUN	_	_	4	obj	_	_
+4	pensez	penser	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+6	avoir	avoir	AUX	_	VerbForm=Inf	7	aux:tense	_	_
+7	terminé	terminer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	xcomp	_	_
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-78
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	_	7	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	encore	encore	ADV	_	_	7	advmod	_	_
+4	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	moins	moins	ADV	_	_	7	nmod	_	_
+6	deux	deux	NUM	_	_	7	nummod	_	_
+7	mois	mois	NOUN	_	_	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-79
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Eh	eh	INTJ	_	ExtPos=INTJ	5	discourse	_	_
+2	bien	bien	ADV	_	_	1	fixed	_	_
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+4	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	5	obj	_	_
+5	remercie	remercier	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-80
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	3	obj	_	_
+3	remercie	remercier	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-81
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ici	ici	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	_
+4	sommes	être	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	maintenant	maintenant	ADV	_	_	4	advmod	_	_
+6	dans	dans	ADP	_	_	8	case	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	chantier	chantier	NOUN	_	Number=Sing	4	obl:arg	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	démolition	démolition	NOUN	_	Number=Sing	8	nmod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	blocaux	blocal	NOUN	_	Number=Plur	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	18	punct	_	_
+14	car	car	CCONJ	_	_	18	cc	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	Boches	boche	NOUN	_	Number=Plur	18	nsubj	_	_
+17	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	18	aux:tense	_	_
+18	installé	installer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+19	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+20	nombreux	nombreux	ADJ	_	Gender=Masc	21	amod	_	_
+21	blocaux	blocal	NOUN	_	Number=Plur	18	obj	_	_
+22	sur	sur	ADP	_	_	24	case	_	_
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	port	port	NOUN	_	Number=Sing	18	obl:mod	_	_
+25	du	du	ADP	_	_	26	case	_	_
+26	Havre	Havre	PROPN	_	_	24	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	31	punct	_	_
+28	et	et	CCONJ	_	_	31	cc	_	_
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	expl:subj	_	_
+30	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	31	expl:comp	_	_
+31	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	conj	_	_
+32	une	un	NUM	_	Gender=Fem	33	nummod	_	_
+33	cinquantaine	cinquantaine	NOUN	_	Number=Sing	31	obj	_	_
+34	d'	de	ADP	_	_	35	case	_	SpaceAfter=No
+35	ouvriers	ouvrier	NOUN	_	Number=Plur	33	nmod	_	_
+36	qui	qui	PRON	_	PronType=Rel	37	nsubj	_	_
+37	travaillent	travailler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+38	à	à	ADP	_	_	39	mark	_	_
+39	démolir	démolir	VERB	_	VerbForm=Inf	37	xcomp	_	_
+40	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	39	obj	_	_
+41	que	que	PRON	_	PronType=Rel	45	obj	_	_
+42	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	43	det	_	_
+43	Boches	Boches	PROPN	_	Number=Plur	45	nsubj	_	_
+44	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	45	aux:tense	_	_
+45	construit	construire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	40	acl:relcl	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-82
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	m'	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No
+4	adresse	adresser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	_
+6	chefs	chef	NOUN	_	Number=Plur	4	obl:arg	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	chantier	chantier	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	case	_	_
+11	compromesses	compromesse	NOUN	_	Number=Plur	6	conj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-83
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pour	pour	ADP	_	_	3	mark	_	_
+2	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	3	iobj	_	_
+3	demander	demander	VERB	_	VerbForm=Inf	0	root	_	_
+4	quelles	quel	ADJ	_	Gender=Fem|Number=Plur|PronType=Int	3	ccomp	_	_
+5	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	caractéristiques	caractéristique	NOUN	_	Number=Plur	4	nsubj	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
+10	bloco	bloco	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	3	parataxis	_	_
+13	qui	qui	PRON	_	PronType=Rel	15	nsubj	_	_
+14	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	15	iobj	_	_
+15	paraît	paraître	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+16	avoir	avoir	VERB	_	VerbForm=Inf	15	xcomp	_	_
+17	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	dimension	dimension	NOUN	_	Number=Sing	16	obj	_	_
+19	d'	de	ADP	_	_	22	case	_	SpaceAfter=No
+20	environ	environ	ADV	_	_	21	advmod	_	_
+21	15	15	NUM	_	_	22	nummod	_	_
+22	mètres	mètre	NOUN	_	Number=Plur	18	nmod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	côté	côté	NOUN	_	Number=Sing	22	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-84
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	15	15	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-85
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	murs	mur	NOUN	_	Number=Plur	3	nsubj	_	_
+3	avaient	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Exc	5	det	_	_
+5	épaisseur	épaisseur	NOUN	_	Number=Sing	3	obj	_	_
+6	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-86
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	3	3	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-87
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	3	3	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	chaque	chaque	DET	_	Number=Sing|PronType=Ind	5	det	_	_
+5	côté	côté	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-88
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	3	3	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	chaque	chaque	DET	_	Number=Sing|PronType=Ind	5	det	_	_
+5	côté	côté	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-89
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	plafond	plafond	NOUN	_	Number=Sing	16	nsubj	_	_
+3	que	que	PRON	_	PronType=Rel	5	obj	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+5	vois	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+6	maintenant	maintenant	ADV	_	_	5	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	puisqu'	puisque	SCONJ	_	_	10	mark	_	SpaceAfter=No
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	voit	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	bâtiment	bâtiment	NOUN	_	Number=Sing	10	obj	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	coupe	coupe	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	10	punct	_	_
+16	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+17	2	2	NUM	_	_	18	nummod	_	_
+18	mètres	mètre	NOUN	_	Number=Plur	16	obj	_	_
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No
+20	épaisseur	épaisseur	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-90
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	2	2	NUM	_	_	2	nummod	_	_
+2	mètres	mètre	NOUN	_	Number=Plur	0	root	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	épaisseur	épaisseur	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-91
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sur	sur	ADP	_	_	3	case	_	_
+2	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	charpente	charpente	NOUN	_	Number=Sing	0	root	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	doubleté	doubleté	NOUN	_	Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-92
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	_
+4	oui	oui	INTJ	_	_	3	discourse	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-93
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	1	1	NUM	_	_	3	nummod	_	_
+3	mètre	mètre	NOUN	_	Number=Sing	0	root	_	_
+4	30	30	NUM	_	_	3	nummod	_	_
+5	de	de	ADP	_	_	6	mark	_	_
+6	rallier	rallier	VERB	_	VerbForm=Inf	3	acl	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-94
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	2	cc	_	_
+2	quel	quel	ADJ	_	Gender=Masc|Number=Sing|PronType=Int	0	root	_	SpaceAfter=No
+3	...	...	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-95
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Que	que	PRON	_	PronType=Int	2	obj	_	_
+2	faites	faire	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	ces	ce	DET	_	Number=Plur|PronType=Dem	6	det	_	_
+6	matériaux	matériau	NOUN	_	Number=Plur	2	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	maintenant	maintenant	ADV	_	_	2	advmod	_	_
+9	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-96
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	par	par	ADP	_	_	5	case	_	_
+5	terre	terre	NOUN	_	_	0	root	_	_
+6	pour	pour	ADP	_	_	7	mark	_	_
+7	renvoyer	renvoyer	VERB	_	VerbForm=Inf	5	acl	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	port	port	NOUN	_	_	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	là	là	ADV	_	_	9	discourse	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	pour	pour	ADP	_	_	15	case	_	_
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	éco	éco	NOUN	_	_	7	obl:mod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-97
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Enfin	enfin	ADV	_	_	5	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj:pass	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+5	transporté	transporter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	par	par	ADP	_	_	7	case	_	_
+7	brouettes	brouette	NOUN	_	Number=Plur	5	obl:arg	_	_
+8	et	et	CCONJ	_	_	11	cc	_	_
+9	par	par	ADP	_	_	11	case	_	_
+10	petits	petit	ADJ	_	Gender=Masc|Number=Plur	11	amod	_	_
+11	wagonnets	wagonnet	NOUN	_	Number=Plur	7	conj	_	_
+12	sur	sur	ADP	_	_	14	case	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	sac	sac	NOUN	_	Number=Sing	5	obl:mod	_	_
+15	que	que	PRON	_	PronType=Rel	17	obj	_	_
+16	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	17	nsubj	_	_
+17	vois	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+18	là-bas	là-bas	ADV	_	_	17	advmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-98
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	oui	oui	INTJ	_	_	3	discourse	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-99
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	qui	qui	PRON	_	PronType=Rel	5	nsubj:pass	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+4	ensuite	ensuite	ADV	_	_	5	advmod	_	_
+5	enlevé	enlever	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	par	par	ADP	_	_	7	case	_	_
+7	camion	camion	NOUN	_	Number=Sing	5	obl:arg	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-100
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Par	par	ADP	_	_	2	case	_	_
+2	camion	camion	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	oui	oui	INTJ	_	_	2	discourse	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-101
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	12	advmod	_	_
+2	tous	tout	ADJ	_	Gender=Masc|Number=Plur	4	amod	_	_
+3	ces	ce	DET	_	Number=Plur|PronType=Dem	4	det	_	_
+4	ouvriers	ouvrier	NOUN	_	Number=Plur	12	dislocated	_	_
+5	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+6	travaillent	travailler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+7	là	là	ADV	_	_	6	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	4	punct	_	_
+9	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	12	nsubj	_	_
+10	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	gens	gens	NOUN	_	Number=Plur	0	root	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	terrassiers	terrassier	NOUN	_	Number=Plur	12	conj	_	_
+18	spécialisés	spécialiser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	acl	_	_
+19	?	?	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-102
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	abords	abord	NOUN	_	Number=Plur	5	obl:mod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	abords	abord	NOUN	_	Number=Plur	5	appos	_	_
+12	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	Havre	Havre	PROPN	_	Gender=Masc|Number=Sing	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-103
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	parataxis	_	_
+2	qui	qui	PRON	_	PronType=Rel	3	nsubj	_	_
+3	manipule	manipuler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	appel	appel	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	là	là	ADV	_	_	10	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	_
+10	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	être	être	AUX	_	VerbForm=Inf	13	cop	_	_
+12	assez	assez	ADV	_	_	13	advmod	_	_
+13	fatigant	fatigant	ADJ	_	Gender=Masc|Number=Sing	10	xcomp	_	_
+14	de	de	ADP	_	_	15	mark	_	_
+15	faire	faire	VERB	_	VerbForm=Inf	13	advcl	_	_
+16	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	15	obj	_	_
+17	toute	tout	ADJ	_	Gender=Fem|Number=Sing	19	amod	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	journée	journée	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	n'	ne	ADV	_	Polarity=Neg	22	advmod	_	SpaceAfter=No
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	parataxis:insert	_	SpaceAfter=No
+23	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	nsubj	_	_
+24	pas	pas	ADV	_	Polarity=Neg	22	advmod	_	_
+25	?	?	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-104
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	2	discourse	_	_
+2	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-105
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	assez	assez	ADV	_	_	4	advmod	_	_
+4	petit	petit	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+5	grand	grand	ADJ	_	Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	mais	mais	CCONJ	_	_	8	cc	_	_
+8	enfin	enfin	ADV	_	_	5	discourse	_	SpaceAfter=No
+9	...	...	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-106
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	petit	petit	ADJ	_	Gender=Masc	6	advmod	_	_
+6	grand	grand	ADJ	_	Gender=Masc	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-107
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	14	cc	_	_
+2	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	dislocated	_	_
+3	qui	qui	PRON	_	PronType=Rel	4	nsubj	_	_
+4	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+5	là	là	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	avec	avec	ADP	_	_	9	case	_	_
+8	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	chalumeau	chalumeau	NOUN	_	Number=Sing	14	obl:mod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	2	punct	_	_
+11	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	chalumeau	chalumeau	NOUN	_	Number=Sing	0	root	_	_
+15	assez	assez	ADV	_	_	16	advmod	_	_
+16	dur	dur	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	à	à	ADP	_	_	19	case	_	_
+19	air	air	NOUN	_	Number=Sing	14	nmod	_	_
+20	liquide	liquide	ADJ	_	Number=Sing	19	amod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	22	punct	_	_
+22	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	discourse	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	oui	oui	INTJ	_	_	14	discourse	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-108
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voyons	voir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	reparandum	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	rapprochons	rapprocher	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+5	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	3	advmod	_	_
+6	peu	peu	NOUN	_	_	5	fixed	_	_
+7	pour	pour	ADP	_	_	8	mark	_	_
+8	entendre	entendre	VERB	_	VerbForm=Inf	3	advcl	_	_
+9	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	_
+10	appareil	appareil	NOUN	_	Number=Sing	8	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-109
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	découpe	découper	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	avec	avec	ADP	_	_	5	case	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	chalumeau	chalumeau	NOUN	_	Number=Sing	2	obl:mod	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	ferrailles	ferraille	NOUN	_	Number=Plur	2	obj	_	_
+8	qui	qui	PRON	_	PronType=Rel	10	nsubj:pass	_	_
+9	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	10	aux:pass	_	_
+10	plantées	planter	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	7	acl:relcl	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	béton	béton	NOUN	_	Number=Sing	10	obl:arg	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-110
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oh	oh	INTJ	_	_	8	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	mais	mais	CCONJ	_	_	8	cc	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	étincelles	étinceler	NOUN	_	Number=Plur	8	dislocated	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	SpaceAfter=No
+8	haïsse	haïsser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	!	!	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-111
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	n'	ne	ADV	_	Polarity=Neg	4	advmod	_	SpaceAfter=No
+4	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	pas	pas	ADV	_	Polarity=Neg	4	advmod	_	_
+6	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	lunettes	lunette	NOUN	_	Number=Plur	4	obj	_	_
+8	comme	comme	ADP	_	_	9	case	_	_
+9	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nmod	_	_
+10	pour	pour	ADP	_	_	12	mark	_	_
+11	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	12	iobj	_	_
+12	préserver	préserver	VERB	_	VerbForm=Inf	4	advcl	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	yeux	œil	NOUN	_	Number=Plur	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	20	punct	_	_
+16	alors	alors	ADV	_	_	20	advmod	_	_
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	expl:subj	_	_
+18	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
+19	plus	plus	ADV	_	_	20	advmod	_	_
+20	prudent	prudent	ADJ	_	Gender=Masc|Number=Sing	4	conj	_	_
+21	qu'	que	SCONJ	_	_	24	mark	_	SpaceAfter=No
+22	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	_
+23	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	24	obj	_	_
+24	recule	reculer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	csubj	_	_
+25	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	24	advmod	_	_
+26	peu	peu	NOUN	_	_	25	fixed	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-112
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+3	découpe	découper	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	comme	comme	ADP	_	_	6	case	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	fil	fil	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	à	à	ADP	_	_	8	mark	_	_
+8	coudre	coudre	VERB	_	VerbForm=Inf	6	acl	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-113
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	longtemps	longtemps	ADV	_	_	4	advmod	_	_
+6	que	que	SCONJ	_	_	8	mark	_	_
+7	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+8	travaillez	travailler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	blocaux	blocal	NOUN	_	Number=Sing	8	obl:arg	_	_
+12	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-114
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Environ	environ	ADV	_	_	2	advmod	_	_
+2	un	un	NUM	_	_	3	nummod	_	_
+3	mois	mois	NOUN	_	_	0	root	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	nuit	nuit	NOUN	_	Number=Sing	3	nmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-115
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Combien	combien	ADV	_	PronType=Int	2	advmod	_	_
+2	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	-il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	expl:subj	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	temps	temps	NOUN	_	_	2	obl:mod	_	_
+6	pour	pour	ADP	_	_	8	mark	_	_
+7	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj	_	_
+8	supprimer	supprimer	VERB	_	VerbForm=Inf	2	advcl	_	_
+9	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-116
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	compte	compter	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	encore	encore	ADV	_	_	2	advmod	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	mois	mois	NOUN	_	_	2	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-117
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	3	obj	_	_
+3	remercie	remercier	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	_
+7	voir	voir	VERB	_	VerbForm=Inf	6	xcomp	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+9	autre	autre	ADJ	_	Number=Sing	10	amod	_	_
+10	chantier	chantier	NOUN	_	Number=Sing	7	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Vincent	Vincent	PROPN	_	_	10	appos	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-118
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+3	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+4	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pv	_	SpaceAfter=No
+5	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	_
+7	de	de	ADP	_	_	8	mark	_	_
+8	renflouer	renflouer	VERB	_	VerbForm=Inf	5	csubj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	de	de	ADP	_	_	11	mark	_	_
+11	reconstruire	reconstruire	VERB	_	VerbForm=Inf	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	expl:subj	_	_
+14	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+15	aussi	aussi	ADV	_	_	14	advmod	_	_
+16	exploiter	exploiter	VERB	_	VerbForm=Inf	14	ccomp	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	installations	installation	NOUN	_	Number=Plur	16	obj	_	_
+19	portuaires	portuaire	ADJ	_	Number=Plur	18	amod	_	_
+20	et	et	CCONJ	_	_	23	cc	_	_
+21	sur	sur	ADP	_	_	23	case	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	quai	quai	NOUN	_	Number=Sing	18	conj	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	Gironde	Gironde	PROPN	_	_	23	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	27	punct	_	_
+27	le	le	DET	_	Definite=Def|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	16	advmod	_	_
+28	long	long	NOUN	_	Number=Sing	27	fixed	_	_
+29	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	bassin	bassin	NOUN	_	Number=Sing	27	obl:arg	_	_
+31	Vétillard	Vétillard	PROPN	_	_	30	appos	_	_
+32	qui	qui	PRON	_	PronType=Rel	47	nsubj	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	36	punct	_	_
+34	avec	avec	ADP	_	_	36	case	_	_
+35	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	bassin	bassin	NOUN	_	Number=Sing	47	obl:mod	_	_
+37	de	de	ADP	_	_	39	case	_	_
+38	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	39	det	_	SpaceAfter=No
+39	heure	heure	NOUN	_	Number=Sing	36	nmod	_	_
+40	et	et	CCONJ	_	_	42	cc	_	_
+41	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	bassin	bassin	NOUN	_	Number=Sing	36	conj	_	_
+43	vélo	vélo	NOUN	_	Number=Sing	42	appos	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	36	punct	_	_
+45	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	cop	_	_
+46	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	seul	seul	ADJ	_	Gender=Masc|Number=Sing	30	acl:relcl	_	_
+48	à	à	ADP	_	_	49	mark	_	_
+49	pouvoir	pouvoir	VERB	_	VerbForm=Inf	47	xcomp	_	_
+50	recevoir	recevoir	VERB	_	VerbForm=Inf	49	xcomp	_	_
+51	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	52	det	_	_
+52	cargos	cargos	NOUN	_	Number=Plur	50	obj	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	55	punct	_	_
+54	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	55	nsubj	_	_
+55	assistons	assister	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	47	conj	_	_
+56	maintenant	maintenant	ADV	_	_	55	advmod	_	_
+57	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	58	det	_	_
+58	déchargement	déchargement	NOUN	_	Number=Sing	55	obl:arg	_	_
+59	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	60	det	_	_
+60	Gabriel	Gabriel	PROPN	_	Gender=Masc|Number=Sing	58	nmod	_	_
+61	Guistot	Guistot	PROPN	_	_	60	flat:name	_	_
+62	qui	qui	PRON	_	PronType=Rel	63	nsubj	_	_
+63	apporte	apporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	60	acl:relcl	_	_
+64	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	65	det	_	_
+65	demi-mises	demi-mise	NOUN	_	Number=Plur	63	obj	_	_
+66	vins	vin	NOUN	_	Number=Plur	65	nmod	_	SpaceAfter=No
+67	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-119
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ces	ce	DET	_	Number=Plur|PronType=Dem	2	det	_	_
+2	demi-mises	demi-mise	NOUN	_	Number=Plur	4	nsubj:pass	_	_
+3	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	pris	prendre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	0	root	_	_
+5	dans	dans	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	cale	cale	NOUN	_	Number=Sing	4	obl:arg	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	cargo	cargo	NOUN	_	Number=Sing	7	nmod	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	moyen	moyen	NOUN	_	Number=Sing	4	conj	_	_
+13	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+15	grande	grand	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	_
+16	grue	grue	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-120
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	soulève	soulever	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	ces	ce	DET	_	Number=Plur|PronType=Dem	4	det	_	_
+4	demi-muis	demi-muis	NOUN	_	Number=Plur	2	obj	_	_
+5	pour	pour	ADP	_	_	7	mark	_	_
+6	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	7	obj	_	_
+7	amener	amener	VERB	_	VerbForm=Inf	2	advcl	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	camions	camion	NOUN	_	Number=Plur	7	obl:mod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	14	punct	_	_
+12	sur	sur	ADP	_	_	14	case	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	remorques	remorque	NOUN	_	Number=Plur	7	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	camions	camion	NOUN	_	Number=Plur	14	nmod	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+19	sur	sur	ADP	_	_	21	case	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	quai	quai	NOUN	_	Number=Sing	18	obl:arg	_	_
+22	d'	de	ADP	_	_	23	case	_	SpaceAfter=No
+23	où	où	PRON	_	PronType=Rel	26	obl:arg	_	_
+24	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	26	nsubj	_	_
+25	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	26	iobj	_	_
+26	parlons	parler	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	21	acl:relcl	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-121
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voici	voici	VERB	_	_	0	root	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	demi-mui	demi-mui	NOUN	_	Number=Sing	1	obj	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	descend	descendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+6	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	haut	haut	NOUN	_	Number=Sing	5	obj	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	grue	grue	NOUN	_	Number=Sing	7	nmod	_	_
+11	et	et	CCONJ	_	_	13	cc	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+14	sur	sur	ADP	_	_	16	case	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	remorque	remorque	NOUN	_	Number=Sing	13	obl:mod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	20	punct	_	_
+18	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	nsubj:pass	_	_
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:pass	_	_
+20	réceptionné	réceptionner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	parataxis	_	_
+21	par	par	ADP	_	_	23	case	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	camionneurs	camionneur	NOUN	_	Number=Plur	20	obl:agent	_	_
+24	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	_
+25	décrochent	décrocher	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	acl:relcl	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	griffes	griffe	NOUN	_	Number=Plur	25	obj	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	grue	grue	NOUN	_	Number=Sing	27	nmod	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	33	punct	_	_
+32	celle-ci	celui-ci	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Dem	33	nsubj	_	_
+33	reprend	reprendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	conj	_	_
+34	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	35	det	_	_
+35	bien	bien	NOUN	_	Number=Sing	33	obj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	40	punct	_	_
+37	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	demi-mui	demi-mui	NOUN	_	Number=Sing	40	nsubj:pass	_	_
+39	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	40	aux:pass	_	_
+40	calé	caler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	conj	_	_
+41	sur	sur	ADP	_	_	43	case	_	_
+42	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
+43	camion	camion	NOUN	_	Number=Sing	40	obl:mod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	58	punct	_	_
+45	cependant	cependant	ADV	_	_	58	advmod	_	_
+46	qu'	que	SCONJ	_	_	45	fixed	_	SpaceAfter=No
+47	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	49	advmod	_	_
+48	peu	peu	NOUN	_	_	47	fixed	_	_
+49	plus	plus	ADV	_	_	50	advmod	_	_
+50	loin	loin	ADV	_	_	58	advmod	_	SpaceAfter=No
+51	,	,	PUNCT	_	_	50	punct	_	_
+52	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	53	det	_	_
+53	cargo	cargo	NOUN	_	Number=Sing	58	nsubj	_	_
+54	Aldebaran	Aldebaran	PROPN	_	_	53	appos	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	57	punct	_	_
+56	de	de	ADP	_	_	57	case	_	_
+57	Marseille	Marseille	PROPN	_	_	53	nmod	_	_
+58	déchargent	décharger	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	40	advcl	_	_
+59	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	60	det	_	_
+60	maisons	maison	NOUN	_	Number=Plur	58	obj	_	_
+61	préfabriquées	préfabriquer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	60	acl	_	_
+62	pour	pour	ADP	_	_	64	case	_	_
+63	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	64	det	_	_
+64	sinistrés	sinistré	NOUN	_	Number=Plur	58	obl:mod	_	_
+65	et	et	CCONJ	_	_	67	cc	_	_
+66	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	67	nsubj	_	_
+67	règne	régner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	58	conj	_	_
+68	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	71	det	_	_
+69	assez	assez	ADV	_	_	70	advmod	_	_
+70	grande	grand	ADJ	_	Gender=Fem|Number=Sing	71	amod	_	_
+71	activité	activité	NOUN	_	Number=Sing	67	obj	_	_
+72	sur	sur	ADP	_	_	74	case	_	_
+73	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	74	det	_	_
+74	quai	quai	NOUN	_	Number=Sing	71	nmod	_	_
+75	de	de	ADP	_	_	76	case	_	_
+76	Gironde	Gironde	PROPN	_	_	74	nmod	_	_
+77	le	le	DET	_	Definite=Def|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	67	advmod	_	_
+78	long	long	NOUN	_	Number=Sing	77	fixed	_	_
+79	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	80	det	_	_
+80	bassin	bassin	NOUN	_	Number=Sing	77	obl:arg	_	_
+81	Vêtir	Vêtir	PROPN	_	_	80	appos	_	SpaceAfter=No
+82	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-122
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	camion	camion	NOUN	_	Number=Sing	8	nsubj	_	_
+3	qui	qui	PRON	_	PronType=Rel	6	nsubj:pass	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	6	aux:pass	_	_
+6	chargé	charger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	acl:relcl	_	_
+7	maintenant	maintenant	ADV	_	_	6	advmod	_	_
+8	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	démarrer	démarrer	VERB	_	VerbForm=Inf	8	xcomp	_	_
+10	et	et	CCONJ	_	_	11	cc	_	_
+11	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
+12	faire	faire	VERB	_	VerbForm=Inf	11	xcomp	_	_
+13	place	place	NOUN	_	Number=Sing	12	obj:lvc	_	_
+14	à	à	ADP	_	_	16	case	_	_
+15	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	autre	autre	PRON	_	Number=Sing|Person=3|PronType=Ind	12	obl:arg	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	attend	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	_
+19	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	part	part	NOUN	_	Number=Sing	18	obj	_	_
+21	également	également	ADV	_	_	18	advmod	_	_
+22	et	et	CCONJ	_	_	24	cc	_	_
+23	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	24	nsubj	_	_
+24	avons	avoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	8	conj	_	_
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	impression	impression	NOUN	_	Number=Sing	24	obj	_	_
+27	assez	assez	ADV	_	_	28	advmod	_	_
+28	réconfortante	réconfortant	ADJ	_	Gender=Fem|Number=Sing	26	amod	_	_
+29	après	après	ADP	_	_	32	case	_	_
+30	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	32	amod	_	_
+31	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	32	det	_	_
+32	ruines	ruine	NOUN	_	Number=Plur	26	nmod	_	_
+33	et	et	CCONJ	_	_	36	cc	_	_
+34	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	36	amod	_	_
+35	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	36	det	_	_
+36	destructions	destruction	NOUN	_	Number=Plur	32	conj	_	_
+37	que	que	PRON	_	PronType=Rel	40	obj	_	_
+38	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	40	nsubj	_	_
+39	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	40	aux:tense	_	_
+40	vues	voir	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	36	acl:relcl	_	_
+41	dans	dans	ADP	_	_	43	case	_	_
+42	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	43	det	_	SpaceAfter=No
+43	immensité	immensité	NOUN	_	Number=Sing	40	obl:mod	_	_
+44	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	45	det	_	_
+45	port	port	NOUN	_	Number=Sing	43	nmod	_	_
+46	du	du	ADP	_	_	47	case	_	_
+47	Harn	Harn	PROPN	_	_	45	nmod	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-123
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	barbeau	barbeau	NOUN	_	Number=Sing	0	root	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	gros	gros	ADJ	_	Gender=Masc	9	amod	_	_
+9	taux	taux	NOUN	_	_	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_117-bombardements-aeriens-plus-tard-le-havre-se-reconstruit-5310525-124
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	qu'	que	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+5	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+6	petit	petit	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+7	pas	pas	NOUN	_	Number=Sing	3	obj	_	_
+8	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	10	advmod	_	_
+9	peu	peu	NOUN	_	_	8	fixed	_	_
+10	plus	plus	ADV	_	_	11	advmod	_	_
+11	loin	loin	ADV	_	_	3	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	3	dislocated	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No

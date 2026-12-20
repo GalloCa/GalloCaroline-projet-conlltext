@@ -1,0 +1,1158 @@
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	7	7	NUM	_	_	2	nummod	_	SpaceAfter=No
+2	h	h	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	31	31	NUM	_	_	2	nmod	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	Paris	Paris	PROPN	_	_	2	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	5	5	NUM	_	_	8	nummod	_	SpaceAfter=No
+8	h	h	NOUN	_	Number=Plur	2	conj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	moins	moins	ADV	_	_	11	advmod	_	_
+11	ici	ici	ADV	_	_	8	advmod	_	_
+12	à	à	ADP	_	_	13	case	_	_
+13	New	New	PROPN	_	_	8	nmod	_	_
+14	York	York	PROPN	_	_	13	flat:name	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	choix	choix	NOUN	_	_	0	root	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	rédaction	rédaction	NOUN	_	Number=Sing	3	nmod	_	_
+7	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
+8	matin	matin	NOUN	_	Number=Sing	3	nmod	_	_
+9	avec	avec	ADP	_	_	10	case	_	_
+10	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Nadine	Nadine	PROPN	_	_	10	appos	_	_
+13	Epshine	Epshine	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj:pass	_	_
+2	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	aux:pass	_	_
+3	retournée	retourner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+4	voir	voir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	deux	deux	NUM	_	_	6	nummod	_	_
+6	électeurs	électeur	NOUN	_	Number=Plur	4	obj	_	_
+7	que	que	PRON	_	PronType=Rel	10	obj	_	_
+8	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	10	nsubj	_	_
+9	aviez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	rencontrés	rencontrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	6	acl:relcl	_	_
+11	ici	ici	ADV	_	_	10	advmod	_	_
+12	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	case	_	_
+13	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	fixed	_	_
+14	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	fixed	_	_
+15	4	4	NUM	_	_	16	nummod	_	_
+16	ans	an	NOUN	_	Number=Plur	10	obl:mod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	mandat	mandat	NOUN	_	Number=Sing	10	obl:mod	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	Obama	Obama	PROPN	_	_	19	nmod	_	_
+22	plus	plus	ADV	_	_	23	advmod	_	_
+23	tard	tard	ADV	_	_	19	advmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nadine	Nadine	PROPN	_	_	8	dislocated	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	SpaceAfter=No
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	_
+5	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+6	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	_
+7	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	changé	changer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	10	det	_	_
+10	camp	camp	NOUN	_	Number=Sing	8	obj	_	_
+11	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+2	leur	eux	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=3|PronType=Prs	4	iobj	_	_
+3	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	demandé	demander	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	s'	si	SCONJ	_	_	7	mark	_	SpaceAfter=No
+6	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	_
+7	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+8	dans	dans	ADP	_	_	11	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+10	même	même	ADJ	_	Number=Sing	11	amod	_	_
+11	état	état	NOUN	_	Number=Sing	7	obl:arg	_	_
+12	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+13	esprit	esprit	NOUN	_	Number=Sing	11	nmod	_	_
+14	qu'	que	SCONJ	_	_	16	mark	_	SpaceAfter=No
+15	en	en	ADP	_	_	16	case	_	_
+16	2008	2008	NUM	_	_	10	ccomp	_	_
+17	et	et	CCONJ	_	_	20	cc	_	_
+18	s'	si	SCONJ	_	_	20	mark	_	SpaceAfter=No
+19	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	20	nsubj	_	_
+20	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+21	voter	voter	VERB	_	VerbForm=Inf	20	xcomp	_	_
+22	ou	ou	CCONJ	_	_	23	cc	_	_
+23	pas	pas	ADV	_	Polarity=Neg	21	conj	_	_
+24	comme	comme	ADP	_	_	27	case	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+26	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	27	amod	_	_
+27	fois	fois	NOUN	_	_	21	obl:mod	_	_
+28	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+2	première	premier	ADJ	_	Gender=Fem|Number=Sing	3	amod	_	_
+3	personne	personne	NOUN	_	Number=Sing	7	nsubj	_	_
+4	n'	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	_
+7	changé	changer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	d'	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	avis	avis	NOUN	_	_	7	obj	_	_
+10	en	en	ADP	_	_	12	case	_	_
+11	quatre	quatre	NUM	_	_	12	nummod	_	_
+12	ans	an	NOUN	_	Number=Plur	7	obl:mod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	reste	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	convaincue	convaincre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	2	xcomp	_	_
+4	que	que	SCONJ	_	_	15	mark	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+6	deux	deux	NUM	_	_	7	nummod	_	_
+7	hommes	homme	NOUN	_	Number=Plur	15	nsubj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	Mitroné	Mitroné	PROPN	_	_	7	appos	_	_
+10	et	et	CCONJ	_	_	11	cc	_	_
+11	Barack	Barack	PROPN	_	_	9	conj	_	_
+12	Obama	Obama	PROPN	_	_	11	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	7	punct	_	_
+14	ne	ne	ADV	_	Polarity=Neg	15	advmod	_	_
+15	font	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+16	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	affaire	affaire	NOUN	_	Number=Sing	15	obj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	John	John	PROPN	_	_	8	nsubj	_	_
+2	Mark	Mark	PROPN	_	_	1	flat:name	_	_
+3	Arthur	Arthur	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	intellectuel	intellectuel	NOUN	_	Number=Sing	1	appos	_	_
+6	libéral	libéral	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	5	punct	_	_
+8	reproche	reprocher	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	président	président	NOUN	_	Number=Sing	8	obj	_	_
+11	sortant	sortant	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+12	démocrate	démocrate	ADJ	_	Number=Sing	10	amod	_	_
+13	de	de	ADP	_	_	17	mark	_	_
+14	ne	ne	ADV	_	Polarity=Neg	17	advmod	_	_
+15	pas	pas	ADV	_	Polarity=Neg	17	advmod	_	_
+16	avoir	avoir	AUX	_	VerbForm=Inf	17	aux:tense	_	_
+17	réalisé	réaliser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	xcomp	_	_
+18	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	17	obj	_	_
+19	que	que	PRON	_	PronType=Rel	29	obj	_	_
+20	Roosevelt	Roosevelt	PROPN	_	_	29	nsubj	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	26	punct	_	_
+22	face	face	NOUN	_	ExtPos=ADP	26	case	_	_
+23	à	à	ADP	_	_	22	fixed	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+25	Grande	grand	ADJ	_	Gender=Fem|Number=Sing	26	amod	_	_
+26	Dépression	dépression	NOUN	_	Number=Sing	29	obl:mod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	26	punct	_	_
+28	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	29	aux:tense	_	_
+29	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	18	acl:relcl	_	_
+30	en	en	ADP	_	_	31	case	_	_
+31	œuvre	œuvre	NOUN	_	Number=Sing	29	obl:mod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	34	punct	_	_
+33	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	New	New	PROPN	_	Gender=Masc|Number=Sing	29	obl:mod	_	_
+35	Deal	Deal	PROPN	_	_	34	flat:name	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	programme	programme	NOUN	_	Number=Sing	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	relance	relance	NOUN	_	Number=Sing	2	nmod	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	économie	économie	NOUN	_	Number=Sing	4	nmod	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	lutte	lutte	NOUN	_	Number=Sing	7	conj	_	_
+11	contre	contre	ADP	_	_	13	case	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	chômage	chômage	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	réforme	réforme	NOUN	_	Number=Sing	2	conj	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	système	système	NOUN	_	Number=Sing	16	nmod	_	_
+19	bancaire	bancaire	ADJ	_	Number=Sing	18	amod	_	_
+20	et	et	CCONJ	_	_	22	cc	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	installation	installation	NOUN	_	Number=Sing	2	conj	_	_
+23	d'	de	ADP	_	_	26	case	_	SpaceAfter=No
+24	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+25	véritable	véritable	ADJ	_	Number=Sing	26	amod	_	_
+26	sécurité	sécurité	NOUN	_	Number=Sing	22	nmod	_	_
+27	sociale	social	ADJ	_	Gender=Fem|Number=Sing	26	amod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	directeur	directeur	NOUN	_	Number=Sing	6	nsubj	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	magazine	magazine	NOUN	_	Number=Sing	2	nmod	_	_
+5	Harper's	Harper's	PROPN	_	_	4	appos	_	_
+6	estime	estimer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	que	que	SCONJ	_	_	10	mark	_	_
+8	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	Républicain	républicain	PROPN	_	Gender=Masc|Number=Sing	10	nsubj	_	_
+10	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	ccomp	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obl:mod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	changements	changement	NOUN	_	Number=Plur	10	obj	_	_
+16	analogues	analogue	ADJ	_	Number=Plur	15	amod	_	_
+17	à	à	ADP	_	_	18	case	_	_
+18	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	16	obl:arg	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	Ronald	Ronald	PROPN	_	Gender=Masc|Number=Sing	18	nmod	_	_
+21	Reagan	Reagan	PROPN	_	_	20	flat:name	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	dérégulation	dérégulation	NOUN	_	Number=Sing	18	conj	_	_
+25	de	de	ADP	_	_	27	case	_	_
+26	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	27	det	_	SpaceAfter=No
+27	économie	économie	NOUN	_	Number=Sing	24	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	30	punct	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	réductions	réduction	NOUN	_	Number=Plur	18	conj	_	_
+31	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+32	impôts	impôt	NOUN	_	Number=Plur	30	nmod	_	_
+33	et	et	CCONJ	_	_	35	cc	_	_
+34	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	35	det	_	_
+35	dépenses	dépense	NOUN	_	Number=Plur	18	conj	_	_
+36	fédérales	fédéral	ADJ	_	Gender=Fem|Number=Plur	35	amod	_	_
+37	et	et	CCONJ	_	_	39	cc	_	_
+38	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	39	det	_	_
+39	contrôle	contrôle	NOUN	_	Number=Sing	15	conj	_	_
+40	de	de	ADP	_	_	42	case	_	_
+41	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	_	_
+42	monnaie	monnaie	NOUN	_	Number=Sing	39	nmod	_	_
+43	pour	pour	ADP	_	_	44	mark	_	_
+44	réduire	réduire	VERB	_	VerbForm=Inf	39	acl	_	_
+45	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	46	det	_	SpaceAfter=No
+46	inflation	inflation	NOUN	_	Number=Sing	44	obj	_	SpaceAfter=No
+47	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mardi	mardi	NOUN	_	Number=Sing	16	obl:mod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	auteur	auteur	NOUN	_	Number=Sing	16	nsubj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	illusion	illusion	NOUN	_	Number=Sing	4	nmod	_	_
+8	Obama	Obama	PROPN	_	_	7	appos	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	paru	paraître	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	acl	_	_
+11	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	éditions	édition	NOUN	_	Number=Plur	10	obj	_	_
+13	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	Arènes	Arènes	PROPN	_	Number=Plur	12	appos	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	10	punct	_	_
+16	fera	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+17	comme	comme	SCONJ	_	_	19	mark	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	2008	2008	NUM	_	_	16	obl:mod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	donnera	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+3	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	4	det	_	_
+4	voix	voix	NOUN	_	_	2	obj	_	_
+5	à	à	ADP	_	_	8	case	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	troisième	troisième	ADJ	_	Number=Sing	8	amod	_	_
+8	candidate	candidate	NOUN	_	Number=Sing	2	obl:arg	_	_
+9	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	10	det	_	_
+10	année	année	NOUN	_	Number=Sing	2	obl:mod	_	_
+11	2020	2020	NUM	_	_	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	John	John	PROPN	_	_	3	nsubj	_	_
+2	MacArthur	MacArthur	PROPN	_	_	1	flat:name	_	_
+3	votera	voter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	donc	donc	ADV	_	_	3	advmod	_	_
+5	pour	pour	ADP	_	_	6	case	_	_
+6	Jill	Jill	PROPN	_	_	3	obl:mod	_	_
+7	Stein	Stein	PROPN	_	_	6	flat:name	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	voter	voter	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	vert	vert	ADJ	_	Gender=Masc|Number=Sing	3	xcomp	_	_
+5	encore	encore	ADV	_	_	3	advmod	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Meet	Meet	PROPN	_	_	7	dislocated	_	_
+2	Romney	Romney	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	numéro	numéro	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	SpaceAfter=No
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	cas	cas	NOUN	_	_	7	conj	_	_
+13	très	très	ADV	_	_	14	advmod	_	_
+14	intéressant	intéressant	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
+15	parce	parce	ADV	_	ExtPos=SCONJ	29	mark	_	_
+16	que	que	SCONJ	_	_	15	fixed	_	_
+17	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	père	père	NOUN	_	Number=Sing	29	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	George	George	PROPN	_	_	18	appos	_	_
+21	Romney	Romney	PROPN	_	_	20	flat:name	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	25	punct	_	_
+23	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	_
+24	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	25	cop	_	_
+25	gouverneur	gouverneur	NOUN	_	Number=Sing	18	acl:relcl	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	case	_	_
+27	Michigan	Michigan	PROPN	_	_	25	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	25	punct	_	_
+29	aurait	avoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	advcl	_	_
+30	aisément	aisément	ADV	_	_	29	advmod	_	SpaceAfter=No
+31	...	...	PUNCT	_	_	32	punct	_	_
+32	mener	mener	VERB	_	VerbForm=Inf	29	xcomp	_	_
+33	campagne	campagne	NOUN	_	Number=Sing	32	obj:lvc	_	_
+34	à	à	ADP	_	_	35	case	_	_
+35	gauche	gauche	NOUN	_	Number=Sing	32	obl:arg	_	_
+36	de	de	ADP	_	_	37	case	_	_
+37	Barack	Barack	PROPN	_	_	32	obl:arg	_	_
+38	Obama	Obama	PROPN	_	_	37	flat:name	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	partie	partie	NOUN	_	Number=Sing	2	obj:lvc	_	_
+4	de	de	ADP	_	_	7	case	_	_
+5	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+6	vieille	vieux	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+7	tendance	tendance	NOUN	_	Number=Sing	2	obl:arg	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	Parti	parti	NOUN	_	Number=Sing	2	obl:mod	_	_
+11	républicain	républicain	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+12	progressiste	progressiste	ADJ	_	Number=Sing	10	amod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	quand	quand	SCONJ	_	ExtPos=ADV	16	advmod	_	_
+15	même	même	ADV	_	_	14	fixed	_	_
+16	pro-affaires	pro-affaire	NOUN	_	Number=Plur	10	appos	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	grand	grand	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+5	homme	homme	NOUN	_	Number=Sing	0	root	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	affaires	affaire	NOUN	_	Number=Plur	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	PDG	PDG	NOUN	_	Number=Sing	0	root	_	_
+5	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	constructeur	constructeur	NOUN	_	Number=Sing	4	nmod	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	automobiles	automobile	NOUN	_	Number=Plur	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	question	question	NOUN	_	Number=Sing	4	nsubj	_	_
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+4	toujours	toujours	ADV	_	_	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	13	punct	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	SpaceAfter=No
+7	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	expl:subj	_	_
+8	que	que	SCONJ	_	_	13	mark	_	_
+9	Mitt	Mitt	PROPN	_	_	13	vocative	_	_
+10	Romney	Romney	PROPN	_	_	9	flat:name	_	_
+11	Quelle	quel	DET	_	Gender=Fem|Number=Sing|PronType=Exc	12	det	_	_
+12	leçon	leçon	NOUN	_	Number=Sing	13	nsubj	_	_
+13	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+14	Mitt	Mitt	PROPN	_	_	13	obj	_	_
+15	Romney	Romney	PROPN	_	_	14	flat:name	_	_
+16	tiré	tirer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	13	xcomp	_	_
+17	de	de	ADP	_	_	19	case	_	_
+18	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	père	père	NOUN	_	Number=Sing	16	obl:arg	_	_
+20	?	?	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	quelle	quel	DET	_	Gender=Fem|Number=Sing|PronType=Int	3	det	_	_
+3	leçon	leçon	NOUN	_	Number=Sing	6	nsubj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	SpaceAfter=No
+5	-t-il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+6	tiré	tirer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	tendances	tendance	NOUN	_	Number=Plur	6	obj	_	_
+9	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+10	extrême	extrême	ADJ	_	Number=Sing	11	amod	_	_
+11	droite	droite	NOUN	_	Number=Sing	8	nmod	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	14	det	_	_
+14	jours	jour	NOUN	_	Number=Plur	6	obl:mod	_	_
+15	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+4	évident	évident	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+5	durant	durant	ADP	_	_	7	case	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	primaires	primaire	NOUN	_	Number=Plur	4	obl:mod	_	_
+8	que	que	SCONJ	_	_	11	mark	_	_
+9	Mitt	Mitt	PROPN	_	_	11	nsubj	_	_
+10	Romney	Romney	PROPN	_	_	9	flat:name	_	_
+11	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	csubj	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	mieux	mieux	NOUN	_	_	11	obl:arg	_	_
+15	pour	pour	ADP	_	_	16	mark	_	_
+16	apaiser	apaiser	VERB	_	VerbForm=Inf	11	advcl	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	droite	droite	NOUN	_	Number=Sing	16	obj	_	_
+19	extrême	extrême	ADJ	_	Number=Sing	18	amod	_	_
+20	pour	pour	ADP	_	_	21	mark	_	_
+21	obtenir	obtenir	VERB	_	VerbForm=Inf	16	advcl	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	désignation	désignation	NOUN	_	Number=Sing	21	obj	_	_
+24	de	de	ADP	_	_	26	case	_	_
+25	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	26	det	_	_
+26	parti	parti	NOUN	_	Number=Sing	23	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	3	cc	_	_
+2	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+3	savait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	bien	bien	ADV	_	_	3	advmod	_	_
+5	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj:pass	_	_
+7	serait	être	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:pass	_	_
+8	obligé	obliger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	ccomp	_	_
+9	de	de	ADP	_	_	10	mark	_	_
+10	mener	mener	VERB	_	VerbForm=Inf	8	xcomp	_	_
+11	campagne	campagne	NOUN	_	Number=Sing	10	obj:lvc	_	_
+12	plus	plus	ADV	_	_	15	advmod	_	_
+13	vers	vers	ADP	_	_	15	case	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	centre	centre	NOUN	_	Number=Sing	10	obl:mod	_	_
+16	pour	pour	ADP	_	_	17	mark	_	_
+17	avoir	avoir	VERB	_	VerbForm=Inf	10	advcl	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	possibilité	possibilité	NOUN	_	Number=Sing	17	obj	_	_
+20	de	de	ADP	_	_	21	mark	_	_
+21	battre	battre	VERB	_	VerbForm=Inf	19	acl	_	_
+22	Obama	Obama	PROPN	_	_	21	obj	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	6	cc	_	_
+2	aujourd'hui	aujourd'hui	ADV	_	_	6	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+5	ne	ne	ADV	_	Polarity=Neg	6	advmod	_	_
+6	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+8	si	si	SCONJ	_	_	13	mark	_	_
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+12	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	13	amod	_	_
+13	Romney	Romney	PROPN	_	Gender=Masc|Number=Sing	6	ccomp	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	16	det	_	SpaceAfter=No
+16	homme	homme	NOUN	_	Number=Sing	13	appos	_	_
+17	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+18	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	20	obj	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	plié	plier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	16	acl:relcl	_	_
+21	à	à	ADP	_	_	22	case	_	_
+22	droite	droite	NOUN	_	Number=Sing	20	obl:arg	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	28	punct	_	_
+24	ou	ou	CCONJ	_	_	28	cc	_	_
+25	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	28	nsubj	_	SpaceAfter=No
+26	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	_
+27	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	fils	fils	NOUN	_	_	6	conj	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	George	George	PROPN	_	_	28	nmod	_	_
+31	Romney	Romney	PROPN	_	_	30	flat:name	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	qui	qui	PRON	_	PronType=Rel	3	nsubj	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	devenu	devenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	gouverneur	gouverneur	NOUN	_	Number=Sing	3	xcomp	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	Massachusetts	Massachusetts	PROPN	_	_	4	nmod	_	_
+7	et	et	CCONJ	_	_	14	cc	_	_
+8	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+9	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+10	très	très	ADV	_	_	14	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	très	très	ADV	_	_	13	advmod	_	_
+13	bien	bien	ADV	_	_	10	conj	_	_
+14	travaillé	travailler	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	3	conj	_	_
+15	avec	avec	ADP	_	_	17	case	_	_
+16	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	majorité	majorité	NOUN	_	Number=Sing	14	obl:arg	_	_
+18	démocrate	démocrate	ADJ	_	Number=Sing	17	amod	_	_
+19	et	et	CCONJ	_	_	22	cc	_	_
+20	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+21	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	_
+22	promulgué	promulguer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	14	conj	_	_
+23	notamment	notamment	ADV	_	_	22	advmod	_	_
+24	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	réforme	réforme	NOUN	_	Number=Sing	22	obj	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	santé	santé	NOUN	_	Number=Sing	25	nmod	_	_
+28	qui	qui	PRON	_	PronType=Rel	31	nsubj	_	_
+29	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	cop	_	_
+30	exactement	exactement	ADV	_	_	31	advmod	_	_
+31	pareille	pareil	ADJ	_	Gender=Fem|Number=Sing	25	acl:relcl	_	_
+32	à	à	ADP	_	_	33	case	_	_
+33	celle	celui	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Dem	31	obl:arg	_	_
+34	de	de	ADP	_	_	35	case	_	_
+35	Barack	Barack	PROPN	_	_	33	nmod	_	_
+36	Obama	Obama	PROPN	_	_	35	flat:name	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	Barack	Barack	PROPN	_	_	0	root	_	_
+4	Obama	Obama	PROPN	_	_	3	flat:name	_	_
+5	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+6	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	8	obj	_	SpaceAfter=No
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	advcl:cleft	_	_
+9	lors	lors	ADV	_	_	8	advmod	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	premier	premier	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
+12	débat	débat	NOUN	_	Number=Sing	9	obj	_	_
+13	"	"	PUNCT	_	_	15	punct	_	_
+14	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	plan	plan	NOUN	_	Number=Sing	22	dislocated	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	réforme	réforme	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	15	punct	_	_
+19	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	nsubj	_	SpaceAfter=No
+20	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	vôtre	vôtre	NOUN	_	Number=Sing	12	parataxis	_	_
+23	"	"	PUNCT	_	_	22	punct	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Gilles	Gilles	PROPN	_	_	14	nsubj	_	_
+2	Cacha	Cacha	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	1	appos	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	pour	pour	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	élection	élection	NOUN	_	Number=Sing	14	obl:mod	_	_
+9	présidentielle	présidentiel	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	_
+10	précédente	précédent	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	8	punct	_	_
+12	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	cop	_	_
+13	encore	encore	ADV	_	_	14	advmod	_	_
+14	indécise	indécis	ADJ	_	Gender=Fem|Number=Sing	0	root	_	_
+15	quand	quand	SCONJ	_	_	19	mark	_	_
+16	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	_
+17	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	19	obj	_	SpaceAfter=No
+18	avais	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	19	aux:tense	_	_
+19	rencontrée	rencontrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	14	advcl	_	_
+20	et	et	CCONJ	_	_	24	cc	_	_
+21	finalement	finalement	ADV	_	_	24	advmod	_	_
+22	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	24	nsubj	_	_
+23	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	24	aux:tense	_	_
+24	choisi	choisir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	14	conj	_	_
+25	Barack	Barack	PROPN	_	_	24	obj	_	_
+26	Obama	Obama	PROPN	_	_	25	flat:name	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	10	cc	_	_
+2	pour	pour	ADP	_	_	4	case	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	scrutin	scrutin	NOUN	_	Number=Sing	10	obl:mod	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	demain	demain	ADV	_	_	4	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	4	punct	_	_
+8	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+9	n'	ne	ADV	_	Polarity=Neg	10	advmod	_	SpaceAfter=No
+10	hésite	hésiter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	pas	pas	ADV	_	Polarity=Neg	10	advmod	_	_
+12	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	19	punct	_	_
+15	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	19	expl:subj	_	SpaceAfter=No
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	_
+17	non	non	ADV	_	Polarity=Neg	19	advmod	_	_
+18	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	chef	chef	NOUN	_	Number=Sing	10	conj	_	_
+20	de	de	ADP	_	_	22	case	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	Maison	maison	NOUN	_	Number=Sing	19	nmod	_	_
+23	Blanche	blanc	ADJ	_	Gender=Fem|Number=Sing	22	amod	_	_
+24	qui	qui	PRON	_	PronType=Rel	27	nsubj	_	_
+25	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	27	obj	_	SpaceAfter=No
+26	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+27	déçu	décevoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	19	advcl:cleft	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	directrice	directrice	NOUN	_	Number=Sing	4	nsubj	_	_
+3	artistique	artistique	ADJ	_	Number=Sing	2	amod	_	_
+4	précise	préciser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+6	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	centriste	centriste	ADJ	_	Number=Sing	4	ccomp	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	indépendante	indépendant	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	si	si	SCONJ	_	_	8	mark	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	nsubj	_	_
+8	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+9	dire	dire	VERB	_	VerbForm=Inf	8	xcomp	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	16	punct	_	_
+12	parce	parce	ADV	_	ExtPos=SCONJ	16	mark	_	_
+13	que	que	SCONJ	_	_	12	fixed	_	_
+14	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	_
+15	n'	ne	ADV	_	Polarity=Neg	16	advmod	_	SpaceAfter=No
+16	existe	exister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+17	pas	pas	ADV	_	Polarity=Neg	16	advmod	_	_
+18	vraiment	vraiment	ADV	_	_	16	advmod	_	_
+19	comme	comme	ADP	_	_	20	case	_	_
+20	parti	parti	NOUN	_	Number=Sing	16	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	27	punct	_	_
+22	mais	mais	CCONJ	_	_	27	cc	_	_
+23	comme	comme	SCONJ	_	_	27	mark	_	_
+24	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	27	nsubj	_	_
+25	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	27	cop	_	_
+26	assez	assez	ADV	_	_	27	advmod	_	_
+27	conservatrice	conservateur	ADJ	_	Gender=Fem|Number=Sing	16	conj	_	_
+28	quand	quand	SCONJ	_	_	31	mark	_	_
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	expl:subj	_	_
+30	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	expl:pv	_	SpaceAfter=No
+31	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	advcl	_	_
+32	de	de	ADP	_	_	34	case	_	_
+33	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	34	det	_	SpaceAfter=No
+34	économie	économie	NOUN	_	Number=Sing	31	obl:arg	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	37	punct	_	_
+36	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	37	det	_	_
+37	choses	chose	NOUN	_	Number=Plur	34	conj	_	_
+38	fiscales	fiscal	ADJ	_	Gender=Fem|Number=Plur	37	amod	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	42	punct	_	_
+40	et	et	CCONJ	_	_	42	cc	_	_
+41	très	très	ADV	_	_	42	advmod	_	_
+42	libérale	libéral	ADJ	_	Gender=Fem|Number=Sing	34	conj	_	_
+43	quand	quand	SCONJ	_	_	46	mark	_	_
+44	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	46	expl:subj	_	_
+45	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	46	expl:comp	_	SpaceAfter=No
+46	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	42	advcl	_	_
+47	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	48	det	_	_
+48	choses	chose	NOUN	_	Number=Plur	46	obj	_	_
+49	sociales	social	ADJ	_	Gender=Fem|Number=Plur	48	amod	_	SpaceAfter=No
+50	,	,	PUNCT	_	_	54	punct	_	_
+51	quand	quand	SCONJ	_	_	54	mark	_	_
+52	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	54	nsubj	_	SpaceAfter=No
+53	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	54	aux:tense	_	_
+54	voté	voter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	61	advcl	_	_
+55	pour	pour	ADP	_	_	56	case	_	_
+56	Obama	Obama	PROPN	_	_	54	obl:mod	_	SpaceAfter=No
+57	,	,	PUNCT	_	_	54	punct	_	_
+58	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	61	nsubj	_	_
+59	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	61	iobj	_	SpaceAfter=No
+60	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	61	aux:tense	_	_
+61	convaincue	convaincre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	4	parataxis	_	_
+62	qu'	que	SCONJ	_	_	66	mark	_	SpaceAfter=No
+63	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	66	nsubj	_	_
+64	serait	être	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	66	cop	_	_
+65	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	66	det	_	_
+66	président	président	NOUN	_	Number=Sing	61	ccomp	_	_
+67	bipartisan	bipartisan	ADJ	_	Gender=Masc|Number=Sing	66	amod	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	8	cc	_	_
+2	en	en	ADP	_	ExtPos=ADP	5	case	_	_
+3	tant	tant	ADV	_	_	2	fixed	_	_
+4	que	que	SCONJ	_	_	2	fixed	_	_
+5	tel	tel	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+8	rallierait	rallier	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	démocrates	démocrate	NOUN	_	Number=Plur	8	obj	_	_
+11	et	et	CCONJ	_	_	13	cc	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	républicains	républicain	NOUN	_	Number=Plur	10	conj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	chose	chose	NOUN	_	Number=Sing	10	appos	_	_
+16	que	que	PRON	_	PronType=Rel	21	nmod	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	pays	pays	NOUN	_	_	19	nsubj	_	_
+19	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	acl:relcl	_	_
+20	très	très	ADV	_	_	21	advmod	_	_
+21	besoin	besoin	NOUN	_	Number=Sing	19	obj	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	10	cc	_	_
+2	être	être	AUX	_	VerbForm=Inf	5	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	premier	premier	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+5	président	président	NOUN	_	Number=Sing	10	nsubj	_	_
+6	noir	noir	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	États-Unis	États-Unis	PROPN	_	Number=Plur	5	nmod	_	_
+9	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	cop	_	_
+10	symbolique	symbolique	ADJ	_	Number=Sing	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	meilleur	meilleur	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+5	orateur	orateur	NOUN	_	Number=Sing	0	root	_	_
+6	qu'	que	PRON	_	PronType=Rel	10	obj	_	SpaceAfter=No
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+8	ait	avoir	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+9	jamais	jamais	ADV	_	Polarity=Neg	10	advmod	_	_
+10	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	acl:relcl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	croyais	croire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	vraiment	vraiment	ADV	_	_	2	advmod	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	message	message	NOUN	_	Number=Sing	2	obl:mod	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	hope	hope	X	_	Foreign=Yes	6	nmod	_	_
+9	and	and	X	_	Foreign=Yes	8	flat:foreign	_	_
+10	change	changer	X	_	Foreign=Yes	8	flat:foreign	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	bulletins	bulletin	NOUN	_	Number=Plur	12	nsubj	_	_
+3	de	de	ADP	_	_	6	case	_	_
+4	ces	ce	DET	_	Number=Plur|PronType=Dem	6	det	_	_
+5	deux	deux	NUM	_	_	6	nummod	_	_
+6	électeurs	électeur	NOUN	_	Number=Plur	2	nmod	_	_
+7	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+8	votent	voter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+9	à	à	ADP	_	_	10	case	_	_
+10	Manhattan	Manhattan	PROPN	_	_	8	obl:mod	_	_
+11	ne	ne	ADV	_	Polarity=Neg	12	advmod	_	_
+12	changeront	changer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+13	pas	pas	ADV	_	Polarity=Neg	12	advmod	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	résultats	résultat	NOUN	_	Number=Plur	12	obj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	état	état	NOUN	_	Number=Sing	7	nsubj:pass	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	New	New	PROPN	_	_	2	nmod	_	_
+5	York	York	PROPN	_	_	4	flat:name	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
+7	acquis	acquérir	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	0	root	_	_
+8	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	démocrates	démocrate	NOUN	_	Number=Plur	7	obl:agent	_	_
+10	depuis	depuis	ADP	_	_	11	case	_	_
+11	1984	1984	NUM	_	_	7	obl:mod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Au	Au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	scrutin	scrutin	NOUN	_	Number=Sing	9	obl:mod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	2008	2008	NUM	_	_	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	Barack	Barack	PROPN	_	_	9	nsubj	_	_
+7	Obama	Obama	PROPN	_	_	6	flat:name	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	raflé	rafler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	62	62	NUM	_	_	11	nummod	_	SpaceAfter=No
+11	%	%	SYM	_	ExtPos=NOUN|Number=Plur	9	obj	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	voix	voix	NOUN	_	_	11	nmod	_	_
+14	alors	alors	ADV	_	ExtPos=SCONJ	20	mark	_	_
+15	que	que	SCONJ	_	_	14	fixed	_	_
+16	John	John	PROPN	_	_	20	nsubj	_	_
+17	McCain	McCain	PROPN	_	_	16	flat:name	_	_
+18	n'	ne	ADV	_	Polarity=Neg	20	advmod	_	SpaceAfter=No
+19	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	obtenu	obtenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	advcl	_	_
+21	que	que	ADV	_	Polarity=Neg	23	advmod	_	_
+22	37	37	NUM	_	_	23	nummod	_	SpaceAfter=No
+23	%	%	SYM	_	ExtPos=NOUN|Number=Plur	20	obj	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	votes	vote	NOUN	_	Number=Plur	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_4-ans-apres-que-sont-devenus-les-fans-et-electeurs-d-obama-3895889-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	reportage	reportage	NOUN	_	Number=Sing	10	dislocated	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Nadine	Nadine	PROPN	_	Gender=Fem|Number=Sing	2	nmod	_	_
+5	Epstein	Epstein	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	à	à	ADP	_	_	10	mark	_	_
+10	retrouver	retrouver	VERB	_	VerbForm=Inf	0	root	_	_
+11	bien	bien	ADV	_	ExtPos=ADV	10	advmod	_	_
+12	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	11	fixed	_	_
+13	sur	sur	ADP	_	_	15	case	_	_
+14	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	site	site	NOUN	_	Number=Sing	10	obl:mod	_	_
+16	franceculture.fr.	franceculture.fr.	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No

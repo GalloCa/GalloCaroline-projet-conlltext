@@ -1,0 +1,768 @@
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Que	que	PRON	_	PronType=Int	3	obj	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	expl:pv	_	_
+3	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-t-il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+5	en	en	ADP	_	_	6	case	_	_
+6	musique	musique	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	avec	avec	ADP	_	_	8	case	_	_
+8	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	3	obl:mod	_	_
+9	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	NOUN	_	Number=Sing	7	vocative	_	_
+2	Matthieu	Matthieu	PROPN	_	Number=Sing	1	nmod:appos	_	_
+3	Conquet	Conquet	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	1	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+6	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	7	iobj	_	_
+7	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	aujourd'hui	aujourd'hui	ADV	_	_	7	advmod	_	_
+9	à	à	ADP	_	_	10	case	_	_
+10	Havana	Havana	PROPN	_	_	7	obl:mod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Paris	Paris	PROPN	_	Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	Dakar	Dakar	PROPN	_	Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ami	Ami	X	_	Foreign=Yes	0	root	_	_
+2	nata	nata	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	you	you	X	_	Foreign=Yes	1	flat:foreign	_	_
+5	a	a	X	_	Foreign=Yes	1	flat:foreign	_	_
+6	mi	mi	X	_	Foreign=Yes	1	flat:foreign	_	_
+7	nata	nata	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	you	you	X	_	Foreign=Yes	1	conj	_	_
+10	a	a	X	_	Foreign=Yes	1	flat:foreign	_	_
+11	mi	mi	X	_	Foreign=Yes	1	flat:foreign	_	_
+12	nata	nata	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	na	na	SYM	_	ExtPos=NOUN	1	conj	_	_
+15	no	no	X	_	Foreign=Yes	14	flat:name	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	man	man	SYM	_	ExtPos=CCONJ	1	conj	_	_
+18	souma	souma	X	_	Foreign=Yes	1	flat:foreign	_	_
+19	n'	ne	SYM	_	ExtPos=CCONJ	1	flat:foreign	_	SpaceAfter=No
+20	y	y	X	_	Foreign=Yes	1	flat:foreign	_	_
+21	wèsin	wèsin	X	_	Foreign=Yes	1	flat:foreign	_	_
+22	kak	kak	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	man	man	X	_	Foreign=Yes	1	conj	_	_
+25	souma	souma	X	_	Foreign=Yes	1	flat:foreign	_	_
+26	n'	ne	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+27	y	y	X	_	Foreign=Yes	1	flat:foreign	_	_
+28	wèsin	wèsin	X	_	Foreign=Yes	1	flat:foreign	_	_
+29	kak	kak	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	31	punct	_	_
+31	souma	souma	X	_	_	1	conj	_	_
+32	n'	ne	X	_	_	1	conj	_	SpaceAfter=No
+33	y	y	X	_	_	31	flat:foreign	_	_
+34	wèsin	wèsin	X	_	Foreign=Yes	32	flat:foreign	_	_
+35	kak	kak	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	37	punct	_	_
+37	souma	souma	X	_	Foreign=Yes	1	conj	_	_
+38	n'	ne	X	_	_	1	conj	_	SpaceAfter=No
+39	y	y	X	_	_	37	flat:foreign	_	_
+40	wèsin	wèsin	X	_	Foreign=Yes	37	flat:foreign	_	_
+41	kak	kak	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	43	punct	_	_
+43	souma	souma	X	_	Foreign=Yes	1	conj	_	_
+44	n'	ne	X	_	_	1	conj	_	SpaceAfter=No
+45	y	y	X	_	_	43	flat:foreign	_	_
+46	wèsin	wèsin	X	_	Foreign=Yes	43	flat:foreign	_	_
+47	kak	kak	X	_	Foreign=Yes	49	flat:foreign	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	49	punct	_	_
+49	souma	souma	X	_	Foreign=Yes	1	conj	_	_
+50	n'	ne	X	_	Foreign=Yes	1	conj	_	SpaceAfter=No
+51	y	y	X	_	Foreign=Yes	50	flat:foreign	_	_
+52	wèsin	wèsin	X	_	Foreign=Yes	53	punct	_	_
+53	kak	kak	X	_	Foreign=Yes	49	flat:foreign	_	SpaceAfter=No
+54	,	,	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	programme	programme	NOUN	_	Number=Sing	0	root	_	_
+3	transatlantique	transatlantique	ADJ	_	Number=Sing	2	amod	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	matin	matin	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	mais	mais	CCONJ	_	_	10	cc	_	_
+8	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+9	meilleur	meilleur	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+10	sens	sens	NOUN	_	_	2	conj	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	terme	terme	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	avec	avec	ADP	_	_	16	case	_	_
+15	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	16	det	_	_
+16	disque	disque	NOUN	_	Number=Sing	2	nmod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	voyage	voyage	NOUN	_	Number=Sing	16	nmod	_	_
+19	entre	entre	ADP	_	_	20	case	_	_
+20	Alune	Alune	PROPN	_	_	16	nmod	_	_
+21	Wad	Wad	PROPN	_	_	20	flat:name	_	_
+22	et	et	CCONJ	_	_	23	cc	_	_
+23	Harold	Harold	PROPN	_	_	20	conj	_	_
+24	Lopez-Noussa	Lopez-Noussa	PROPN	_	_	23	flat:name	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	28	punct	_	_
+26	soit	soit	CCONJ	_	_	28	cc	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	rencontre	rencontre	NOUN	_	Number=Sing	16	conj	_	_
+29	peu	peu	ADV	_	_	30	advmod	_	_
+30	fortuite	fortuit	ADJ	_	Gender=Fem|Number=Sing	28	amod	_	_
+31	d'	de	ADP	_	_	33	case	_	SpaceAfter=No
+32	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	chanteur	chanteur	NOUN	_	Number=Sing	28	nmod	_	_
+34	sénégalais	sénégalais	ADJ	_	Gender=Masc	33	amod	_	_
+35	et	et	CCONJ	_	_	38	cc	_	_
+36	d'	de	ADP	_	_	38	case	_	SpaceAfter=No
+37	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	pianiste	pianiste	NOUN	_	Number=Sing	33	conj	_	_
+39	cubain	cubain	ADJ	_	Gender=Masc|Number=Sing	38	amod	_	SpaceAfter=No
+40	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	12	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	présentation	présentation	NOUN	_	Number=Sing	12	advcl	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Alune	Alune	PROPN	_	_	3	appos	_	_
+6	Wad	Wad	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	3	punct	_	_
+8	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj:pass	_	_
+9	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+10	d'	de	ADP	_	ExtPos=ADV	12	advmod	_	SpaceAfter=No
+11	abord	abord	NOUN	_	Number=Sing	10	fixed	_	_
+12	connu	connaître	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+13	comme	comme	ADP	_	_	14	case	_	_
+14	bassiste	bassiste	NOUN	_	Number=Sing	12	obl:mod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	17	nsubj	_	_
+17	pouvez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	12	conj	_	_
+18	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	19	obj	_	SpaceAfter=No
+19	entendre	entendre	VERB	_	VerbForm=Inf	17	xcomp	_	_
+20	dans	dans	ADP	_	_	21	case	_	_
+21	beaucoup	beaucoup	ADV	_	ExtPos=PRON	19	obl:mod	_	_
+22	de	de	ADP	_	_	24	case	_	_
+23	bons	bon	ADJ	_	Gender=Masc|Number=Plur	24	amod	_	_
+24	disques	disque	NOUN	_	Number=Plur	21	obl:arg	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Notamment	notamment	ADV	_	_	4	advmod	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+3	dernier	dernier	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	_
+4	album	album	NOUN	_	Number=Sing	0	root	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	Marcus	Marcus	PROPN	_	_	4	nmod	_	_
+7	Miller	Miller	PROPN	_	_	6	flat:name	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	4	parataxis	_	_
+10	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+11	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	rythmique	rythmique	NOUN	_	Number=Sing	11	obj	_	_
+14	soutenue	soutenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	17	det	_	_
+17	traversée	traversée	NOUN	_	Number=Sing	14	obl:mod	_	_
+18	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+19	trois	trois	NUM	_	_	20	nummod	_	_
+20	villes	ville	NOUN	_	Number=Plur	17	nmod	_	_
+21	mondes	monde	NOUN	_	Number=Plur	20	nmod	_	_
+22	musicales	musical	ADJ	_	Gender=Fem|Number=Plur	20	amod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	Havane	havane	PROPN	_	_	20	appos	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	26	punct	_	_
+26	Paris	Paris	PROPN	_	_	24	conj	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	28	punct	_	_
+28	Dakar	Dakar	PROPN	_	_	24	conj	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Harold	Harold	PROPN	_	_	9	nsubj	_	_
+2	Lopez-Noussa	Lopez-Noussa	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	1	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+8	jeune	jeune	ADJ	_	Number=Sing	9	amod	_	_
+9	pianiste	pianiste	NOUN	_	Number=Sing	0	root	_	_
+10	cubain	cubain	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+11	déjà	déjà	ADV	_	_	12	advmod	_	_
+12	confirmé	confirmer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	acl	_	_
+13	et	et	CCONJ	_	_	16	cc	_	_
+14	à	à	ADP	_	_	16	case	_	_
+15	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	16	det	_	SpaceAfter=No
+16	aise	aise	NOUN	_	Number=Sing	12	conj	_	_
+17	partout	partout	ADV	_	_	12	advmod	_	_
+18	sur	sur	ADP	_	_	21	case	_	_
+19	tous	tout	ADJ	_	Gender=Masc|Number=Plur	21	amod	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	rythmes	rythme	NOUN	_	Number=Plur	12	obl:mod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	26	punct	_	_
+23	sans	sans	ADP	_	ExtPos=ADV	26	advmod	_	_
+24	doute	doute	NOUN	_	Number=Sing	23	fixed	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	fait	fait	NOUN	_	Number=Sing	9	appos	_	_
+27	d'	de	ADP	_	_	29	mark	_	SpaceAfter=No
+28	avoir	avoir	AUX	_	VerbForm=Inf	29	aux:tense	_	_
+29	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	26	acl	_	_
+30	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	professeur	professeur	NOUN	_	Number=Sing	29	obj	_	_
+32	de	de	ADP	_	_	33	case	_	_
+33	piano	piano	NOUN	_	Number=Sing	31	nmod	_	_
+34	russe	russe	ADJ	_	Number=Sing	31	amod	_	_
+35	de	de	ADP	_	_	36	case	_	_
+36	formation	formation	NOUN	_	Number=Sing	31	nmod	_	_
+37	classique	classique	ADJ	_	Number=Sing	36	amod	_	_
+38	et	et	CCONJ	_	_	48	cc	_	_
+39	puis	puis	CCONJ	_	_	44	cc	_	_
+40	d'	de	ADP	_	_	44	mark	_	SpaceAfter=No
+41	avoir	avoir	AUX	_	VerbForm=Inf	44	aux:tense	_	_
+42	ensuite	ensuite	ADV	_	_	44	advmod	_	_
+43	beaucoup	beaucoup	ADV	_	_	44	advmod	_	_
+44	écouté	écouter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	29	conj	_	_
+45	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	46	det	_	_
+46	métal	métal	NOUN	_	Number=Sing	44	obj	_	_
+47	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	48	aux:tense	_	_
+48	pu	pouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	conj	_	_
+49	aider	aider	VERB	_	VerbForm=Inf	48	xcomp	_	SpaceAfter=No
+50	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	avant	avant	ADP	_	_	5	mark	_	_
+2	qu'	que	SCONJ	_	_	5	mark	_	SpaceAfter=No
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+4	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+5	parte	partir	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	accompagner	accompagner	VERB	_	VerbForm=Inf	5	xcomp	_	_
+7	en	en	ADP	_	_	8	case	_	_
+8	tournée	tournée	NOUN	_	Number=Sing	6	obl:mod	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	doyenne	doyenne	NOUN	_	Number=Sing	6	obj	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	Buena	Buena	PROPN	_	_	10	appos	_	_
+13	Vista	Vista	PROPN	_	_	12	flat:name	_	_
+14	Social	Social	PROPN	_	_	12	flat:name	_	_
+15	Club	Club	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	Omara	Omara	PROPN	_	_	10	appos	_	_
+18	Portuando	Portuando	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	4	advmod	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	duo	duo	NOUN	_	Number=Sing	4	nsubj	_	_
+4	adapte	adapter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	manière	manière	NOUN	_	Number=Sing	4	obl:mod	_	_
+8	différents	différent	DET	_	Gender=Masc|Number=Plur|PronType=Ind	9	det	_	_
+9	courants	courant	NOUN	_	Number=Plur	4	obj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	shahabi	shahabi	NOUN	_	Number=Sing	9	appos	_	_
+13	algérois	algérois	ADJ	_	Gender=Masc	12	amod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+16	entend	entendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+17	Yaraïa	Yaraïa	PROPN	_	_	16	obj	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	Damanel	Damanel	PROPN	_	_	17	nmod	_	_
+20	Arashie	Arashie	PROPN	_	_	19	flat:name	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	23	punct	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	incontentions	incontention	NOUN	_	Number=Plur	17	appos	_	_
+24	maliennes	malien	ADJ	_	Gender=Fem|Number=Plur	23	amod	_	_
+25	avec	avec	ADP	_	_	27	case	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	classique	classique	NOUN	_	Number=Sing	23	nmod	_	_
+28	Seidou	Seidou	PROPN	_	_	27	appos	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	Salif	Salif	PROPN	_	_	27	nmod	_	_
+31	Keita	Keita	PROPN	_	_	30	flat:name	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	36	punct	_	_
+33	ou	ou	CCONJ	_	_	36	cc	_	_
+34	encore	encore	ADV	_	_	36	advmod	_	_
+35	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	36	det	_	_
+36	Morna	Morna	PROPN	_	Gender=Fem|Number=Sing	17	conj	_	_
+37	Capverdienne	capverdien	ADJ	_	Gender=Fem|Number=Sing	36	amod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	40	punct	_	_
+39	petit	petit	ADJ	_	Gender=Masc|Number=Sing	40	amod	_	_
+40	pays	pays	NOUN	_	_	36	appos	_	_
+41	qui	qui	PRON	_	PronType=Rel	43	nsubj:pass	_	_
+42	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	43	aux:pass	_	_
+43	marquée	marquer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	40	acl:relcl	_	_
+44	par	par	ADP	_	_	45	case	_	_
+45	Cesaria	Cesaria	PROPN	_	_	43	obl:agent	_	_
+46	Evora	Evora	PROPN	_	_	45	flat:name	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	51	punct	_	_
+48	alors	alors	ADV	_	_	49	advmod	_	_
+49	pas	pas	ADV	_	Polarity=Neg	51	advmod	_	_
+50	de	de	ADP	_	_	51	case	_	_
+51	composition	composition	NOUN	_	Number=Sing	45	conj	_	SpaceAfter=No
+52	,	,	PUNCT	_	_	54	punct	_	_
+53	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	54	obj	_	_
+54	direz-vous	direz-vouir	VERB	_	VerbForm=Inf	51	discourse	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	59	punct	_	_
+56	mais	mais	CCONJ	_	_	59	cc	_	_
+57	si	si	SCONJ	_	_	59	mark	_	SpaceAfter=No
+58	,	,	PUNCT	_	_	59	punct	_	_
+59	écoutez	écoutrir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	43	conj	_	_
+60	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	61	det	_	_
+61	Gouachirla	Gouachirla	PROPN	_	Gender=Masc|Number=Sing	59	obj	_	SpaceAfter=No
+62	,	,	PUNCT	_	_	63	punct	_	_
+63	composé	composer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	61	acl	_	_
+64	par	par	ADP	_	_	66	case	_	_
+65	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	66	det	_	_
+66	percussionniste	percussionniste	NOUN	_	Number=Sing	63	obl:agent	_	_
+67	et	et	CCONJ	_	_	68	cc	_	_
+68	frère	frère	NOUN	_	Number=Sing	66	conj	_	_
+69	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	70	det	_	_
+70	pianiste	pianiste	NOUN	_	Number=Sing	66	nmod	_	_
+71	Ruy	Ruy	PROPN	_	_	66	appos	_	_
+72	Adrienne	Adrienne	PROPN	_	_	71	flat:name	_	_
+73	Lopes-Noussa	Lopes-Noussa	PROPN	_	_	71	flat:name	_	SpaceAfter=No
+74	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ni	ni	CCONJ	_	_	7	cc	_	_
+2	te	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	4	nsubj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	obj	_	_
+4	caravan	caravan	NOUN	_	Number=Sing	7	reparandum	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	n'	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+9	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	_
+10	te	toi	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=2|Poss=Yes|PronType=Prs	11	det	_	_
+11	hit	hit	NOUN	_	Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	9	punct	_	_
+13	n'	ne	ADV	_	Polarity=Neg	17	advmod	_	SpaceAfter=No
+14	i	i	X	_	_	17	reparandum	_	_
+15	te	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	17	dep	_	_
+16	te	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	17	dep	_	_
+17	bo	bo	X	_	Foreign=Yes	25	reparandum	_	_
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	kiwi	kiwi	NOUN	_	Number=Sing	25	reparandum	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	19	punct	_	_
+21	korek	korek	X	_	Foreign=Yes	25	reparandum	_	_
+22	me	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	25	dislocated	_	_
+23	te	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	25	reparandum	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	koukorek	koukorek	X	_	Foreign=Yes	9	conj	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	disque	disque	NOUN	_	Number=Sing	0	root	_	_
+3	en	en	ADP	_	_	4	case	_	_
+4	forme	forme	NOUN	_	Number=Sing	2	nmod	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	traversée	traversée	NOUN	_	Number=Sing	4	nmod	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	continents	continent	NOUN	_	Number=Plur	2	nmod	_	_
+9	musique	musique	NOUN	_	Number=Sing	8	nmod	_	_
+10	presque	presque	ADV	_	_	20	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	20	punct	_	_
+12	puisque	puisque	SCONJ	_	_	20	mark	_	_
+13	Alune	Alune	PROPN	_	_	20	nsubj	_	_
+14	Wad	Wad	PROPN	_	_	13	flat:name	_	_
+15	et	et	CCONJ	_	_	16	cc	_	_
+16	Harold	Harold	PROPN	_	_	13	conj	_	_
+17	Pez-Noussa	Pez-Noussa	PROPN	_	_	16	flat:name	_	_
+18	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	20	expl:pv	_	_
+19	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	rencontrés	rencontrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	2	acl	_	_
+21	en	en	ADP	_	_	22	case	_	_
+22	Allemagne	Allemagne	PROPN	_	_	20	obl:mod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	case	_	_
+25	hasard	hasard	NOUN	_	Number=Sing	20	obl:mod	_	_
+26	d'	de	ADP	_	_	28	case	_	SpaceAfter=No
+27	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	concert	concert	NOUN	_	Number=Sing	25	nmod	_	_
+29	où	où	PRON	_	PronType=Rel	31	obl:mod	_	_
+30	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	nsubj	_	_
+31	manquait	manquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	28	acl:relcl	_	_
+32	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	musicien	musicien	NOUN	_	Number=Sing	31	obj	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	35	punct	_	_
+35	complicité	complicité	NOUN	_	Number=Sing	33	appos	_	_
+36	développée	développer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	35	acl	_	_
+37	depuis	depuis	ADV	_	_	36	advmod	_	_
+38	avec	avec	ADP	_	_	40	case	_	_
+39	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	40	det	_	_
+40	ligne	ligne	NOUN	_	Number=Sing	36	obl:mod	_	_
+41	directrice	directrice	ADJ	_	Gender=Fem|Number=Sing	40	amod	_	_
+42	ici	ici	ADV	_	_	40	advmod	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	44	punct	_	_
+44	rejouée	rejouer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	35	acl	_	_
+45	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	46	det	_	_
+46	standards	standard	NOUN	_	Number=Plur	44	obj	_	_
+47	d'	de	ADP	_	_	48	case	_	SpaceAfter=No
+48	Afrique	Afrique	PROPN	_	_	46	nmod	_	_
+49	de	de	ADP	_	_	51	case	_	_
+50	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	51	det	_	SpaceAfter=No
+51	Ouest	ouest	NOUN	_	Number=Sing	48	nmod	_	_
+52	arrangés	arranger	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	46	acl	_	_
+53	entre	entre	ADP	_	_	54	case	_	_
+54	jazz	jazz	NOUN	_	_	52	obl:mod	_	_
+55	et	et	CCONJ	_	_	56	cc	_	_
+56	polyrhythmie	polyrhythmie	NOUN	_	Number=Sing	54	conj	_	_
+57	avec	avec	ADP	_	_	62	case	_	_
+58	en	en	ADP	_	_	59	case	_	_
+59	dénominateur	dénominateur	NOUN	_	Number=Sing	62	nmod	_	_
+60	commun	commun	ADJ	_	Gender=Masc|Number=Sing	59	amod	_	_
+61	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	62	det	_	_
+62	rumba	rumba	NOUN	_	Number=Sing	46	conj	_	SpaceAfter=No
+63	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	entendiez	entendre	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	case	_	_
+4	début	début	NOUN	_	Number=Sing	2	obl:mod	_	_
+5	Aminata	Aminata	PROPN	_	_	2	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	là-bas	là-bas	ADV	_	_	2	advmod	_	_
+9	Saucé	Saucé	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	chanteur	chanteur	NOUN	_	Number=Sing	9	appos	_	_
+12	et	et	CCONJ	_	_	13	cc	_	_
+13	figure	figure	NOUN	_	Number=Sing	11	conj	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	salsa	salsa	X	_	Foreign=Yes	13	nmod	_	_
+17	made	made	X	_	Foreign=Yes	16	flat:foreign	_	_
+18	in	in	X	_	Foreign=Yes	16	flat:foreign	_	_
+19	Dakar	Dakar	X	_	Foreign=Yes	16	flat:foreign	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	ici	ici	ADV	_	_	22	advmod	_	_
+22	Harold	Harold	PROPN	_	_	9	appos	_	_
+23	Lopez-Noussa	Lopez-Noussa	PROPN	_	_	22	flat:name	_	_
+24	improvise	improviser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	acl:relcl	_	_
+25	façon	façon	NOUN	_	Number=Sing	24	obj	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	jazz	jazz	NOUN	_	_	25	nmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	29	punct	_	_
+29	arrangée	arranger	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	24	advcl	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	33	punct	_	_
+31	sur	sur	ADP	_	_	33	case	_	_
+32	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	composition	composition	NOUN	_	Number=Sing	24	obl:mod	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	36	det	_	_
+36	frère	frère	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	disque	disque	NOUN	_	Number=Sing	24	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	enregistré	enregistrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	Havane	havane	PROPN	_	Gender=Fem|Number=Sing	4	obl:mod	_	_
+8	avec	avec	ADP	_	_	10	case	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	musiciens	musicien	NOUN	_	Number=Plur	4	obl:mod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	premier	premier	ADJ	_	Gender=Masc|Number=Sing	13	amod	_	_
+13	ordre	ordre	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	4	punct	_	_
+15	ne	ne	ADV	_	Polarity=Neg	19	advmod	_	_
+16	serait	être	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	SpaceAfter=No
+17	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	19	nsubj	_	_
+18	qu'	que	ADV	_	Polarity=Neg	19	advmod	_	SpaceAfter=No
+19	Orchestra	Orchestra	PROPN	_	_	2	acl:relcl	_	_
+20	Aragon	Aragon	PROPN	_	_	19	flat:name	_	_
+21	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	cœur	cœur	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	19	punct	_	_
+24	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+25	seulement	seulement	ADV	_	_	24	advmod	_	_
+26	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	aperçu	aperçu	NOUN	_	Number=Sing	24	obj	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	qualité	qualité	NOUN	_	Number=Sing	27	nmod	_	_
+31	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+32	improvisation	improvisation	NOUN	_	Number=Sing	30	nmod	_	_
+33	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	35	det	_	_
+34	deux	deux	NUM	_	_	35	nummod	_	_
+35	musiciens	musicien	NOUN	_	Number=Plur	30	nmod	_	_
+36	pour	pour	ADP	_	_	37	case	_	_
+37	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	35	nmod	_	_
+38	qui	qui	PRON	_	PronType=Rel	39	nsubj	_	_
+39	veulent	vouloir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	37	acl:relcl	_	_
+40	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	41	iobj	_	_
+41	juger	juger	VERB	_	VerbForm=Inf	39	xcomp	_	_
+42	par	par	ADP	_	_	43	case	_	_
+43	eux-mêmes	eux-mêmes	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	41	obl:mod	_	_
+44	concert	concert	NOUN	_	Number=Sing	41	obl:mod	_	_
+45	demain	demain	ADV	_	_	44	advmod	_	_
+46	soir	soir	NOUN	_	Number=Sing	45	obl:mod	_	_
+47	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	New	New	PROPN	_	_	41	obl:mod	_	_
+49	Morning	Morning	PROPN	_	_	48	flat:name	_	_
+50	à	à	ADP	_	_	51	case	_	_
+51	Paris	Paris	PROPN	_	_	41	obl:mod	_	SpaceAfter=No
+52	.	.	PUNCT	_	_	24	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	obj	_	_
+3	quitte	quitter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	avec	avec	ADP	_	_	6	case	_	_
+5	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	tube	tube	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	politique	politique	ADJ	_	Number=Sing	6	amod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	1960	1960	NUM	_	_	6	nmod	_	_
+10	créé	créer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	acl	_	_
+11	par	par	ADP	_	_	12	case	_	_
+12	Joseph	Joseph	PROPN	_	_	10	obl:agent	_	_
+13	Grand-Calais	Grand-Calais	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	indépendance	indépendance	NOUN	_	Number=Sing	12	appos	_	_
+16	Cha-Cha	Cha-Cha	PROPN	_	_	15	appos	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	A	X	_	Foreign=Yes	0	root	_	_
+2	soleco	soleco	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	na	na	X	_	Foreign=Yes	1	conj	_	_
+5	paco	paco	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	paio	paio	SYM	_	ExtPos=CCONJ	1	conj	_	_
+8	cani	cani	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	mutomoko	mutomoko	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	na	na	SYM	_	ExtPos=NOUN	1	conj	_	_
+13	coraka	coraka	X	_	Foreign=Yes	12	flat:name	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	na	na	SYM	_	ExtPos=NOUN	1	conj	_	_
+16	cartel	cartel	X	_	Foreign=Yes	15	flat:name	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	palingani	palingani	X	_	Foreign=Yes	1	conj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	na	na	SYM	_	ExtPos=NOUN	1	conj	_	_
+21	front	front	NOUN	_	Number=Sing	1	conj	_	_
+22	commun	commun	ADJ	_	Gender=Masc|Number=Sing	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	boli	boli	SYM	_	ExtPos=NOUN	1	conj	_	_
+25	tango	tango	X	_	Foreign=Yes	1	conj	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	27	punct	_	_
+27	casabubu	casabubu	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	29	punct	_	_
+29	pelu	pelu	SYM	_	ExtPos=NOUN	1	conj	_	_
+30	pumba	pumba	X	_	Foreign=Yes	1	conj	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	33	punct	_	_
+32	na	na	SYM	_	ExtPos=NOUN	1	conj	_	_
+33	carongi	carongi	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	35	punct	_	_
+35	boliatombe	boliatombe	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	37	punct	_	_
+37	kamitatu	kamitatu	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	40	punct	_	_
+39	oye	oye	SYM	_	ExtPos=NOUN	1	conj	_	_
+40	sanga	sanga	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	42	punct	_	_
+42	mutakanza	mutakanza	SYM	_	ExtPos=NOUN	1	conj	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	ondulez	onduler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	comme	comme	ADP	_	_	5	case	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	bêtes	bête	NOUN	_	Number=Plur	2	obl:mod	_	_
+6	là	là	ADV	_	_	2	advmod	_	_
+7	Nicolas	Nicolas	PROPN	_	_	5	appos	_	_
+8	Martin	Martin	PROPN	_	_	7	flat:name	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Frédéric	Frédéric	PROPN	_	_	0	root	_	_
+2	Saïs	Saïs	PROPN	_	_	1	flat:name	_	_
+3	surtout	surtout	ADV	_	_	1	advmod	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	très	très	ADV	_	_	6	advmod	_	_
+6	bien	bien	ADV	_	_	4	obl:arg	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_3-villes-mondes-par-harold-lopez-nussa-et-alune-wade-3685185-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	1	obl:arg	_	_
+4	Matthieu	Matthieu	PROPN	_	_	1	obl:arg	_	_
+5	Conquet	Conquet	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No

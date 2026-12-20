@@ -1,0 +1,1476 @@
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	_
+2	Anaïs	Anaïs	PROPN	_	_	1	obl:arg	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	4	discourse	_	_
+2	Xavier	Xavier	PROPN	_	_	1	obl:arg	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	bonjour	bonjour	NOUN	_	Number=Sing	0	root	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	4	nmod	_	_
+7	et	et	CCONJ	_	_	8	cc	_	_
+8	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	13	advmod	_	_
+2	aujourd'hui	aujourd'hui	ADV	_	_	13	advmod	_	_
+3	dans	dans	ADP	_	_	6	case	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+5	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	Journal	journal	NOUN	_	Number=Sing	13	obl:mod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	histoire	histoire	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	6	punct	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+13	question	question	NOUN	_	Number=Sing	0	root	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	microbes	microbe	NOUN	_	Number=Plur	13	nmod	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	guerres	guerre	NOUN	_	Number=Plur	15	conj	_	_
+19	civiles	civil	ADJ	_	Gender=Fem|Number=Plur	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	hiver	hiver	NOUN	_	Number=Sing	3	nsubj	_	_
+3	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	et	et	CCONJ	_	_	8	cc	_	_
+5	avec	avec	ADP	_	_	6	case	_	_
+6	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obl:mod	_	_
+7	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pass	_	SpaceAfter=No
+8	écortent	écorter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	épidémies	épidémie	NOUN	_	Number=Plur	8	obl:arg	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	dieux	dieu	NOUN	_	Number=Plur	10	appos	_	_
+13	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+14	piquent	piquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+15	et	et	CCONJ	_	_	17	cc	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	nez	nez	NOUN	_	_	10	conj	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	coulent	couler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	accompagnés	accompagner	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	19	advcl	_	_
+22	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	retour	retour	NOUN	_	Number=Sing	21	obj	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	débats	débat	NOUN	_	Number=Plur	23	nmod	_	_
+26	sur	sur	ADP	_	_	28	case	_	_
+27	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	28	det	_	_
+28	bénéfices	bénéfice	NOUN	_	Number=Plur	23	nmod	_	_
+29	de	de	ADP	_	_	31	case	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	vaccination	vaccination	NOUN	_	Number=Sing	28	nmod	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sur	sur	ADP	_	_	3	case	_	_
+2	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	3	det	_	_
+3	chaîne	chaîne	NOUN	_	Number=Sing	10	obl:mod	_	_
+4	YouTube	YouTube	PROPN	_	_	3	appos	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	Histoire	histoire	NOUN	_	Number=Sing	10	nsubj	_	_
+8	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	10	iobj	_	_
+9	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obj	_	_
+10	dira	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	17	punct	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	historien	historien	NOUN	_	Number=Sing	17	nsubj	_	_
+14	Laurent	Laurent	PROPN	_	_	13	appos	_	_
+15	Turcot	Turcot	PROPN	_	_	14	flat:name	_	_
+16	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	17	expl:pv	_	_
+17	montre	montrer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	_	_
+18	passablement	passablement	ADV	_	_	19	advmod	_	_
+19	agacé	agacer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	17	xcomp	_	_
+20	par	par	ADP	_	_	22	case	_	_
+21	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	22	det	_	_
+22	alternatives	alternative	NOUN	_	Number=Plur	19	obl:agent	_	_
+23	hasardeuses	hasardeux	ADJ	_	Gender=Fem|Number=Plur	22	amod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	_	_
+25	comme	comme	SCONJ	_	_	27	mark	_	_
+26	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	27	nsubj	_	_
+27	pouvez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	17	advcl	_	_
+28	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	29	obj	_	SpaceAfter=No
+29	entendre	entendre	VERB	_	VerbForm=Inf	27	xcomp	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourtant	pourtant	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	en	en	ADP	_	_	6	case	_	_
+4	plein	plein	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
+5	21e	21e	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
+6	siècle	siècle	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	avec	avec	ADP	_	_	10	case	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	cas	cas	NOUN	_	_	0	root	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	rougeole	rougeole	NOUN	_	Number=Sing	10	nmod	_	_
+13	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+14	réapparaissent	réapparaître	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+15	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	17	advmod	_	_
+16	peu	peu	NOUN	_	_	15	fixed	_	_
+17	partout	partout	ADV	_	_	14	advmod	_	_
+18	et	et	CCONJ	_	_	21	cc	_	_
+19	même	même	ADV	_	_	21	advmod	_	_
+20	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+21	gens	gens	NOUN	_	Number=Plur	10	conj	_	_
+22	qui	qui	PRON	_	PronType=Rel	23	nsubj	_	_
+23	évoquent	évoquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	acl:relcl	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	techniques	technique	NOUN	_	Number=Plur	23	obj	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	vaccins	vaccin	NOUN	_	Number=Plur	25	nmod	_	_
+28	alternatifs	alternatif	ADJ	_	Gender=Masc|Number=Plur	27	amod	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	31	punct	_	_
+30	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	31	det	_	_
+31	tenants	tenant	NOUN	_	Number=Plur	25	conj	_	_
+32	de	de	ADP	_	_	34	case	_	_
+33	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	34	det	_	SpaceAfter=No
+34	homéopathie	homéopathie	NOUN	_	Number=Sing	31	nmod	_	_
+35	qui	qui	PRON	_	PronType=Rel	36	nsubj	_	_
+36	affirment	affirmer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	31	acl:relcl	_	_
+37	faire	faire	VERB	_	VerbForm=Inf	36	xcomp	_	_
+38	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	40	det	_	_
+39	propre	propre	ADJ	_	Number=Sing	40	amod	_	_
+40	vaccin	vaccin	NOUN	_	Number=Sing	37	obj	_	_
+41	avec	avec	ADP	_	_	43	case	_	_
+42	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
+43	jus	jus	NOUN	_	_	37	obl:mod	_	_
+44	de	de	ADP	_	_	45	case	_	_
+45	citron	citron	NOUN	_	Number=Sing	43	nmod	_	_
+46	et	et	CCONJ	_	_	49	cc	_	_
+47	de	de	ADP	_	ExtPos=DET	49	det	_	_
+48	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	47	fixed	_	SpaceAfter=No
+49	eau	eau	NOUN	_	Number=Sing	45	conj	_	_
+50	distillée	distiller	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	49	acl	_	_
+51	ou	ou	CCONJ	_	_	54	cc	_	_
+52	encore	encore	ADV	_	_	54	advmod	_	_
+53	à	à	ADP	_	_	54	case	_	_
+54	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	43	conj	_	_
+55	qui	qui	PRON	_	PronType=Rel	54	appos	_	_
+56	qui	qui	PRON	_	PronType=Rel	57	nsubj	_	_
+57	cite	citer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	acl:relcl	_	_
+58	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	60	det	_	_
+59	maudite	maudit	ADJ	_	Gender=Fem|Number=Sing	60	amod	_	_
+60	étude	étude	NOUN	_	Number=Sing	57	obj	_	_
+61	qui	qui	PRON	_	PronType=Rel	62	nsubj	_	_
+62	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	60	acl:relcl	_	_
+63	qu'	que	SCONJ	_	_	66	mark	_	SpaceAfter=No
+64	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	66	expl:subj	_	_
+65	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	66	expl:comp	_	_
+66	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	62	ccomp	_	_
+67	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	68	det	_	_
+68	lien	lien	NOUN	_	Number=Sing	66	obj	_	_
+69	entre	entre	ADP	_	_	70	case	_	_
+70	autisme	autisme	NOUN	_	Number=Sing	68	nmod	_	_
+71	et	et	CCONJ	_	_	72	cc	_	_
+72	vaccination	vaccination	NOUN	_	Number=Sing	70	conj	_	SpaceAfter=No
+73	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	By	By	X	_	Foreign=Yes	12	parataxis	_	_
+2	the	the	X	_	Foreign=Yes	1	flat:foreign	_	_
+3	way	way	X	_	Foreign=Yes	1	flat:foreign	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	1	punct	_	_
+5	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+6	maudite	maudit	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+7	étude	étude	NOUN	_	Number=Sing	12	nsubj:pass	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	marde	marde	NOUN	_	Number=Sing	7	nmod	_	_
+10	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+11	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	12	aux:pass	_	_
+12	invalidée	invalider	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+13	par	par	ADP	_	_	15	case	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	chercheurs	chercheur	NOUN	_	Number=Plur	12	obl:agent	_	_
+16	et	et	CCONJ	_	_	24	cc	_	_
+17	même	même	ADV	_	_	18	advmod	_	_
+18	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	24	nsubj	_	_
+19	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+20	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	22	obj	_	SpaceAfter=No
+21	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	_
+22	faite	faire	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	18	acl:relcl	_	_
+23	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+24	revenus	revenu	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	12	conj	_	_
+25	en	en	ADP	_	_	26	mark	_	_
+26	disant	dire	VERB	_	VerbForm=Part	24	advcl	_	_
+27	qu'	que	SCONJ	_	_	30	mark	_	SpaceAfter=No
+28	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+29	ne	ne	ADV	_	Polarity=Neg	30	advmod	_	_
+30	comptait	compter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	26	ccomp	_	_
+31	pour	pour	ADP	_	_	32	case	_	_
+32	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	30	obl:mod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	37	punct	_	_
+34	pour	pour	ADP	_	_	37	case	_	_
+35	de	de	ADP	_	ExtPos=DET	37	det	_	_
+36	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	fixed	_	_
+37	marde	marde	NOUN	_	Number=Sing	30	obl:mod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	39	punct	_	_
+39	disons	dire	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	37	discourse	_	SpaceAfter=No
+40	-le	lui	PRON	_	Emph=No|Number=Sing|Person=3|PronType=Prs	39	nsubj	_	SpaceAfter=No
+41	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pour	pour	ADP	_	_	2	mark	_	_
+2	illustrer	illustrer	VERB	_	VerbForm=Inf	12	advcl	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	ravages	ravage	NOUN	_	Number=Plur	2	obj	_	_
+5	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	_
+6	campagnes	campagne	NOUN	_	Number=Plur	4	nmod	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	méfiance	méfiance	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	2	punct	_	_
+10	Laurent	Laurent	PROPN	_	_	12	nsubj	_	_
+11	Turcot	Turcot	PROPN	_	_	10	flat:name	_	_
+12	mobilise	mobiliser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	histoire	histoire	NOUN	_	Number=Sing	12	obj	_	_
+15	et	et	CCONJ	_	_	17	cc	_	_
+16	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	17	iobj	_	_
+17	ramène	ramener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	_
+18	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+19	XIXe	XIXe	ADJ	_	Gender=Masc|NumType=Ord|Number=Sing	20	amod	_	_
+20	siècle	siècle	NOUN	_	Number=Sing	17	obl:mod	_	_
+21	à	à	ADP	_	_	22	case	_	_
+22	Montréal	Montréal	PROPN	_	_	17	obl:mod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	variole	variole	NOUN	_	Number=Sing	12	nsubj:pass	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	infection	infection	NOUN	_	Number=Sing	2	appos	_	_
+5	particulièrement	particulièrement	ADV	_	_	6	advmod	_	_
+6	répugnante	répugnant	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
+7	et	et	CCONJ	_	_	8	cc	_	_
+8	meurtrière	meurtrier	ADJ	_	Gender=Fem|Number=Sing	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	4	punct	_	_
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+11	enfin	enfin	ADV	_	_	12	advmod	_	_
+12	éradiquée	éradiquer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+13	grâce	grâce	NOUN	_	ExtPos=ADP	15	case	_	_
+14	aux	aux	ADP	_	_	13	fixed	_	_
+15	vaccins	vaccin	NOUN	_	Number=Plur	12	obl:mod	_	_
+16	inventés	inventer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	15	acl	_	_
+17	à	à	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	fin	fin	NOUN	_	Number=Sing	16	obl:mod	_	_
+20	du	du	ADP	_	_	22	case	_	_
+21	XVIIIe	XVIIIe	ADJ	_	Gender=Masc|NumType=Ord|Number=Sing	22	amod	_	_
+22	siècle	siècle	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	maladie	maladie	NOUN	_	Number=Sing	3	nsubj	_	_
+3	paraît	paraître	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	si	si	ADV	_	_	5	advmod	_	_
+5	lointaine	lointain	ADJ	_	Gender=Fem|Number=Sing	3	xcomp	_	_
+6	qu'	que	SCONJ	_	_	11	mark	_	SpaceAfter=No
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+8	ne	ne	ADV	_	Polarity=Neg	11	advmod	_	_
+9	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	11	expl:pv	_	SpaceAfter=No
+10	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	11	iobj	_	_
+11	méfie	méfir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+12	plus	plus	ADV	_	Polarity=Neg	11	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	récit	récit	NOUN	_	Number=Sing	10	nsubj	_	_
+3	que	que	PRON	_	PronType=Rel	6	obj	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+5	m'	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	6	expl:pv	_	SpaceAfter=No
+6	apprête	apprêter	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+7	à	à	ADP	_	_	9	mark	_	_
+8	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	9	obj	_	_
+9	raconter	raconter	VERB	_	VerbForm=Inf	6	xcomp	_	_
+10	tient	tenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	carrément	carrément	ADV	_	_	10	advmod	_	_
+12	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	scénario	scénario	NOUN	_	Number=Sing	10	obl:arg	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	film	film	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	cris	cri	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	morts	mort	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	attaquants	attaquant	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	défenseurs	défenseur	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	Église	église	NOUN	_	Number=Sing	2	conj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	anglos	anglos	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	francos	francos	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	23	punct	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	bons	bon	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	26	det	_	_
+26	méchants	méchant	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	29	punct	_	_
+28	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	29	det	_	_
+29	tensions	tension	NOUN	_	Number=Plur	2	conj	_	_
+30	politiques	politique	ADJ	_	Number=Plur	29	amod	_	_
+31	et	et	CCONJ	_	_	32	cc	_	_
+32	linguistiques	linguistique	ADJ	_	Number=Plur	30	conj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ajoutons	ajouter	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	à	à	ADP	_	_	4	case	_	_
+3	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	4	amod	_	_
+4	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	obl:arg	_	_
+5	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	1	advmod	_	_
+6	peu	peu	NOUN	_	_	5	fixed	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	religion	religion	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	et	et	CCONJ	_	_	10	cc	_	_
+10	beaucoup	beaucoup	ADV	_	ExtPos=PRON	5	conj	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	mauvaise	mauvais	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+13	foi	foi	NOUN	_	Number=Sing	10	obl:arg	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	_
+16	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	conj	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	émeute	émeute	NOUN	_	Number=Sing	16	obj	_	_
+19	anti-vaccin	anti-vaccin	ADJ	_	Gender=Fem|Number=Sing	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Émeute	émeute	NOUN	_	Number=Sing	0	root	_	_
+2	anti-vaccin	anti-vaccin	ADJ	_	Gender=Fem|Number=Sing	1	amod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	1885	1885	NUM	_	_	1	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+2	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	4	obj	_	SpaceAfter=No
+3	aurez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	4	aux:tense	_	_
+4	compris	comprendre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	10	punct	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	question	question	NOUN	_	Number=Sing	10	nsubj	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	vaccin	vaccin	NOUN	_	Number=Sing	7	nmod	_	_
+10	déchaîne	déchaîner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	passions	passion	NOUN	_	Number=Plur	10	obj	_	_
+13	et	et	CCONJ	_	_	15	cc	_	_
+14	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:caus	_	_
+15	exploser	exploser	VERB	_	VerbForm=Inf	10	conj	_	_
+16	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	tensions	tension	NOUN	_	Number=Plur	15	obj:agent	_	_
+18	sociales	social	ADJ	_	Gender=Fem|Number=Plur	17	amod	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	couvaient	couver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	_
+21	jusque	jusque	ADP	_	_	22	case	_	SpaceAfter=No
+22	-là	là	ADV	_	_	20	advmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dès	dès	ADP	_	_	3	case	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	années	année	NOUN	_	Number=Plur	7	obl:mod	_	_
+4	1860	1860	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+7	remet	remettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	cause	cause	NOUN	_	Number=Sing	7	obl:mod	_	_
+10	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	utilité	utilité	NOUN	_	Number=Sing	7	obj	_	_
+12	et	et	CCONJ	_	_	15	cc	_	_
+13	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	15	nsubj	_	_
+14	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	15	obj	_	_
+15	focalise	focaliser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+16	sur	sur	ADP	_	_	18	case	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	effets	effet	NOUN	_	Number=Plur	15	obl:mod	_	_
+19	secondaires	secondaire	ADJ	_	Number=Plur	18	amod	_	_
+20	disgracieux	disgracieux	ADJ	_	Gender=Masc	18	amod	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	piqûre	piqûre	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	_	_
+25	de	de	ADP	_	_	27	case	_	_
+26	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	27	det	_	_
+27	inoculation	inoculation	NOUN	_	Number=Sing	23	conj	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	répugne	répugner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	à	à	ADP	_	_	4	mark	_	_
+4	souiller	souiller	VERB	_	VerbForm=Inf	2	xcomp	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	enfants	enfant	NOUN	_	Number=Plur	4	obj	_	_
+7	avec	avec	ADP	_	_	9	case	_	_
+8	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	bactéries	bactérie	NOUN	_	Number=Plur	4	obl:mod	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	communautés	communauté	NOUN	_	Number=Plur	9	conj	_	_
+13	religieuses	religieux	ADJ	_	Gender=Fem|Number=Plur	12	amod	_	_
+14	qui	qui	PRON	_	PronType=Rel	15	nsubj	_	_
+15	craignent	craindre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+16	pour	pour	ADP	_	_	18	case	_	_
+17	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	place	place	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	case	_	_
+20	sein	sein	NOUN	_	Number=Sing	15	obl:mod	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	système	système	NOUN	_	Number=Sing	20	nmod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	soins	soin	NOUN	_	Number=Plur	22	nmod	_	_
+25	et	et	CCONJ	_	_	27	cc	_	_
+26	par	par	ADP	_	_	27	case	_	_
+27	extension	extension	NOUN	_	Number=Sing	20	conj	_	_
+28	pour	pour	ADP	_	_	30	case	_	_
+29	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	30	det	_	_
+30	rôle	rôle	NOUN	_	Number=Sing	27	nmod	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	33	det	_	SpaceAfter=No
+33	éducation	éducation	NOUN	_	Number=Sing	30	nmod	_	_
+34	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	36	det	_	_
+35	petits	petit	ADJ	_	Gender=Masc|Number=Plur	36	amod	_	_
+36	canadiens	canadien	NOUN	_	Number=Plur	33	nmod	_	_
+37	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	39	iobj	_	_
+38	font	faire	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	39	aux:caus	_	_
+39	tirer	tirer	VERB	_	VerbForm=Inf	15	conj	_	_
+40	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	41	det	_	SpaceAfter=No
+41	oreille	oreille	NOUN	_	Number=Sing	39	obj	_	SpaceAfter=No
+42	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Certains	certain	DET	_	Gender=Masc|Number=Plur|PronType=Ind	2	det	_	_
+2	médecins	médecin	NOUN	_	Number=Plur	3	nsubj	_	_
+3	évoquent	évoquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	même	même	ADV	_	_	3	advmod	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	mode	mode	NOUN	_	Number=Sing	3	obj	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	vaccination	vaccination	NOUN	_	Number=Sing	6	nmod	_	_
+10	déjà	déjà	ADV	_	_	11	advmod	_	_
+11	obsolète	obsolète	ADJ	_	Number=Sing	6	amod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	remèdes	remède	NOUN	_	Number=Plur	4	nsubj	_	_
+3	douteux	douteux	ADJ	_	Gender=Masc	2	amod	_	_
+4	pullulent	pulluler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	grand	grand	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+7	renfort	renfort	NOUN	_	Number=Sing	4	obl:mod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	publicité	publicité	NOUN	_	Number=Sing	7	nmod	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	presse	presse	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	16	cc	_	_
+2	dans	dans	ADP	_	_	6	case	_	_
+3	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+5	grandes	grand	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	_
+6	villes	ville	NOUN	_	Number=Plur	16	obl:mod	_	_
+7	d'	de	ADP	_	_	8	case	_	SpaceAfter=No
+8	Amérique	Amérique	PROPN	_	_	6	nmod	_	_
+9	du	du	ADP	_	_	10	case	_	_
+10	Nord	nord	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	6	punct	_	_
+12	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+13	n'	ne	ADV	_	Polarity=Neg	16	advmod	_	SpaceAfter=No
+14	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+15	pas	pas	ADV	_	Polarity=Neg	16	advmod	_	_
+16	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+18	même	même	ADJ	_	Number=Sing	19	amod	_	_
+19	succès	succès	NOUN	_	_	16	obj	_	_
+20	qu'	que	SCONJ	_	_	22	mark	_	SpaceAfter=No
+21	à	à	ADP	_	_	22	case	_	_
+22	Montréal	Montréal	PROPN	_	_	18	ccomp	_	_
+23	dans	dans	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	lutte	lutte	NOUN	_	Number=Sing	16	obl:mod	_	_
+26	contre	contre	ADP	_	_	28	case	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	variole	variole	NOUN	_	Number=Sing	25	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Par	par	ADP	_	_	3	case	_	_
+2	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	patient	patient	NOUN	_	Number=Sing	20	obl:mod	_	_
+4	zéro	zéro	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	conducteur	conducteur	NOUN	_	Number=Sing	3	appos	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	train	train	NOUN	_	Number=Sing	6	nmod	_	_
+9	venu	venir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	acl	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Chicago	Chicago	PROPN	_	_	9	obl:arg	_	_
+12	où	où	PRON	_	PronType=Rel	15	obl:mod	_	_
+13	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	épidémie	épidémie	NOUN	_	Number=Sing	15	nsubj	_	_
+15	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+16	rage	rage	NOUN	_	Number=Sing	15	obj:lvc	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	3	punct	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	maladie	maladie	NOUN	_	Number=Sing	20	nsubj	_	_
+20	réapparaît	réapparaître	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	épidémie	épidémie	NOUN	_	Number=Sing	4	nsubj:pass	_	_
+3	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pass	_	_
+4	propage	propager	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	d'	de	ADP	_	ExtPos=ADV	4	advmod	_	SpaceAfter=No
+6	abord	abord	NOUN	_	Number=Sing	5	fixed	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	hôpital	hôpital	NOUN	_	Number=Sing	4	obl:arg	_	_
+10	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+11	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	13	obj	_	SpaceAfter=No
+12	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	soignée	soigné	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	9	acl:relcl	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	ministère	ministère	NOUN	_	Number=Sing	6	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	Santé	santé	NOUN	_	Number=Sing	2	nmod	_	_
+6	renvoie	renvoyer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	chez	chez	ADP	_	_	8	case	_	_
+8	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	6	obl:mod	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	patients	patient	NOUN	_	Number=Plur	6	obj	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	ne	ne	ADV	_	Polarity=Neg	13	advmod	_	_
+13	semblent	sembler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+14	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	_
+15	infectés	infecter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	13	xcomp	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Grave	grave	ADJ	_	Number=Sing	2	amod	_	_
+2	erreur	erreur	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	7	punct	_	_
+4	puisqu'	puisque	SCONJ	_	_	7	mark	_	SpaceAfter=No
+5	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	7	nsubj:pass	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pass	_	_
+7	répand	répandre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl	_	_
+8	alors	alors	ADV	_	_	7	advmod	_	_
+9	librement	librement	ADV	_	_	7	advmod	_	_
+10	dans	dans	ADP	_	_	13	case	_	_
+11	toute	tout	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	ville	ville	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	majorité	majorité	NOUN	_	Number=Sing	6	nsubj	_	_
+3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
+4	malades	malade	NOUN	_	Number=Plur	2	nmod	_	_
+5	étant	être	AUX	_	VerbForm=Part	6	cop	_	_
+6	francophones	francophone	ADJ	_	Number=Plur	12	advcl	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	Canadiens	canadien	NOUN	_	Number=Plur	12	nsubj	_	_
+10	anglophones	anglophone	ADJ	_	Number=Plur	9	amod	_	_
+11	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
+12	désintéressent	désintéresser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	question	question	NOUN	_	Number=Sing	12	obl:arg	_	_
+16	et	et	CCONJ	_	_	17	cc	_	_
+17	accusent	accuser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	_
+18	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	mode	mode	NOUN	_	Number=Sing	17	obj	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	vie	vie	NOUN	_	Number=Sing	19	nmod	_	_
+22	arriéré	arriéré	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	_
+23	et	et	CCONJ	_	_	25	cc	_	_
+24	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	25	det	_	_
+25	hygiène	hygiène	NOUN	_	Number=Sing	19	conj	_	_
+26	douteuse	douteux	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	rumeurs	rumeur	NOUN	_	Number=Plur	3	nsubj	_	_
+3	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	bon	bon	ADJ	_	Gender=Masc|Number=Sing	3	xcomp	_	_
+5	train	train	NOUN	_	Number=Sing	4	fixed	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	10	nsubj	_	_
+8	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	10	obj	_	SpaceAfter=No
+9	aurez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	10	aux:tense	_	_
+10	compris	comprendre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	3	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	à	ADP	_	_	3	case	_	_
+2	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	3	det	_	SpaceAfter=No
+3	épidémie	épidémie	NOUN	_	Number=Sing	5	obl:mod	_	_
+4	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pass	_	SpaceAfter=No
+5	ajoute	ajouter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	exaspération	exaspération	NOUN	_	Number=Sing	5	nsubj:pass	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	conflit	conflit	NOUN	_	Number=Sing	7	nmod	_	_
+10	entre	entre	ADP	_	_	11	case	_	_
+11	communautés	communauté	NOUN	_	Number=Plur	9	nmod	_	_
+12	linguistiques	linguistique	ADJ	_	Number=Plur	11	amod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	orchestrée	orchestrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	9	acl	_	_
+15	par	par	ADP	_	_	17	case	_	_
+16	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	presse	presse	NOUN	_	Number=Sing	14	obl:agent	_	_
+18	très	très	ADV	_	_	20	advmod	_	_
+19	en	en	ADP	_	_	20	case	_	_
+20	verve	verve	NOUN	_	Number=Sing	17	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	côté	côté	NOUN	_	Number=Sing	9	obl:mod	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	église	église	NOUN	_	Number=Sing	2	nmod	_	_
+6	encore	encore	ADV	_	_	2	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	2	punct	_	_
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+9	voit	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	résurgence	résurgence	NOUN	_	Number=Sing	9	obj	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	variole	variole	NOUN	_	Number=Sing	11	nmod	_	_
+15	comme	comme	ADP	_	_	17	case	_	_
+16	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	punition	punition	NOUN	_	Number=Sing	11	nmod	_	_
+18	après	après	ADP	_	_	20	case	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	débordements	débordement	NOUN	_	Number=Plur	17	nmod	_	_
+21	festifs	festif	ADJ	_	Gender=Masc|Number=Plur	20	amod	_	_
+22	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	carnaval	carnaval	NOUN	_	Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	obj	_	SpaceAfter=No
+3	infecte	infect	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	d'	de	ADP	_	ExtPos=ADV	3	advmod	_	SpaceAfter=No
+5	ailleurs	ailleurs	ADV	_	_	4	fixed	_	_
+6	copieusement	copieusement	ADV	_	_	3	advmod	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	églises	église	NOUN	_	Number=Plur	3	obl:mod	_	_
+10	où	où	PRON	_	PronType=Rel	21	obl:mod	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	malades	malade	NOUN	_	Number=Plur	21	nsubj:pass	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	12	punct	_	_
+14	au	au	DET	_	Definite=Def|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	21	advmod	_	_
+15	lieu	lieu	NOUN	_	Number=Sing	14	fixed	_	_
+16	d'	de	ADP	_	_	18	mark	_	SpaceAfter=No
+17	être	être	AUX	_	VerbForm=Inf	18	aux:pass	_	_
+18	isolés	isoler	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	14	ccomp	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	14	punct	_	_
+20	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	21	aux:pass	_	_
+21	exposés	exposer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	9	acl:relcl	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	24	det	_	_
+24	bubons	bubon	NOUN	_	Number=Plur	21	conj	_	_
+25	célébrés	célébrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	24	acl	_	_
+26	comme	comme	ADP	_	_	28	case	_	_
+27	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	28	det	_	_
+28	marques	marque	NOUN	_	Number=Plur	25	obl:mod	_	_
+29	de	de	ADP	_	_	31	case	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	présence	présence	NOUN	_	Number=Sing	28	nmod	_	_
+32	divine	divin	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	climat	climat	NOUN	_	Number=Sing	7	nsubj:pass	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	guerre	guerre	NOUN	_	Number=Sing	2	nmod	_	_
+5	civile	civil	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
+6	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pass	_	SpaceAfter=No
+7	installe	installer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	en	en	ADP	_	_	10	case	_	_
+9	quelques	quelque	DET	_	Number=Plur|PronType=Ind	10	det	_	_
+10	semaines	semaine	NOUN	_	Number=Plur	7	obl:mod	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	rues	rue	NOUN	_	Number=Plur	7	obl:mod	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	Montréal	Montréal	PROPN	_	_	13	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	28	28	NUM	_	_	8	obl:mod	_	_
+3	septembre	septembre	NOUN	_	Number=Sing	2	nmod	_	_
+4	1885	1885	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	émeutiers	émeutier	NOUN	_	Number=Plur	8	nsubj	_	_
+8	mettent	mettre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	à	à	ADP	_	_	10	case	_	_
+10	feu	feu	NOUN	_	Number=Sing	8	obl:arg	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	bureau	bureau	NOUN	_	Number=Sing	8	obj	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	santé	santé	NOUN	_	Number=Sing	12	nmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	Faubourg	Faubourg	PROPN	_	Gender=Masc|Number=Sing	12	appos	_	_
+17	de	de	ADP	_	_	19	case	_	_
+18	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	Est	Est	PROPN	_	Number=Sing	16	nmod	_	_
+20	puis	puis	CCONJ	_	_	22	cc	_	_
+21	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	22	obj	_	_
+22	dirigent	diriger	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
+23	vers	vers	ADP	_	_	25	case	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	hôtel	hôtel	NOUN	_	Number=Sing	22	obl:mod	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	ville	ville	NOUN	_	Number=Sing	25	nmod	_	_
+28	où	où	PRON	_	PronType=Rel	32	obl:mod	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	vitres	vitre	NOUN	_	Number=Plur	32	nsubj:pass	_	_
+31	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	32	aux:pass	_	_
+32	brisées	briser	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	25	acl:relcl	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	foule	foule	NOUN	_	Number=Sing	3	nsubj	_	_
+3	assiège	assiéger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	bureau	bureau	NOUN	_	Number=Sing	3	obj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	santé	santé	NOUN	_	Number=Sing	5	nmod	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	Faubourg	Faubourg	PROPN	_	Gender=Masc|Number=Sing	5	nmod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	Est	Est	PROPN	_	Number=Sing	9	nmod	_	_
+13	et	et	CCONJ	_	_	15	cc	_	_
+14	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	15	obl:mod	_	_
+15	met	mettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	feu	feu	NOUN	_	Number=Sing	15	obj	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ensuite	ensuite	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+4	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	chahuter	chahuter	VERB	_	VerbForm=Inf	4	xcomp	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	Hérald	Hérald	PROPN	_	Gender=Masc|Number=Sing	5	obj	_	_
+8	et	et	CCONJ	_	_	11	cc	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+10	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	11	obl:mod	_	_
+11	brise	briser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	vitres	vitre	NOUN	_	Number=Plur	11	obj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	émeutiers	émeutier	NOUN	_	Number=Plur	3	nsubj	_	_
+3	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	menacer	menacer	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	maisons	maison	NOUN	_	Number=Plur	4	obj	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	médecins	médecin	NOUN	_	Number=Plur	6	nmod	_	_
+9	vaccinateurs	vaccinateur	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	dont	dont	CCONJ	_	_	12	cc	_	_
+12	celles	celui	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Dem	6	appos	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	ex-mère	ex-mère	NOUN	_	Number=Sing	12	nmod	_	_
+16	Engston	Engston	PROPN	_	_	15	appos	_	_
+17	et	et	CCONJ	_	_	19	cc	_	_
+18	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	19	det	_	_
+19	pharmaciens	pharmacien	NOUN	_	Number=Plur	15	conj	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	bagarres	bagarre	NOUN	_	Number=Plur	3	nsubj	_	_
+3	éclatent	éclater	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	chef	chef	NOUN	_	Number=Sing	9	nsubj:pass	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	police	police	NOUN	_	Number=Sing	2	nmod	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	Montréal	Montréal	PROPN	_	_	2	nmod	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:pass	_	_
+8	lui-même	lui-même	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	9	obl:mod	_	_
+9	blessé	blesser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	maire	maire	NOUN	_	Number=Sing	13	nsubj	_	_
+3	Honoré-Beaugrand	Honoré-Beaugrand	PROPN	_	_	2	appos	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	alité	aliter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+6	parce	parce	ADV	_	ExtPos=SCONJ	9	mark	_	_
+7	qu'	que	SCONJ	_	_	6	fixed	_	SpaceAfter=No
+8	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+9	souffre	souffrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	asthme	asthme	NOUN	_	Number=Sing	9	obl:arg	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	5	punct	_	_
+13	court	courir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	à	à	ADP	_	_	16	case	_	_
+15	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+16	bureau	bureau	NOUN	_	Number=Sing	13	obl:arg	_	_
+17	et	et	CCONJ	_	_	18	cc	_	_
+18	consigne	consigner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	13	conj	_	_
+19	600	600	NUM	_	_	20	nummod	_	_
+20	militaires	militaire	NOUN	_	Number=Plur	18	obj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	émet	émettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	déclaration	déclaration	NOUN	_	Number=Sing	2	obj	_	_
+5	dans	dans	ADP	_	_	6	case	_	_
+6	laquelle	lequel	PRON	_	Gender=Fem|Number=Sing|PronType=Rel	9	obl:mod	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	maire	maire	NOUN	_	Number=Sing	9	nsubj	_	_
+9	invite	inviter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	citoyens	citoyen	NOUN	_	Number=Plur	9	obj	_	_
+12	à	à	ADP	_	_	15	mark	_	_
+13	ne	ne	ADV	_	Polarity=Neg	15	advmod	_	_
+14	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	_
+15	sortir	sortir	VERB	_	VerbForm=Inf	9	xcomp	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	soir	soir	NOUN	_	Number=Sing	15	obl:mod	_	_
+18	et	et	CCONJ	_	_	22	cc	_	_
+19	à	à	ADP	_	_	22	mark	_	_
+20	ne	ne	ADV	_	Polarity=Neg	22	advmod	_	_
+21	pas	pas	ADV	_	Polarity=Neg	22	advmod	_	_
+22	gêner	gêner	VERB	_	VerbForm=Inf	15	conj	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	action	action	NOUN	_	Number=Sing	22	obj	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	policiers	policier	NOUN	_	Number=Plur	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	nouvelle	nouvelle	NOUN	_	Number=Sing	13	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	épidémie	épidémie	NOUN	_	Number=Sing	2	nmod	_	_
+6	et	et	CCONJ	_	_	8	cc	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	violences	violence	NOUN	_	Number=Plur	2	conj	_	_
+9	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+10	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	12	iobj	_	_
+11	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+12	liées	lier	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	8	acl:relcl	_	_
+13	circulent	circuler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	en	en	ADP	_	_	15	case	_	_
+15	dehors	dehors	NOUN	_	_	13	obl:mod	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	Canada	Canada	PROPN	_	Gender=Masc|Number=Sing	15	nmod	_	_
+18	et	et	CCONJ	_	_	25	cc	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	ville	ville	NOUN	_	Number=Sing	25	nsubj:pass	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	Montréal	Montréal	PROPN	_	_	20	nmod	_	_
+23	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux:pass	_	_
+24	bientôt	bientôt	ADV	_	_	25	advmod	_	_
+25	frappée	frapper	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	conj	_	_
+26	d'	de	ADP	_	_	28	case	_	SpaceAfter=No
+27	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	blocus	blocus	NOUN	_	_	25	obl:arg	_	_
+29	informel	informel	ADJ	_	Gender=Masc|Number=Sing	28	amod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	produits	produit	NOUN	_	Number=Plur	6	nsubj	_	_
+3	qu'	que	PRON	_	PronType=Rel	5	obj	_	SpaceAfter=No
+4	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+5	exporte	exporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+6	pourraient	pouvoir	VERB	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	transmettre	transmettre	VERB	_	VerbForm=Inf	6	xcomp	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	infection	infection	NOUN	_	Number=Sing	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	autorités	autorité	NOUN	_	Number=Plur	4	nsubj	_	_
+3	publiques	public	ADJ	_	Gender=Fem|Number=Plur	2	amod	_	_
+4	mobilisent	mobiliser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	police	police	NOUN	_	Number=Sing	4	obj	_	_
+7	pour	pour	ADP	_	_	8	mark	_	_
+8	isoler	isoler	VERB	_	VerbForm=Inf	4	advcl	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	malades	malade	NOUN	_	Number=Plur	8	obj	_	_
+11	et	et	CCONJ	_	_	12	cc	_	_
+12	vacciner	vacciner	VERB	_	VerbForm=Inf	8	conj	_	_
+13	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	12	obj	_	_
+14	qui	qui	PRON	_	PronType=Rel	17	nsubj	_	_
+15	ne	ne	ADV	_	Polarity=Neg	17	advmod	_	_
+16	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+17	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+18	pas	pas	ADV	_	Polarity=Neg	17	advmod	_	_
+19	encore	encore	ADV	_	_	17	advmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	évêque	évêque	NOUN	_	Number=Sing	6	nsubj:caus	_	_
+3	Fabre	Fabre	PROPN	_	_	2	appos	_	_
+4	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	obj	_	_
+5	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:caus	_	_
+6	vacciner	vacciner	VERB	_	VerbForm=Inf	0	root	_	_
+7	en	en	ADP	_	_	8	case	_	_
+8	public	public	NOUN	_	Number=Sing	6	obl:mod	_	_
+9	deux	deux	NUM	_	_	10	nummod	_	_
+10	fois	fois	NOUN	_	_	6	obl:mod	_	_
+11	pour	pour	ADP	_	_	12	mark	_	_
+12	montrer	montrer	VERB	_	VerbForm=Inf	6	advcl	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	exemple	exemple	NOUN	_	Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Entre	entre	ADP	_	_	2	case	_	_
+2	temps	temps	NOUN	_	_	7	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	variole	variole	NOUN	_	Number=Sing	7	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	près	près	ADV	_	ExtPos=PRON	7	obj	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	6000	6000	NUM	_	_	11	nummod	_	_
+11	victimes	victime	NOUN	_	Number=Plur	8	obl:arg	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	dont	dont	CCONJ	_	_	15	cc	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	majorité	majorité	NOUN	_	Number=Sing	11	appos	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	francophones	francophone	NOUN	_	Number=Plur	15	nmod	_	_
+18	et	et	CCONJ	_	_	20	cc	_	_
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No
+20	enfants	enfant	NOUN	_	Number=Plur	17	conj	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	moins	moins	ADV	_	ExtPos=PRON	20	nmod	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	10	10	NUM	_	_	25	nummod	_	_
+25	ans	an	NOUN	_	Number=Plur	22	obl:arg	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	épidémie	épidémie	NOUN	_	Number=Sing	10	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Montréal	Montréal	PROPN	_	_	2	nmod	_	_
+5	en	en	ADP	_	_	6	case	_	_
+6	1885	1885	NUM	_	_	2	nmod	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+9	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+10	apparition	apparition	NOUN	_	Number=Sing	0	root	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	variole	variole	NOUN	_	Number=Sing	10	nmod	_	_
+14	non	non	ADV	_	Polarity=Neg	15	advmod	_	_
+15	maîtrisée	maîtriser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+16	en	en	ADP	_	_	17	case	_	_
+17	ville	ville	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	en	en	ADP	_	_	4	case	_	_
+4	1979	1979	NUM	_	_	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	soit	soit	CCONJ	_	_	8	cc	_	_
+7	un	un	NUM	_	_	8	nummod	_	_
+8	siècle	siècle	NOUN	_	Number=Sing	4	conj	_	_
+9	plus	plus	ADV	_	_	10	advmod	_	_
+10	tard	tard	ADV	_	_	8	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	19	punct	_	_
+12	que	que	SCONJ	_	_	19	mark	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	Organisation	organisation	NOUN	_	Number=Sing	19	nsubj	_	_
+15	Mondiale	Mondiale	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	Santé	santé	NOUN	_	Number=Sing	14	nmod	_	_
+19	annonce	annoncer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl:cleft	_	_
+20	finalement	finalement	ADV	_	_	19	advmod	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	éradication	éradication	NOUN	_	Number=Sing	19	obj	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	maladie	maladie	NOUN	_	Number=Sing	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	beaucoup	beaucoup	ADV	_	_	1	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	merci	merci	INTJ	_	_	1	conj	_	_
+5	Anaïs	Anaïs	PROPN	_	_	4	nsubj	_	_
+6	pour	pour	ADP	_	_	8	case	_	_
+7	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
+8	rappel	rappel	NOUN	_	Number=Sing	1	obl:arg	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1885-l-emeute-anti-vaccin-de-montreal-6403698-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	retrouve	retrouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	5	amod	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	informations	information	NOUN	_	Number=Plur	2	obj	_	_
+6	et	et	CCONJ	_	_	8	cc	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	liens	lien	NOUN	_	Number=Plur	5	conj	_	_
+9	utiles	utile	ADJ	_	Number=Plur	8	amod	_	_
+10	sur	sur	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	page	page	NOUN	_	Number=Sing	9	obl:mod	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+14	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Journal	journal	NOUN	_	Number=Sing	12	nmod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	histoire	histoire	NOUN	_	Number=Sing	15	nmod	_	_
+19	sur	sur	ADP	_	_	20	case	_	_
+20	franceculture.fr.	franceculture.fr.	SYM	_	ExtPos=PROPN	15	nmod	_	SpaceAfter=No

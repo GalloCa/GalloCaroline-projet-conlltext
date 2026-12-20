@@ -1,0 +1,1566 @@
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	tradition	tradition	NOUN	_	Number=Sing	14	obl:mod	_	_
+4	politique	politique	ADJ	_	Number=Sing	3	amod	_	_
+5	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	_
+6	États-Unis	États-Unis	PROPN	_	_	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	3	punct	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	référence	référence	NOUN	_	Number=Sing	14	nsubj	_	_
+10	au	au	ADP	_	_	11	case	_	_
+11	père	père	NOUN	_	Number=Sing	9	nmod	_	_
+12	fondateur	fondateur	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+14	incontournable	incontournable	ADJ	_	Number=Sing	0	root	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Washington	Washington	PROPN	_	_	11	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	Jefferson	Jefferson	PROPN	_	_	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Franklin	Franklin	PROPN	_	_	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	entre	entre	ADP	_	_	8	case	_	_
+8	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	1	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	8	punct	_	_
+10	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	posé	poser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	bases	base	NOUN	_	Number=Plur	11	obj	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	système	système	NOUN	_	Number=Sing	13	nmod	_	_
+16	politique	politique	ADJ	_	Number=Sing	15	amod	_	_
+17	encore	encore	ADV	_	_	18	advmod	_	_
+18	en	en	ADP	_	ExtPos=ADV	15	advmod	_	_
+19	vigueur	vigueur	NOUN	_	Number=Sing	18	fixed	_	_
+20	de	de	ADP	_	_	22	case	_	_
+21	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	22	det	_	_
+22	jours	jour	NOUN	_	Number=Plur	11	obl:mod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	en	en	ADP	_	_	3	case	_	_
+3	Europe	Europe	PROPN	_	_	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	aurait	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	pu	pouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	attribuer	attribuer	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	paternité	paternité	NOUN	_	Number=Sing	4	obj	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	projet	projet	NOUN	_	Number=Sing	6	nmod	_	_
+9	européen	européen	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	figures	figure	NOUN	_	Number=Plur	4	obl:arg	_	_
+13	majeures	majeur	ADJ	_	Gender=Fem|Number=Plur	12	amod	_	_
+14	et	et	CCONJ	_	_	15	cc	_	_
+15	consensuelles	consensuel	ADJ	_	Gender=Fem|Number=Plur	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	comme	comme	ADP	_	_	18	case	_	_
+18	Winston	Winston	PROPN	_	_	12	nmod	_	_
+19	Churchill	Churchill	PROPN	_	_	18	flat:name	_	_
+20	qui	qui	PRON	_	PronType=Rel	21	nsubj	_	_
+21	appela	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	18	acl:relcl	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	Européens	européen	NOUN	_	Number=Plur	21	obj	_	_
+24	à	à	ADP	_	_	26	mark	_	_
+25	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	26	obj	_	SpaceAfter=No
+26	unir	unir	VERB	_	VerbForm=Inf	21	xcomp	_	_
+27	face	face	NOUN	_	ExtPos=ADP	30	case	_	_
+28	à	à	ADP	_	_	27	fixed	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	menace	menace	NOUN	_	Number=Sing	26	obl:mod	_	_
+31	soviétique	soviétique	ADJ	_	Number=Sing	30	amod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	38	punct	_	_
+33	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	38	nsubj	_	SpaceAfter=No
+34	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	cop	_	_
+35	en	en	ADP	_	_	36	case	_	_
+36	1948	1948	NUM	_	_	38	obl:mod	_	_
+37	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	congrès	congrès	NOUN	_	_	4	parataxis	_	_
+39	européen	européen	ADJ	_	Gender=Masc|Number=Sing	38	amod	_	_
+40	de	de	ADP	_	_	42	case	_	_
+41	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	42	det	_	SpaceAfter=No
+42	AE	AE	PROPN	_	Number=Sing	38	nmod	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	48	punct	_	_
+44	ou	ou	CCONJ	_	_	48	cc	_	_
+45	pourquoi	pourquoi	ADV	_	PronType=Int	46	advmod	_	_
+46	pas	pas	ADV	_	Polarity=Neg	48	advmod	_	_
+47	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	couple	couple	NOUN	_	Number=Sing	38	conj	_	_
+49	de	de	ADP	_	_	50	case	_	_
+50	Gaulle-Adenauer	Gaulle-Adenauer	PROPN	_	_	48	nmod	_	_
+51	qui	qui	PRON	_	PronType=Rel	52	nsubj	_	_
+52	grava	graver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	48	acl:relcl	_	_
+53	dans	dans	ADP	_	_	55	case	_	_
+54	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	55	det	_	_
+55	marbre	marbre	NOUN	_	Number=Sing	52	obl:mod	_	_
+56	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	57	det	_	_
+57	réconciliation	réconciliation	NOUN	_	Number=Sing	52	obj	_	_
+58	franco-allemande	franco-allemand	ADJ	_	Gender=Fem|Number=Sing	57	amod	_	_
+59	en	en	ADP	_	_	60	case	_	_
+60	1963	1963	NUM	_	_	52	obl:mod	_	_
+61	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourtant	pourtant	ADV	_	_	7	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	institutions	institution	NOUN	_	Number=Plur	7	nsubj	_	_
+5	européennes	européen	ADJ	_	Gender=Fem|Number=Plur	4	amod	_	_
+6	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	choisi	choisir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+9	honorer	honorer	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	figures	figure	NOUN	_	Number=Plur	9	obj	_	_
+12	plus	plus	ADV	_	_	13	advmod	_	_
+13	discrètes	discret	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	chefs	chef	NOUN	_	Number=Plur	11	conj	_	_
+17	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	18	det	_	_
+18	gouvernements	gouvernement	NOUN	_	Number=Plur	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	24	punct	_	_
+20	mais	mais	CCONJ	_	_	24	cc	_	_
+21	surtout	surtout	ADV	_	_	24	advmod	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	24	det	_	_
+23	grands	grand	ADJ	_	Gender=Masc|Number=Plur	24	amod	_	_
+24	ministres	ministre	NOUN	_	Number=Plur	11	conj	_	_
+25	et	et	CCONJ	_	_	28	cc	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	grands	grand	ADJ	_	Gender=Masc|Number=Plur	28	amod	_	_
+28	commis	commis	NOUN	_	Number=Plur	24	conj	_	_
+29	de	de	ADP	_	_	31	case	_	_
+30	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	31	det	_	SpaceAfter=No
+31	État	État	NOUN	_	Number=Sing	28	nmod	_	_
+32	qui	qui	PRON	_	PronType=Rel	33	nsubj	_	_
+33	surent	savoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	24	acl:relcl	_	_
+34	mettre	mettre	VERB	_	VerbForm=Inf	33	xcomp	_	_
+35	en	en	ADP	_	_	36	case	_	_
+36	œuvre	œuvre	NOUN	_	Number=Sing	34	obl:mod	_	_
+37	dans	dans	ADP	_	_	39	case	_	_
+38	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	39	det	_	_
+39	faits	fait	NOUN	_	Number=Plur	34	obl:mod	_	_
+40	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
+41	projet	projet	NOUN	_	Number=Sing	34	obj	_	_
+42	européen	européen	ADJ	_	Gender=Masc|Number=Sing	41	amod	_	SpaceAfter=No
+43	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	personnel	personnel	NOUN	_	Number=Sing	8	obl:mod	_	_
+4	politique	politique	ADJ	_	Number=Sing	3	amod	_	_
+5	français	français	ADJ	_	Gender=Masc	3	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	nsubj	_	_
+8	compte	compter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	deux	deux	NUM	_	_	8	obj	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	pères	père	NOUN	_	Number=Plur	9	nmod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	Europe	Europe	PROPN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	ministre	ministre	NOUN	_	Number=Sing	9	appos	_	_
+19	des	de	ADP	_	_	20	case	_	_
+20	Affaires	affaire	NOUN	_	Number=Plur	18	nmod	_	_
+21	étrangères	étranger	ADJ	_	Gender=Fem|Number=Plur	20	amod	_	_
+22	Robert	Robert	PROPN	_	Gender=Masc|Number=Sing	18	appos	_	_
+23	Schuman	Schuman	PROPN	_	_	22	flat:name	_	_
+24	et	et	CCONJ	_	_	26	cc	_	_
+25	surtout	surtout	ADV	_	_	26	advmod	_	_
+26	Jean	Jean	PROPN	_	Number=Sing	9	conj	_	_
+27	Monnet	Monnet	PROPN	_	_	26	flat:name	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Monet	Monet	PROPN	_	_	13	nsubj	_	_
+2	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	13	aux:tense	_	_
+3	été	être	AUX	_	VerbForm=Part	13	cop	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	lendemain	lendemain	NOUN	_	Number=Sing	13	obl:mod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	guerre	guerre	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	6	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+12	premier	premier	ADJ	_	Gender=Masc|NumType=Ord|Number=Sing	13	amod	_	_
+13	commissaire	commissaire	NOUN	_	Number=Sing	0	root	_	_
+14	général	général	ADJ	_	Gender=Masc|Number=Sing	13	amod	_	_
+15	au	au	ADP	_	_	16	case	_	_
+16	plan	plan	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	haut	haut	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+5	fonctionnaire	fonctionnaire	NOUN	_	Number=Sing	0	root	_	_
+6	influent	influent	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+7	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	case	_	_
+8	convictions	conviction	NOUN	_	Number=Plur	5	nmod	_	_
+9	solidement	solidement	ADV	_	_	10	advmod	_	_
+10	atlantistes	atlantiste	ADJ	_	Number=Plur	8	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	0	root	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	inspira	inspirer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	3	advcl:cleft	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	déclaration	déclaration	NOUN	_	Number=Sing	5	obj	_	_
+8	Schuman	Schuman	PROPN	_	_	7	appos	_	_
+9	en	en	ADP	_	_	10	case	_	_
+10	1950	1950	NUM	_	_	5	obl:mod	_	_
+11	et	et	CCONJ	_	_	19	cc	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	quelques	quelque	DET	_	Number=Plur|PronType=Ind	14	det	_	_
+14	années	année	NOUN	_	Number=Plur	19	nmod	_	_
+15	plus	plus	ADV	_	_	16	advmod	_	_
+16	tard	tard	ADV	_	_	14	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	14	punct	_	_
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	traité	traité	NOUN	_	Number=Sing	7	conj	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	Rome	Rome	PROPN	_	_	19	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	réel	réel	ADJ	_	Gender=Masc|Number=Sing	24	amod	_	_
+24	commencement	commencement	NOUN	_	Number=Sing	19	appos	_	_
+25	de	de	ADP	_	_	27	case	_	_
+26	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+27	communauté	communauté	NOUN	_	Number=Sing	24	nmod	_	_
+28	européenne	européen	ADJ	_	Gender=Fem|Number=Sing	27	amod	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	entendre	entendre	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	voix	voix	NOUN	_	_	3	obj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	Jean	Jean	PROPN	_	_	5	nmod	_	_
+8	Monnet	Monnet	PROPN	_	_	7	flat:name	_	_
+9	dans	dans	ADP	_	_	11	case	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	instant	instant	NOUN	_	Number=Sing	3	obl:mod	_	_
+12	dans	dans	ADP	_	_	14	case	_	_
+13	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	archive	archive	NOUN	_	Number=Sing	3	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	1953	1953	NUM	_	NumType=Card	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tendez	tendre	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	bien	bien	ADV	_	_	1	advmod	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	oreille	oreille	NOUN	_	Number=Sing	1	obj	_	_
+5	car	car	CCONJ	_	_	17	cc	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	voix	voix	NOUN	_	_	17	nsubj:pass	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	père	père	NOUN	_	Number=Sing	7	nmod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	Europe	Europe	PROPN	_	Number=Sing	9	nmod	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	_
+14	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	17	advmod	_	_
+15	petit	petit	ADJ	_	Gender=Masc|Number=Sing	14	fixed	_	_
+16	peu	peu	NOUN	_	_	14	fixed	_	_
+17	couverte	couvrir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	1	conj	_	_
+18	par	par	ADP	_	_	20	case	_	_
+19	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	fracas	fracas	NOUN	_	_	17	obl:agent	_	_
+21	métallique	métallique	ADJ	_	Number=Sing	20	amod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Jean	Jean	PROPN	_	_	4	nsubj	_	_
+2	Monnet	Monnet	PROPN	_	_	1	flat:name	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	président	président	NOUN	_	Number=Sing	0	root	_	_
+5	de	de	ADP	_	_	8	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+7	Haute	haut	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	_
+8	Autorité	autorité	NOUN	_	Number=Sing	4	nmod	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	Communauté	communauté	NOUN	_	Number=Sing	8	nmod	_	_
+12	Européenne	européen	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	Charbon	charbon	NOUN	_	Number=Sing	11	nmod	_	_
+15	et	et	CCONJ	_	_	18	cc	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	Acier	Acier	PROPN	_	Number=Sing	14	conj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pv	_	_
+3	rend	rendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	case	_	_
+5	Luxembourg	Luxembourg	PROPN	_	Gender=Masc|Number=Sing	3	obl:mod	_	_
+6	dans	dans	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	usine	usine	NOUN	_	Number=Sing	3	obl:mod	_	_
+9	où	où	PRON	_	PronType=Rel	11	obl:mod	_	_
+10	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	11	aux:pass	_	_
+11	coulé	couler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	acl:relcl	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+13	premier	premier	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	_
+14	lingot	lingot	NOUN	_	Number=Sing	11	nsubj:pass	_	_
+15	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+16	acier	acier	NOUN	_	Number=Sing	14	nmod	_	_
+17	européen	européen	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	donc	donc	ADV	_	_	5	advmod	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	point	point	NOUN	_	Number=Sing	0	root	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	départ	départ	NOUN	_	Number=Sing	5	nmod	_	_
+8	très	très	ADV	_	_	9	advmod	_	_
+9	concret	concret	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	unification	unification	NOUN	_	Number=Sing	5	nmod	_	_
+13	économique	économique	ADJ	_	Number=Sing	12	amod	_	_
+14	puis	puis	CCONJ	_	_	15	cc	_	_
+15	politique	politique	ADJ	_	Number=Sing	13	conj	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+17	vieux	vieux	ADJ	_	Gender=Masc	18	amod	_	_
+18	continent	continent	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ici	ici	ADV	_	_	2	advmod	_	_
+2	Robert	Robert	PROPN	_	_	0	root	_	_
+3	West	West	PROPN	_	_	2	flat:name	_	_
+4	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+5	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	6	iobj	_	_
+6	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+7	d'	de	ADP	_	_	8	case	_	SpaceAfter=No
+8	Aix-sur-Alzette	Aix-sur-Alzette	PROPN	_	_	6	obl:arg	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	Grand-Duché	Grand-Duché	PROPN	_	Gender=Masc|Number=Sing	8	appos	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Luxembourg	Luxembourg	PROPN	_	Gender=Masc|Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	matin	matin	NOUN	_	Number=Sing	24	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	M.	monsieur	NOUN	_	Number=Sing	24	nsubj	_	_
+5	Jean	Jean	PROPN	_	Gender=Masc|Number=Sing	4	flat:name	_	_
+6	Monnet	Monnet	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	président	président	NOUN	_	Number=Sing	4	appos	_	_
+9	de	de	ADP	_	_	12	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+11	Haute	haut	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
+12	Autorité	autorité	NOUN	_	Number=Sing	8	nmod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	Communauté	communauté	NOUN	_	Number=Sing	12	nmod	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	Charbon	charbon	NOUN	_	Number=Sing	15	nmod	_	_
+18	et	et	CCONJ	_	_	21	cc	_	_
+19	de	de	ADP	_	_	21	case	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	Acier	acier	NOUN	_	Number=Sing	17	conj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	8	punct	_	_
+23	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+24	annoncé	annoncer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+25	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	26	det	_	SpaceAfter=No
+26	établissement	établissement	NOUN	_	Number=Sing	24	obj	_	_
+27	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	marché	marché	NOUN	_	Number=Sing	26	nmod	_	_
+29	commun	commun	ADJ	_	Gender=Masc|Number=Sing	28	amod	_	_
+30	de	de	ADP	_	_	32	case	_	_
+31	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	SpaceAfter=No
+32	acier	acier	NOUN	_	Number=Sing	28	nmod	_	_
+33	entrant	entrer	VERB	_	VerbForm=Part	26	acl	_	_
+34	en	en	ADP	_	ExtPos=ADV	33	obl:arg	_	_
+35	vigueur	vigueur	NOUN	_	Number=Sing	34	fixed	_	_
+36	demain	demain	ADV	_	_	33	advmod	_	SpaceAfter=No
+37	,	,	PUNCT	_	_	38	punct	_	_
+38	1er	1er	NUM	_	NumType=Card	33	obl:mod	_	_
+39	mai	mai	NOUN	_	Number=Sing	38	nmod	_	SpaceAfter=No
+40	.	.	PUNCT	_	_	24	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	après-midi	après-midi	NOUN	_	Number=Sing	13	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	Aiche-sur-Alzette	Aiche-sur-Alzette	PROPN	_	_	13	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	à	à	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	usine	usine	NOUN	_	Number=Sing	13	obl:mod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Belleval	Belleval	PROPN	_	_	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	9	punct	_	_
+13	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	lieu	lieu	NOUN	_	Number=Sing	13	obj:lvc	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+16	première	premier	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	_
+17	coulée	coulée	NOUN	_	Number=Sing	13	obj	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	fonds	fonds	NOUN	_	_	17	nmod	_	_
+20	européennes	européen	ADJ	_	Gender=Fem|Number=Plur	17	amod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	usine	usine	NOUN	_	Number=Sing	23	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Belleval	Belleval	PROPN	_	_	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	avec	avec	ADP	_	_	8	case	_	_
+7	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	8	det	_	_
+8	superficie	superficie	NOUN	_	Number=Sing	2	nmod	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	200	200	NUM	_	_	11	nummod	_	_
+11	hectares	hectare	NOUN	_	Number=Plur	8	nmod	_	_
+12	et	et	CCONJ	_	_	14	cc	_	_
+13	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	14	det	_	_
+14	production	production	NOUN	_	Number=Sing	8	conj	_	_
+15	annuelle	annuel	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	900 000	900 000	NUM	_	_	18	nummod	_	_
+18	tonnes	tonne	NOUN	_	Number=Plur	14	nmod	_	_
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No
+20	acier	acier	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	8	punct	_	_
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
+23	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	0	root	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	det	_	_
+25	plus	plus	ADV	_	_	26	advmod	_	_
+26	vastes	vaste	ADJ	_	Number=Plur	27	amod	_	_
+27	entreprises	entreprise	NOUN	_	Number=Plur	23	nmod	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	communauté	communauté	NOUN	_	Number=Sing	27	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	23	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	usine	usine	NOUN	_	Number=Sing	5	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+4	toujours	toujours	ADV	_	_	5	advmod	_	_
+5	reçu	recevoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	plupart	plupart	NOUN	_	Number=Sing	5	obj	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	_
+10	matières	matière	NOUN	_	Number=Plur	7	nmod	_	_
+11	premières	premier	ADJ	_	Gender=Fem|Number=Plur	10	amod	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+13	autres	autre	ADJ	_	Number=Plur	14	amod	_	_
+14	pays	pays	NOUN	_	_	10	appos	_	_
+15	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+16	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	_
+17	maintenant	maintenant	ADV	_	_	18	advmod	_	_
+18	membres	membre	NOUN	_	Number=Plur	14	acl:relcl	_	_
+19	de	de	ADP	_	_	21	case	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	communauté	communauté	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	4	det	_	_
+4	importance	importance	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	diversité	diversité	NOUN	_	Number=Sing	4	conj	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	pays	pays	NOUN	_	_	7	nmod	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	où	où	PRON	_	PronType=Rel	13	obl:arg	_	_
+12	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+13	importe	importer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+14	et	et	CCONJ	_	_	18	cc	_	_
+15	vers	vers	ADP	_	_	16	case	_	_
+16	lesquels	lequel	PRON	_	Gender=Masc|Number=Plur|PronType=Rel	18	obl:arg	_	_
+17	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	_
+18	exporte	exporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	25	punct	_	_
+20	qui	qui	PRON	_	PronType=Rel	25	nsubj:caus	_	_
+21	probablement	probablement	ADV	_	_	25	advmod	_	_
+22	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	25	obj:agent	_	SpaceAfter=No
+23	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+24	fait	faire	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	25	aux:caus	_	_
+25	choisir	choisir	VERB	_	VerbForm=Inf	9	acl:relcl	_	_
+26	pour	pour	ADP	_	_	27	mark	_	_
+27	servir	servir	VERB	_	VerbForm=Inf	25	advcl	_	_
+28	de	de	ADP	_	_	29	case	_	_
+29	théâtre	théâtre	NOUN	_	Number=Sing	27	obl:arg	_	_
+30	à	à	ADP	_	_	33	case	_	_
+31	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	33	det	_	_
+32	première	premier	ADJ	_	Gender=Fem|Number=Sing	33	amod	_	_
+33	coulée	coulée	NOUN	_	Number=Sing	27	obl:arg	_	_
+34	symbolique	symbolique	ADJ	_	Number=Sing	33	amod	_	_
+35	de	de	ADP	_	_	36	case	_	_
+36	fonds	fonds	NOUN	_	_	33	nmod	_	_
+37	européennes	européen	ADJ	_	Gender=Fem|Number=Plur	36	amod	_	SpaceAfter=No
+38	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	haut	haut	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	_
+3	fourneau	fourneau	NOUN	_	Number=Sing	0	root	_	_
+4	numéro	numéro	NOUN	_	Number=Sing	3	nmod	_	_
+5	1	1	NUM	_	_	4	nmod	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	usine	usine	NOUN	_	Number=Sing	3	nmod	_	_
+9	Belleval	Belleval	PROPN	_	_	8	appos	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	séparé	séparer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	3	acl	_	_
+12	pour	pour	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	circonstance	circonstance	NOUN	_	Number=Sing	11	obl:mod	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	couleurs	couleur	NOUN	_	Number=Plur	14	nmod	_	_
+17	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	19	det	_	_
+18	six	six	NUM	_	_	19	nummod	_	_
+19	pays	pays	NOUN	_	_	16	nmod	_	_
+20	membres	membre	NOUN	_	Number=Plur	19	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	7	cc	_	_
+2	imperturbables	imperturbable	ADJ	_	Number=Plur	7	advcl	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	installations	installation	NOUN	_	Number=Plur	7	nsubj	_	_
+6	sidérurgiques	sidérurgique	ADJ	_	Number=Plur	5	amod	_	_
+7	poursuivent	poursuivre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	vie	vie	NOUN	_	Number=Sing	7	obj	_	_
+10	propre	propre	ADJ	_	Number=Sing	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	rythmées	rythmer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	7	advcl	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	haletement	haletement	NOUN	_	Number=Sing	12	obl:mod	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	machines	machine	NOUN	_	Number=Plur	14	nmod	_	_
+17	thermiques	thermique	ADJ	_	Number=Plur	16	amod	_	_
+18	et	et	CCONJ	_	_	20	cc	_	_
+19	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	concert	concert	NOUN	_	Number=Sing	14	conj	_	_
+21	grondant	gronder	VERB	_	VerbForm=Part	20	acl	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	convertisseurs	convertisseur	NOUN	_	Number=Plur	21	obj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	trains	train	NOUN	_	Number=Plur	23	conj	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	minoire	minoire	NOUN	_	Number=Sing	26	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	32	punct	_	_
+31	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	32	det	_	_
+32	récupérateurs	récupérateur	NOUN	_	Number=Plur	23	conj	_	_
+33	et	et	CCONJ	_	_	35	cc	_	_
+34	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	soufflement	soufflement	NOUN	_	Number=Sing	14	conj	_	_
+36	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	37	det	_	_
+37	tuyères	tuyère	NOUN	_	Number=Plur	35	nmod	_	SpaceAfter=No
+38	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	décor	décor	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	11	punct	_	_
+8	où	où	PRON	_	PronType=Rel	11	obl:mod	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	hommes	homme	NOUN	_	Number=Plur	11	nsubj	_	_
+11	paraissent	paraître	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl:cleft	_	_
+12	si	si	ADV	_	_	13	advmod	_	_
+13	petits	petit	ADJ	_	Gender=Masc|Number=Plur	11	xcomp	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	si	si	ADV	_	_	16	advmod	_	_
+16	faibles	faible	ADJ	_	Number=Plur	13	conj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	21	punct	_	_
+18	où	où	PRON	_	PronType=Rel	21	obl:mod	_	_
+19	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	paroles	parole	NOUN	_	Number=Plur	21	nsubj	_	_
+21	semblent	sembler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	advcl:cleft	_	_
+22	si	si	ADV	_	_	23	advmod	_	_
+23	fragiles	fragile	ADJ	_	Number=Plur	21	xcomp	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	11	punct	_	_
+25	que	que	SCONJ	_	_	29	mark	_	_
+26	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+27	Haute	haut	ADJ	_	Gender=Fem|Number=Sing	28	amod	_	_
+28	Autorité	autorité	NOUN	_	Number=Sing	29	nsubj	_	_
+29	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	advcl:cleft	_	_
+30	affirmer	affirmer	VERB	_	VerbForm=Inf	29	xcomp	_	_
+31	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	32	det	_	_
+32	acte	acte	NOUN	_	Number=Sing	30	obj	_	_
+33	historique	historique	ADJ	_	Number=Sing	32	amod	_	_
+34	qu'	que	PRON	_	PronType=Rel	32	acl:relcl	_	SpaceAfter=No
+35	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	_
+36	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	37	det	_	SpaceAfter=No
+37	établissement	établissement	NOUN	_	Number=Sing	34	nsubj	_	_
+38	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	39	det	_	_
+39	marché	marché	NOUN	_	Number=Sing	37	nmod	_	_
+40	commun	commun	ADJ	_	Gender=Masc|Number=Sing	39	amod	_	_
+41	de	de	ADP	_	_	43	case	_	_
+42	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	43	det	_	SpaceAfter=No
+43	acier	acier	NOUN	_	Number=Sing	39	nmod	_	SpaceAfter=No
+44	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADP	_	_	2	case	_	_
+2	M.	monsieur	NOUN	_	Number=Sing	19	obl:mod	_	_
+3	Edsel	Edsel	PROPN	_	_	2	flat:name	_	_
+4	et	et	CCONJ	_	_	5	cc	_	_
+5	M.	monsieur	NOUN	_	Number=Sing	2	conj	_	_
+6	Kopp	Kopp	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	tous	tout	ADJ	_	Gender=Masc|Number=Plur	10	amod	_	_
+9	deux	deux	NUM	_	NumType=Card	10	nummod	_	_
+10	vice-présidents	vice-président	NOUN	_	Number=Plur	2	appos	_	_
+11	de	de	ADP	_	_	14	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	Haute	haut	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	Autorité	autorité	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	2	punct	_	_
+16	M.	monsieur	NOUN	_	Number=Sing	19	nsubj	_	_
+17	Jean	Jean	PROPN	_	Gender=Masc|Number=Sing	16	flat:name	_	_
+18	Monnet	Monnet	PROPN	_	_	16	flat:name	_	_
+19	prend	prendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	parole	parole	NOUN	_	Number=Sing	19	obj	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	19	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	À	à	ADP	_	ExtPos=ADV	39	advmod	_	_
+2	partir	partir	VERB	_	VerbForm=Inf	1	fixed	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	demain	demain	ADV	_	_	1	obl:arg	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	1er	1er	NUM	_	_	39	obl:mod	_	_
+7	mai	mai	NOUN	_	Number=Sing	39	obl:mod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	frontières	frontière	NOUN	_	Number=Plur	39	nsubj	_	_
+11	entre	entre	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	Allemagne	Allemagne	PROPN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	Belgique	Belgique	PROPN	_	Gender=Fem|Number=Sing	13	conj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	19	punct	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	France	France	PROPN	_	Gender=Fem|Number=Sing	13	conj	_	_
+20	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	Italie	Italie	PROPN	_	Number=Sing	13	conj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	Luxembourg	Luxembourg	PROPN	_	Gender=Masc|Number=Sing	13	conj	_	_
+25	et	et	CCONJ	_	_	27	cc	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	Pays-Bas	Pays-Bas	PROPN	_	Number=Plur	13	conj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	30	punct	_	_
+29	déjà	déjà	ADV	_	_	30	advmod	_	_
+30	éliminés	éliminer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	27	acl	_	_
+31	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	mois	mois	NOUN	_	_	30	obl:mod	_	_
+33	de	de	ADP	_	_	34	case	_	_
+34	février	février	NOUN	_	Number=Sing	32	nmod	_	_
+35	pour	pour	ADP	_	_	37	case	_	_
+36	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
+37	charbon	charbon	NOUN	_	Number=Sing	30	obl:mod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	30	punct	_	_
+39	tomberont	tomber	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+40	à	à	ADP	_	_	42	case	_	_
+41	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	42	det	_	_
+42	tour	tour	NOUN	_	Number=Sing	39	obl:arg	_	_
+43	pour	pour	ADP	_	_	45	case	_	_
+44	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	45	det	_	SpaceAfter=No
+45	acier	acier	NOUN	_	Number=Sing	39	obl:mod	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	39	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	4	advmod	_	SpaceAfter=No
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	plus	plus	ADV	_	Polarity=Neg	6	advmod	_	_
+6	désormais	désormais	ADV	_	_	4	advmod	_	_
+7	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	8	det	_	_
+8	charbon	charbon	NOUN	_	Number=Sing	4	obj	_	_
+9	allemand	allemand	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+12	acier	acier	NOUN	_	Number=Sing	8	nmod	_	_
+13	luxembourgeois	luxembourgeois	ADJ	_	Gender=Masc	12	amod	_	_
+14	ou	ou	CCONJ	_	_	15	cc	_	_
+15	français	français	ADJ	_	Gender=Masc	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	expl:subj	_	_
+18	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	19	expl:comp	_	_
+19	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	charbon	charbon	NOUN	_	Number=Sing	19	obj	_	_
+22	et	et	CCONJ	_	_	25	cc	_	_
+23	de	de	ADP	_	ExtPos=DET	25	det	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	23	fixed	_	SpaceAfter=No
+25	acier	acier	NOUN	_	Number=Sing	21	conj	_	_
+26	européen	européen	ADJ	_	Gender=Masc|Number=Sing	25	amod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+2	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	commencé	commencer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	enfin	enfin	ADV	_	_	3	advmod	_	_
+5	à	à	ADP	_	_	6	mark	_	_
+6	établir	établir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+8	grand	grand	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+9	marché	marché	NOUN	_	Number=Sing	6	obj	_	_
+10	commun	commun	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+11	européen	européen	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	155	155	NUM	_	_	14	nummod	_	_
+14	millions	million	NOUN	_	Number=Plur	9	nmod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	consommateurs	consommateur	NOUN	_	Number=Plur	14	nmod	_	_
+17	indispensables	indispensable	ADJ	_	Number=Plur	14	amod	_	_
+18	à	à	ADP	_	_	20	case	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	prospérité	prospérité	NOUN	_	Number=Sing	17	obl:arg	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	20	nmod	_	_
+23	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	22	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Souvent	souvent	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+4	regarde	regarder	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	au	au	ADP	_	ExtPos=ADV	6	case	_	_
+6	loin	loin	ADV	_	_	4	advmod	_	_
+7	sans	sans	ADP	_	_	8	mark	_	_
+8	voir	voir	VERB	_	VerbForm=Inf	4	advcl	_	_
+9	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	8	obj	_	_
+10	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+11	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
+12	passe	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+13	dans	dans	ADP	_	_	16	case	_	_
+14	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+15	propre	propre	ADJ	_	Number=Sing	16	amod	_	_
+16	maison	maison	NOUN	_	Number=Sing	12	obl:arg	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	_
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	2	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Européens	européen	NOUN	_	Number=Plur	2	appos	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	devrions	devoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	9	expl:pv	_	_
+9	rendre	rendre	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	compte	compte	NOUN	_	Number=Sing	9	obj:lvc	_	_
+11	que	que	SCONJ	_	_	33	mark	_	_
+12	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	33	dislocated	_	_
+13	que	que	PRON	_	PronType=Rel	15	obj	_	_
+14	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	15	nsubj	_	_
+15	faisons	faire	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+16	de	de	ADP	_	_	19	case	_	_
+17	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	19	det	_	_
+18	propres	propre	ADJ	_	Number=Plur	19	amod	_	_
+19	mains	main	NOUN	_	Number=Plur	15	obl:arg	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	chez	chez	ADP	_	_	22	case	_	_
+22	nous	nous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=1|PronType=Prs	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	en	en	ADP	_	_	25	case	_	_
+25	Europe	Europe	PROPN	_	_	19	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	27	punct	_	_
+27	maintenant	maintenant	ADV	_	_	33	advmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	27	punct	_	_
+29	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	cop	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+31	plus	plus	ADV	_	_	32	advmod	_	_
+32	grande	grand	ADJ	_	Gender=Fem|Number=Sing	33	amod	_	_
+33	révolution	révolution	NOUN	_	Number=Sing	9	ccomp	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	36	det	_	_
+36	histoire	histoire	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Longtemps	longtemps	ADV	_	_	12	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	recherche	recherche	NOUN	_	Number=Sing	12	nsubj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	domination	domination	NOUN	_	Number=Sing	4	nmod	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	nationalisme	nationalisme	NOUN	_	Number=Sing	7	conj	_	_
+11	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	divisé	diviser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	Europe	Europe	PROPN	_	Number=Sing	12	obj	_	_
+15	contre	contre	ADP	_	_	16	case	_	_
+16	elles-mêmes	eux-mêmes	PRON	_	Emph=Yes|Gender=Fem|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	12	obl:mod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+2	anciennes	ancien	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	_
+3	solutions	solution	NOUN	_	Number=Plur	6	nsubj	_	_
+4	nationales	national	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	_
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	preuve	preuve	NOUN	_	Number=Sing	6	obj:lvc	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	10	det	_	_
+10	impuissance	impuissance	NOUN	_	Number=Sing	7	nmod	_	_
+11	à	à	ADP	_	_	12	mark	_	_
+12	assurer	assurer	VERB	_	VerbForm=Inf	10	acl	_	_
+13	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	14	det	_	_
+14	prospérité	prospérité	NOUN	_	Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	dressé	dresser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	peuples	peuple	NOUN	_	Number=Plur	3	obj	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	Europe	Europe	PROPN	_	_	5	nmod	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	uns	un	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	3	obl:mod	_	_
+10	contre	contre	ADP	_	_	12	case	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+3	sanglante	sanglant	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
+4	rivalité	rivalité	NOUN	_	Number=Sing	9	nsubj	_	_
+5	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	_
+6	États	état	NOUN	_	Number=Plur	4	nmod	_	_
+7	souverains	souverain	ADJ	_	Gender=Masc|Number=Plur	6	amod	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	mené	mener	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	peuples	peuple	NOUN	_	Number=Plur	9	obj	_	_
+12	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+13	Europe	Europe	PROPN	_	_	11	nmod	_	_
+14	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	bord	bord	NOUN	_	Number=Sing	9	obl:mod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	destruction	destruction	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Enfin	enfin	ADV	_	_	12	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	pour	pour	ADP	_	_	6	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	première	premier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	fois	fois	NOUN	_	_	12	obl:mod	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	9	det	_	_
+9	histoire	histoire	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	6	punct	_	_
+11	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	_
+12	éliminons	éliminer	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	pacifiquement	pacifiquement	ADV	_	_	12	advmod	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	barrières	barrière	NOUN	_	Number=Plur	12	obj	_	_
+16	nationales	national	ADJ	_	Gender=Fem|Number=Plur	15	amod	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	séparent	séparer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	peuples	peuple	NOUN	_	Number=Plur	18	obj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	institutions	institution	NOUN	_	Number=Plur	8	nsubj	_	_
+3	communes	commun	ADJ	_	Gender=Fem|Number=Plur	2	amod	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+6	Europe	Europe	PROPN	_	Gender=Fem|Number=Sing	2	nmod	_	_
+7	unies	uni	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	_
+8	fonctionnent	fonctionner	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	déjà	déjà	ADV	_	_	8	advmod	_	_
+10	et	et	CCONJ	_	_	13	cc	_	_
+11	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	pays	pays	NOUN	_	_	13	nsubj	_	_
+13	acceptent	accepter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	conj	_	_
+14	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	_
+15	décisions	décision	NOUN	_	Number=Plur	13	obj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	11	dislocated	_	_
+2	de	de	ADP	_	_	4	case	_	_
+3	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	4	amod	_	_
+4	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	rendons	rendre	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	parataxis:insert	_	SpaceAfter=No
+7	-nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	6	nsubj	_	_
+8	compte	compte	NOUN	_	Number=Sing	6	obj:lvc	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	6	punct	_	_
+10	n'	ne	ADV	_	Polarity=Neg	11	advmod	_	SpaceAfter=No
+11	existait	exister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+12	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	case	_	_
+13	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	fixed	_	_
+14	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	fixed	_	_
+15	un	un	NUM	_	_	16	det	_	_
+16	an	an	NOUN	_	Number=Sing	11	obl:mod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Lorsqu'	lorsque	SCONJ	_	_	4	mark	_	SpaceAfter=No
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	SpaceAfter=No
+4	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	advcl	_	_
+5	de	de	ADP	_	_	8	case	_	_
+6	si	si	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+7	grands	grand	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+8	changements	changement	NOUN	_	Number=Plur	4	obl:arg	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	4	punct	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	plus	plus	ADV	_	_	12	advmod	_	_
+12	difficile	difficile	ADJ	_	Number=Sing	16	nsubj	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+14	toujours	toujours	ADV	_	_	16	advmod	_	_
+15	de	de	ADP	_	_	16	mark	_	_
+16	commencer	commencer	VERB	_	VerbForm=Inf	0	root	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Depuis	depuis	ADP	_	_	3	case	_	_
+2	quelques	quelque	DET	_	Number=Plur|PronType=Ind	3	det	_	_
+3	mois	mois	NOUN	_	_	20	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	communauté	communauté	NOUN	_	Number=Sing	20	nsubj	_	_
+7	européenne	européen	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	vivante	vivant	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	ouverte	ouvrir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	acl	_	_
+11	à	à	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	participation	participation	NOUN	_	Number=Sing	10	obl:arg	_	_
+14	de	de	ADP	_	_	17	case	_	_
+15	tous	tout	ADJ	_	Gender=Masc|Number=Plur	17	amod	_	_
+16	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	peuples	peuple	NOUN	_	Number=Plur	13	nmod	_	_
+18	libres	libre	ADJ	_	Number=Plur	17	amod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	10	punct	_	_
+20	fonctionne	fonctionner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	mise	mise	NOUN	_	Number=Sing	11	nsubj	_	_
+3	en	en	ADP	_	_	4	case	_	_
+4	commun	commun	NOUN	_	Number=Sing	2	nmod	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	charbon	charbon	NOUN	_	Number=Sing	2	nmod	_	_
+7	n'	ne	ADV	_	Polarity=Neg	11	advmod	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+9	que	que	ADV	_	Polarity=Neg	11	advmod	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	commencement	commencement	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	union	union	NOUN	_	Number=Sing	9	nsubj	_	_
+3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
+4	peuples	peuple	NOUN	_	Number=Plur	2	nmod	_	_
+5	d'	de	ADP	_	_	6	case	_	SpaceAfter=No
+6	Europe	Europe	PROPN	_	_	4	nmod	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	aboutissement	aboutissement	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	là	là	ADV	_	_	5	advmod	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	contribution	contribution	NOUN	_	Number=Sing	0	root	_	_
+6	essentielle	essentiel	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	_
+7	qu'	que	PRON	_	PronType=Rel	20	mark	_	SpaceAfter=No
+8	enfin	enfin	ADV	_	_	20	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	après	après	ADP	_	_	11	case	_	_
+11	tant	tant	ADV	_	ExtPos=PRON	20	obl:mod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	siècles	siècle	NOUN	_	Number=Plur	11	obl:arg	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	lutte	lutte	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	11	punct	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	Européens	européen	NOUN	_	Number=Plur	20	nsubj	_	_
+19	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
+20	en	en	ADP	_	ExtPos=ADJ	5	advcl:cleft	_	_
+21	train	train	NOUN	_	Number=Sing	5	advcl:cleft	_	_
+22	d'	de	ADP	_	_	23	mark	_	SpaceAfter=No
+23	apporter	apporter	VERB	_	VerbForm=Inf	20	xcomp	_	_
+24	à	à	ADP	_	_	26	case	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	paix	paix	NOUN	_	_	23	obl:arg	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADP	_	_	3	case	_	_
+2	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	3	det	_	_
+3	discours	discours	NOUN	_	_	9	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	M.	monsieur	NOUN	_	Number=Sing	9	nsubj	_	_
+6	Jean	Jean	PROPN	_	_	5	flat:name	_	_
+7	Monnet	Monnet	PROPN	_	_	5	flat:name	_	_
+8	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	obj	_	_
+9	dirige	diriger	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	vers	vers	ADP	_	_	12	case	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	marteau	marteau	NOUN	_	Number=Sing	9	obl:mod	_	_
+13	pneumatique	pneumatique	ADJ	_	Number=Sing	12	amod	_	_
+14	avec	avec	ADP	_	_	15	case	_	_
+15	lequel	lequel	PRON	_	Gender=Masc|Number=Sing|PronType=Rel	18	obl:arg	_	_
+16	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+17	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	18	expl:pass	_	_
+18	faire	faire	VERB	_	VerbForm=Inf	16	xcomp	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	coulée	coulée	NOUN	_	Number=Sing	16	nsubj	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	fond	fond	NOUN	_	Number=Sing	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	premier	premier	ADJ	_	Gender=Masc|Number=Sing	5	amod	_	_
+5	geste	geste	NOUN	_	Number=Sing	2	obj	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	8	det	_	_
+8	coulée	coulée	NOUN	_	Number=Sing	5	nmod	_	_
+9	symbolique	symbolique	ADJ	_	Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	action	action	NOUN	_	Number=Sing	8	appos	_	_
+12	qu'	que	PRON	_	PronType=Rel	13	obj	_	SpaceAfter=No
+13	achève	achever	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	ouvrier	ouvrier	NOUN	_	Number=Sing	13	nsubj	_	_
+16	en	en	ADP	_	_	17	case	_	_
+17	charge	charge	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	...	...	PUNCT	_	_	12	punct	_	_
+2	Et	et	CCONJ	_	_	12	cc	_	_
+3	bientôt	bientôt	ADV	_	_	12	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	cri	cri	NOUN	_	Number=Sing	12	obl:mod	_	_
+7	effarouché	effaroucher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	acl	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	spectateurs	spectateur	NOUN	_	Number=Plur	6	nmod	_	_
+10	imprudents	imprudent	ADJ	_	Gender=Masc|Number=Plur	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	6	punct	_	_
+12	voici	voici	VERB	_	_	0	root	_	_
+13	jaillir	jaillir	VERB	_	VerbForm=Inf	12	xcomp	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	creuset	creuset	NOUN	_	Number=Sing	13	obj	_	_
+16	dans	dans	ADP	_	_	19	case	_	_
+17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+18	grand	grand	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	_
+19	éclaboussement	éclaboussement	NOUN	_	Number=Sing	13	obl:mod	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	étincelles	étinceler	NOUN	_	Number=Plur	19	nmod	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	ruisseau	ruisseau	NOUN	_	Number=Sing	19	appos	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	frontes	fronte	NOUN	_	Number=Plur	23	nmod	_	_
+26	liquides	liquide	ADJ	_	Number=Plur	25	amod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	29	punct	_	_
+28	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	29	det	_	_
+29	fonte	fonte	NOUN	_	Number=Sing	23	appos	_	_
+30	qui	qui	PRON	_	PronType=Rel	40	nsubj	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	34	punct	_	_
+32	dans	dans	ADP	_	_	34	case	_	_
+33	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+34	qualification	qualification	NOUN	_	Number=Sing	40	obl:mod	_	_
+35	presque	presque	ADV	_	_	36	advmod	_	_
+36	usée	user	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	34	acl	_	_
+37	d'	de	ADP	_	_	38	case	_	SpaceAfter=No
+38	européenne	européen	ADJ	_	Gender=Fem|Number=Sing	36	obl:arg	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	34	punct	_	_
+40	détient	détenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	acl:relcl	_	_
+41	tant	tant	ADV	_	ExtPos=PRON	40	obj	_	_
+42	d'	de	ADP	_	_	43	case	_	SpaceAfter=No
+43	espérance	espérance	NOUN	_	Number=Sing	41	obl:arg	_	SpaceAfter=No
+44	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ici	ici	ADV	_	_	2	advmod	_	_
+2	Robert	Robert	PROPN	_	Gender=Masc|Number=Sing	0	root	_	_
+3	West	West	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	8	punct	_	_
+5	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+6	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	8	iobj	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	parlé	parler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	Aix-sur-Alzette	Aix-sur-Alzette	PROPN	_	Gender=Masc|Number=Sing	8	obl:arg	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Luxembourg	Luxembourg	PROPN	_	Gender=Masc|Number=Sing	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	radiodiffusion	radiodiffusion	NOUN	_	Number=Sing	10	conj	_	_
+15	française	français	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	venez	venir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	d'	de	ADP	_	_	4	mark	_	SpaceAfter=No
+4	entendre	entendre	VERB	_	VerbForm=Inf	2	xcomp	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	voix	voix	NOUN	_	_	4	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	Jean	Jean	PROPN	_	_	6	nmod	_	_
+9	Monnet	Monnet	PROPN	_	_	8	flat:name	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	actualités	actualité	NOUN	_	Number=Plur	4	obl:mod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	radiodiffusion	radiodiffusion	NOUN	_	Number=Sing	12	nmod	_	_
+16	nationale	national	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_actualites-jean-monnet-lance-la-communaute-europeenne-du-charbon-et-de-l-acier-1ere-diffusion-30-04-19-5926023-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	30	30	NUM	_	_	0	root	_	_
+5	avril	avril	NOUN	_	Number=Sing	4	nmod	_	_
+6	1953	1953	NUM	_	_	5	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	SpaceAfter=No

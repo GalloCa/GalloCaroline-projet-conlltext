@@ -1,0 +1,1456 @@
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Chaque	chaque	DET	_	Number=Sing|PronType=Ind	2	det	_	_
+2	vendredi	vendredi	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+5	saison	saison	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	8	nsubj	_	_
+8	prenons	prendre	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	nouvelles	nouvelle	NOUN	_	Number=Plur	8	obj	_	_
+11	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+12	artistes	artiste	NOUN	_	Number=Plur	10	nmod	_	_
+13	ou	ou	CCONJ	_	_	15	cc	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	chercheurs	chercheur	NOUN	_	Number=Plur	12	conj	_	_
+16	et	et	CCONJ	_	_	17	cc	_	_
+17	chercheuses	chercheur	NOUN	_	Number=Plur	12	conj	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	résidence	résidence	NOUN	_	Number=Sing	17	nmod	_	_
+20	à	à	ADP	_	_	22	case	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	Villa	villa	NOUN	_	Number=Sing	17	nmod	_	_
+23	Albertine	Albertine	PROPN	_	_	22	appos	_	_
+24	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	25	case	_	_
+25	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Programme	programme	NOUN	_	Number=Sing	0	root	_	_
+2	piloté	piloter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	acl	_	_
+3	par	par	ADP	_	_	4	case	_	_
+4	Gaëtan	Gaëtan	PROPN	_	_	2	obl:agent	_	_
+5	Bruel	Bruel	PROPN	_	_	4	flat:name	_	_
+6	et	et	CCONJ	_	_	7	cc	_	_
+7	Emma	Emma	PROPN	_	_	4	conj	_	_
+8	Butin	Butin	PROPN	_	_	7	flat:name	_	_
+9	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+10	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	résidences	résidence	NOUN	_	Number=Plur	10	obj	_	_
+13	sur	sur	ADP	_	_	14	case	_	_
+14	mesure	mesure	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+2	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	5	nmod	_	_
+3	parlons	parler	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	soir	soir	NOUN	_	Number=Sing	3	obl:mod	_	_
+6	avec	avec	ADP	_	_	8	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	plasticien	plasticien	NOUN	_	Number=Sing	3	obl:mod	_	_
+9	Paul	Paul	PROPN	_	_	8	appos	_	_
+10	Maeké	Maeké	PROPN	_	_	9	flat:name	_	_
+11	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	ligne	ligne	NOUN	_	Number=Sing	8	acl:relcl	_	_
+15	avec	avec	ADP	_	_	16	case	_	_
+16	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	INTJ	_	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	ou	ou	CCONJ	_	_	4	cc	_	_
+4	bonjour	bonjour	NOUN	_	Number=Sing	1	conj	_	_
+5	plutôt	plutôt	ADV	_	_	7	advmod	_	_
+6	pour	pour	ADP	_	_	7	case	_	_
+7	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	4	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	étudié	étudier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	à	à	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	École	école	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	Nationale	national	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	Supérieure	supérieur	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	Art	art	NOUN	_	Number=Sing	6	nmod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Paris-Sergie	Paris-Sergie	PROPN	_	_	6	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	à	à	ADP	_	_	16	case	_	_
+15	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	16	det	_	SpaceAfter=No
+16	École	école	NOUN	_	Number=Sing	3	obl:mod	_	_
+17	Estienne	Estienne	PROPN	_	_	16	appos	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	21	punct	_	_
+19	également	également	ADV	_	_	21	advmod	_	_
+20	à	à	ADP	_	_	21	case	_	_
+21	Paris	Paris	PROPN	_	_	3	obl:mod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	25	punct	_	_
+23	à	à	ADP	_	_	25	case	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	Open	Open	PROPN	_	Number=Sing	3	obl:mod	_	_
+26	School	School	PROPN	_	_	25	flat:name	_	_
+27	East	East	PROPN	_	_	25	flat:name	_	_
+28	de	de	ADP	_	_	29	case	_	_
+29	Londres	Londres	PROPN	_	_	25	nmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	2	det	_	_
+2	œuvres	œuvre	NOUN	_	Number=Plur	8	nsubj:pass	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	performances	performance	NOUN	_	Number=Plur	2	conj	_	_
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+6	déjà	déjà	ADV	_	_	8	advmod	_	_
+7	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	8	aux:pass	_	_
+8	présentées	présenter	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	14	punct	_	_
+10	aussi	aussi	ADV	_	ExtPos=ADV	14	advmod	_	_
+11	bien	bien	ADV	_	_	10	fixed	_	_
+12	à	à	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	Tate	tate	NOUN	_	Number=Sing	8	obl:mod	_	_
+15	Moderne	moderne	ADJ	_	Number=Sing	14	amod	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	Londres	Londres	PROPN	_	_	14	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	21	punct	_	_
+19	à	à	ADP	_	_	21	case	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	Biennale	Biennale	NOUN	_	Number=Sing	14	conj	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	Venise	Venise	PROPN	_	_	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	à	à	ADP	_	_	26	case	_	_
+26	Chicago	Chicago	PROPN	_	_	14	conj	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	29	punct	_	_
+28	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	case	_	_
+29	Centre	centre	NOUN	_	Number=Sing	8	obl:mod	_	_
+30	Pompidou	Pompidou	PROPN	_	_	29	appos	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	33	punct	_	_
+32	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	Palais	palais	NOUN	_	Number=Sing	8	obl:mod	_	_
+34	de	de	ADP	_	_	35	case	_	_
+35	Tokyo	Tokyo	PROPN	_	_	33	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	liste	liste	NOUN	_	Number=Sing	6	nsubj	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	très	très	ADV	_	_	5	advmod	_	_
+5	très	très	ADV	_	_	6	advmod	_	_
+6	longue	long	ADJ	_	Gender=Fem|Number=Sing	0	root	_	_
+7	pour	pour	ADP	_	_	8	mark	_	_
+8	dire	dire	VERB	_	VerbForm=Inf	6	advcl	_	_
+9	que	que	SCONJ	_	_	16	mark	_	_
+10	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	11	det	_	_
+11	travail	travail	NOUN	_	Number=Sing	16	nsubj:pass	_	_
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:pass	_	_
+13	déjà	déjà	ADV	_	_	16	advmod	_	_
+14	très	très	ADV	_	_	15	advmod	_	_
+15	largement	largement	ADV	_	_	16	advmod	_	_
+16	montré	montrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	ccomp	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Travail	travail	NOUN	_	Number=Sing	12	dislocated	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	alors	alors	ADV	_	_	1	conj	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	installation	installation	NOUN	_	Number=Sing	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	vidéo	vidéo	NOUN	_	Number=Sing	1	conj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	performance	performance	NOUN	_	Number=Sing	1	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	1	punct	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+12	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	prendre	prendre	VERB	_	VerbForm=Inf	12	xcomp	_	SpaceAfter=No
+14	...	...	PUNCT	_	_	16	punct	_	_
+15	différentes	différent	DET	_	Gender=Fem|Number=Plur|PronType=Ind	16	amod	_	_
+16	formes	forme	NOUN	_	Number=Plur	13	obj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pv	_	SpaceAfter=No
+3	intéressent	intéresser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	singulièrement	singulièrement	ADV	_	_	3	advmod	_	_
+5	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	corps	corps	NOUN	_	_	3	obl:arg	_	_
+7	et	et	CCONJ	_	_	9	cc	_	_
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+9	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+10	voir	voir	VERB	_	VerbForm=Inf	9	xcomp	_	_
+11	que	que	SCONJ	_	_	16	mark	_	_
+12	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	SpaceAfter=No
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+14	encore	encore	ADV	_	_	16	advmod	_	_
+15	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	cas	cas	NOUN	_	_	10	ccomp	_	_
+17	avec	avec	ADP	_	_	19	case	_	_
+18	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	19	det	_	_
+19	projet	projet	NOUN	_	Number=Sing	16	nmod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	résidence	résidence	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	24	det	_	_
+24	projet	projet	NOUN	_	Number=Sing	19	appos	_	_
+25	de	de	ADP	_	_	26	case	_	_
+26	recherche	recherche	NOUN	_	Number=Sing	24	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	corps	corps	NOUN	_	_	0	root	_	_
+3	comme	comme	ADP	_	_	4	case	_	_
+4	porteur	porteur	NOUN	_	Number=Sing	2	nmod	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	histoire	histoire	NOUN	_	Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	11	punct	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	11	det	_	_
+11	mémoire	mémoire	NOUN	_	Number=Sing	7	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	identité	identité	NOUN	_	Number=Sing	7	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	Paul	Paul	PROPN	_	_	6	vocative	_	_
+4	Maéquet	Maéquet	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	quel	quel	ADJ	_	Gender=Masc|Number=Sing|PronType=Int	0	root	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	projet	projet	NOUN	_	Number=Sing	6	nsubj	_	_
+10	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+11	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	13	obj	_	_
+12	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	amené	amener	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	acl:relcl	_	_
+14	à	à	ADP	_	_	15	mark	_	_
+15	postuler	postuler	VERB	_	VerbForm=Inf	13	xcomp	_	_
+16	pour	pour	ADP	_	_	18	case	_	_
+17	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	18	det	_	_
+18	résidence	résidence	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	18	advmod	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	projet	projet	NOUN	_	Number=Sing	18	dislocated	_	_
+4	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+5	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	7	obj	_	SpaceAfter=No
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	amené	amener	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	acl:relcl	_	_
+8	à	à	ADP	_	_	9	mark	_	_
+9	postuler	postuler	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	Villa	villa	NOUN	_	Number=Sing	9	obl:mod	_	_
+13	Bertin	Bertin	PROPN	_	_	12	appos	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	3	punct	_	_
+15	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	18	nsubj	_	SpaceAfter=No
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	_
+17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	projet	projet	NOUN	_	Number=Sing	0	root	_	_
+19	qui	qui	PRON	_	PronType=Rel	21	nsubj	_	_
+20	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	21	expl:pv	_	SpaceAfter=No
+21	intéresse	intéresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	_
+22	à	à	ADP	_	_	24	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	culture	culture	NOUN	_	Number=Sing	21	obl:arg	_	_
+25	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	roller	roller	NOUN	_	Number=Sing	24	nmod	_	_
+27	rink	rink	X	_	Foreign=Yes	26	flat:foreign	_	_
+28	ou	ou	CCONJ	_	_	30	cc	_	_
+29	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	roller	roller	NOUN	_	Number=Sing	24	conj	_	_
+31	disco	disco	ADJ	_	Gender=Masc|Number=Sing	30	amod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	35	punct	_	_
+33	comme	comme	SCONJ	_	_	35	mark	_	_
+34	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	35	nsubj	_	_
+35	pourrait	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	advcl	_	_
+36	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	37	obj	_	SpaceAfter=No
+37	appeler	appeler	VERB	_	VerbForm=Inf	35	xcomp	_	_
+38	en	en	ADP	_	_	39	case	_	_
+39	France	France	PROPN	_	_	37	obl:mod	_	SpaceAfter=No
+40	,	,	PUNCT	_	_	44	punct	_	_
+41	qui	qui	PRON	_	PronType=Rel	44	nsubj	_	_
+42	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	44	cop	_	_
+43	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+44	culture	culture	NOUN	_	Number=Sing	18	advcl:cleft	_	_
+45	très	très	ADV	_	_	46	advmod	_	_
+46	développée	développer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	44	acl	_	_
+47	à	à	ADP	_	_	48	case	_	_
+48	Chicago	Chicago	PROPN	_	_	46	obl:mod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	51	punct	_	_
+50	qui	qui	PRON	_	PronType=Rel	51	nsubj	_	_
+51	vit	vivre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	44	acl:relcl	_	_
+52	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	53	det	_	_
+53	heures	heure	NOUN	_	Number=Plur	51	obj	_	_
+54	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	56	advmod	_	_
+55	peu	peu	NOUN	_	_	54	fixed	_	_
+56	plus	plus	ADV	_	_	57	advmod	_	_
+57	sombres	sombre	ADJ	_	Number=Plur	53	amod	_	_
+58	aujourd'hui	aujourd'hui	ADV	_	_	57	advmod	_	_
+59	à	à	ADP	_	ExtPos=ADV	51	advmod	_	_
+60	cause	cause	NOUN	_	Number=Sing	59	fixed	_	_
+61	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	62	det	_	_
+62	récessions	récession	NOUN	_	Number=Plur	59	obl:arg	_	_
+63	économiques	économique	ADJ	_	Number=Plur	62	amod	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	69	punct	_	_
+65	mais	mais	CCONJ	_	_	69	cc	_	_
+66	qui	qui	PRON	_	PronType=Rel	69	nsubj	_	_
+67	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	69	cop	_	_
+68	plutôt	plutôt	ADV	_	_	69	advmod	_	_
+69	basée	baser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	51	conj	_	_
+70	dans	dans	ADP	_	_	72	case	_	_
+71	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	72	det	_	_
+72	sud	sud	NOUN	_	Number=Sing	69	obl:arg	_	_
+73	de	de	ADP	_	_	75	case	_	_
+74	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	75	det	_	_
+75	ville	ville	NOUN	_	Number=Sing	72	nmod	_	_
+76	et	et	CCONJ	_	_	80	cc	_	_
+77	donc	donc	ADV	_	_	80	advmod	_	_
+78	dans	dans	ADP	_	_	80	case	_	_
+79	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	80	det	_	_
+80	communautés	communauté	NOUN	_	Number=Plur	72	conj	_	_
+81	noires	noir	ADJ	_	Gender=Fem|Number=Plur	80	amod	_	SpaceAfter=No
+82	,	,	PUNCT	_	_	18	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	voilà	voilà	VERB	_	_	6	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	style	style	NOUN	_	Number=Sing	6	obj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	danse	danse	NOUN	_	Number=Sing	8	nmod	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	13	obj	_	SpaceAfter=No
+13	intéressait	intéresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	acl:relcl	_	_
+14	particulièrement	particulièrement	ADV	_	_	13	advmod	_	_
+15	à	à	ADP	_	_	16	case	_	_
+16	Chicago	Chicago	PROPN	_	_	13	obl:arg	_	_
+17	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+18	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	19	expl:pv	_	SpaceAfter=No
+19	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	JB	JB	PROPN	_	Gender=Masc|Number=Sing	19	xcomp	_	_
+22	Skating	Skating	PROPN	_	_	21	flat:name	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	qui	qui	PRON	_	PronType=Rel	26	nsubj:pass	_	_
+25	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	aux:pass	_	_
+26	inspiré	inspirer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	acl:relcl	_	_
+27	par	par	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	musique	musique	NOUN	_	Number=Sing	26	obl:agent	_	_
+30	et	et	CCONJ	_	_	32	cc	_	_
+31	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	32	det	_	_
+32	mouvements	mouvement	NOUN	_	Number=Plur	29	conj	_	_
+33	de	de	ADP	_	_	34	case	_	_
+34	James	James	PROPN	_	_	32	nmod	_	_
+35	Brown	Brown	PROPN	_	_	34	flat:name	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	JB	JB	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	fait	fait	NOUN	_	Number=Sing	10	dislocated	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	_
+10	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+11	partie	partie	NOUN	_	Number=Sing	10	obj:lvc	_	_
+12	aussi	aussi	ADV	_	_	10	advmod	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	projet	projet	NOUN	_	Number=Sing	10	obj	_	_
+15	que	que	PRON	_	PronType=Rel	18	obj	_	_
+16	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	SpaceAfter=No
+17	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	lu	lire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	14	acl:relcl	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	22	punct	_	_
+20	parce	parce	ADV	_	ExtPos=SCONJ	22	case	_	_
+21	qu'	que	SCONJ	_	_	20	fixed	_	SpaceAfter=No
+22	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	14	conj	_	_
+23	de	de	ADP	_	_	26	case	_	_
+24	vos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	26	det	_	_
+25	premiers	premier	ADJ	_	Gender=Masc|Number=Plur	26	amod	_	_
+26	désirs	désir	NOUN	_	Number=Plur	22	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	31	punct	_	_
+28	et	et	CCONJ	_	_	31	cc	_	_
+29	plus	plus	ADV	_	_	31	advmod	_	_
+30	que	que	SCONJ	_	_	31	case	_	_
+31	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	conj	_	_
+32	d'	de	ADP	_	_	33	case	_	SpaceAfter=No
+33	enfance	enfance	NOUN	_	Number=Sing	31	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Paul	Paul	PROPN	_	_	8	dislocated	_	_
+2	Maiké	Maiké	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+6	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	8	cop	_	_
+7	de	de	ADP	_	_	8	mark	_	_
+8	devenir	devenir	VERB	_	VerbForm=Inf	0	root	_	_
+9	patineur	patineur	NOUN	_	Number=Sing	8	xcomp	_	_
+10	artistique	artistique	ADJ	_	Number=Sing	9	amod	_	_
+11	professionnel	professionnel	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	15	cc	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	15	punct	_	_
+3	de	de	ADP	_	ExtPos=ADV	15	advmod	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	fixed	_	_
+5	fait	fait	NOUN	_	Number=Sing	3	fixed	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	3	punct	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	figure	figure	NOUN	_	Number=Sing	15	nsubj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	Surya	Surya	PROPN	_	_	8	nmod	_	_
+11	Bonaly	Bonaly	PROPN	_	_	10	flat:name	_	_
+12	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+13	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	15	cop	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	figure	figure	NOUN	_	Number=Sing	0	root	_	_
+16	majeure	majeur	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	22	punct	_	_
+18	alors	alors	ADV	_	_	22	advmod	_	_
+19	bien	bien	ADV	_	ExtPos=ADV	22	advmod	_	_
+20	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	19	fixed	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	sport	sport	NOUN	_	Number=Sing	15	appos	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	27	punct	_	_
+24	mais	mais	CCONJ	_	_	27	cc	_	_
+25	aussi	aussi	ADV	_	_	27	advmod	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	racisme	racisme	NOUN	_	Number=Sing	22	conj	_	_
+28	systémique	systémique	ADJ	_	Number=Sing	27	amod	_	_
+29	dont	dont	PRON	_	PronType=Rel	32	iobj	_	_
+30	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	32	nsubj	_	_
+31	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux:tense	_	_
+32	souffert	souffer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	27	acl:relcl	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tout	tout	ADV	_	ExtPos=ADV	5	advmod	_	_
+2	à	à	ADP	_	_	1	fixed	_	_
+3	fait	fait	NOUN	_	Number=Sing	1	fixed	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	oui	oui	INTJ	_	_	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	ExtPos=ADV	6	advmod	_	_
+2	fait	fait	NOUN	_	Number=Sing	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+5	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	commencé	commencer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	patinage	patinage	NOUN	_	Number=Sing	6	obj	_	_
+9	artistique	artistique	ADJ	_	Number=Sing	8	amod	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	âge	âge	NOUN	_	Number=Sing	6	obl:mod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	4	4	NUM	_	_	15	nummod	_	_
+15	ans	an	NOUN	_	Number=Plur	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	père	père	NOUN	_	Number=Sing	0	root	_	_
+6	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	proposé	proposer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	advcl:cleft	_	_
+9	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	obj	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	sœur	sœur	NOUN	_	Number=Sing	8	obl:arg	_	_
+13	et	et	CCONJ	_	_	14	cc	_	_
+14	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	12	conj	_	_
+15	comme	comme	ADP	_	_	17	case	_	_
+16	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	activité	activité	NOUN	_	Number=Sing	8	obl:mod	_	_
+18	qu'	que	PRON	_	PronType=Rel	21	obj	_	SpaceAfter=No
+19	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	20	nsubj	_	_
+20	pourrait	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	_
+21	faire	faire	VERB	_	VerbForm=Inf	20	xcomp	_	_
+22	parce	parce	ADV	_	ExtPos=SCONJ	26	mark	_	_
+23	qu'	que	SCONJ	_	_	22	fixed	_	SpaceAfter=No
+24	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	26	nsubj	_	_
+25	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	26	cop	_	_
+26	fan	fan	NOUN	_	Number=Sing	20	advcl	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	Souria	Souria	PROPN	_	_	26	nmod	_	_
+29	Bonali	Bonali	PROPN	_	_	28	flat:name	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	Souria	Souria	PROPN	_	_	8	nsubj	_	_
+7	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	8	aux:tense	_	_
+8	devenue	devenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	4	csubj	_	_
+9	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	figure	figure	NOUN	_	Number=Sing	8	xcomp	_	_
+11	très	très	ADV	_	_	12	advmod	_	_
+12	importante	important	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+13	pour	pour	ADP	_	_	14	case	_	_
+14	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	12	obl:mod	_	_
+15	parce	parce	ADV	_	ExtPos=SCONJ	21	mark	_	_
+16	que	que	SCONJ	_	_	15	fixed	_	_
+17	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	21	nsubj	_	SpaceAfter=No
+18	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	21	cop	_	_
+19	aussi	aussi	ADV	_	_	21	advmod	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	moyen	moyen	NOUN	_	Number=Sing	8	advcl	_	_
+22	pour	pour	ADP	_	_	24	case	_	_
+23	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	24	det	_	_
+24	père	père	NOUN	_	Number=Sing	21	nmod	_	_
+25	de	de	ADP	_	_	26	case	_	_
+26	nous	nous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=1|PronType=Prs	24	nmod	_	SpaceAfter=No
+27	...	...	PUNCT	_	_	28	punct	_	_
+28	éduquer	éduquer	VERB	_	VerbForm=Inf	4	parataxis	_	_
+29	à	à	ADP	_	_	30	case	_	_
+30	quoi	quoi	PRON	_	PronType=Int	33	obl:mod	_	_
+31	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	racisme	racisme	NOUN	_	Number=Sing	33	nsubj	_	_
+33	pouvait	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	28	ccomp	_	_
+34	ressembler	ressembler	VERB	_	VerbForm=Inf	33	xcomp	_	_
+35	à	à	ADP	_	_	37	case	_	_
+36	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	37	det	_	_
+37	niveau	niveau	NOUN	_	Number=Sing	34	obl:arg	_	_
+38	systémique	systémique	ADJ	_	Number=Sing	37	amod	_	_
+39	et	et	CCONJ	_	_	45	cc	_	_
+40	donc	donc	ADV	_	_	41	advmod	_	_
+41	forcément	forcément	ADV	_	_	45	advmod	_	_
+42	quand	quand	SCONJ	_	_	45	mark	_	_
+43	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	45	nsubj	_	SpaceAfter=No
+44	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	45	aux:tense	_	_
+45	découvert	découvrir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	33	conj	_	_
+46	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	_	_
+47	culture	culture	NOUN	_	Number=Sing	45	obj	_	_
+48	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	49	det	_	_
+49	JB	JB	PROPN	_	Gender=Masc|Number=Sing	47	nmod	_	_
+50	skating	skating	X	_	Foreign=Yes	49	flat:name	_	_
+51	qui	qui	PRON	_	PronType=Rel	54	nsubj	_	_
+52	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	cop	_	_
+53	fondamentalement	fondamentalement	ADV	_	_	54	advmod	_	_
+54	noire	noir	ADJ	_	Gender=Fem|Number=Sing	47	acl:relcl	_	_
+55	dans	dans	ADP	_	_	57	case	_	_
+56	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	57	det	_	_
+57	espace	espace	NOUN	_	Number=Sing	54	obl:mod	_	_
+58	aussi	aussi	ADV	_	_	59	advmod	_	_
+59	assombri	assombrir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	57	amod	_	_
+60	puisque	puisque	SCONJ	_	_	65	mark	_	_
+61	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	65	nsubj	_	SpaceAfter=No
+62	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	65	cop	_	_
+63	dans	dans	ADP	_	_	65	case	_	_
+64	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	65	det	_	_
+65	espaces	espace	NOUN	_	Number=Plur	54	advcl	_	_
+66	sans	sans	ADP	_	_	67	case	_	_
+67	fenêtres	fenêtre	NOUN	_	Number=Plur	65	nmod	_	_
+68	avec	avec	ADP	_	_	70	case	_	_
+69	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	70	det	_	_
+70	lumières	lumière	NOUN	_	Number=Plur	65	nmod	_	_
+71	de	de	ADP	_	_	72	case	_	_
+72	boîte	boîte	NOUN	_	Number=Sing	70	nmod	_	_
+73	de	de	ADP	_	_	74	case	_	_
+74	nuit	nuit	NOUN	_	Number=Sing	72	nmod	_	_
+75	et	et	CCONJ	_	_	79	cc	_	_
+76	Et	et	CCONJ	_	_	79	cc	_	_
+77	que	que	PRON	_	PronType=Rel	79	obj	_	_
+78	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	79	nsubj	_	_
+79	repensais	repenser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	65	conj	_	_
+80	à	à	ADP	_	_	81	case	_	_
+81	Sori	Sori	PROPN	_	_	79	obl:arg	_	_
+82	Abonali	Abonali	PROPN	_	_	81	flat:name	_	_
+83	dans	dans	ADP	_	_	85	case	_	_
+84	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	85	det	_	_
+85	espace	espace	NOUN	_	Number=Sing	79	obl:mod	_	_
+86	complètement	complètement	ADV	_	_	87	advmod	_	_
+87	différent	différent	ADJ	_	Gender=Masc|Number=Sing	85	amod	_	SpaceAfter=No
+88	,	,	PUNCT	_	_	89	punct	_	_
+89	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	85	appos	_	_
+90	de	de	ADP	_	_	92	case	_	_
+91	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	92	det	_	_
+92	patinoire	patinoire	NOUN	_	Number=Sing	89	nmod	_	SpaceAfter=No
+93	,	,	PUNCT	_	_	97	punct	_	_
+94	donc	donc	ADV	_	_	97	advmod	_	_
+95	physiquement	physiquement	ADV	_	_	96	advmod	_	_
+96	très	très	ADV	_	_	97	advmod	_	_
+97	blanche	blanc	ADJ	_	Gender=Fem|Number=Sing	92	amod	_	SpaceAfter=No
+98	,	,	PUNCT	_	_	103	punct	_	_
+99	mais	mais	CCONJ	_	_	103	cc	_	_
+100	aussi	aussi	ADV	_	_	103	advmod	_	_
+101	dans	dans	ADP	_	_	103	case	_	_
+102	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	103	det	_	_
+103	discipline	discipline	NOUN	_	Number=Sing	92	conj	_	SpaceAfter=No
+104	,	,	PUNCT	_	_	112	punct	_	_
+105	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	106	det	_	_
+106	athlètes	athlète	NOUN	_	Number=Plur	112	nsubj	_	_
+107	à	à	ADP	_	_	109	case	_	_
+108	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	109	det	_	SpaceAfter=No
+109	époque	époque	NOUN	_	Number=Sing	106	nmod	_	_
+110	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	112	cop	_	_
+111	principalement	principalement	ADV	_	_	112	advmod	_	_
+112	blancs	blanc	ADJ	_	Gender=Masc|Number=Plur	97	conj	_	_
+113	ou	ou	CCONJ	_	_	114	cc	_	_
+114	blanches	blanc	ADJ	_	Gender=Fem|Number=Plur	112	conj	_	SpaceAfter=No
+115	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	donc	donc	ADV	_	_	5	cc	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+4	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	iobj	_	_
+5	voyais	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	parallèles	parallèle	NOUN	_	Number=Plur	5	obj	_	_
+8	assez	assez	ADV	_	_	9	advmod	_	_
+9	beaux	beau	ADJ	_	Gender=Masc|Number=Plur	7	amod	_	_
+10	aussi	aussi	ADV	_	_	11	advmod	_	_
+11	là-dedans	là-dedans	ADV	_	_	9	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	et	et	CCONJ	_	_	16	cc	_	_
+14	notamment	notamment	ADV	_	_	16	advmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	fait	fait	NOUN	_	Number=Sing	7	conj	_	_
+17	qu'	que	SCONJ	_	_	20	mark	_	SpaceAfter=No
+18	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	20	nsubj	_	_
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:pass	_	_
+20	immigrée	immigrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	16	acl	_	_
+21	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	20	obl:mod	_	_
+23	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	case	_	_
+24	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	23	fixed	_	_
+25	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	fixed	_	_
+26	presque	presque	ADV	_	_	27	advmod	_	_
+27	30	30	NUM	_	_	28	nummod	_	_
+28	ans	an	NOUN	_	Number=Plur	20	obl:mod	_	_
+29	maintenant	maintenant	ADV	_	_	28	advmod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	13	advmod	_	_
+2	concernant	concernant	ADP	_	_	5	case	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+4	autre	autre	ADJ	_	Number=Sing	5	amod	_	_
+5	versant	versant	NOUN	_	Number=Sing	13	obl:mod	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	8	det	_	_
+8	projet	projet	NOUN	_	Number=Sing	5	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	5	punct	_	_
+10	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	roller	roller	NOUN	_	Number=Sing	0	root	_	_
+14	disco	disco	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	à	à	ADP	_	_	17	case	_	_
+17	quand	quand	SCONJ	_	_	18	obl:mod	_	_
+18	remonte	remonter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	_
+19	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	apparition	apparition	NOUN	_	Number=Sing	18	obj	_	_
+21	et	et	CCONJ	_	_	24	cc	_	_
+22	dans	dans	ADP	_	_	24	case	_	_
+23	quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Int	24	det	_	_
+24	contexte	contexte	NOUN	_	Number=Sing	18	conj	_	_
+25	en	en	ADP	_	ExtPos=ADV	24	discourse	_	_
+26	fait	fait	NOUN	_	Number=Sing	25	fixed	_	_
+27	?	?	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	advmod	_	_
+2	très	très	ADV	_	_	3	advmod	_	_
+3	tôt	tôt	ADV	_	_	7	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	roller	roller	NOUN	_	Number=Sing	7	nsubj	_	_
+7	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	quelque	quelque	DET	_	Number=Sing|PronType=Ind	7	obj	_	_
+9	chose	chose	NOUN	_	Number=Sing	8	fixed	_	_
+10	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+11	assez	assez	ADV	_	_	12	advmod	_	_
+12	important	important	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+13	dans	dans	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	culture	culture	NOUN	_	Number=Sing	7	obl:mod	_	_
+16	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
+17	à	à	ADP	_	ExtPos=ADV	7	advmod	_	_
+18	partir	partir	VERB	_	VerbForm=Inf	17	fixed	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	années	année	NOUN	_	Number=Plur	17	obl:arg	_	_
+21	20	20	NUM	_	_	20	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+3	commence	commencer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	bizarrement	bizarrement	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	enfin	enfin	ADV	_	_	7	discourse	_	_
+7	bizarrement	bizarrement	ADV	_	_	3	advmod	_	_
+8	ou	ou	CCONJ	_	_	9	cc	_	_
+9	non	non	ADV	_	Polarity=Neg	7	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	avec	avec	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	armée	armée	NOUN	_	Number=Sing	3	obl:arg	_	_
+14	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+16	développe	développer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+17	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	18	det	_	_
+18	patins	patin	NOUN	_	Number=Plur	16	obj	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	permettraient	permettre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	_
+21	à	à	ADP	_	_	23	case	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	soldats	soldat	NOUN	_	Number=Plur	20	obl:arg	_	_
+24	d'	de	ADP	_	_	25	mark	_	SpaceAfter=No
+25	accéder	accéder	VERB	_	VerbForm=Inf	20	xcomp	_	_
+26	à	à	ADP	_	_	28	case	_	_
+27	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	28	det	_	_
+28	zones	zone	NOUN	_	Number=Plur	25	obl:arg	_	_
+29	reculées	reculé	ADJ	_	Gender=Fem|Number=Plur	28	amod	_	_
+30	sans	sans	ADP	_	_	31	mark	_	_
+31	avoir	avoir	VERB	_	VerbForm=Inf	25	advcl	_	_
+32	besoin	besoin	NOUN	_	Number=Sing	31	obj:lvc	_	_
+33	de	de	ADP	_	_	34	case	_	_
+34	véhicules	véhicule	NOUN	_	Number=Plur	32	nmod	_	_
+35	motorisés	motoriser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	34	amod	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	4	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+4	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	autre	autre	ADJ	_	Number=Sing	6	amod	_	_
+6	chose	chose	NOUN	_	Number=Sing	4	xcomp	_	_
+7	parce	parce	ADV	_	ExtPos=SCONJ	15	mark	_	_
+8	que	que	SCONJ	_	_	7	fixed	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	technique	technique	NOUN	_	Number=Sing	15	nsubj	_	_
+11	n'	ne	ADV	_	Polarity=Neg	15	advmod	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+13	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	_
+14	vraiment	vraiment	ADV	_	_	15	advmod	_	_
+15	appropriée	approprié	ADJ	_	Gender=Fem|Number=Sing	4	advcl	_	_
+16	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	case	_	_
+17	terrain	terrain	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj:pass	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	promu	promouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	par	par	ADP	_	_	8	case	_	_
+6	notamment	notamment	ADV	_	_	8	advmod	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	gouvernement	gouvernement	NOUN	_	Number=Sing	4	obl:agent	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	Reagan	Reagan	PROPN	_	_	8	nmod	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	15	nmod	_	_
+13	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	sorte	sorte	NOUN	_	Number=Sing	13	obj	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	art	art	NOUN	_	Number=Sing	15	nmod	_	_
+18	de	de	ADP	_	_	19	mark	_	_
+19	vivre	vivre	VERB	_	VerbForm=Inf	17	acl	_	_
+20	pour	pour	ADP	_	_	21	mark	_	_
+21	rester	rester	VERB	_	VerbForm=Inf	19	advcl	_	_
+22	en	en	ADP	_	_	24	case	_	_
+23	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	_
+24	santé	santé	NOUN	_	Number=Sing	21	obl:mod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	28	punct	_	_
+26	pour	pour	ADP	_	_	28	mark	_	_
+27	aussi	aussi	ADV	_	_	28	advmod	_	_
+28	promouvoir	promouvoir	VERB	_	VerbForm=Inf	13	advcl	_	_
+29	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+30	nouvelle	nouveau	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	_
+31	forme	forme	NOUN	_	Number=Sing	28	obj	_	_
+32	d'	de	ADP	_	_	33	case	_	SpaceAfter=No
+33	amusement	amusement	NOUN	_	Number=Sing	31	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	où	où	PRON	_	PronType=Int	4	iobj	_	_
+3	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+6	actuellement	actuellement	ADV	_	_	4	advmod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	9	det	_	_
+9	projet	projet	NOUN	_	Number=Sing	4	obl:arg	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	recherche	recherche	NOUN	_	Number=Sing	9	nmod	_	_
+12	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	11	advmod	_	_
+2	là	là	ADV	_	_	11	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	en	en	ADP	_	_	6	case	_	_
+5	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	6	det	_	_
+6	moment	moment	NOUN	_	Number=Sing	11	obl:mod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
+9	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	cop	_	_
+10	en	en	ADP	_	ExtPos=ADJ	11	case	_	_
+11	train	train	NOUN	_	Number=Sing	0	root	_	_
+12	d'	de	ADP	_	_	13	mark	_	SpaceAfter=No
+13	écrire	écrire	VERB	_	VerbForm=Inf	11	xcomp	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+15	petits	petit	ADJ	_	Gender=Masc|Number=Plur	16	amod	_	_
+16	textes	texte	NOUN	_	Number=Plur	13	obj	_	_
+17	qui	qui	PRON	_	PronType=Rel	16	nmod	_	SpaceAfter=No
+18	...	...	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	mi-fictionnel	mi-fictionnel	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	mi-extraits	mi-extrait	NOUN	_	Number=Plur	3	conj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	journaux	journal	NOUN	_	Number=Plur	5	nmod	_	_
+8	que	que	PRON	_	PronType=Rel	14	obj	_	_
+9	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	11	nsubj	_	_
+10	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	11	cop	_	_
+11	en	en	ADP	_	ExtPos=ADJ	5	acl:relcl	_	_
+12	train	train	NOUN	_	Number=Sing	11	fixed	_	_
+13	d'	de	ADP	_	_	14	mark	_	SpaceAfter=No
+14	écrire	écrire	VERB	_	VerbForm=Inf	12	acl	_	_
+15	durant	durant	ADP	_	_	17	case	_	_
+16	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	17	det	_	_
+17	résidence	résidence	NOUN	_	Number=Sing	14	obl:mod	_	_
+18	et	et	CCONJ	_	_	24	cc	_	_
+19	qui	qui	PRON	_	PronType=Rel	24	nsubj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	en	en	ADP	_	ExtPos=ADV	24	advmod	_	_
+22	fait	fait	NOUN	_	Number=Sing	21	fixed	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	21	punct	_	_
+24	établissent	établir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	conj	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	liens	lien	NOUN	_	Number=Plur	24	obj	_	_
+27	entre	entre	ADP	_	_	29	case	_	_
+28	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+29	roller	roller	NOUN	_	Number=Sing	26	nmod	_	_
+30	skating	skating	NOUN	_	Number=Sing	29	appos	_	_
+31	et	et	CCONJ	_	_	33	cc	_	_
+32	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	figure	figure	NOUN	_	Number=Sing	29	conj	_	_
+34	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	case	_	_
+35	vampire	vampire	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+4	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	encore	encore	ADV	_	_	6	advmod	_	_
+6	plus	plus	ADV	_	_	7	advmod	_	_
+7	nébuleux	nébuleux	ADJ	_	Gender=Masc	4	xcomp	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+2	question	question	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	SpaceAfter=No
+5	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	_
+6	que	que	SCONJ	_	_	8	mark	_	_
+7	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+8	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	parataxis	_	_
+9	rencontrer	rencontrer	VERB	_	VerbForm=Inf	8	xcomp	_	_
+10	Surya	Surya	PROPN	_	_	9	obj	_	_
+11	Bonali	Bonali	PROPN	_	_	10	flat:name	_	_
+12	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	SpaceAfter=No
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	_
+3	que	que	SCONJ	_	_	5	mark	_	_
+4	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	5	nsubj	_	_
+5	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	aller	aller	VERB	_	VerbForm=Inf	5	xcomp	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	Las	Las	PROPN	_	_	6	obl:arg	_	_
+9	Vegas	Vegas	PROPN	_	_	8	flat:name	_	_
+10	?	?	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+4	devais	devoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+5	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+6	rendre	rendre	VERB	_	VerbForm=Inf	4	xcomp	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	Las	Las	PROPN	_	_	6	obl:arg	_	_
+9	Vegas	Vegas	PROPN	_	_	8	flat:name	_	_
+10	et	et	CCONJ	_	_	16	cc	_	_
+11	finalement	finalement	ADV	_	_	16	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	11	punct	_	_
+13	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+14	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	obj	_	SpaceAfter=No
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	rencontrés	rencontrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	4	conj	_	_
+17	virtuellement	virtuellement	ADV	_	_	16	advmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	lieu	lieu	NOUN	_	Number=Sing	5	obj:lvc	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	obj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	rencontrés	rencontrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	0	root	_	_
+5	virtuellement	virtuellement	ADV	_	_	4	advmod	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	case	_	_
+7	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	fixed	_	_
+8	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	fixed	_	_
+9	deux	deux	NUM	_	_	10	nummod	_	_
+10	semaines	semaine	NOUN	_	Number=Plur	4	obl:mod	_	_
+11	parce	parce	ADV	_	ExtPos=SCONJ	15	mark	_	_
+12	qu'	que	SCONJ	_	_	11	fixed	_	SpaceAfter=No
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	expl:subj	_	_
+14	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	15	expl:comp	_	_
+15	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	advcl	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	problèmes	problème	NOUN	_	Number=Plur	15	obj	_	_
+18	logistiques	logistique	ADJ	_	Number=Plur	17	amod	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	faisaient	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	17	acl:relcl	_	_
+21	qu'	que	SCONJ	_	_	24	mark	_	SpaceAfter=No
+22	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	24	nsubj	_	_
+23	ne	ne	ADV	_	Polarity=Neg	24	advmod	_	_
+24	pouvait	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	20	ccomp	_	_
+25	pas	pas	ADV	_	Polarity=Neg	24	advmod	_	_
+26	me	moi	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	27	obj	_	_
+27	rendre	rendre	VERB	_	VerbForm=Inf	24	xcomp	_	_
+28	sur	sur	ADP	_	_	29	case	_	_
+29	place	place	NOUN	_	Number=Sing	27	obl:mod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	échangé	échanger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	assez	assez	ADV	_	_	6	advmod	_	_
+6	longuement	longuement	ADV	_	_	4	advmod	_	_
+7	sur	sur	ADP	_	_	9	case	_	_
+8	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	relation	relation	NOUN	_	Number=Sing	4	obl:mod	_	_
+10	au	au	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	case	_	_
+11	patinage	patinage	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	vie	vie	NOUN	_	_	0	root	_	_
+3	aussi	aussi	ADV	_	_	4	advmod	_	_
+4	actuelle	actuel	ADJ	_	Gender=Fem	2	amod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	rôle	rôle	NOUN	_	_	2	conj	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	entraîneuse	entraîneuse	NOUN	_	_	7	nmod	_	_
+10	maintenant	maintenant	ADV	_	_	9	advmod	_	_
+11	et	et	CCONJ	_	_	13	cc	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	transmission	transmission	NOUN	_	_	9	conj	_	_
+14	aussi	aussi	ADV	_	_	17	advmod	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	savoir	savoir	NOUN	_	_	13	nmod	_	_
+18	et	et	CCONJ	_	_	21	cc	_	_
+19	de	de	ADP	_	_	21	case	_	_
+20	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	expérience	expérience	NOUN	_	_	17	conj	_	_
+22	à	à	ADP	_	_	25	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+24	jeune	jeune	ADJ	_	_	25	amod	_	_
+25	génération	génération	NOUN	_	_	21	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	hâte	hâte	NOUN	_	Number=Sing	2	obj:lvc	_	_
+4	de	de	ADP	_	_	5	mark	_	_
+5	voir	voir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	résultat	résultat	NOUN	_	Number=Sing	5	obj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	qu'	que	SCONJ	_	_	12	mark	_	SpaceAfter=No
+10	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj:pass	_	_
+11	soit	être	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+12	écrit	écrire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	advcl	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	filmé	filmer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	12	conj	_	_
+15	ou	ou	CCONJ	_	_	18	cc	_	_
+16	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+17	autre	autre	ADJ	_	Number=Sing	18	amod	_	_
+18	forme	forme	NOUN	_	Number=Sing	7	conj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	effectivement	effectivement	ADV	_	_	4	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	résidences	résidence	NOUN	_	Number=Plur	4	appos	_	_
+11	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+12	changent	changer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	projets	projet	NOUN	_	Number=Plur	12	obj	_	_
+15	qu'	que	PRON	_	PronType=Rel	18	obj	_	SpaceAfter=No
+16	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	17	nsubj	_	_
+17	pouvait	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	acl:relcl	_	_
+18	avoir	avoir	VERB	_	VerbForm=Inf	17	xcomp	_	_
+19	en	en	ADP	_	_	20	mark	_	_
+20	arrivant	arriver	VERB	_	VerbForm=Part	18	advcl	_	_
+21	sur	sur	ADP	_	_	22	case	_	_
+22	place	place	NOUN	_	Number=Sing	20	obl:mod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	Paul	Paul	PROPN	_	_	1	obl:arg	_	_
+3	Mahéquet	Mahéquet	PROPN	_	_	2	flat:name	_	_
+4	pour	pour	ADP	_	_	7	case	_	_
+5	ces	ce	DET	_	Number=Plur|PronType=Dem	7	det	_	_
+6	quelques	quelque	DET	_	Number=Plur|PronType=Ind	7	det	_	_
+7	minutes	minute	NOUN	_	Number=Plur	1	obl:arg	_	_
+8	avec	avec	ADP	_	_	9	case	_	_
+9	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-chicago-la-rencontre-decoloniale-entre-le-roller-disco-et-le-parcours-d-une-championne-de-patinage-3123008-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	8	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	8	dislocated	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	vendredi	vendredi	NOUN	_	Number=Sing	8	obl:mod	_	_
+5	prochain	prochain	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	nsubj	_	_
+8	prendra	prendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	nouvelles	nouvelle	NOUN	_	Number=Plur	8	obj	_	_
+11	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+12	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	10	nmod	_	_
+13	ou	ou	CCONJ	_	_	16	cc	_	_
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+15	autre	autre	ADJ	_	Number=Sing	16	amod	_	_
+16	résident	résident	NOUN	_	Number=Sing	12	conj	_	_
+17	de	de	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	ville	ville	NOUN	_	Number=Sing	16	nmod	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	Albertine	Albertine	PROPN	_	_	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	8	punct	_	SpaceAfter=No

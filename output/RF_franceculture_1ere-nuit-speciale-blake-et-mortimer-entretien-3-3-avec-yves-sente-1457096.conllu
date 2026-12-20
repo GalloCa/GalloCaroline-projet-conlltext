@@ -1,0 +1,974 @@
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ainsi	ainsi	ADV	_	_	3	advmod	_	_
+2	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pass	_	_
+3	termine	terminer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	première	premier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	nuit	nuit	NOUN	_	Number=Sing	3	nsubj:pass	_	_
+7	spéciale	spécial	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	Black	Black	PROPN	_	_	6	appos	_	_
+9	&amp	&amp	PROPN	_	_	8	flat:name	_	SpaceAfter=No
+10	;	;	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mortimer	Mortimer	PROPN	_	_	0	root	_	_
+2	que	que	PRON	_	PronType=Rel	5	obj	_	_
+3	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	_
+4	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	commencé	commencer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	1	acl:relcl	_	_
+6	en	en	ADP	_	_	8	case	_	_
+7	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	8	det	_	_
+8	compagnie	compagnie	NOUN	_	Number=Sing	5	obl:mod	_	_
+9	Yves	Yves	PROPN	_	_	8	appos	_	_
+10	Sante	Sante	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	19	nsubj	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	qui	qui	PRON	_	PronType=Rel	5	obl:arg	_	_
+4	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+5	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	scénario	scénario	NOUN	_	Number=Sing	5	obj	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+9	23ème	23ème	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+10	album	album	NOUN	_	Number=Sing	7	nmod	_	_
+11	dont	dont	PRON	_	PronType=Rel	17	nmod	_	_
+12	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	_
+13	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	14	iobj	_	_
+14	laisse	laisser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+15	donner	donner	VERB	_	VerbForm=Inf	14	xcomp	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	titre	titre	NOUN	_	Number=Sing	15	obj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	1	punct	_	_
+19	redonner	redonner	VERB	_	VerbForm=Inf	0	root	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	titre	titre	NOUN	_	Number=Sing	19	obj	_	_
+22	?	?	PUNCT	_	_	19	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	bâton	bâton	NOUN	_	Number=Sing	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Plutarch	Plutarch	PROPN	_	_	2	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Édité	éditer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+2	chez	chez	ADP	_	_	3	case	_	_
+3	Black	Black	PROPN	_	_	1	obl:mod	_	_
+4	&amp;	&amp;	X	_	_	3	flat:name	_	_
+5	Mortimer	Mortimer	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	2	advmod	_	_
+2	SOS	SOS	PROPN	_	_	21	obl:mod	_	_
+3	Météo	météo	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	dont	dont	PRON	_	PronType=Rel	7	iobj	_	_
+6	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+7	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+8	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+9	entendre	entendre	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	épisodes	épisode	NOUN	_	Number=Plur	9	obj	_	_
+12	13	13	NUM	_	_	11	nmod	_	_
+13	à	à	ADP	_	_	14	case	_	_
+14	16	16	NUM	_	_	12	obl:arg	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	7	punct	_	_
+16	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	17	det	_	_
+17	feuilleton	feuilleton	NOUN	_	Number=Sing	21	nsubj:pass	_	_
+18	n'	ne	ADV	_	Polarity=Neg	21	advmod	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	aux:pass	_	_
+20	pas	pas	ADV	_	Polarity=Neg	21	advmod	_	_
+21	terminé	terminer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	24	nsubj	_	_
+24	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	21	parataxis	_	_
+25	pour	pour	ADP	_	_	27	case	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	week-end	week-end	NOUN	_	Number=Sing	24	obl:arg	_	_
+28	prochain	prochain	ADJ	_	Gender=Masc|Number=Sing	27	amod	_	_
+29	à	à	ADP	_	_	32	case	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
+31	même	même	ADJ	_	Number=Sing	32	amod	_	_
+32	heure	heure	NOUN	_	Number=Sing	24	obl:mod	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	21	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+3	commencerons	commencer	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+5	deuxième	deuxième	ADJ	_	Number=Sing	6	amod	_	_
+6	nuit	nuit	NOUN	_	Number=Sing	3	obj	_	_
+7	spéciale	spécial	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	Blake	Blake	PROPN	_	_	6	appos	_	_
+10	et	et	CCONJ	_	_	11	cc	_	_
+11	Mertimer	Mertimer	PROPN	_	_	9	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	avec	avec	ADP	_	_	15	case	_	_
+14	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	15	det	_	_
+15	complice	complice	NOUN	_	Number=Sing	3	obl:mod	_	_
+16	André	André	PROPN	_	_	15	appos	_	_
+17	Juillard	Juillard	PROPN	_	_	16	flat:name	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	23	punct	_	_
+19	qui	qui	PRON	_	PronType=Rel	23	nsubj	_	_
+20	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	23	nmod	_	_
+21	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
+22	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	dessin	dessin	NOUN	_	Number=Sing	15	acl:relcl	_	_
+24	depuis	depuis	ADP	_	_	25	case	_	_
+25	toujours	toujours	ADV	_	_	23	advmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	advmod	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+3	pouvez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	5	iobj	_	_
+5	passer	passer	VERB	_	VerbForm=Inf	3	xcomp	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	témoin	témoin	NOUN	_	Number=Sing	5	obj	_	_
+8	pour	pour	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	semaine	semaine	NOUN	_	Number=Sing	5	obl:mod	_	_
+11	prochaine	prochain	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+12	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Eh	eh	INTJ	_	ExtPos=INTJ	9	discourse	_	_
+2	bien	bien	ADV	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	cher	cher	ADJ	_	Gender=Masc|Number=Sing	9	dislocated	_	_
+6	André	André	PROPN	_	Gender=Masc|Number=Sing	9	dislocated	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	SpaceAfter=No
+9	espère	espérer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	que	que	SCONJ	_	_	12	mark	_	_
+11	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	12	nsubj	_	_
+12	passeras	passer	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	9	ccomp	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+14	aussi	aussi	ADV	_	_	15	advmod	_	_
+15	bon	bon	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	_
+16	moment	moment	NOUN	_	Number=Sing	12	obj	_	_
+17	que	que	SCONJ	_	_	18	case	_	_
+18	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	14	obj	_	_
+19	avec	avec	ADP	_	_	21	case	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	fans	fan	NOUN	_	Number=Plur	12	obl:mod	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	Blake	Blake	PROPN	_	_	21	nmod	_	_
+24	Mortimer	Mortimer	PROPN	_	_	23	flat:name	_	_
+25	ici	ici	ADV	_	_	28	advmod	_	_
+26	à	à	ADP	_	_	28	case	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	radio	radio	NOUN	_	Number=Sing	21	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	6	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+5	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+7	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No
+8	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+9	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	ccomp	_	_
+10	beaucoup	beaucoup	ADV	_	ExtPos=PRON	9	obj	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	choses	chose	NOUN	_	Number=Plur	10	obl:arg	_	_
+13	à	à	ADP	_	_	14	mark	_	_
+14	dire	dire	VERB	_	VerbForm=Inf	12	acl	_	_
+15	également	également	ADV	_	_	14	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	21	punct	_	_
+17	puisque	puisque	SCONJ	_	_	21	mark	_	_
+18	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	21	nsubj	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	fan	fan	NOUN	_	Number=Sing	9	advcl	_	_
+22	de	de	ADP	_	_	25	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+24	première	premier	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+25	heure	heure	NOUN	_	Number=Sing	21	nmod	_	_
+26	tout	tout	ADV	_	_	27	advmod	_	_
+27	autant	autant	ADV	_	_	21	advmod	_	_
+28	que	que	SCONJ	_	_	29	case	_	_
+29	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	26	obj	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	32	punct	_	_
+31	que	que	SCONJ	_	_	32	case	_	_
+32	Jean	Jean	PROPN	_	_	21	conj	_	_
+33	Vanham	Vanham	PROPN	_	_	32	flat:name	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	36	punct	_	_
+35	que	que	SCONJ	_	_	36	case	_	_
+36	Ted	Ted	PROPN	_	_	21	conj	_	_
+37	Benoit	Benoit	PROPN	_	_	36	flat:name	_	_
+38	ou	ou	CCONJ	_	_	40	cc	_	_
+39	tous	tout	ADJ	_	Gender=Masc|Number=Plur|PronType=Ind	40	amod	_	_
+40	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	36	conj	_	_
+41	qui	qui	PRON	_	PronType=Rel	43	nsubj	_	_
+42	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	43	aux:tense	_	_
+43	participé	participer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	40	acl:relcl	_	_
+44	à	à	ADP	_	_	46	case	_	_
+45	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	46	det	_	_
+46	reprise	reprise	NOUN	_	Number=Sing	43	obl:arg	_	_
+47	de	de	ADP	_	_	49	case	_	_
+48	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	49	det	_	_
+49	série	série	NOUN	_	Number=Sing	46	nmod	_	_
+50	depuis	depuis	ADP	_	_	51	case	_	_
+51	1996	1996	NUM	_	_	43	obl:mod	_	SpaceAfter=No
+52	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	advmod	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+3	poursuivrons	poursuivre	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	donc	donc	ADV	_	_	3	advmod	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	diffusion	diffusion	NOUN	_	Number=Sing	3	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	SOS	SOS	PROPN	_	_	6	nmod	_	_
+9	Météo	météo	PROPN	_	_	8	flat:name	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	semaine	semaine	NOUN	_	Number=Sing	3	obl:mod	_	_
+12	prochaine	prochain	ADJ	_	Gender=Fem|Number=Sing	11	amod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	3	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+3	recevrons	recevoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	aussi	aussi	ADV	_	_	3	advmod	_	_
+5	Nicolas	Nicolas	PROPN	_	_	3	obj	_	_
+6	Barral	Barral	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	dessinateur	dessinateur	NOUN	_	Number=Sing	5	appos	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	SOS	SOS	PROPN	_	_	8	nmod	_	_
+11	Météo	météo	PROPN	_	_	10	flat:name	_	_
+12	chez	chez	ADP	_	_	13	case	_	_
+13	Dargaud	Dargaud	PROPN	_	_	8	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+4	troisième	troisième	ADJ	_	Number=Sing	5	amod	_	_
+5	tome	tome	NOUN	_	Number=Sing	0	root	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	aventures	aventure	NOUN	_	Number=Plur	5	appos	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	Philippe	Philippe	PROPN	_	_	7	nmod	_	_
+10	et	et	CCONJ	_	_	11	cc	_	_
+11	Francis	Francis	PROPN	_	_	9	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	aventure	aventure	NOUN	_	Number=Sing	5	appos	_	_
+15	parodique	parodique	ADJ	_	Number=Sing	14	amod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Puis	puis	CCONJ	_	_	3	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	3	nsubj	_	_
+3	recevrons	recevoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	Frédéric	Frédéric	PROPN	_	_	3	obj	_	_
+5	David	David	PROPN	_	_	4	flat:name	_	_
+6	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	créateur	créateur	NOUN	_	Number=Sing	4	acl:relcl	_	_
+10	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+11	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	forum	forum	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Centaure	Centaure	PROPN	_	Gender=Masc|Number=Sing	12	appos	_	_
+16	Club	Club	PROPN	_	_	15	flat:name	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	_
+3	fan	fan	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	discourse	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	alors	alors	ADV	_	_	10	discourse	_	_
+8	donc	donc	ADV	_	_	10	advmod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	Black	Black	PROPN	_	_	3	nmod	_	_
+11	&amp	&amp	X	_	Foreign=Yes	10	flat:name	_	SpaceAfter=No
+12	;	;	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mortimer	Mortimer	PROPN	_	_	11	nsubj	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	6	punct	_	_
+3	comme	comme	ADP	_	_	6	case	_	_
+4	tout	tout	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	monde	monde	NOUN	_	Number=Sing	1	nmod	_	_
+7	d'	de	ADP	_	ExtPos=ADV	6	advmod	_	SpaceAfter=No
+8	ailleurs	ailleurs	ADV	_	_	7	fixed	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	6	punct	_	_
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+11	Cyril	Cyril	PROPN	_	_	0	root	_	_
+12	Demag	Demag	PROPN	_	_	11	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	PDG	PDG	NOUN	_	Number=Sing	11	appos	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	éditions	édition	NOUN	_	Number=Plur	14	nmod	_	_
+17	Istari	Istari	PROPN	_	_	16	appos	_	_
+18	Games	Games	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	21	punct	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	jeu	jeu	NOUN	_	Number=Sing	11	appos	_	_
+22	qui	qui	PRON	_	PronType=Rel	24	nsubj:pass	_	_
+23	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:pass	_	_
+24	sorti	sortir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	21	acl:relcl	_	_
+25	en	en	ADP	_	_	26	case	_	_
+26	début	début	NOUN	_	Number=Sing	24	obl:mod	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	mois	mois	NOUN	_	_	26	nmod	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	31	punct	_	_
+30	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	jeu	jeu	NOUN	_	Number=Sing	11	conj	_	_
+32	Black	Black	PROPN	_	_	31	appos	_	_
+33	&amp;	&amp;	X	_	_	32	flat:name	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mortimer	Mortimer	PROPN	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	5	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	_
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+4	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+5	aura	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+6	bien	bien	ADV	_	ExtPos=ADV	5	advmod	_	_
+7	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	6	fixed	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	archives	archive	NOUN	_	Number=Plur	5	obl:mod	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	suite	suite	NOUN	_	Number=Sing	5	obj	_	_
+13	d'	de	ADP	_	_	15	case	_	SpaceAfter=No
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	opéra	opéra	NOUN	_	Number=Sing	12	nmod	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	papier	papier	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	entretiens	entretien	NOUN	_	Number=Plur	12	conj	_	_
+21	d'	de	ADP	_	_	22	case	_	SpaceAfter=No
+22	Edgar	Edgar	PROPN	_	_	20	nmod	_	_
+23	P.	P.	PROPN	_	_	22	flat:name	_	_
+24	Jacobs	Jacobs	PROPN	_	_	22	flat:name	_	_
+25	avec	avec	ADP	_	_	26	case	_	_
+26	Jean-Dev	Jean-Dev	PROPN	_	_	20	nmod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	4	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	entretien	entretien	NOUN	_	Number=Sing	0	root	_	_
+5	que	que	PRON	_	PronType=Rel	9	obj	_	_
+6	Bob	Bob	PROPN	_	_	9	nsubj	_	_
+7	Demore	Demore	PROPN	_	_	6	flat:name	_	_
+8	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	aux:tense	_	_
+9	accordé	accorder	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	acl:relcl	_	_
+10	à	à	ADP	_	_	11	case	_	_
+11	Jean	Jean	PROPN	_	_	9	obl:arg	_	_
+12	Lebrun	Lebrun	PROPN	_	_	11	flat:name	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	1990	1990	NUM	_	_	9	obl:mod	_	_
+15	dans	dans	ADP	_	_	16	case	_	_
+16	Culture	culture	NOUN	_	Number=Sing	9	obl:mod	_	_
+17	Matin	Matin	PROPN	_	_	16	flat:name	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	5	mark	_	_
+4	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	5	nsubj	_	_
+5	serez	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	2	ccomp	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	écoute	écoute	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	Yves	Yves	PROPN	_	Number=Sing	8	nmod:appos	_	_
+10	Sante	Sante	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bien	bien	ADV	_	ExtPos=ADV	0	root	_	_
+2	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bon	Bon	INTJ	_	_	14	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	alors	alors	ADV	_	_	7	mark	_	_
+4	si	si	SCONJ	_	_	7	mark	_	_
+5	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	_
+6	n'	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+7	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+8	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	écoute	écoute	NOUN	_	Number=Sing	7	obl:arg	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	7	punct	_	_
+13	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	14	nsubj	_	_
+14	ferez	faire	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	0	root	_	_
+15	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	14	obj	_	_
+16	que	que	PRON	_	PronType=Rel	19	obj	_	_
+17	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	18	nsubj	_	_
+18	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
+19	faire	faire	VERB	_	VerbForm=Inf	18	xcomp	_	_
+20	pour	pour	ADP	_	_	22	case	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	nuit	nuit	NOUN	_	Number=Sing	19	obl:mod	_	_
+23	qui	qui	PRON	_	PronType=Rel	24	nsubj	_	_
+24	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	acl:relcl	_	_
+25	de	de	ADP	_	_	27	mark	_	_
+26	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	27	expl:pv	_	SpaceAfter=No
+27	écouler	écouler	VERB	_	VerbForm=Inf	24	xcomp	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	14	cc	_	_
+2	comme	comme	SCONJ	_	_	6	mark	_	_
+3	pour	pour	ADP	_	_	6	case	_	_
+4	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	6	amod	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	8	nmod	_	_
+7	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	Nuits	nuit	NOUN	_	Number=Plur	14	advcl	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	France	France	PROPN	_	_	8	nmod	_	_
+11	Culture	Culture	PROPN	_	_	10	flat:name	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	8	punct	_	_
+13	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	14	nsubj	_	_
+14	pourrez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	0	root	_	_
+15	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	obj	_	_
+16	réécouter	réécouter	VERB	_	VerbForm=Inf	14	xcomp	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	ligne	ligne	NOUN	_	Number=Sing	16	obl:mod	_	_
+19	durant	durant	ADP	_	_	20	case	_	_
+20	midi	midi	NOUN	_	Number=Sing	16	obl:mod	_	_
+21	jour	jour	NOUN	_	Number=Sing	20	nmod	_	_
+22	ou	ou	CCONJ	_	_	24	cc	_	_
+23	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	24	obj	_	_
+24	télécharger	télécharger	VERB	_	VerbForm=Inf	16	conj	_	_
+25	durant	durant	ADP	_	_	27	case	_	_
+26	un	un	NUM	_	_	27	det	_	_
+27	an	an	NOUN	_	Number=Sing	24	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	3	mark	_	_
+2	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	3	obj	_	_
+3	rendant	rendre	VERB	_	VerbForm=Part	0	root	_	_
+4	sur	sur	ADP	_	_	6	case	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	site	site	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	franceculture.fr	franceculture.fr	NOUN	_	Number=Sing	6	nmod	_	_
+8	rubrique	rubrique	NOUN	_	Number=Sing	6	nmod	_	_
+9	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	Nuits	nuit	NOUN	_	Number=Plur	8	appos	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	France	France	PROPN	_	Gender=Fem|Number=Sing	10	nmod	_	_
+13	Culture	culture	NOUN	_	Number=Sing	12	flat:name	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+3	pourrez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	0	root	_	_
+4	retrouver	retrouver	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	sur	sur	ADP	_	_	7	case	_	_
+6	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	site	site	NOUN	_	Number=Sing	4	obl:mod	_	_
+8	aussi	aussi	ADV	_	_	7	advmod	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	liste	liste	NOUN	_	Number=Sing	4	obj	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	célébrations	célébration	NOUN	_	Number=Plur	10	nmod	_	_
+13	Edgar	Edgar	PROPN	_	_	12	appos	_	_
+14	P.	P.	PROPN	_	_	13	flat:name	_	_
+15	Jacobs	Jacobs	PROPN	_	_	13	flat:name	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	dont	dont	PRON	_	PronType=Rel	19	iobj	_	_
+18	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	19	nsubj	_	_
+19	parlions	parlier	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+20	en	en	ADP	_	_	21	case	_	_
+21	début	début	NOUN	_	Number=Sing	19	obl:mod	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	nuit	nuit	NOUN	_	Number=Sing	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	exposition	exposition	NOUN	_	Number=Sing	0	root	_	_
+3	à	à	ADP	_	_	4	case	_	_
+4	Bruxelles	Bruxelles	PROPN	_	_	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	donc	donc	ADV	_	_	4	discourse	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	10	punct	_	_
+8	où	où	PRON	_	PronType=Rel	10	obl:mod	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	voit	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	planches	planche	NOUN	_	Number=Plur	10	obj	_	_
+13	André	André	PROPN	_	_	12	appos	_	_
+14	Juillard	Juillard	PROPN	_	_	13	flat:name	_	_
+15	pour	pour	ADP	_	_	17	case	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	bâton	bâton	NOUN	_	Number=Sing	10	obl:mod	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	Plutarch	Plutarch	PROPN	_	_	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	réédition	réédition	NOUN	_	Number=Sing	11	dislocated	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	SOS	SOS	PROPN	_	_	2	nmod	_	_
+5	Météor	Météor	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	dislocated	_	_
+8	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	11	nsubj	_	SpaceAfter=No
+9	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	cop	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	version	version	NOUN	_	Number=Sing	0	root	_	_
+12	journal	journal	NOUN	_	Number=Sing	11	nmod	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	Tintin	Tintin	PROPN	_	_	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Puis	puis	CCONJ	_	_	4	cc	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	livre	livre	NOUN	_	Number=Sing	0	root	_	_
+5	Jacobs	Jacobs	PROPN	_	_	4	appos	_	_
+6	329	329	NUM	_	_	7	nummod	_	_
+7	Dessins	dessin	NOUN	_	Number=Plur	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	autour	autour	ADV	_	_	4	advmod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Blake	Blake	PROPN	_	_	9	obl:arg	_	_
+12	et	et	CCONJ	_	_	13	cc	_	_
+13	Martimer	Martimer	PROPN	_	_	11	conj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	publié	publier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	4	acl	_	_
+16	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	éditions	édition	NOUN	_	Number=Plur	15	obl:mod	_	_
+18	Blake	Blake	PROPN	_	_	17	appos	_	_
+19	et	et	CCONJ	_	_	20	cc	_	_
+20	Martimer	Martimer	PROPN	_	_	18	conj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	aussi	aussi	ADV	_	_	5	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	livre	livre	NOUN	_	Number=Sing	0	root	_	_
+6	non	non	ADV	_	Polarity=Neg	7	advmod	_	_
+7	conseillé	conseiller	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	acl	_	_
+8	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+9	jeunes	jeune	ADJ	_	Number=Plur	10	amod	_	_
+10	auditeurs	auditeur	NOUN	_	Number=Plur	5	nmod	_	_
+11	et	et	CCONJ	_	_	12	cc	_	_
+12	lecteurs	lecteur	NOUN	_	Number=Plur	10	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	cocktails	cocktail	NOUN	_	Number=Plur	5	conj	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	Blake	Blake	PROPN	_	_	15	nmod	_	_
+18	et	et	CCONJ	_	_	19	cc	_	_
+19	Martimer	Martimer	PROPN	_	_	17	conj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	30	30	NUM	_	_	22	nummod	_	_
+22	drinks	drink	NOUN	_	Number=Plur	5	conj	_	_
+23	terriblement	terriblement	ADV	_	_	24	advmod	_	_
+24	british	british	X	_	Foreign=Yes	22	acl	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	27	punct	_	_
+26	par	par	ADP	_	_	27	case	_	_
+27	Claire	Claire	PROPN	_	_	5	nmod	_	_
+28	Dixot	Dixot	PROPN	_	_	27	flat:name	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	30	punct	_	_
+30	édition	édition	NOUN	_	Number=Sing	27	appos	_	_
+31	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	32	det	_	_
+32	Maison	maison	NOUN	_	Number=Sing	30	appos	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	8	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	_	_
+4	bien	bien	ADV	_	ExtPos=ADV	8	advmod	_	_
+5	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	4	fixed	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	nsubj	_	_
+8	donnera	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+9	aussi	aussi	ADV	_	_	8	advmod	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	références	référence	NOUN	_	Number=Plur	8	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	19	punct	_	_
+13	mais	mais	CCONJ	_	_	19	cc	_	_
+14	voilà	voilà	VERB	_	_	19	discourse	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	14	punct	_	_
+16	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	19	nsubj	_	SpaceAfter=No
+17	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	_
+18	tout	tout	ADV	_	_	19	advmod	_	_
+19	simple	simple	ADJ	_	Number=Sing	8	conj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	bâton	bâton	NOUN	_	Number=Sing	19	dislocated	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	Plutarch	Plutarch	PROPN	_	_	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	26	punct	_	_
+26	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	22	acl	_	_
+27	Yves	Yves	PROPN	_	_	26	obj	_	_
+28	Sante	Sante	PROPN	_	_	27	flat:name	_	_
+29	pour	pour	ADP	_	_	31	case	_	_
+30	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	scénario	scénario	NOUN	_	Number=Sing	26	obl:mod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	34	punct	_	_
+33	et	et	CCONJ	_	_	34	cc	_	_
+34	André	André	PROPN	_	_	27	conj	_	_
+35	Juillard	Juillard	PROPN	_	_	34	flat:name	_	_
+36	pour	pour	ADP	_	_	38	case	_	_
+37	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	dessin	dessin	NOUN	_	Number=Sing	34	nmod	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	3	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	merci	merci	INTJ	_	_	0	root	_	_
+4	Yves	Yves	PROPN	_	_	3	nsubj	_	_
+5	Sante	Sante	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	1	obl:arg	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Première	premier	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+2	nuit	nuit	NOUN	_	Number=Sing	0	root	_	_
+3	spéciale	spécial	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Blake	Blake	PROPN	_	_	2	appos	_	_
+6	et	et	CCONJ	_	_	7	cc	_	_
+7	Mertimer	Mertimer	PROPN	_	_	5	conj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	Philippe	Philippe	PROPN	_	_	5	conj	_	_
+10	Garbit	Garbit	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Defargueride	Defargueride	PROPN	_	_	5	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	Hassane	Hassane	PROPN	_	_	5	conj	_	_
+15	M'Béchour	M'Béchour	PROPN	_	_	14	flat:name	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	Ghislaine	Ghislaine	PROPN	_	_	5	conj	_	_
+18	David	David	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	Virginie	Virginie	PROPN	_	_	5	conj	_	_
+21	Mourté	Mourté	PROPN	_	_	20	flat:name	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1ere-nuit-speciale-blake-et-mortimer-entretien-3-3-avec-yves-sente-1457096-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Très	très	ADV	_	_	2	advmod	_	_
+2	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	3	amod	_	_
+3	journée	journée	NOUN	_	Number=Sing	0	root	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	3	nmod	_	_
+6	et	et	CCONJ	_	_	8	cc	_	_
+7	à	à	ADP	_	_	8	case	_	_
+8	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	5	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	SpaceAfter=No

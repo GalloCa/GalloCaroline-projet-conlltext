@@ -1,0 +1,3133 @@
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Au	Au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	large	large	NOUN	_	Number=Sing	13	obl:mod	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	baie	baie	NOUN	_	Number=Sing	2	nmod	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	Douarnenez	Douarnenez	PROPN	_	_	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	2	punct	_	_
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+11	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+12	petite	petit	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+13	île	île	NOUN	_	Number=Sing	0	root	_	_
+14	que	que	PRON	_	PronType=Rel	16	obj	_	_
+15	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+16	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	île	île	NOUN	_	Number=Sing	16	xcomp	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	Saint	Saint	PROPN	_	_	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	venons	venir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	de	de	ADP	_	_	4	mark	_	_
+4	mettre	mettre	VERB	_	VerbForm=Inf	2	xcomp	_	_
+5	pied	pied	NOUN	_	Number=Sing	4	obj:lvc	_	_
+6	sur	sur	ADP	_	_	8	case	_	_
+7	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	terre	terre	NOUN	_	Number=Sing	4	obl:mod	_	_
+9	basse	bas	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	peuplée	peupler	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	8	acl	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	1200	1200	NUM	_	_	14	nummod	_	_
+14	habitants	habitant	NOUN	_	Number=Plur	11	obl:arg	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	3	expl:comp	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	arbre	arbre	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	puits	puits	NOUN	_	_	5	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	deux	deux	NUM	_	_	11	nummod	_	_
+11	menirs	menir	NOUN	_	Number=Plur	5	conj	_	_
+12	et	et	CCONJ	_	_	14	cc	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	dolmen	dolmen	NOUN	_	Number=Sing	5	conj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	4	advmod	_	SpaceAfter=No
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	ni	ni	CCONJ	_	_	6	cc	_	_
+6	gaz	gaz	NOUN	_	_	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	ni	ni	CCONJ	_	_	9	cc	_	_
+9	électricité	électricité	NOUN	_	Number=Sing	6	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	ni	ni	CCONJ	_	_	13	cc	_	_
+12	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	courantes	courant	NOUN	_	Number=Plur	6	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	habitants	habitant	NOUN	_	Number=Plur	4	nsubj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	obl:mod	_	_
+4	vivaient	vivre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+5	cependant	cependant	ADV	_	_	4	advmod	_	_
+6	heureux	heureux	ADJ	_	Gender=Masc	4	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	tranquilles	tranquille	ADJ	_	Number=Plur	6	conj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	peu	peu	ADV	_	_	11	advmod	_	_
+11	soucieux	soucieux	ADJ	_	Gender=Masc	6	conj	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	11	obl:arg	_	_
+14	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+15	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	expl:pv	_	_
+16	passait	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	13	acl:relcl	_	_
+17	dans	dans	ADP	_	_	19	case	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	19	det	_	_
+19	villes	ville	NOUN	_	Number=Plur	16	obl:arg	_	_
+20	et	et	CCONJ	_	_	23	cc	_	_
+21	dans	dans	ADP	_	_	23	case	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+23	villages	village	NOUN	_	Number=Plur	19	conj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	26	expl:pv	_	_
+26	nourrissant	nourrir	VERB	_	VerbForm=Part	4	advcl	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	poissons	poisson	NOUN	_	Number=Plur	26	obl:arg	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	31	punct	_	_
+30	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	obj	_	_
+31	désaltérant	désalter	VERB	_	VerbForm=Part	26	conj	_	_
+32	à	à	ADP	_	_	34	case	_	_
+33	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	34	det	_	SpaceAfter=No
+34	eau	eau	NOUN	_	Number=Sing	31	obl:arg	_	_
+35	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	puits	puits	NOUN	_	_	34	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	horizon	horizon	NOUN	_	Number=Sing	4	nsubj	_	_
+3	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	bornait	borner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	mer	mer	NOUN	_	Number=Sing	4	obl:arg	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+10	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+11	méchamment	méchamment	ADV	_	_	10	advmod	_	_
+12	heurter	heurter	VERB	_	VerbForm=Inf	10	xcomp	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	pointe	pointe	NOUN	_	Number=Sing	12	obj	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	rat	rat	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	signalée	signaler	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	14	acl	_	_
+19	par	par	ADP	_	_	21	case	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	phare	phare	NOUN	_	Number=Sing	18	obl:agent	_	_
+22	d'	de	ADP	_	_	23	case	_	SpaceAfter=No
+23	Armen	Armen	PROPN	_	_	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	Begara	Begara	PROPN	_	Gender=Masc|Number=Sing	21	appos	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	30	punct	_	_
+28	comme	comme	SCONJ	_	_	30	mark	_	_
+29	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	30	nsubj	_	_
+30	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	_
+31	en	en	ADP	_	_	32	case	_	_
+32	breton	breton	NOUN	_	Number=Sing	30	obl:mod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	34	punct	_	_
+34	sorte	sorte	NOUN	_	Number=Sing	30	xcomp	_	_
+35	de	de	ADP	_	_	36	case	_	_
+36	promontoire	promontoire	NOUN	_	Number=Sing	34	nmod	_	_
+37	granité	graniter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	36	acl	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	40	punct	_	_
+39	extrême	extrême	ADJ	_	Number=Sing	40	amod	_	_
+40	pointe	pointe	NOUN	_	Number=Sing	36	conj	_	_
+41	de	de	ADP	_	_	43	case	_	_
+42	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	43	det	_	_
+43	Presqu'île	Presqu'île	PROPN	_	Gender=Fem|Number=Sing	40	nmod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	46	punct	_	_
+45	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	46	det	_	_
+46	fin	fin	NOUN	_	Number=Sing	36	conj	_	_
+47	de	de	ADP	_	_	49	case	_	_
+48	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	49	det	_	_
+49	terre	terre	NOUN	_	Number=Sing	46	nmod	_	SpaceAfter=No
+50	,	,	PUNCT	_	_	53	punct	_	_
+51	de	de	ADP	_	_	53	case	_	_
+52	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	53	det	_	_
+53	Presqu'île	Presqu'île	PROPN	_	Gender=Fem|Number=Sing	49	conj	_	SpaceAfter=No
+54	,	,	PUNCT	_	_	55	punct	_	_
+55	enserrée	enserrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	36	acl	_	_
+56	par	par	ADP	_	_	58	case	_	_
+57	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	58	det	_	_
+58	baie	baie	NOUN	_	Number=Sing	55	obl:agent	_	_
+59	de	de	ADP	_	_	60	case	_	_
+60	Douarnenez	Douarnenez	PROPN	_	_	58	nmod	_	_
+61	et	et	CCONJ	_	_	63	cc	_	_
+62	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	63	det	_	_
+63	baie	baie	NOUN	_	Number=Sing	58	conj	_	_
+64	d'	de	ADP	_	_	65	case	_	SpaceAfter=No
+65	Audierne	Audierne	PROPN	_	_	63	nmod	_	_
+66	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	67	det	_	_
+67	Blanches	blanche	NOUN	_	Number=Plur	63	appos	_	_
+68	Maisonnettes	Maisonnettes	PROPN	_	_	67	appos	_	SpaceAfter=No
+69	,	,	PUNCT	_	_	70	punct	_	_
+70	sorte	sorte	NOUN	_	Number=Sing	14	conj	_	_
+71	de	de	ADP	_	_	72	case	_	_
+72	plateau	plateau	NOUN	_	Number=Sing	70	nmod	_	_
+73	de	de	ADP	_	_	74	case	_	_
+74	rochers	rocher	NOUN	_	Number=Plur	72	nmod	_	_
+75	cristallisés	cristalliser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	74	acl	_	SpaceAfter=No
+76	,	,	PUNCT	_	_	77	punct	_	_
+77	percés	percer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	72	acl	_	_
+78	de	de	ADP	_	_	79	case	_	_
+79	gouffres	gouffre	NOUN	_	Number=Plur	77	obl:arg	_	_
+80	tels	tel	ADJ	_	Gender=Masc|Number=Plur	79	amod	_	_
+81	que	que	SCONJ	_	_	87	mark	_	_
+82	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	83	det	_	SpaceAfter=No
+83	enfer	enfer	NOUN	_	Number=Sing	80	obj	_	_
+84	de	de	ADP	_	_	85	case	_	_
+85	Plogoff	Plogoff	PROPN	_	_	83	nmod	_	_
+86	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	87	aux:pass	_	_
+87	longé	longer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	80	ccomp	_	_
+88	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	89	det	_	_
+89	nord	nord	NOUN	_	Number=Sing	87	obl:mod	_	_
+90	par	par	ADP	_	_	92	case	_	_
+91	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	92	det	_	_
+92	baie	baie	NOUN	_	Number=Sing	87	obl:agent	_	_
+93	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	94	det	_	_
+94	Trépassés	Trépassés	PROPN	_	Number=Plur	92	appos	_	SpaceAfter=No
+95	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	paysage	paysage	NOUN	_	Number=Sing	0	root	_	_
+5	grandiose	grandiose	ADJ	_	Number=Sing	4	amod	_	_
+6	et	et	CCONJ	_	_	7	cc	_	_
+7	sinistre	sinistre	ADJ	_	Number=Sing	5	conj	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	proverbe	proverbe	NOUN	_	Number=Sing	4	nsubj	_	_
+3	breton	breton	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	_
+4	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	que	que	SCONJ	_	_	9	mark	_	_
+6	nul	nul	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	9	nsubj	_	_
+7	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	passé	passer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	ccomp	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	rat	rat	NOUN	_	Number=Sing	9	obj	_	_
+12	sans	sans	ADP	_	_	13	case	_	_
+13	peur	peur	NOUN	_	Number=Sing	9	obl:mod	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	sans	sans	ADP	_	_	16	case	_	_
+16	mal	mal	NOUN	_	Number=Sing	13	conj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cependant	cependant	ADV	_	_	19	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	malgré	malgré	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	tristesse	tristesse	NOUN	_	Number=Sing	19	obl:mod	_	_
+6	et	et	CCONJ	_	_	8	cc	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	étrangeté	étrangeté	NOUN	_	Number=Sing	5	conj	_	_
+9	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	site	site	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	5	punct	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	peuple	peuple	NOUN	_	Number=Sing	19	nsubj	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	16	det	_	SpaceAfter=No
+16	île	île	NOUN	_	Number=Sing	13	nmod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	Saint	Saint	PROPN	_	_	16	nmod	_	_
+19	vivait	vivre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+20	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+21	jours	jour	NOUN	_	Number=Plur	19	obj	_	_
+22	calmes	calme	ADJ	_	Number=Plur	21	amod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	19	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Profondément	profondément	ADV	_	_	2	advmod	_	_
+2	attachés	attacher	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	16	advcl	_	_
+3	à	à	ADP	_	_	6	case	_	_
+4	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	6	det	_	_
+5	petite	petit	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	patrie	patrie	NOUN	_	Number=Sing	2	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	2	punct	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	hommes	homme	NOUN	_	Number=Plur	16	nsubj	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	femmes	femme	NOUN	_	Number=Plur	9	conj	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	île	île	NOUN	_	Number=Sing	12	nmod	_	_
+16	refusèrent	refuser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+17	toujours	toujours	ADV	_	_	16	advmod	_	_
+18	de	de	ADP	_	_	20	mark	_	_
+19	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	20	obj	_	_
+20	quitter	quitter	VERB	_	VerbForm=Inf	16	xcomp	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	18	18	NUM	_	_	10	obl:mod	_	_
+3	juin	juin	NOUN	_	Number=Sing	2	nmod	_	_
+4	1940	1940	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	tous	tout	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	habitants	habitant	NOUN	_	Number=Plur	10	nsubj	_	_
+9	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	10	obj	_	_
+10	réunirent	réunir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+11	autour	autour	ADV	_	_	10	advmod	_	_
+12	de	de	ADP	_	_	15	case	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+14	unique	unique	ADJ	_	Number=Sing	15	amod	_	_
+15	hôtel	hôtel	NOUN	_	Number=Sing	11	obl:arg	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	île	île	NOUN	_	Number=Sing	15	nmod	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	possédait	posséder	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	acl:relcl	_	_
+21	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	poste	poste	NOUN	_	Number=Sing	20	obj	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	TSF	TSF	PROPN	_	_	22	nmod	_	_
+25	à	à	ADP	_	_	26	case	_	_
+26	accumulateur	accumulateur	NOUN	_	Number=Sing	22	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	30	punct	_	_
+28	et	et	CCONJ	_	_	30	cc	_	_
+29	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	_
+30	entendirent	entendre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	10	conj	_	_
+31	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	SpaceAfter=No
+32	appel	appel	NOUN	_	Number=Sing	30	obj	_	_
+33	du	du	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	34	case	_	_
+34	général	général	NOUN	_	Number=Sing	32	nmod	_	_
+35	de	de	PROPN	_	_	34	appos	_	_
+36	Gaulle	Gaulle	PROPN	_	_	35	flat:name	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	11	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	dans	dans	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	nuit	nuit	NOUN	_	Number=Sing	11	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	silencieusement	silencieusement	ADV	_	_	11	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	hommes	homme	NOUN	_	Number=Plur	11	nsubj	_	_
+11	quittèrent	quitter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	île	île	NOUN	_	Number=Sing	11	obj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	barques	barque	NOUN	_	Number=Plur	11	obl:mod	_	_
+18	ou	ou	CCONJ	_	_	22	cc	_	_
+19	dans	dans	ADP	_	_	22	case	_	_
+20	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	SpaceAfter=No
+21	autres	autre	ADJ	_	Number=Plur	22	amod	_	_
+22	bateaux	bateau	NOUN	_	Number=Plur	17	conj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	31	punct	_	_
+24	et	et	CCONJ	_	_	31	cc	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	lendemain	lendemain	NOUN	_	Number=Sing	31	obl:mod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	26	punct	_	_
+28	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	expl:subj	_	_
+29	n'	ne	ADV	_	Polarity=Neg	31	advmod	_	SpaceAfter=No
+30	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	31	expl:comp	_	_
+31	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	11	conj	_	_
+32	plus	plus	ADV	_	Polarity=Neg	31	advmod	_	_
+33	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+34	seul	seul	ADJ	_	Gender=Masc|Number=Sing	35	amod	_	_
+35	homme	homme	NOUN	_	Number=Sing	31	obj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	41	punct	_	_
+37	entre	entre	ADP	_	_	41	case	_	_
+38	18	18	NUM	_	_	41	nummod	_	_
+39	et	et	CCONJ	_	_	40	cc	_	_
+40	50	50	NUM	_	_	38	conj	_	_
+41	ans	an	NOUN	_	Number=Plur	31	obl:mod	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	45	punct	_	_
+43	à	à	ADP	_	_	45	case	_	_
+44	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	45	det	_	SpaceAfter=No
+45	île	île	NOUN	_	Number=Sing	31	obl:mod	_	_
+46	de	de	ADP	_	_	47	case	_	_
+47	Saint	Saint	PROPN	_	_	45	nmod	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+3	dura	durer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	5	5	NUM	_	_	5	nummod	_	_
+5	ans	an	NOUN	_	Number=Plur	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	5	5	NUM	_	_	8	nummod	_	_
+8	années	année	NOUN	_	Number=Plur	5	conj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	peine	peine	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	lutte	lutte	NOUN	_	Number=Sing	10	conj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	tristesse	tristesse	NOUN	_	Number=Sing	10	conj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	allemand	allemand	NOUN	_	Number=Sing	3	nsubj	_	_
+3	vint	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	faim	faim	NOUN	_	Number=Sing	3	obj	_	_
+7	aussi	aussi	ADV	_	_	3	advmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	poisson	poisson	NOUN	_	Number=Sing	3	nsubj	_	_
+3	devint	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	rare	rare	ADJ	_	Number=Sing	3	xcomp	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	seul	seul	ADJ	_	Gender=Masc|Number=Sing	4	conj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	vieillards	vieillard	NOUN	_	Number=Plur	3	xcomp	_	_
+10	où	où	PRON	_	PronType=Rel	13	obl:mod	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	enfants	enfant	NOUN	_	Number=Plur	13	nsubj	_	_
+13	pêchaient	pêcher	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	9	acl:relcl	_	_
+14	désormais	désormais	ADV	_	_	13	advmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	femmes	femme	NOUN	_	Number=Plur	3	nsubj	_	_
+3	firent	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	0	root	_	_
+4	alors	alors	ADV	_	_	3	advmod	_	_
+5	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+6	petits	petit	ADJ	_	Gender=Masc|Number=Plur	7	amod	_	_
+7	jardins	jardin	NOUN	_	Number=Plur	3	obj	_	_
+8	où	où	PRON	_	PronType=Rel	10	obl:mod	_	_
+9	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|Person=3|PronType=Prs	10	nsubj	_	_
+10	essayèrent	essayer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Past|VerbForm=Fin	7	acl:relcl	_	_
+11	de	de	ADP	_	_	12	mark	_	_
+12	planter	planter	VERB	_	VerbForm=Inf	10	xcomp	_	_
+13	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+14	pauvres	pauvre	ADJ	_	Number=Plur	15	amod	_	_
+15	choux	choux	NOUN	_	Number=Plur	12	obj	_	_
+16	et	et	CCONJ	_	_	29	cc	_	_
+17	comme	comme	SCONJ	_	_	21	mark	_	_
+18	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	expl:subj	_	_
+19	n'	ne	ADV	_	Polarity=Neg	21	advmod	_	SpaceAfter=No
+20	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	21	expl:comp	_	_
+21	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	advcl	_	_
+22	aucune	aucun	DET	_	Gender=Fem|Number=Sing|PronType=Neg	23	det	_	_
+23	végétation	végétation	NOUN	_	Number=Sing	21	obj	_	_
+24	d'	de	ADP	_	_	26	case	_	SpaceAfter=No
+25	aucune	aucun	DET	_	Gender=Fem|Number=Sing|PronType=Neg	26	det	_	_
+26	sorte	sorte	NOUN	_	Number=Sing	23	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	29	punct	_	_
+28	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|Person=3|PronType=Prs	29	nsubj	_	_
+29	séparaient	séparer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	3	conj	_	_
+30	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	31	det	_	_
+31	jardinets	jardinet	NOUN	_	Number=Plur	29	obj	_	_
+32	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	case	_	_
+33	moyen	moyen	NOUN	_	Number=Sing	29	obl:mod	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	petits	petit	ADJ	_	Gender=Masc|Number=Plur	36	amod	_	_
+36	murs	mur	NOUN	_	Number=Plur	33	nmod	_	_
+37	de	de	ADP	_	_	38	case	_	_
+38	galets	galet	NOUN	_	Number=Plur	36	nmod	_	_
+39	qui	qui	PRON	_	PronType=Rel	40	nsubj	_	_
+40	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	36	acl:relcl	_	_
+41	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	reste	reste	NOUN	_	Number=Sing	40	obl:arg	_	_
+43	encore	encore	ADV	_	_	42	advmod	_	_
+44	là	là	ADV	_	_	42	advmod	_	SpaceAfter=No
+45	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ces	ce	DET	_	Number=Plur|PronType=Dem	2	det	_	_
+2	jardins	jardin	NOUN	_	Number=Plur	10	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	quelques	quelque	DET	_	Number=Plur|PronType=Ind	5	det	_	_
+5	mètres	mètre	NOUN	_	Number=Plur	2	nmod	_	_
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+7	entourent	entourer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	maisons	maison	NOUN	_	Number=Plur	7	obj	_	_
+10	ressemblent	ressembler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	10	advmod	_	_
+12	peu	peu	NOUN	_	_	11	fixed	_	_
+13	à	à	ADP	_	_	15	case	_	_
+14	ces	ce	DET	_	Number=Plur|PronType=Dem	15	det	_	_
+15	jardins	jardin	NOUN	_	Number=Plur	10	obl:arg	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	sable	sable	NOUN	_	Number=Sing	15	nmod	_	_
+18	que	que	PRON	_	PronType=Rel	19	obj	_	_
+19	construisent	construire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	enfants	enfant	NOUN	_	Number=Plur	19	nsubj	_	_
+22	sur	sur	ADP	_	_	24	case	_	_
+23	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
+24	plages	plage	NOUN	_	Number=Plur	19	obl:mod	_	_
+25	et	et	CCONJ	_	_	28	cc	_	_
+26	qu'	que	PRON	_	PronType=Rel	28	mark	_	SpaceAfter=No
+27	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	28	nsubj	_	_
+28	bordent	border	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	conj	_	_
+29	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	cailloux	caillou	NOUN	_	Number=Plur	28	obj	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aujourd'hui	aujourd'hui	ADV	_	_	9	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	population	population	NOUN	_	Number=Sing	9	nsubj:pass	_	_
+5	toute	toute	ADV	_	_	6	advmod	_	_
+6	entière	entier	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
+7	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	expl:pass	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	massée	masser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	sur	sur	ADP	_	_	12	case	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	rivages	rivage	NOUN	_	Number=Plur	9	obl:mod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	île	île	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	BBC	BBC	PROPN	_	Gender=Fem|Number=Sing	44	nsubj	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+6	de	de	ADP	_	_	7	mark	_	_
+7	réaliser	réaliser	VERB	_	VerbForm=Inf	5	xcomp	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+9	certain	certain	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+10	nombre	nombre	NOUN	_	Number=Sing	7	obj	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	radio-reportages	radio-reportage	NOUN	_	Number=Plur	10	nmod	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	France	France	PROPN	_	_	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	en	en	ADP	_	_	17	case	_	_
+17	langue	langue	NOUN	_	Number=Sing	7	obl:mod	_	_
+18	anglaise	anglais	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	reportages	reportage	NOUN	_	Number=Plur	2	appos	_	_
+21	sur	sur	ADP	_	_	23	case	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	vie	vie	NOUN	_	Number=Sing	20	nmod	_	_
+24	française	français	ADJ	_	Gender=Fem|Number=Sing	23	amod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	28	punct	_	_
+26	qui	qui	PRON	_	PronType=Rel	28	nsubj	_	_
+27	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+28	passés	passer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	20	acl:relcl	_	_
+29	pour	pour	ADP	_	_	30	mark	_	_
+30	commémorer	commémorer	VERB	_	VerbForm=Inf	28	advcl	_	_
+31	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	14	14	NUM	_	_	30	obl:mod	_	_
+33	juillet	juillet	NOUN	_	Number=Sing	32	nmod	_	_
+34	français	français	ADJ	_	Gender=Masc	32	amod	_	_
+35	en	en	ADP	_	_	36	case	_	_
+36	Grande-Bretagne	Grande-Bretagne	PROPN	_	_	30	obl:mod	_	_
+37	sur	sur	ADP	_	_	40	case	_	_
+38	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	40	amod	_	_
+39	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	40	det	_	_
+40	ondes	onde	NOUN	_	Number=Plur	30	obl:mod	_	_
+41	anglaises	anglais	ADJ	_	Gender=Fem|Number=Plur	40	amod	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	28	punct	_	_
+43	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	44	expl:pv	_	_
+44	rendait	rendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No
+45	,	,	PUNCT	_	_	48	punct	_	_
+46	en	en	ADP	_	_	48	case	_	_
+47	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	48	det	_	_
+48	compagnie	compagnie	NOUN	_	Number=Sing	44	obl:mod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	52	punct	_	_
+50	à	à	ADP	_	_	52	case	_	_
+51	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	52	det	_	SpaceAfter=No
+52	île	île	NOUN	_	Number=Sing	44	obl:arg	_	_
+53	de	de	ADP	_	_	54	case	_	_
+54	Saint	Saint	PROPN	_	_	52	nmod	_	SpaceAfter=No
+55	.	.	PUNCT	_	_	44	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	26	cc	_	_
+2	quand	quand	SCONJ	_	_	7	mark	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	habitants	habitant	NOUN	_	Number=Plur	7	nsubj	_	_
+5	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	7	obj	_	_
+6	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	vus	voir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	26	advcl	_	_
+8	arriver	arriver	VERB	_	VerbForm=Inf	7	xcomp	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	13	punct	_	_
+10	quand	quand	SCONJ	_	_	13	mark	_	_
+11	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	vu	voir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	advcl	_	_
+14	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	case	_	_
+15	loin	loin	ADV	_	_	13	advmod	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	bateau	bateau	NOUN	_	Number=Sing	13	obj	_	_
+18	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+19	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	20	obj	_	_
+20	transportait	transporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	acl:relcl	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	13	punct	_	_
+22	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	26	nsubj	_	_
+23	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	26	expl:pv	_	_
+24	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	26	aux:tense	_	_
+25	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	26	obl:mod	_	_
+26	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+27	à	à	ADP	_	_	29	mark	_	_
+28	nous	nous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=1|PronType=Prs	29	obj	_	_
+29	acclamer	acclamer	VERB	_	VerbForm=Inf	26	xcomp	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	32	punct	_	_
+31	à	à	ADP	_	_	32	mark	_	_
+32	chanter	chanter	VERB	_	VerbForm=Inf	29	conj	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	35	punct	_	_
+34	si	si	ADV	_	_	35	advmod	_	_
+35	joyeux	joyeux	ADJ	_	Gender=Masc|Number=Plur	29	conj	_	_
+36	de	de	ADP	_	_	38	case	_	_
+37	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	38	det	_	_
+38	visite	visite	NOUN	_	Number=Sing	35	obl:arg	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	40	punct	_	_
+40	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	38	nmod	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	44	punct	_	_
+42	que	que	SCONJ	_	_	47	obj	_	_
+43	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	44	nsubj	_	_
+44	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	advcl	_	_
+45	si	si	ADV	_	_	46	advmod	_	_
+46	rarement	rarement	ADV	_	_	44	advmod	_	_
+47	visiter	visiter	VERB	_	VerbForm=Inf	44	xcomp	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	26	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	T'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	es	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	parouée	parouer	VERB	_	VerbForm=Part	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+7	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	reparandum	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	8	punct	_	_
+10	à	à	ADP	_	_	12	mark	_	_
+11	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	12	iobj	_	_
+12	viser	viser	VERB	_	VerbForm=Inf	3	conj	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	pauvres	pauvre	NOUN	_	Number=Plur	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	qui	qui	PRON	_	PronType=Rel	17	nsubj	_	_
+17	donne	donner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	toit	toit	NOUN	_	Number=Sing	17	obj	_	_
+20	doué	doué	ADJ	_	Gender=Masc|Number=Sing	19	amod	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	23	det	_	SpaceAfter=No
+23	bré	bré	NOUN	_	Number=Sing	20	obl:mod	_	_
+24	à	à	ADP	_	_	27	case	_	_
+25	d'	de	ADP	_	_	27	case	_	SpaceAfter=No
+26	un	un	NUM	_	_	27	det	_	_
+27	an	an	NOUN	_	Number=Sing	23	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Toutes	tout	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	femmes	femme	NOUN	_	Number=Plur	4	nsubj	_	_
+4	portent	porter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	coiffe	coiffe	NOUN	_	Number=Sing	4	obj	_	_
+7	noire	noir	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	de	ADP	_	ExtPos=ADV	5	advmod	_	_
+2	loin	loin	ADV	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+5	croirait	croire	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	assister	assister	VERB	_	VerbForm=Inf	5	xcomp	_	_
+7	à	à	ADP	_	_	10	case	_	_
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+9	fantastique	fantastique	ADJ	_	Number=Sing	10	amod	_	_
+10	assemblée	assemblée	NOUN	_	Number=Sing	6	obl:arg	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	veuves	veuve	NOUN	_	Number=Plur	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	hommes	homme	NOUN	_	Number=Plur	4	nsubj	_	_
+3	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	revenus	revenu	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	pour	pour	ADP	_	_	8	case	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	plupart	plupart	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	repris	reprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	pêche	pêche	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	mais	mais	CCONJ	_	_	10	cc	_	_
+8	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	SpaceAfter=No
+9	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+10	dur	dur	ADJ	_	Gender=Masc|Number=Sing	3	conj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Avant	avant	ADV	_	_	17	advmod	_	_
+2	de	de	ADP	_	_	3	mark	_	_
+3	partir	partir	VERB	_	VerbForm=Inf	1	xcomp	_	_
+4	de	de	ADP	_	_	7	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+6	autre	autre	ADJ	_	Number=Sing	7	amod	_	_
+7	côté	côté	NOUN	_	Number=Sing	3	obl:mod	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	Manche	Manche	PROPN	_	Gender=Fem|Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	1	punct	_	_
+12	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	17	nsubj	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	autre	autre	PRON	_	Number=Sing|Person=3|PronType=Ind	12	nmod	_	_
+15	ne	ne	ADV	_	Polarity=Neg	17	advmod	_	_
+16	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	17	obj	_	_
+17	tentait	tenter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+18	que	que	SCONJ	_	_	20	case	_	_
+19	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	terre	terre	NOUN	_	Number=Sing	17	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	23	punct	_	_
+22	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	23	det	_	_
+23	île	île	NOUN	_	Number=Sing	20	conj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	26	det	_	_
+26	famille	famille	NOUN	_	Number=Sing	20	conj	_	_
+27	qui	qui	PRON	_	PronType=Rel	29	nsubj	_	_
+28	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	29	obj	_	_
+29	attendait	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	26	acl:relcl	_	_
+30	et	et	CCONJ	_	_	35	cc	_	_
+31	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	32	det	_	_
+32	vieille	vieux	ADJ	_	Gender=Fem|Number=Sing	35	amod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	34	punct	_	_
+34	vieille	vieux	ADJ	_	Gender=Fem|Number=Sing	35	amod	_	_
+35	tradition	tradition	NOUN	_	Number=Sing	20	conj	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	allons	aller	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	reste	reste	NOUN	_	Number=Sing	2	obl:mod	_	_
+5	interroger	interroger	VERB	_	VerbForm=Inf	2	xcomp	_	_
+6	quelques-uns	quelqu'un	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	5	obj	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	ces	ce	DET	_	Number=Plur|PronType=Dem	9	det	_	_
+9	pêcheurs	pêcheur	NOUN	_	Number=Plur	6	nmod	_	_
+10	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+11	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
+12	trouvent	trouver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+13	à	à	ADP	_	_	15	case	_	_
+14	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	côtés	côté	NOUN	_	Number=Plur	12	obl:arg	_	_
+16	en	en	ADP	_	_	18	case	_	_
+17	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	18	det	_	_
+18	moment	moment	NOUN	_	Number=Sing	12	obl:mod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	2	cc	_	_
+2	voici	voici	VERB	_	_	0	root	_	_
+3	M.	monsieur	NOUN	_	Number=Sing	2	obj	_	_
+4	Marzin	Marzin	PROPN	_	_	3	flat:name	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+7	maire	maire	NOUN	_	Number=Sing	3	acl:relcl	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	île	île	NOUN	_	Number=Sing	7	nmod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Saint	Saint	PROPN	_	_	10	nmod	_	_
+13	et	et	CCONJ	_	_	17	cc	_	_
+14	à	à	ADP	_	_	15	case	_	_
+15	qui	qui	PRON	_	PronType=Rel	17	obl:arg	_	_
+16	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	17	nsubj	_	_
+17	allons	aller	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	conj	_	_
+18	demander	demander	VERB	_	VerbForm=Inf	17	xcomp	_	_
+19	comment	comment	ADV	_	PronType=Int	23	advmod	_	_
+20	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	23	aux:tense	_	SpaceAfter=No
+21	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	23	expl:subj	_	_
+22	été	être	AUX	_	VerbForm=Part	23	aux:pass	_	_
+23	avertis	avertir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	18	ccomp	_	_
+24	que	que	SCONJ	_	_	27	mark	_	_
+25	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	26	det	_	_
+26	Allemands	allemand	NOUN	_	Number=Plur	27	nsubj	_	_
+27	allaient	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	23	csubj:pass	_	_
+28	arriver	arriver	VERB	_	VerbForm=Inf	27	xcomp	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	30	punct	_	_
+30	M.	monsieur	NOUN	_	Number=Sing	28	obj	_	_
+31	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	maire	maire	NOUN	_	Number=Sing	30	nmod	_	_
+33	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	bateau	bateau	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+6	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	7	aux:tense	_	_
+7	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	acl:relcl	_	_
+8	à	à	ADP	_	_	9	case	_	_
+9	Audiarn	Audiarn	PROPN	_	_	7	obl:arg	_	_
+10	pour	pour	ADP	_	_	11	mark	_	_
+11	chercher	chercher	VERB	_	VerbForm=Inf	7	advcl	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	provisions	provision	NOUN	_	Number=Plur	11	obj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	à	à	ADP	_	_	4	case	_	_
+3	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+4	moment	moment	NOUN	_	Number=Sing	9	obl:mod	_	SpaceAfter=No
+5	-là	là	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	9	nsubj	_	_
+8	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	9	aux:tense	_	_
+9	su	savoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	que	que	SCONJ	_	_	14	mark	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	hommes	homme	NOUN	_	Number=Plur	14	nsubj	_	_
+13	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	ramassé	ramasser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	ccomp	_	_
+15	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+16	jeunes	jeune	ADJ	_	Number=Plur	17	amod	_	_
+17	gens	gens	NOUN	_	Number=Plur	14	obj	_	_
+18	de	de	ADP	_	_	23	case	_	_
+19	18	18	NUM	_	_	23	nummod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	19	punct	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+22	jeunes	jeune	ADJ	_	Number=Plur	23	amod	_	_
+23	gens	gens	NOUN	_	Number=Plur	17	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	_	_
+25	et	et	CCONJ	_	_	27	cc	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	hommes	homme	NOUN	_	Number=Plur	17	conj	_	_
+28	de	de	ADP	_	_	32	case	_	_
+29	18	18	NUM	_	_	32	nummod	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	31	punct	_	_
+31	50	50	NUM	_	_	29	conj	_	_
+32	ans	an	NOUN	_	Number=Plur	27	nmod	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	ExtPos=SCONJ	5	mark	_	_
+2	quand	quand	SCONJ	_	_	5	mark	_	_
+3	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	_
+4	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	15	advcl	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	tour	tour	NOUN	_	Number=Sing	5	obj	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	dessin	dessin	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	5	punct	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	gens	gens	NOUN	_	Number=Plur	15	nsubj	_	_
+13	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	15	expl:pv	_	_
+14	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+15	émeutés	émeuter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	et	et	CCONJ	_	_	19	cc	_	_
+18	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	expl:subj	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
+20	à	à	ADP	_	_	22	case	_	_
+21	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	22	det	_	_
+22	moment	moment	NOUN	_	Number=Sing	15	conj	_	SpaceAfter=No
+23	-là	là	ADV	_	_	22	advmod	_	_
+24	qu'	que	PRON	_	PronType=Rel	27	obj	_	SpaceAfter=No
+25	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	27	nsubj	_	_
+26	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+27	remis	remettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	22	advcl:cleft	_	_
+28	en	en	ADP	_	_	29	case	_	_
+29	Angleterre	Angleterre	PROPN	_	_	27	obl:mod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Combien	combien	ADV	_	PronType=Int	2	advmod	_	_
+2	étaient	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No
+3	-ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+4	lorsqu'	lorsque	SCONJ	_	_	7	mark	_	SpaceAfter=No
+5	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	_
+6	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	2	advcl	_	_
+8	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+3	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	7	nmod	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	bien	bien	ADV	_	ExtPos=PRON	4	advmod	_	_
+6	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	SpaceAfter=No
+7	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	4	obj	_	_
+8	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+9	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+11	encore	encore	ADV	_	_	12	advmod	_	_
+12	après	après	ADV	_	_	10	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	finalement	finalement	ADV	_	_	9	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+5	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+6	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	9	expl:comp	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+9	resté	rester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	hommes	homme	NOUN	_	Number=Plur	9	obl:arg	_	_
+12	ici	ici	ADV	_	_	9	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	7	discourse	_	_
+2	si	si	SCONJ	_	_	7	mark	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	7	nsubj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	lieux	lieu	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	16	punct	_	_
+6	mais	mais	CCONJ	_	_	16	cc	_	_
+7	tous	tout	ADJ	_	Gender=Masc|Number=Plur	9	amod	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	hommes	homme	NOUN	_	Number=Plur	16	nsubj	_	_
+10	entre	entre	ADP	_	_	14	case	_	_
+11	18	18	NUM	_	_	14	nummod	_	_
+12	et	et	CCONJ	_	_	13	cc	_	_
+13	50	50	NUM	_	_	11	conj	_	_
+14	ans	an	NOUN	_	Number=Plur	9	nmod	_	_
+15	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	4	conj	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	généralité	généralité	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Eh	eh	INTJ	_	ExtPos=INTJ	5	discourse	_	_
+2	bien	bien	ADV	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	_
+5	avons	avoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	ici	ici	ADV	_	_	5	advmod	_	_
+7	quelques-uns	quelqu'un	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	5	obj	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	ces	ce	DET	_	Number=Plur|PronType=Dem	10	det	_	_
+10	hommes	homme	NOUN	_	Number=Plur	7	nmod	_	_
+11	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+12	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	10	acl:relcl	_	_
+14	et	et	CCONJ	_	_	17	cc	_	_
+15	qui	qui	PRON	_	PronType=Rel	17	nsubj	_	_
+16	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	venus	venir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	13	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	23	punct	_	_
+19	et	et	CCONJ	_	_	23	cc	_	_
+20	à	à	ADP	_	_	21	case	_	_
+21	qui	qui	PRON	_	PronType=Rel	24	obl:arg	_	_
+22	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	23	nsubj	_	_
+23	allons	aller	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	17	conj	_	_
+24	demander	demander	VERB	_	VerbForm=Inf	23	xcomp	_	_
+25	par	par	ADP	_	_	27	case	_	_
+26	quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Int	27	det	_	_
+27	moyen	moyen	NOUN	_	Number=Sing	24	obl:mod	_	_
+28	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	30	nsubj	_	_
+29	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux:tense	_	_
+30	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	24	ccomp	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	3	advmod	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	expl:pv	_	_
+3	appelez	appeler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Spineck	Spineck	PROPN	_	_	0	root	_	_
+2	François	François	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	4	advmod	_	_
+2	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	SpaceAfter=No
+3	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+4	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	pour	pour	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	Angleterre	Angleterre	PROPN	_	Number=Sing	4	obl:mod	_	_
+8	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	pris	prendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	bateau	bateau	NOUN	_	Number=Sing	3	obj	_	_
+6	ici	ici	ADV	_	_	3	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	à	à	ADP	_	ExtPos=ADV	3	advmod	_	_
+9	côté	côté	NOUN	_	Number=Sing	8	fixed	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	Cale	Cale	PROPN	_	Gender=Fem|Number=Sing	8	obl:arg	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	17	punct	_	_
+14	et	et	CCONJ	_	_	17	cc	_	_
+15	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	17	nsubj	_	_
+16	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	direction	direction	NOUN	_	Number=Sing	17	obl:mod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	Falmouth	Falmouth	PROPN	_	_	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	beau	beau	ADJ	_	Gender=Masc	3	amod	_	_
+3	soir	soir	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	9	9	NUM	_	_	7	nummod	_	SpaceAfter=No
+7	h	h	NOUN	_	Number=Plur	3	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Int	2	det	_	_
+2	bateau	bateau	NOUN	_	Number=Sing	3	obj	_	_
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Rouen-Azard-Port	Rouen-Azard-Port	PROPN	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	petit	petit	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	_
+3	bateau	bateau	NOUN	_	Number=Sing	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	enfin	enfin	ADV	_	_	5	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	0	root	_	_
+6	de	de	ADP	_	_	10	case	_	_
+7	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	10	det	_	_
+8	plus	plus	ADV	_	_	9	advmod	_	_
+9	grands	grand	ADJ	_	Gender=Masc|Number=Plur	10	amod	_	_
+10	bateaux	bateau	NOUN	_	Number=Plur	5	nmod	_	_
+11	ici	ici	ADV	_	_	12	advmod	_	_
+12	allés	aller	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	10	acl	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	où	où	ADV	_	PronType=Int	4	advmod	_	_
+6	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	À	à	ADP	_	_	2	case	_	_
+2	Falmouth	Falmouth	PROPN	_	_	0	root	_	SpaceAfter=No
+3	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-50
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADP	_	_	2	case	_	_
+2	combien	combien	ADV	_	ExtPos=PRON|PronType=Int	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	temps	temps	NOUN	_	_	2	obl:arg	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	traversée	traversée	NOUN	_	Number=Sing	4	nmod	_	_
+7	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-51
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Parfois	parfois	ADV	_	_	9	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	5	punct	_	_
+3	après	après	ADP	_	_	5	case	_	_
+4	24	24	NUM	_	_	5	nummod	_	_
+5	heures	heure	NOUN	_	Number=Plur	9	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	_
+8	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	arrivés	arriver	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	0	root	_	_
+10	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	case	_	_
+11	large	large	NOUN	_	Number=Sing	9	obl:mod	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	côtes	côte	NOUN	_	Number=Plur	9	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	23	punct	_	_
+15	mais	mais	CCONJ	_	_	23	cc	_	_
+16	comme	comme	SCONJ	_	_	18	mark	_	_
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	_
+18	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	23	advcl	_	_
+19	nuit	nuit	NOUN	_	Number=Sing	18	obj:lvc	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	18	punct	_	_
+21	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	23	nsubj	_	_
+22	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	23	aux:tense	_	_
+23	restés	rester	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	9	conj	_	_
+24	en	en	ADP	_	_	25	case	_	_
+25	Cap	Cap	PROPN	_	Number=Sing	23	obl:mod	_	_
+26	30	30	NUM	_	_	25	nmod	_	_
+27	toute	tout	ADJ	_	Gender=Fem|Number=Sing	29	amod	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	nuit	nuit	NOUN	_	Number=Sing	23	obl:mod	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	39	punct	_	_
+31	et	et	CCONJ	_	_	39	cc	_	_
+32	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	lendemain	lendemain	NOUN	_	Number=Sing	39	obl:mod	_	_
+34	matin	matin	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	33	punct	_	_
+36	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	37	det	_	_
+37	vedette	vedette	NOUN	_	Number=Sing	39	nsubj	_	_
+38	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	39	aux:tense	_	_
+39	venue	venir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	23	conj	_	_
+40	nous	nous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=1|PronType=Prs	41	obj	_	_
+41	arraisonner	arraisonner	VERB	_	VerbForm=Inf	39	xcomp	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	46	punct	_	_
+43	et	et	CCONJ	_	_	46	cc	_	_
+44	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	46	nsubj	_	_
+45	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	46	aux:tense	_	_
+46	rentrés	rentrer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	39	conj	_	_
+47	avec	avec	ADP	_	_	48	case	_	_
+48	elle	lui	PRON	_	Emph=Yes|Gender=Fem|Number=Sing|Person=3|PronType=Prs	46	obl:arg	_	_
+49	en	en	ADP	_	_	50	case	_	_
+50	remorque	remorque	NOUN	_	Number=Sing	46	obl:mod	_	SpaceAfter=No
+51	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-52
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	revenu	revenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	depuis	depuis	ADP	_	_	6	case	_	_
+6	combien	combien	ADV	_	ExtPos=PRON|PronType=Int	4	obl:mod	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	temps	temps	NOUN	_	_	6	obl:arg	_	_
+9	ici	ici	ADV	_	_	4	advmod	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-53
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	_
+2	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	4	4	NUM	_	_	4	nummod	_	_
+4	jours	jour	NOUN	_	Number=Plur	2	obj	_	_
+5	que	que	SCONJ	_	_	7	mark	_	_
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+7	suis	être	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	acl	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	maison	maison	NOUN	_	Number=Sing	7	obl:arg	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-54
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	resté	rester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	tout	tout	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	temps	temps	NOUN	_	_	4	obl:mod	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	Angleterre	Angleterre	PROPN	_	_	4	obl:mod	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-55
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Enfin	enfin	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No
+4	étais	être	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+5	en	en	ADP	_	_	6	case	_	_
+6	Angleterre	Angleterre	PROPN	_	_	4	obl:arg	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	Afrique	Afrique	PROPN	_	_	6	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	en	en	ADP	_	_	12	case	_	_
+12	Écosse	Écosse	PROPN	_	_	6	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	16	punct	_	_
+14	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	16	advmod	_	_
+15	peu	peu	NOUN	_	_	14	fixed	_	_
+16	partout	partout	ADV	_	_	4	advmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-56
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	dislocated	_	_
+3	monsieur	monsieur	NOUN	_	Number=Sing	7	vocative	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	comment	comment	ADV	_	PronType=Int	7	advmod	_	_
+6	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	expl:pv	_	_
+7	appelez	appeler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+8	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	_
+9	?	?	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-57
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	4	advmod	_	_
+2	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	SpaceAfter=No
+3	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+4	pris	prendre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	0	root	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	départ	départ	NOUN	_	Number=Sing	4	obj	_	_
+7	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-58
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	pris	prendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	départ	départ	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	_
+8	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+10	ici	ici	ADV	_	_	9	advmod	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	27	27	NUM	_	_	9	obl:mod	_	_
+13	juillet	juillet	NOUN	_	Number=Sing	12	nmod	_	_
+14	40	40	NUM	_	_	13	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	SpaceAfter=No
+17	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	pris	prendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	bateau	bateau	NOUN	_	Number=Sing	18	obj	_	_
+21	Marie	Marie	PROPN	_	_	20	appos	_	_
+22	Stella	Stella	PROPN	_	_	21	flat:name	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-59
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	quand	quand	SCONJ	_	_	9	mark	_	_
+5	tous	tout	ADJ	_	Gender=Masc|Number=Plur	7	amod	_	_
+6	mes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	7	det	_	_
+7	amis	ami	NOUN	_	Number=Plur	9	nsubj	_	_
+8	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	partis	partir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	3	advcl	_	_
+10	et	et	CCONJ	_	_	14	cc	_	_
+11	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	_
+12	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	14	expl:pv	_	_
+13	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	trouvé	trouver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+15	à	à	ADP	_	_	16	case	_	_
+16	présence	présence	NOUN	_	Number=Sing	14	obl:arg	_	_
+17	après	après	ADP	_	_	19	case	_	_
+18	24	24	NUM	_	NumType=Card	19	nummod	_	_
+19	heures	heure	NOUN	_	Number=Plur	14	obl:mod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	mer	mer	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-60
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	étiez	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	seul	seul	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+4	sur	sur	ADP	_	_	6	case	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	bateau	bateau	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-61
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+4	était	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	35	35	NUM	_	_	4	obl:arg	_	_
+7	à	à	ADP	_	ExtPos=ADV	6	advmod	_	_
+8	bord	bord	NOUN	_	Number=Sing	7	fixed	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-62
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	35	35	NUM	_	_	8	obl:mod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	et	et	CCONJ	_	_	8	cc	_	_
+4	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+5	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+6	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+7	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	_
+8	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	d'	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	incident	incident	NOUN	_	Number=Sing	8	obj	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	8	obl:mod	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	cours	cours	NOUN	_	_	8	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	route	route	NOUN	_	Number=Sing	14	nmod	_	_
+17	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-63
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+2	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	0	root	_	_
+4	là	là	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-64
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	arrivé	arriver	VERB	_	VerbForm=Part|Voice=Act	0	root	_	_
+4	tranquillement	tranquillement	ADV	_	_	3	advmod	_	_
+5	là-bas	là-bas	ADV	_	_	3	advmod	_	_
+6	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-65
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tranquillement	tranquillement	ADV	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-66
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	reparandum	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	monsieur	monsieur	NOUN	_	Number=Sing	0	root	_	_
+5	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-67
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	4	dislocated	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	24	24	NUM	_	_	4	obl:mod	_	_
+7	juin	juin	NOUN	_	Number=Sing	6	nmod	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	ici	ici	ADV	_	_	4	advmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	à	à	ADP	_	_	13	case	_	_
+12	9	9	NUM	_	NumType=Card	13	nummod	_	SpaceAfter=No
+13	h	h	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+14	30	30	NUM	_	NumType=Card	13	nmod	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	soir	soir	NOUN	_	Number=Sing	13	nmod	_	_
+17	avec	avec	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	veille	veille	NOUN	_	Number=Sing	4	obl:mod	_	_
+20	de	de	ADP	_	_	22	case	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	Église	église	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-68
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	comment	comment	ADV	_	PronType=Int	5	advmod	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj:pass	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+5	effectué	effectuer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	traversée	traversée	NOUN	_	Number=Sing	5	obj	_	_
+8	?	?	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-69
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pas	pas	ADV	_	Polarity=Neg	2	advmod	_	_
+2	trop	trop	ADV	_	_	3	advmod	_	_
+3	mal	mal	ADV	_	_	6	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+6	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+7	beau	beau	ADJ	_	Gender=Masc	8	amod	_	_
+8	temps	temps	NOUN	_	_	6	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	12	nsubj	_	_
+11	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	conj	_	_
+13	19	19	NUM	_	_	14	nummod	_	_
+14	heures	heure	NOUN	_	Number=Plur	12	obj	_	_
+15	pour	pour	ADP	_	_	16	mark	_	_
+16	aller	aller	VERB	_	VerbForm=Inf	12	advcl	_	_
+17	à	à	ADP	_	_	18	case	_	_
+18	Penzance	Penzance	PROPN	_	_	16	obl:arg	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-70
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	étiez	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	combien	combien	ADV	_	PronType=Int	2	obj	_	_
+4	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-71
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	cop	_	_
+3	52	52	NUM	_	_	0	root	_	_
+4	dessus	dessus	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-72
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	Penzance	Penzance	PROPN	_	_	0	root	_	_
+4	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-73
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	De	PROPN	_	_	5	nsubj	_	_
+2	Penzance	Penzance	PROPN	_	_	1	flat:name	_	_
+3	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	5	obj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	envoyé	envoyer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	à	à	ADP	_	_	7	case	_	_
+7	Londres	Londres	PROPN	_	_	5	obl:arg	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-74
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	iobj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	resté	rester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-75
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+4	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	resté	rester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	3	3	NUM	_	_	9	nummod	_	_
+7	ou	ou	CCONJ	_	_	8	cc	_	_
+8	4	4	NUM	_	_	6	conj	_	_
+9	jours	jour	NOUN	_	Number=Plur	5	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-76
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	11	cc	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	là	là	ADV	_	_	11	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	12	12	NUM	_	_	11	obl:mod	_	_
+7	juillet	juillet	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	6	punct	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	parti	partir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+12	sur	sur	ADP	_	_	14	case	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	Courbet	Courbet	PROPN	_	Gender=Masc|Number=Sing	11	obl:arg	_	_
+15	à	à	ADP	_	_	16	case	_	_
+16	Portsbot	Portsbot	PROPN	_	_	11	obl:mod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-77
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	revenu	revenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	depuis	depuis	ADP	_	_	6	case	_	_
+6	quand	quand	SCONJ	_	_	4	advmod	_	_
+7	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-78
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Depuis	depuis	ADV	_	_	8	advmod	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	case	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	2	fixed	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	fixed	_	_
+5	4	4	NUM	_	_	6	nummod	_	_
+6	mois	mois	NOUN	_	_	8	obl:mod	_	_
+7	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+8	suis	être	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	maison	maison	NOUN	_	Number=Sing	8	obl:arg	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-79
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	repris	reprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	pêche	pêche	NOUN	_	Number=Sing	3	obj	_	_
+6	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-80
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+4	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	repris	reprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-81
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Non	non	ADV	_	Polarity=Neg	10	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	non	non	ADV	_	Polarity=Neg	10	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	non	non	ADV	_	Polarity=Neg	1	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|PronType=Dem	10	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	métier	métier	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-82
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	pêchez	pêcher	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	quoi	quoi	PRON	_	PronType=Int	2	obj	_	_
+4	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-83
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	homards	homard	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	langostes	langoste	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	8	amod	_	_
+8	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	conj	_	_
+9	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+10	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	casiers	casier	NOUN	_	Number=Plur	10	obl:arg	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-84
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ah	ah	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	et	et	CCONJ	_	_	6	cc	_	_
+4	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	6	reparandum	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	monsieur	monsieur	NOUN	_	_	0	root	_	_
+7	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-85
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	3	advmod	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	expl:pv	_	_
+3	appelez	appeler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+4	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-86
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Couillant	couillant	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	François	François	PROPN	_	Gender=Masc|Number=Sing	1	obl:arg	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-87
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bon	Bon	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	alors	alors	ADV	_	_	4	advmod	_	_
+4	racontez	raconter	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	-nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	4	nsubj	_	_
+6	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	4	advmod	_	_
+7	peu	peu	NOUN	_	_	6	fixed	_	_
+8	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	9	det	_	_
+9	odyssée	odyssée	NOUN	_	Number=Sing	4	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-88
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bah	bah	INTJ	_	_	6	discourse	_	_
+2	voilà	voilà	VERB	_	_	6	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	6	nsubj	_	_
+5	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	parti	partir	VERB	_	VerbForm=Part	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	27	27	NUM	_	_	6	obl:mod	_	_
+9	juin	juin	NOUN	_	_	8	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	à	à	ADP	_	_	13	case	_	_
+12	8	8	NUM	_	_	13	nummod	_	SpaceAfter=No
+13	h	h	NOUN	_	_	6	obl:mod	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	soir	soir	NOUN	_	_	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	accompagné	accompagner	VERB	_	VerbForm=Part|Voice=Pass	6	advcl	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	20	det	_	_
+20	père	père	NOUN	_	_	17	obl:arg	_	_
+21	sur	sur	ADP	_	_	23	case	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	bateau	bateau	NOUN	_	_	17	obl:mod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	26	det	_	_
+26	oncle	oncle	NOUN	_	_	23	conj	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	31	punct	_	_
+28	et	et	CCONJ	_	_	31	cc	_	_
+29	nous	nous	PRON	_	Case=Nom|Emph=No|PronType=Prs	31	nsubj	_	_
+30	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	31	aux:tense	_	_
+31	vu	voir	VERB	_	VerbForm=Part|Voice=Act	6	conj	_	_
+32	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	bande	bande	NOUN	_	_	31	obj	_	_
+34	traversée	traversée	ADJ	_	_	33	amod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	47	punct	_	_
+36	mais	mais	CCONJ	_	_	47	cc	_	_
+37	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	case	_	_
+38	milieu	milieu	NOUN	_	_	47	obl:mod	_	_
+39	de	de	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	manche	manche	NOUN	_	_	38	nmod	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	38	punct	_	_
+43	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	47	expl:subj	_	_
+44	y	y	PRON	_	PronType=Prs	47	expl:comp	_	_
+45	en	en	PRON	_	PronType=Prs	47	iobj	_	_
+46	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	aux:tense	_	_
+47	eu	avoir	VERB	_	VerbForm=Part|Voice=Act	31	conj	_	_
+48	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	50	det	_	_
+49	petit	petit	ADJ	_	Gender=Masc	50	amod	_	_
+50	accident	accident	NOUN	_	_	47	obj	_	SpaceAfter=No
+51	,	,	PUNCT	_	_	52	punct	_	_
+52	enfin	enfin	ADV	_	ExtPos=INTJ	53	discourse	_	_
+53	presque	presque	ADV	_	_	47	advmod	_	SpaceAfter=No
+54	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-89
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+3	d'	de	ADP	_	_	5	case	_	SpaceAfter=No
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	avion	avion	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+8	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	obj	_	SpaceAfter=No
+9	amenait	amener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	conj	_	_
+10	alors	alors	ADV	_	_	15	advmod	_	_
+11	tout	tout	ADJ	_	Gender=Masc|Number=Sing	13	amod	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	monde	monde	NOUN	_	Number=Sing	15	nsubj	_	_
+14	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+15	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	conj	_	_
+16	peur	peur	NOUN	_	Number=Sing	15	obj:lvc	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	20	punct	_	_
+18	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	20	nsubj	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
+20	caché	cacher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	conj	_	_
+21	plus	plus	ADV	_	_	20	advmod	_	_
+22	mais	mais	CCONJ	_	_	25	cc	_	_
+23	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	nsubj	_	SpaceAfter=No
+24	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	25	cop	_	_
+25	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	5	conj	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	30	punct	_	_
+27	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	30	nsubj	_	SpaceAfter=No
+28	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	30	cop	_	_
+29	en	en	ADP	_	_	30	case	_	_
+30	anglais	anglais	NOUN	_	Number=Sing	5	conj	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-90
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	cop	_	_
+3	d'	de	ADP	_	_	5	case	_	SpaceAfter=No
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	avion	avion	NOUN	_	Number=Sing	0	root	_	_
+6	anglais	anglais	ADJ	_	Gender=Masc	5	amod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-91
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	5	discourse	_	_
+2	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+4	bien	bien	ADV	_	_	5	advmod	_	_
+5	rentré	rentrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	et	et	CCONJ	_	_	13	cc	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	13	nsubj:pass	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+9	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	13	aux:pass	_	_
+10	très	très	ADV	_	_	11	advmod	_	_
+11	très	très	ADV	_	_	12	advmod	_	_
+12	bien	bien	ADV	_	_	13	advmod	_	_
+13	reçus	recevoir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	5	conj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-92
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	2	cc	_	_
+2	qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	cop	_	SpaceAfter=No
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	expl:subj	_	_
+5	que	que	PRON	_	PronType=Rel	8	obj	_	_
+6	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+7	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	advcl:cleft	_	_
+9	là-bas	là-bas	ADV	_	_	8	advmod	_	_
+10	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-93
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	5	advmod	_	_
+2	petit	petit	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	_
+3	peu	peu	NOUN	_	_	1	fixed	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	partout	partout	ADV	_	_	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	sur	sur	ADP	_	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	cours	cours	NOUN	_	_	11	obl:mod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	voyager	voyager	VERB	_	VerbForm=Inf	5	conj	_	_
+12	d'	de	ADP	_	ExtPos=ADV	11	advmod	_	SpaceAfter=No
+13	abord	abord	NOUN	_	Number=Sing	12	fixed	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-94
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	revenu	revenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	_
+6	depuis	depuis	ADP	_	_	7	case	_	_
+7	peu	peu	ADV	_	ExtPos=PRON	4	obl:mod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	temps	temps	NOUN	_	_	7	obl:arg	_	_
+10	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-95
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	2	nsubj	_	_
+2	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	deux	deux	NUM	_	_	4	nummod	_	_
+4	jours	jour	NOUN	_	Number=Plur	2	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+7	suis	être	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	France	France	PROPN	_	_	7	obl:arg	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-96
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Deux	deux	NUM	_	_	2	nummod	_	_
+2	jours	jour	NOUN	_	Number=Plur	0	root	_	_
+3	seulement	seulement	ADV	_	_	2	advmod	_	_
+4	?	?	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-97
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj	_	_
+2	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+3	juste	juste	ADV	_	_	4	advmod	_	_
+4	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	et	et	CCONJ	_	_	6	cc	_	_
+6	qu'	que	PRON	_	PronType=Int	4	conj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
+8	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	_
+9	que	que	SCONJ	_	_	11	obj	_	_
+10	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	11	nsubj	_	_
+11	faites	faire	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	6	advcl:cleft	_	_
+12	maintenant	maintenant	ADV	_	_	11	advmod	_	_
+13	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-98
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Maintenant	maintenant	ADV	_	_	3	advmod	_	_
+2	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+3	attends	attendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	classe	classe	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-99
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Maintenant	maintenant	ADV	_	_	16	advmod	_	_
+2	que	que	SCONJ	_	_	7	mark	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	événements	événement	NOUN	_	Number=Plur	7	nsubj:caus	_	_
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+6	fait	faire	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	7	aux:caus	_	_
+7	sortir	sortir	VERB	_	VerbForm=Inf	1	ccomp	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	pêcheurs	pêcheur	NOUN	_	Number=Plur	7	obj:agent	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	retraite	retraite	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	7	punct	_	_
+14	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	16	nsubj	_	_
+15	leur	eux	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=3|PronType=Prs	16	iobj	_	_
+16	semble	sembler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+17	très	très	ADV	_	_	18	advmod	_	_
+18	dur	dur	ADJ	_	Gender=Masc|Number=Sing	16	xcomp	_	_
+19	de	de	ADP	_	_	22	mark	_	_
+20	ne	ne	ADV	_	Polarity=Neg	22	advmod	_	_
+21	plus	plus	ADV	_	Polarity=Neg	22	advmod	_	_
+22	quitter	quitter	VERB	_	VerbForm=Inf	18	xcomp	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	île	île	NOUN	_	Number=Sing	22	obj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	33	punct	_	_
+26	mais	mais	CCONJ	_	_	33	cc	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	33	punct	_	_
+28	disent	dire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	33	parataxis:insert	_	SpaceAfter=No
+29	-ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	28	nsubj	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	28	punct	_	_
+31	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	33	expl:subj	_	_
+32	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	33	expl:comp	_	_
+33	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	conj	_	_
+34	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	35	det	_	_
+35	femmes	femme	NOUN	_	Number=Plur	33	obj	_	_
+36	qui	qui	PRON	_	PronType=Rel	38	nsubj	_	_
+37	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	38	obj	_	_
+38	attendent	attendre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+39	depuis	depuis	ADP	_	_	41	case	_	_
+40	5	5	NUM	_	_	41	nummod	_	_
+41	ans	an	NOUN	_	Number=Plur	38	obl:mod	_	_
+42	et	et	CCONJ	_	_	45	cc	_	_
+43	qui	qui	PRON	_	PronType=Rel	45	nsubj	_	_
+44	ne	ne	ADV	_	Polarity=Neg	45	advmod	_	_
+45	veulent	vouloir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	38	conj	_	_
+46	plus	plus	ADV	_	Polarity=Neg	45	advmod	_	_
+47	qu'	que	SCONJ	_	_	51	mark	_	SpaceAfter=No
+48	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	51	nsubj	_	_
+49	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	51	expl:pv	_	SpaceAfter=No
+50	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	51	expl:comp	_	_
+51	aille	aller	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	45	ccomp	_	SpaceAfter=No
+52	.	.	PUNCT	_	_	16	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-100
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	0	root	_	_
+2	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-101
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	parlent	parler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	2	obl:mod	_	_
+4	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	6	advmod	_	_
+5	peu	peu	NOUN	_	_	4	fixed	_	_
+6	anglais	anglais	ADJ	_	Gender=Masc|Number=Sing	2	advcl	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-102
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nmod	_	_
+5	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	7	iobj	_	SpaceAfter=No
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	raconté	raconter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	étonnement	étonnement	NOUN	_	Number=Sing	7	obj	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	général	général	NOUN	_	Number=Sing	9	nmod	_	_
+12	de	de	PROPN	_	_	11	appos	_	_
+13	Gaulle	Gaulle	PROPN	_	_	12	flat:name	_	_
+14	qui	qui	PRON	_	PronType=Rel	23	nsubj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	18	punct	_	_
+16	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+17	premier	premier	ADJ	_	Gender=Masc|Number=Sing	18	amod	_	_
+18	jour	jour	NOUN	_	Number=Sing	23	obl:mod	_	_
+19	de	de	ADP	_	_	21	case	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	Résistance	résistance	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	18	punct	_	_
+23	vit	vivre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+24	arriver	arriver	VERB	_	VerbForm=Inf	23	xcomp	_	_
+25	parmi	parmi	ADP	_	_	27	case	_	_
+26	une	un	NUM	_	Gender=Fem	27	nummod	_	_
+27	centaine	centaine	NOUN	_	Number=Sing	24	obl:mod	_	_
+28	d'	de	ADP	_	_	29	case	_	SpaceAfter=No
+29	hommes	homme	NOUN	_	Number=Plur	27	nmod	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	31	punct	_	_
+31	vingt	vingt	NUM	_	_	29	appos	_	_
+32	d'	de	ADP	_	ExtPos=ADP	34	case	_	SpaceAfter=No
+33	entre	entre	ADP	_	_	32	fixed	_	_
+34	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	31	nmod	_	_
+35	qui	qui	PRON	_	PronType=Rel	40	nsubj	_	_
+36	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	40	cop	_	_
+37	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	40	obl:mod	_	_
+38	de	de	ADP	_	_	40	case	_	_
+39	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	40	det	_	SpaceAfter=No
+40	île	île	NOUN	_	Number=Sing	31	acl:relcl	_	_
+41	de	de	ADP	_	_	42	case	_	_
+42	Saint	Saint	PROPN	_	_	40	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-103
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ici	ici	ADV	_	_	11	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	comme	comme	SCONJ	_	_	5	mark	_	_
+4	partout	partout	ADV	_	_	5	advmod	_	_
+5	ailleurs	ailleurs	ADV	_	_	11	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	en	en	ADP	_	_	8	case	_	_
+8	Bretagne	Bretagne	PROPN	_	_	11	obl:mod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	8	punct	_	_
+10	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+11	attend	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	général	général	NOUN	_	Number=Sing	11	obj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	17	nsubj	_	_
+16	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	17	obj	_	SpaceAfter=No
+17	espère	espérer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	conj	_	_
+18	avec	avec	ADP	_	_	19	case	_	_
+19	foi	foi	NOUN	_	Number=Sing	17	obl:mod	_	_
+20	et	et	CCONJ	_	_	22	cc	_	_
+21	avec	avec	ADP	_	_	22	case	_	_
+22	conviction	conviction	NOUN	_	Number=Sing	19	conj	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-104
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	pêcheur	pêcheur	NOUN	_	Number=Sing	8	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	île	île	NOUN	_	Number=Sing	2	nmod	_	_
+6	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	8	iobj	_	SpaceAfter=No
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	"	"	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-105
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	6	advmod	_	_
+3	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	6	iobj	_	SpaceAfter=No
+4	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	aux:tense	_	_
+5	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+6	prévenu	prévenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	9	det	_	_
+9	visite	visite	NOUN	_	Number=Sing	6	obl:arg	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-106
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quand	quand	SCONJ	_	_	4	mark	_	_
+2	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No
+3	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	vu	voir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	advcl	_	_
+5	tout	tout	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	monde	monde	NOUN	_	Number=Sing	4	obj	_	_
+8	dehors	dehors	ADV	_	_	4	advmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	4	punct	_	_
+10	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	SpaceAfter=No
+11	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	cru	croire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+13	que	que	SCONJ	_	_	17	mark	_	_
+14	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	SpaceAfter=No
+15	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	cop	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	général	général	NOUN	_	Number=Sing	12	ccomp	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-107
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+2	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+3	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	mise	mettre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	à	à	ADP	_	_	6	mark	_	_
+6	pleurer	pleurer	VERB	_	VerbForm=Inf	4	xcomp	_	_
+7	et	et	CCONJ	_	_	10	cc	_	_
+8	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	SpaceAfter=No
+9	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	sorti	sortir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+11	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	costume	costume	NOUN	_	Number=Sing	10	obj	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	dimanche	dimanche	NOUN	_	Number=Sing	10	obl:mod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-108
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	5	nsubj:pass	_	_
+2	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+3	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	5	aux:pass	_	_
+4	si	si	ADV	_	_	5	advmod	_	_
+5	touchés	toucher	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	émotion	émotion	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	homme	homme	NOUN	_	Number=Sing	8	nmod	_	_
+12	que	que	PRON	_	PronType=Rel	16	obj	_	_
+13	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	16	nsubj	_	_
+14	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+15	vraiment	vraiment	ADV	_	_	16	advmod	_	_
+16	espéré	espérer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	11	acl:relcl	_	_
+17	à	à	ADP	_	_	19	case	_	_
+18	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	19	det	_	_
+19	moment	moment	NOUN	_	Number=Sing	16	obl:mod	_	_
+20	que	que	SCONJ	_	_	25	mark	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	général	général	NOUN	_	Number=Sing	25	nsubj	_	_
+23	de	de	PROPN	_	_	22	appos	_	_
+24	Gaulle	Gaulle	PROPN	_	_	23	flat:name	_	_
+25	pourrait	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	ccomp	_	_
+26	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	jour	jour	NOUN	_	Number=Sing	25	obl:mod	_	_
+28	faire	faire	VERB	_	VerbForm=Inf	25	xcomp	_	_
+29	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	31	det	_	_
+30	immense	immense	ADJ	_	Number=Sing	31	amod	_	_
+31	plaisir	plaisir	NOUN	_	Number=Sing	28	obj	_	_
+32	à	à	ADP	_	_	35	case	_	_
+33	tous	tout	ADJ	_	Gender=Masc|Number=Plur	35	amod	_	_
+34	ces	ce	DET	_	Number=Plur|PronType=Dem	35	det	_	_
+35	Bretons	breton	NOUN	_	Number=Plur	28	obl:arg	_	_
+36	qui	qui	PRON	_	PronType=Rel	38	nsubj	_	_
+37	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	38	aux:tense	_	_
+38	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	35	acl:relcl	_	_
+39	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	40	det	_	_
+40	confiance	confiance	NOUN	_	Number=Sing	38	obj	_	_
+41	et	et	CCONJ	_	_	43	cc	_	_
+42	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	43	det	_	_
+43	vie	vie	NOUN	_	Number=Sing	40	conj	_	_
+44	dans	dans	ADP	_	_	46	case	_	_
+45	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	46	det	_	_
+46	mains	main	NOUN	_	Number=Plur	38	obl:mod	_	_
+47	de	de	ADP	_	_	48	case	_	_
+48	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	46	nmod	_	_
+49	qu'	que	PRON	_	PronType=Rel	51	obj	_	SpaceAfter=No
+50	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	51	nsubj	_	_
+51	considèrent	considérer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	48	acl:relcl	_	_
+52	comme	comme	ADP	_	_	55	case	_	_
+53	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	55	det	_	_
+54	seul	seul	ADJ	_	Gender=Masc|Number=Sing	55	amod	_	_
+55	chef	chef	NOUN	_	Number=Sing	51	xcomp	_	SpaceAfter=No
+56	,	,	PUNCT	_	_	59	punct	_	_
+57	qu'	que	PRON	_	PronType=Rel	59	obj	_	SpaceAfter=No
+58	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	59	nsubj	_	_
+59	vénèrent	véner	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	55	acl:relcl	_	_
+60	et	et	CCONJ	_	_	63	cc	_	_
+61	qu'	que	SCONJ	_	_	63	obj	_	SpaceAfter=No
+62	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	63	nsubj	_	_
+63	chantent	chanter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	59	conj	_	SpaceAfter=No
+64	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-109
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	2	nsubj	_	_
+2	saurons	savoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Fut|VerbForm=Fin	0	root	_	_
+3	réconquérir	réconquérir	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	gauche	gauche	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	Empire	empire	NOUN	_	Number=Sing	5	conj	_	_
+9	éclatement	éclatement	NOUN	_	Number=Sing	8	nmod	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	Element	element	NOUN	_	Number=Sing	5	conj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	Légion	légion	NOUN	_	Number=Sing	5	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	23	punct	_	_
+17	pour	pour	ADP	_	_	18	case	_	_
+18	nous	nous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=1|PronType=Prs	23	obl:mod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	18	punct	_	_
+20	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	23	nsubj	_	SpaceAfter=No
+21	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
+22	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	23	det	_	_
+23	guerre	guerre	NOUN	_	Number=Sing	2	parataxis	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	26	nsubj	_	_
+26	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	parataxis:parenth	_	_
+27	rire	rire	VERB	_	VerbForm=Inf	26	xcomp	_	_
+28	s'	si	SCONJ	_	_	31	mark	_	SpaceAfter=No
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	expl:subj	_	_
+30	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	obj	_	_
+31	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	advcl	_	_
+32	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	33	nsubj	_	_
+33	mourrons	mourir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	31	ccomp	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	36	punct	_	_
+35	et	et	CCONJ	_	_	36	cc	_	_
+36	chacun	chacun	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	conj	_	_
+37	dans	dans	ADP	_	_	39	case	_	_
+38	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	39	det	_	SpaceAfter=No
+39	Extroute	extroute	NOUN	_	Number=Sing	36	nmod	_	_
+40	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	41	det	_	_
+41	pied	pied	NOUN	_	Number=Sing	36	appos	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	44	punct	_	_
+43	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+44	Légion	légion	NOUN	_	Number=Sing	41	conj	_	SpaceAfter=No
+45	,	,	PUNCT	_	_	47	punct	_	_
+46	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	47	det	_	_
+47	Légion	légion	NOUN	_	Number=Sing	44	conj	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	50	punct	_	_
+49	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	50	det	_	_
+50	Légion	légion	NOUN	_	Number=Sing	41	conj	_	SpaceAfter=No
+51	,	,	PUNCT	_	_	53	punct	_	_
+52	sans	sans	ADP	_	_	53	mark	_	_
+53	trahider	trahider	VERB	_	VerbForm=Inf	41	acl	_	_
+54	de	de	ADP	_	_	55	case	_	_
+55	septembre	septembre	NOUN	_	Number=Sing	53	obl:mod	_	_
+56	de	de	ADP	_	_	57	case	_	_
+57	septembre	septembre	NOUN	_	Number=Sing	55	nmod	_	_
+58	de	de	ADP	_	_	59	case	_	_
+59	septembre	septembre	NOUN	_	Number=Sing	57	nmod	_	SpaceAfter=No
+60	,	,	PUNCT	_	_	62	punct	_	_
+61	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	62	det	_	_
+62	artiste	artiste	NOUN	_	Number=Sing	53	obj	_	SpaceAfter=No
+63	,	,	PUNCT	_	_	65	punct	_	_
+64	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	65	det	_	_
+65	mélange	mélange	NOUN	_	Number=Sing	62	appos	_	_
+66	plus	plus	ADV	_	_	67	advmod	_	_
+67	confus	confus	ADJ	_	Gender=Masc	65	amod	_	SpaceAfter=No
+68	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-110
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	France	France	PROPN	_	Gender=Fem|Number=Sing	4	nsubj:pass	_	_
+3	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	aux:pass	_	_
+4	envahi	envahir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	par	par	ADP	_	_	8	case	_	_
+6	tous	tout	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	prêtres	prêtre	NOUN	_	Number=Plur	4	obl:agent	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	et	et	CCONJ	_	_	12	cc	_	_
+11	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	12	nsubj	_	_
+12	savons	savoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	_
+13	comment	comment	ADV	_	PronType=Int	18	advmod	_	_
+14	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	15	det	_	_
+15	évacue	évacue	NOUN	_	Number=Sing	18	nsubj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	15	punct	_	_
+17	ne	ne	ADV	_	Polarity=Neg	18	advmod	_	_
+18	voulons	vouloir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	12	ccomp	_	_
+19	pas	pas	ADV	_	Polarity=Neg	18	advmod	_	_
+20	tomber	tomber	VERB	_	VerbForm=Inf	18	xcomp	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	terre	terre	NOUN	_	Number=Sing	20	obj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	à	à	ADP	_	_	25	case	_	_
+25	Angleterre	Angleterre	PROPN	_	_	28	obl:mod	_	_
+26	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	28	nsubj	_	_
+27	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+28	venus	venir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	12	ccomp	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-111
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Avracher	avracher	ADP	_	_	2	case	_	_
+2	tête	tête	NOUN	_	Number=Sing	9	obl:mod	_	_
+3	à	à	ADP	_	_	5	case	_	_
+4	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	tête	tête	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	nsubj	_	_
+8	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	9	obj	_	_
+9	menera	mener	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	12	det	_	_
+12	vue	vue	NOUN	_	Number=Sing	9	obl:arg	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	réconquérir	réconquérir	VERB	_	VerbForm=Inf	9	conj	_	_
+15	Panat	Panat	PROPN	_	_	14	obj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	pire	pire	NOUN	_	Number=Sing	15	conj	_	_
+19	et	et	CCONJ	_	_	20	cc	_	_
+20	Bénénie	Bénénie	PROPN	_	_	15	conj	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	34	punct	_	_
+22	mais	mais	CCONJ	_	_	34	cc	_	_
+23	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	34	advmod	_	_
+24	peu	peu	NOUN	_	_	23	fixed	_	_
+25	jusqu'	jusque	ADP	_	_	26	case	_	SpaceAfter=No
+26	aurain	aurain	NOUN	_	Number=Sing	27	obl:mod	_	_
+27	libérer	libérer	VERB	_	VerbForm=Inf	9	advcl	_	_
+28	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+29	pays	pays	NOUN	_	_	27	obj	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	34	punct	_	_
+31	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	34	nsubj	_	SpaceAfter=No
+32	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	cop	_	_
+33	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+34	légende	légende	NOUN	_	Number=Sing	9	conj	_	_
+35	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	case	_	_
+36	général	général	NOUN	_	Number=Sing	34	nmod	_	_
+37	de	de	PROPN	_	_	36	flat:name	_	_
+38	Gaulle	Gaulle	PROPN	_	_	37	flat:name	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-112
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	reportage	reportage	NOUN	_	Number=Sing	9	nsubj:pass	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Lise	Lise	PROPN	_	_	2	nmod	_	_
+5	et	et	CCONJ	_	_	6	cc	_	_
+6	Lina	Lina	PROPN	_	_	4	conj	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+8	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	9	aux:pass	_	_
+9	effectué	effectuer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	1er	1er	NUM	_	_	9	obl:mod	_	_
+12	juillet	juillet	NOUN	_	Number=Sing	11	nmod	_	_
+13	1945	1945	NUM	_	_	12	nmod	_	_
+14	pour	pour	ADP	_	_	16	case	_	_
+15	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	poste	poste	NOUN	_	Number=Sing	9	obl:mod	_	_
+17	parisien	parisien	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1200-habitants-un-puits-deux-menhirs-et-un-dolmen-reportage-a-l-ile-de-sein-medaille-de-la-resistance-francaise-1165865-113
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Rappelons	rappeler	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	que	que	SCONJ	_	_	8	mark	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	île	île	NOUN	_	Number=Sing	8	nsubj:pass	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	Saint	Saint	PROPN	_	_	4	nmod	_	_
+7	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	8	aux:pass	_	_
+8	faite	faire	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	1	ccomp	_	_
+9	compagnon	compagnon	NOUN	_	Number=Sing	8	xcomp	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	Libération	libération	NOUN	_	Number=Sing	9	nmod	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	an	an	NOUN	_	Number=Sing	8	obl:mod	_	_
+15	plus	plus	ADV	_	_	16	advmod	_	_
+16	tard	tard	ADV	_	_	14	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	fin	fin	NOUN	_	Number=Sing	8	obl:mod	_	_
+19	août	août	NOUN	_	Number=Sing	18	nmod	_	_
+20	1946	1946	NUM	_	_	19	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	22	punct	_	_
+22	lors	lors	ADV	_	_	8	advmod	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	visite	visite	NOUN	_	Number=Sing	22	obj	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	case	_	_
+27	général	général	NOUN	_	Number=Sing	25	nmod	_	_
+28	de	de	PROPN	_	_	27	appos	_	_
+29	Gaulle	Gaulle	PROPN	_	_	28	flat:name	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No

@@ -1,0 +1,3201 @@
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	journal	journal	NOUN	_	Number=Sing	0	root	_	_
+3	Pauline	Pauline	PROPN	_	_	2	appos	_	_
+4	Renoir	Renoir	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	1	obl:arg	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	stratégie	stratégie	NOUN	_	Number=Sing	8	nsubj	_	_
+3	syrienne	syrien	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	Donald	Donald	PROPN	_	_	2	nmod	_	_
+6	Trump	Trump	PROPN	_	_	5	flat:name	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	difficile	difficile	ADJ	_	Number=Sing	0	root	_	_
+9	à	à	ADP	_	_	10	mark	_	_
+10	suivre	suivre	VERB	_	VerbForm=Inf	8	ccomp	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	convoi	convoi	NOUN	_	Number=Sing	5	nsubj	_	_
+3	militaire	militaire	ADJ	_	Number=Sing	2	amod	_	_
+4	américain	américain	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	_
+5	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	de	de	ADP	_	_	8	mark	_	_
+7	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
+8	repositionner	repositionner	VERB	_	VerbForm=Inf	5	xcomp	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	15	punct	_	_
+10	mais	mais	CCONJ	_	_	15	cc	_	_
+11	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	12	det	_	_
+12	fois	fois	NOUN	_	_	15	orphan	_	_
+13	sur	sur	ADP	_	_	15	case	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	champs	champ	NOUN	_	Number=Plur	8	conj	_	_
+16	pétroliers	pétrolier	ADJ	_	Gender=Masc|Number=Plur	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	manœuvre	manœuvre	NOUN	_	Number=Sing	0	root	_	_
+3	que	que	PRON	_	PronType=Rel	4	obj	_	_
+4	dénonce	dénoncer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	Russie	Russie	PROPN	_	Gender=Fem|Number=Sing	4	nsubj	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	tensions	tension	NOUN	_	Number=Plur	4	nsubj:pass	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pass	_	SpaceAfter=No
+4	apaisent	apaiser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	case	_	_
+6	Chili	Chili	PROPN	_	Gender=Masc|Number=Sing	4	obl:mod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	président	président	NOUN	_	Number=Sing	4	nsubj	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	voix	voix	NOUN	_	_	4	obj	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	rue	rue	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sébastien	Sébastien	PROPN	_	_	3	nsubj	_	_
+2	Pinira	Pinira	PROPN	_	_	1	flat:name	_	_
+3	multiplie	multiplier	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	promesses	promesse	NOUN	_	Number=Plur	3	obj	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	reportage	reportage	NOUN	_	Number=Sing	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Justine	Justine	PROPN	_	_	2	nmod	_	_
+5	Fontaine	Fontaine	PROPN	_	Number=Sing	4	flat:name	_	_
+6	à	à	ADP	_	_	7	case	_	_
+7	Santiago	Santiago	PROPN	_	Gender=Masc|Number=Sing	2	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Barcelone	Barcelone	PROPN	_	_	7	nsubj:pass	_	_
+2	n'	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:pass	_	_
+4	plus	plus	ADV	_	Polarity=Neg	7	advmod	_	_
+5	que	que	ADV	_	Polarity=Neg	6	advmod	_	_
+6	jamais	jamais	ADV	_	Polarity=Neg	7	advmod	_	_
+7	divisée	diviser	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	question	question	NOUN	_	Number=Sing	7	obl:mod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	indépendance	indépendance	NOUN	_	Number=Sing	10	nmod	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	Catalogne	Catalogne	PROPN	_	Gender=Fem|Number=Sing	13	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	350 000	350 000	NUM	_	_	2	nummod	_	_
+2	manifestants	manifestant	NOUN	_	Number=Plur	0	root	_	_
+3	dans	dans	ADP	_	_	5	case	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	rues	rue	NOUN	_	Number=Plur	2	nmod	_	_
+6	hier	hier	ADV	_	_	2	advmod	_	_
+7	en	en	ADP	_	_	8	case	_	_
+8	soutien	soutien	NOUN	_	Number=Sing	2	nmod	_	_
+9	aux	aux	ADP	_	_	10	case	_	_
+10	séparatistes	séparatiste	NOUN	_	Number=Plur	8	nmod	_	_
+11	incarcérés	incarcérer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	10	acl	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+3	continue	continuer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	aujourd'hui	aujourd'hui	ADV	_	_	3	advmod	_	_
+5	avec	avec	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	réponse	réponse	NOUN	_	Number=Sing	3	obl:mod	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	anti-indépendantistes	anti-indépendantiste	NOUN	_	Number=Plur	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	2	case	_	_
+2	France	France	PROPN	_	_	12	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+5	immense	immense	ADJ	_	Number=Sing	6	amod	_	_
+6	complexe	complexe	NOUN	_	Number=Sing	12	nsubj	_	_
+7	d'	de	ADP	_	_	8	case	_	SpaceAfter=No
+8	hôtels	hôtel	NOUN	_	Number=Plur	6	nmod	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	boutiques	boutique	NOUN	_	Number=Plur	8	conj	_	_
+12	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	sortir	sortir	VERB	_	VerbForm=Inf	12	xcomp	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	terre	terre	NOUN	_	Number=Sing	13	obl:arg	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	question	question	NOUN	_	Number=Sing	3	nsubj	_	_
+3	divise	diviser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	Gonesse	Gonesse	PROPN	_	_	3	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	au	au	ADP	_	_	8	case	_	_
+8	nord	nord	NOUN	_	Number=Sing	3	obl:mod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	Paris	Paris	PROPN	_	Gender=Masc|Number=Sing	8	nmod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+2	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	3	obj	_	SpaceAfter=No
+3	apprend	apprendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	matin	matin	NOUN	_	Number=Sing	3	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	8	det	_	_
+8	médias	média	NOUN	_	Number=Plur	10	nsubj	_	_
+9	américains	américain	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+10	annoncent	annoncer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	parataxis	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	mort	mort	NOUN	_	Number=Sing	10	obj	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	chef	chef	NOUN	_	Number=Sing	12	nmod	_	_
+15	du	du	ADP	_	_	16	case	_	_
+16	groupe	groupe	NOUN	_	Number=Sing	14	nmod	_	_
+17	Etat	état	NOUN	_	Number=Sing	16	nmod	_	_
+18	islamique	islamique	ADJ	_	Number=Sing	16	amod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	Abou	Abou	PROPN	_	_	14	appos	_	_
+21	Bakr	Bakr	PROPN	_	_	20	flat:name	_	_
+22	al-Baghdadi	al-Baghdadi	X	_	_	20	flat:name	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	CNN	CNN	PROPN	_	_	4	nsubj	_	_
+2	et	et	CCONJ	_	_	3	cc	_	_
+3	ABC	ABC	PROPN	_	_	1	conj	_	_
+4	parlent	parler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	opération	opération	NOUN	_	Number=Sing	4	obl:arg	_	_
+8	militaire	militaire	ADJ	_	Number=Sing	7	amod	_	_
+9	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	nord-est	nord-est	NOUN	_	_	7	nmod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	Syrie	Syrie	PROPN	_	Gender=Fem|Number=Sing	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	informations	information	NOUN	_	Number=Plur	0	root	_	_
+3	pas	pas	ADV	_	Polarity=Neg	4	advmod	_	_
+4	encore	encore	ADV	_	_	5	advmod	_	_
+5	officialisées	officialiser	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	2	acl	_	_
+6	par	par	ADP	_	_	8	case	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	Maison	maison	NOUN	_	Number=Sing	5	obl:agent	_	_
+9	Blanche	blanc	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	mais	mais	CCONJ	_	_	13	cc	_	_
+12	Washington	Washington	PROPN	_	Gender=Masc|Number=Sing	13	nsubj	_	_
+13	promet	promettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	annonce	annonce	NOUN	_	Number=Sing	13	obj	_	_
+16	très	très	ADV	_	_	17	advmod	_	_
+17	importante	important	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
+18	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	19	det	_	_
+19	matin	matin	NOUN	_	Number=Sing	13	obl:mod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	14	14	NUM	_	NumType=Card	22	nummod	_	SpaceAfter=No
+22	h	h	NOUN	_	Number=Sing	19	conj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	24	punct	_	_
+24	heure	heure	NOUN	_	Number=Sing	22	nmod	_	_
+25	française	français	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	informations	information	NOUN	_	Number=Plur	0	root	_	_
+3	recoupées	recouper	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	2	acl	_	_
+4	par	par	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	Observatoire	observatoire	NOUN	_	Number=Sing	3	obl:agent	_	_
+7	syrien	syrien	ADJ	_	Gender=Masc|Number=Sing	6	amod	_	_
+8	des	de	ADP	_	_	9	case	_	_
+9	droits	droit	NOUN	_	Number=Plur	6	nmod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	homme	homme	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	ONG	ONG	NOUN	_	Number=Sing	3	nsubj	_	_
+3	évoque	évoquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	tirs	tir	NOUN	_	Number=Plur	3	obj	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	hélicoptères	hélicoptère	NOUN	_	Number=Plur	5	nmod	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	Syrie	Syrie	PROPN	_	_	5	nmod	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	province	province	NOUN	_	Number=Sing	5	nmod	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	Itlèbe	Itlèbe	PROPN	_	_	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	tirs	tir	NOUN	_	Number=Plur	5	appos	_	_
+18	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+19	auraient	avoir	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	17	acl:relcl	_	_
+21	neuf	neuf	NUM	_	_	22	nummod	_	_
+22	morts	mort	NOUN	_	Number=Plur	20	obj	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+2	autre	autre	ADJ	_	Number=Sing	3	amod	_	_
+3	manœuvre	manœuvre	NOUN	_	Number=Sing	0	root	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	Donald	Donald	PROPN	_	_	3	nmod	_	_
+6	Trump	Trump	PROPN	_	_	5	flat:name	_	_
+7	en	en	ADP	_	_	8	case	_	_
+8	Syrie	Syrie	PROPN	_	_	3	nmod	_	_
+9	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
+10	week-end	week-end	NOUN	_	Number=Sing	3	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	15	punct	_	_
+12	mais	mais	CCONJ	_	_	15	cc	_	_
+13	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	14	det	_	_
+14	fois	fois	NOUN	_	_	15	obl:mod	_	_
+15	défensive	défensif	ADJ	_	Gender=Fem|Number=Sing	10	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	convoi	convoi	NOUN	_	Number=Sing	7	nsubj	_	_
+3	militaire	militaire	ADJ	_	Number=Sing	2	amod	_	_
+4	américain	américain	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	_
+5	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pv	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	installé	installer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	est	est	NOUN	_	Number=Sing	7	obl:arg	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	pays	pays	NOUN	_	_	10	nmod	_	_
+13	hier	hier	ADV	_	_	7	advmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	président	président	NOUN	_	Number=Sing	4	nsubj	_	_
+3	américain	américain	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	_
+4	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	renforcer	renforcer	VERB	_	VerbForm=Inf	4	xcomp	_	_
+6	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	7	det	_	_
+7	positions	position	NOUN	_	Number=Plur	5	obj	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	province	province	NOUN	_	Number=Sing	5	obl:mod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Deir	Deir	PROPN	_	_	10	nmod	_	_
+13	ez-Zor	ez-Zor	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	là	là	ADV	_	_	0	root	_	_
+4	que	que	SCONJ	_	_	6	mark	_	_
+5	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	expl:pv	_	_
+6	trouvent	trouver	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	advcl:cleft	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	champs	champ	NOUN	_	Number=Plur	6	nsubj:pass	_	_
+9	pétroliers	pétrolier	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+10	et	et	CCONJ	_	_	14	cc	_	_
+11	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	14	nsubj	_	SpaceAfter=No
+12	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	cop	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	choix	choix	NOUN	_	_	3	conj	_	_
+15	plutôt	plutôt	ADV	_	_	16	advmod	_	_
+16	incohérent	incohérent	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	_
+17	pour	pour	ADP	_	_	18	case	_	_
+18	Nicole	Nicole	PROPN	_	_	14	nmod	_	_
+19	Bacharan	Bacharan	PROPN	_	_	18	flat:name	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	chercheuse	chercheuse	NOUN	_	Number=Sing	0	root	_	_
+4	à	à	ADP	_	_	6	case	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	Fondation	fondation	NOUN	_	Number=Sing	3	nmod	_	_
+7	Nationale	national	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	Sciences	science	NOUN	_	Number=Plur	6	nmod	_	_
+10	Politiques	politique	ADJ	_	Number=Plur	9	amod	_	_
+11	et	et	CCONJ	_	_	12	cc	_	_
+12	spécialiste	spécialiste	NOUN	_	Number=Sing	3	conj	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	politique	politique	NOUN	_	Number=Sing	12	nmod	_	_
+16	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Pentagone	Pentagone	PROPN	_	Gender=Masc|Number=Sing	0	root	_	_
+3	et	et	CCONJ	_	_	8	cc	_	_
+4	puis	puis	CCONJ	_	_	3	fixed	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+6	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	obj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	retiré	retirer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	conj	_	_
+9	très	très	ADV	_	_	10	advmod	_	_
+10	brutalement	brutalement	ADV	_	_	8	advmod	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	case	_	_
+12	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	11	fixed	_	_
+13	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	fixed	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+15	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	_
+16	dizaine	dizaine	NOUN	_	Number=Sing	8	obl:mod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	jours	jour	NOUN	_	Number=Plur	16	nmod	_	_
+19	avec	avec	ADP	_	_	21	case	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	conséquences	conséquence	NOUN	_	Number=Plur	8	obl:mod	_	_
+22	que	que	PRON	_	PronType=Rel	24	obj	_	_
+23	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	24	nsubj	_	_
+24	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	acl:relcl	_	_
+25	pour	pour	ADP	_	_	27	case	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	Kurdes	éurde	NOUN	_	Number=Plur	24	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	essayé	essayer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	à	à	ADP	_	_	6	case	_	_
+5	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	6	det	_	_
+6	reprises	reprise	NOUN	_	Number=Plur	3	obl:mod	_	_
+7	de	de	ADP	_	_	8	mark	_	_
+8	revenir	revenir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+9	en	en	ADP	_	_	10	case	_	_
+10	arrière	arrière	NOUN	_	Number=Sing	8	obl:mod	_	_
+11	et	et	CCONJ	_	ExtPos=CCONJ	16	cc	_	_
+12	puis	puis	CCONJ	_	_	11	fixed	_	_
+13	là	là	ADV	_	_	16	advmod	_	_
+14	finalement	finalement	ADV	_	_	13	advmod	_	_
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	nsubj	_	_
+16	met	mettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	avant	avant	NOUN	_	Number=Sing	16	obl:mod	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	question	question	NOUN	_	Number=Sing	16	obj	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	champs	champ	NOUN	_	Number=Plur	20	nmod	_	_
+23	pétrolifères	pétrolifer	ADJ	_	Gender=Masc|Number=Plur	22	amod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	pas	pas	ADV	_	Polarity=Neg	4	advmod	_	_
+4	absurde	absurde	ADJ	_	Number=Sing	0	root	_	_
+5	de	de	ADP	_	_	7	mark	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	iobj	_	_
+7	poser	poser	VERB	_	VerbForm=Inf	4	csubj	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	question	question	NOUN	_	Number=Sing	7	obj	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	protection	protection	NOUN	_	Number=Sing	9	nmod	_	_
+13	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+14	champs	champ	NOUN	_	Number=Plur	12	nmod	_	_
+15	pétrolifères	pétrolifer	ADJ	_	Number=Plur	14	amod	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	risque	risque	NOUN	_	Number=Sing	9	conj	_	_
+19	qu'	que	PRON	_	PronType=Rel	24	obj	_	SpaceAfter=No
+20	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	22	nsubj	_	_
+21	aurait	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	aux:tense	_	_
+22	allé	aller	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	18	acl:relcl	_	_
+23	voir	voir	VERB	_	VerbForm=Inf	22	xcomp	_	_
+24	tomber	tomber	VERB	_	VerbForm=Inf	23	xcomp	_	_
+25	entre	entre	ADP	_	_	27	case	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	mains	main	NOUN	_	Number=Plur	24	obl:mod	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	30	det	_	SpaceAfter=No
+30	État	État	NOUN	_	Number=Sing	27	nmod	_	_
+31	islamique	islamique	ADJ	_	Number=Sing	30	amod	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	6	cc	_	_
+2	Donald	Donald	PROPN	_	_	6	nsubj	_	_
+3	Trump	Trump	PROPN	_	_	2	flat:name	_	_
+4	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	6	iobj	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	annoncé	annoncer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	case	_	_
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	7	fixed	_	_
+9	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	fixed	_	_
+10	peu	peu	ADV	_	ExtPos=PRON	6	advmod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	temps	temps	NOUN	_	_	10	obl:arg	_	_
+13	que	que	SCONJ	_	_	18	mark	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	État	État	NOUN	_	Number=Sing	18	nsubj:pass	_	_
+16	islamique	islamique	ADJ	_	Number=Sing	15	amod	_	_
+17	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	18	aux:pass	_	_
+18	vaincu	vaincre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	ccomp	_	_
+19	et	et	CCONJ	_	_	25	cc	_	_
+20	que	que	SCONJ	_	_	25	mark	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	question	question	NOUN	_	Number=Sing	25	nsubj:pass	_	_
+23	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+24	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	25	aux:pass	_	_
+25	réglée	régler	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	conj	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	3	advmod	_	_
+2	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+3	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	dans	dans	ADP	_	_	6	case	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	incohérence	incohérence	NOUN	_	Number=Sing	3	obl:arg	_	_
+7	totale	total	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	4	cc	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+5	que	que	SCONJ	_	_	9	reparandum	_	_
+6	quand	quand	SCONJ	_	_	9	mark	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+8	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	9	iobj	_	_
+9	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+10	pétrole	pétrole	NOUN	_	Number=Sing	9	obj	_	_
+11	et	et	CCONJ	_	_	15	cc	_	_
+12	que	que	SCONJ	_	_	15	mark	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	pétrole	pétrole	NOUN	_	Number=Sing	15	nsubj	_	_
+15	risque	risquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
+16	de	de	ADP	_	_	17	mark	_	_
+17	tomber	tomber	VERB	_	VerbForm=Inf	15	xcomp	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	mains	main	NOUN	_	Number=Plur	17	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	quelque	quelque	DET	_	Number=Sing|PronType=Ind	4	det	_	_
+4	chose	chose	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	8	nsubj:caus	_	_
+6	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj:agent	_	_
+7	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:caus	_	_
+8	réagir	réagir	VERB	_	VerbForm=Inf	3	acl:relcl	_	_
+9	beaucoup	beaucoup	ADV	_	_	10	advmod	_	_
+10	plus	plus	ADV	_	_	8	advmod	_	_
+11	que	que	SCONJ	_	_	13	mark	_	_
+12	de	de	ADP	_	_	13	mark	_	_
+13	savoir	savoir	VERB	_	VerbForm=Inf	10	ccomp	_	_
+14	que	que	SCONJ	_	_	28	mark	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	Kurdes	Kurdes	PROPN	_	Number=Plur	28	nsubj:caus	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	alliés	allié	NOUN	_	Number=Plur	16	appos	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	18	nmod	_	_
+21	et	et	CCONJ	_	_	24	cc	_	_
+22	de	de	ADP	_	_	24	case	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	Europe	Europe	PROPN	_	Number=Sing	20	conj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	18	punct	_	_
+26	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	28	obj	_	_
+27	font	faire	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux:caus	_	_
+28	massacrer	massacrer	VERB	_	VerbForm=Inf	13	ccomp	_	_
+29	par	par	ADP	_	_	31	case	_	_
+30	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	31	det	_	_
+31	Turcs	turc	NOUN	_	Number=Plur	28	obl:agent	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Nicole	Nicole	PROPN	_	_	0	root	_	_
+2	Bacharan	Bacharan	PROPN	_	_	1	flat:name	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	Fondation	fondation	NOUN	_	Number=Sing	1	nmod	_	_
+6	Nationale	national	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	Sciences	science	NOUN	_	Number=Plur	5	nmod	_	_
+9	Politiques	politique	ADJ	_	Number=Plur	8	amod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	Chiliens	chilien	NOUN	_	Number=Plur	4	nsubj	_	_
+3	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	passé	passer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	7	det	_	_
+6	première	premier	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+7	nuit	nuit	NOUN	_	Number=Sing	4	obj	_	_
+8	sans	sans	ADP	_	_	9	case	_	_
+9	couvre-feu	couvre-feu	NOUN	_	Number=Sing	4	obl:mod	_	_
+10	depuis	depuis	ADP	_	_	12	case	_	_
+11	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	semaine	semaine	NOUN	_	Number=Sing	4	obl:mod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Déblocage	déblocage	NOUN	_	Number=Sing	0	root	_	_
+2	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	det	_	_
+3	tensions	tension	NOUN	_	Number=Plur	1	nmod	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	part	part	NOUN	_	Number=Sing	3	nmod	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	président	président	NOUN	_	Number=Sing	6	nmod	_	_
+9	Sébastien	Sébastien	PROPN	_	_	8	appos	_	_
+10	Pinera	Pinera	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	avoir	avoir	AUX	_	VerbForm=Inf	4	aux:tense	_	_
+4	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	xcomp	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	message	message	NOUN	_	Number=Sing	4	obj	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	rue	rue	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Avant-hier	avant-hier	ADV	_	_	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	1,2	1,2	NUM	_	_	4	nummod	_	_
+4	million	million	NOUN	_	Number=Sing	8	nsubj	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	personnes	personne	NOUN	_	Number=Plur	4	nmod	_	_
+7	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	manifesté	manifester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	dans	dans	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	capitale	capitale	NOUN	_	Number=Sing	8	obl:mod	_	_
+12	Santiago	Santiago	PROPN	_	_	11	appos	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	chef	chef	NOUN	_	Number=Sing	7	nsubj	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	État	État	NOUN	_	Number=Sing	3	nmod	_	_
+7	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	plus	plus	ADV	_	_	9	advmod	_	_
+9	loin	loin	ADV	_	_	7	advmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+12	promet	promettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	remaniement	remaniement	NOUN	_	Number=Sing	12	obj	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	gouvernement	gouvernement	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	19	punct	_	_
+19	Justine	Justine	PROPN	_	_	14	appos	_	_
+20	Fontaine	Fontaine	PROPN	_	_	19	flat:name	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADP	_	_	3	case	_	_
+2	ces	ce	DET	_	Number=Plur|PronType=Dem	3	det	_	_
+3	manifestations	manifestation	NOUN	_	Number=Plur	29	obl:mod	_	_
+4	gigantesques	gigantesque	ADJ	_	Number=Plur	3	amod	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	Santiago	Santiago	PROPN	_	_	3	nmod	_	_
+7	et	et	CCONJ	_	_	11	cc	_	_
+8	dans	dans	ADP	_	_	11	case	_	_
+9	tout	tout	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	pays	pays	NOUN	_	_	6	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+14	plus	plus	ADV	_	_	15	advmod	_	_
+15	grandes	grand	ADJ	_	Gender=Fem|Number=Plur	3	nmod	_	_
+16	depuis	depuis	ADP	_	ExtPos=ADV	20	case	_	_
+17	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+18	moins	moins	ADV	_	_	19	advmod	_	_
+19	30	30	NUM	_	_	20	nummod	_	_
+20	ans	an	NOUN	_	Number=Plur	15	nmod	_	_
+21	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	case	_	_
+22	Chili	Chili	PROPN	_	Gender=Masc|Number=Sing	15	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	3	punct	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	président	président	NOUN	_	Number=Sing	29	nsubj	_	_
+26	Sébastien	Sébastien	PROPN	_	_	25	nmod	_	_
+27	Pinera	Pinera	PROPN	_	_	26	flat:name	_	_
+28	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	aux:tense	_	_
+29	pris	prendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	parole	parole	NOUN	_	Number=Sing	29	obj	_	_
+32	hier	hier	ADV	_	_	29	advmod	_	_
+33	depuis	depuis	ADP	_	_	35	case	_	_
+34	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	palais	palais	NOUN	_	_	29	obl:mod	_	_
+36	de	de	ADP	_	_	38	case	_	_
+37	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	38	det	_	_
+38	Moneda	Moneda	PROPN	_	Gender=Fem|Number=Sing	35	nmod	_	_
+39	pour	pour	ADP	_	_	40	mark	_	_
+40	dire	dire	VERB	_	VerbForm=Inf	29	advcl	_	_
+41	qu'	que	SCONJ	_	_	44	mark	_	SpaceAfter=No
+42	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	44	nsubj	_	_
+43	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	44	aux:tense	_	_
+44	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	40	ccomp	_	_
+45	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	46	det	_	_
+46	demandes	demande	NOUN	_	Number=Plur	44	obj	_	_
+47	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	48	det	_	_
+48	manifestants	manifestant	NOUN	_	Number=Plur	46	nmod	_	SpaceAfter=No
+49	.	.	PUNCT	_	_	29	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Au	Au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	cours	cours	NOUN	_	_	21	obl:mod	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	semaine	semaine	NOUN	_	Number=Sing	2	nmod	_	_
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+7	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+8	de	de	ADP	_	_	10	mark	_	_
+9	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	10	expl:pv	_	SpaceAfter=No
+10	écouler	écouler	VERB	_	VerbForm=Inf	7	xcomp	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	2	punct	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	pays	pays	NOUN	_	_	21	nsubj	_	_
+14	et	et	CCONJ	_	_	15	cc	_	_
+15	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	13	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	Chiliens	chilien	NOUN	_	Number=Plur	13	conj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	18	punct	_	_
+20	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	21	aux:tense	_	_
+21	vécu	vivre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+22	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	moments	moment	NOUN	_	Number=Plur	21	obj	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	violence	violence	NOUN	_	Number=Sing	23	nmod	_	_
+26	brutale	brutal	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+27	et	et	CCONJ	_	_	28	cc	_	_
+28	destructrice	destructeur	ADJ	_	Gender=Fem|Number=Sing	26	conj	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	21	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	_
+3	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+4	aussi	aussi	ADV	_	_	5	advmod	_	_
+5	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+7	profonds	profond	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+8	messages	message	NOUN	_	Number=Plur	5	obj	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	citoyens	citoyen	NOUN	_	Number=Plur	8	appos	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	Chiliens	chilien	NOUN	_	Number=Plur	10	conj	_	_
+14	et	et	CCONJ	_	_	15	cc	_	_
+15	Chiliennes	chilienne	NOUN	_	Number=Plur	10	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	demandent	demander	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+19	et	et	CCONJ	_	_	20	cc	_	_
+20	exigent	exiger	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	conj	_	_
+21	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	société	société	NOUN	_	Number=Sing	20	obj	_	_
+23	plus	plus	ADV	_	_	24	advmod	_	_
+24	juste	juste	ADJ	_	Number=Sing	22	amod	_	_
+25	et	et	CCONJ	_	_	27	cc	_	_
+26	plus	plus	ADV	_	_	27	advmod	_	_
+27	solidaire	solidaire	ADJ	_	Number=Sing	24	conj	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	promis	promettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	de	de	ADP	_	_	5	mark	_	_
+5	lever	lever	VERB	_	VerbForm=Inf	3	xcomp	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	état	état	NOUN	_	Number=Sing	5	obj	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	urgence	urgence	NOUN	_	Number=Sing	7	nmod	_	_
+10	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	dimanche	dimanche	NOUN	_	Number=Sing	5	obl:mod	_	_
+12	à	à	ADP	_	_	13	case	_	_
+13	minuit	minuit	NOUN	_	Number=Sing	5	obl:mod	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	demandé	demander	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+17	à	à	ADP	_	_	19	case	_	_
+18	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	ministres	ministre	NOUN	_	Number=Plur	16	obl:arg	_	_
+20	de	de	ADP	_	_	21	mark	_	_
+21	mettre	mettre	VERB	_	VerbForm=Inf	16	xcomp	_	_
+22	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	23	det	_	_
+23	poste	poste	NOUN	_	Number=Sing	21	obj	_	_
+24	à	à	ADP	_	_	25	case	_	_
+25	disposition	disposition	NOUN	_	Number=Sing	21	obl:arg	_	_
+26	en	en	ADP	_	_	27	case	_	_
+27	vue	vue	NOUN	_	Number=Sing	21	obl:mod	_	_
+28	de	de	ADP	_	_	29	mark	_	_
+29	former	former	VERB	_	VerbForm=Inf	27	acl	_	_
+30	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+31	nouveau	nouveau	ADJ	_	Gender=Masc|Number=Sing	32	amod	_	_
+32	gouvernement	gouvernement	NOUN	_	Number=Sing	29	obj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	8	cc	_	_
+2	ces	ce	DET	_	Number=Plur|PronType=Dem	3	det	_	_
+3	annonces	annonce	NOUN	_	Number=Plur	8	nsubj	_	_
+4	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+5	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+6	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	_
+7	vraiment	vraiment	ADV	_	_	8	advmod	_	_
+8	convaincu	convaincre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	Sébastien	Sébastien	PROPN	_	_	8	obj	_	_
+10	Brassea	Brassea	PROPN	_	_	9	flat:name	_	_
+11	qui	qui	PRON	_	PronType=Rel	12	nsubj	_	_
+12	participait	participer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	acl:relcl	_	_
+13	hier	hier	ADV	_	_	12	advmod	_	_
+14	à	à	ADP	_	_	17	case	_	_
+15	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+16	nouveau	nouveau	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	_
+17	rassemblement	rassemblement	NOUN	_	Number=Sing	12	obl:arg	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	centre	centre	NOUN	_	Number=Sing	17	nmod	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	Santiago	Santiago	PROPN	_	_	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	3	advmod	_	_
+3	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+5	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	ait	avoir	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	intention	intention	NOUN	_	Number=Sing	7	obj	_	_
+10	de	de	ADP	_	_	11	mark	_	_
+11	proposer	proposer	VERB	_	VerbForm=Inf	9	acl	_	_
+12	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+13	vraies	vrai	ADJ	_	Gender=Fem|Number=Plur	14	amod	_	_
+14	réponses	réponse	NOUN	_	Number=Plur	11	obj	_	_
+15	aux	aux	ADP	_	_	16	case	_	_
+16	demandes	demande	NOUN	_	Number=Plur	11	obl:mod	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	peuple	peuple	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No
+2	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	sentiment	sentiment	NOUN	_	Number=Sing	2	obj:lvc	_	_
+5	qu'	que	SCONJ	_	_	12	mark	_	SpaceAfter=No
+6	en	en	ADP	_	_	7	mark	_	_
+7	changeant	changer	VERB	_	VerbForm=Part	12	advcl	_	_
+8	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	9	det	_	_
+9	gouvernement	gouvernement	NOUN	_	Number=Sing	7	obj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	nsubj	_	_
+12	change	changer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+13	simplement	simplement	ADV	_	_	12	advmod	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	visages	visage	NOUN	_	Number=Plur	12	obj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	apporte	apporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	aucune	aucun	DET	_	Gender=Fem|Number=Sing|PronType=Neg	5	det	_	_
+5	solution	solution	NOUN	_	Number=Sing	3	obj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	parataxis:insert	_	SpaceAfter=No
+8	-t-il	lui	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Beaucoup	beaucoup	ADV	_	ExtPos=PRON	4	nsubj	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	manifestants	manifestant	NOUN	_	Number=Plur	1	obl:arg	_	_
+4	demandent	demander	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	assemblée	assemblée	NOUN	_	Number=Sing	4	obj	_	_
+7	constituante	constituant	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	pour	pour	ADP	_	_	9	mark	_	_
+9	pouvoir	pouvoir	VERB	_	VerbForm=Inf	4	advcl	_	_
+10	remplacer	remplacer	VERB	_	VerbForm=Inf	9	xcomp	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	constitution	constitution	NOUN	_	Number=Sing	10	obj	_	_
+13	actuelle	actuel	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
+14	rédigée	rédiger	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	12	acl	_	_
+15	sous	sous	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	dictature	dictature	NOUN	_	Number=Sing	14	obl:mod	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	général	général	NOUN	_	Number=Sing	17	nmod	_	_
+20	Pinochet	Pinochet	PROPN	_	_	19	appos	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	souhaitent	souhaiter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	aussi	aussi	ADV	_	_	2	advmod	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	profonde	profond	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	réforme	réforme	NOUN	_	Number=Sing	2	obj	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	case	_	_
+8	système	système	NOUN	_	Number=Sing	6	nmod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	retraite	retraite	NOUN	_	Number=Sing	8	nmod	_	_
+11	privatisé	privatiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	acl	_	_
+12	dans	dans	ADP	_	_	14	case	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	années	année	NOUN	_	Number=Plur	11	obl:mod	_	_
+15	1980	1980	NUM	_	_	14	nmod	_	_
+16	ou	ou	CCONJ	_	_	19	cc	_	_
+17	encore	encore	ADV	_	_	19	advmod	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	système	système	NOUN	_	Number=Sing	6	conj	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	santé	santé	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	reportage	reportage	NOUN	_	Number=Sing	13	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Justine	Justine	PROPN	_	_	2	nmod	_	_
+5	Fontaine	Fontaine	PROPN	_	_	4	flat:name	_	_
+6	à	à	ADP	_	_	7	case	_	_
+7	Santiago	Santiago	PROPN	_	_	2	nmod	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	crise	crise	NOUN	_	Number=Sing	2	conj	_	_
+11	politique	politique	ADJ	_	Number=Sing	10	amod	_	_
+12	chilienne	chilien	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+13	résonne	résonner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+14	de	de	ADP	_	_	17	case	_	_
+15	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+16	autre	autre	ADJ	_	Number=Sing	17	amod	_	_
+17	côté	côté	NOUN	_	Number=Sing	13	obl:mod	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	frontière	frontière	NOUN	_	Number=Sing	17	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	2	case	_	_
+2	Argentine	Argentine	PROPN	_	_	12	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	en	en	ADP	_	_	6	case	_	_
+5	pleine	plein	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	élection	élection	NOUN	_	Number=Sing	12	obl:mod	_	_
+7	présidentielle	présidentiel	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	6	punct	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	peuple	peuple	NOUN	_	Number=Sing	12	nsubj:pass	_	_
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+12	appelé	appeler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+13	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+14	urnes	urne	NOUN	_	Number=Plur	12	xcomp	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-50
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aujourd'hui	aujourd'hui	ADV	_	_	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	candidat	candidat	NOUN	_	Number=Sing	8	nsubj	_	_
+5	sortant	sortant	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	_
+6	Mauricio	Mauricio	PROPN	_	_	4	appos	_	_
+7	Macri	Macri	PROPN	_	_	6	flat:name	_	_
+8	affronte	affronter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	duo	duo	NOUN	_	Number=Sing	8	obj	_	_
+11	perroniste	perroniste	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+12	Fernandez-Kirchner	Fernandez-Kirchner	PROPN	_	_	10	appos	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-51
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	9	9	NUM	_	_	2	nummod	_	SpaceAfter=No
+2	h	h	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	04	04	NUM	_	_	2	nmod	_	_
+4	sur	sur	ADP	_	_	5	case	_	_
+5	France	France	PROPN	_	_	2	nmod	_	_
+6	Culture	Culture	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-52
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	marée	marée	NOUN	_	Number=Sing	0	root	_	_
+3	humaine	humain	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	bleu	bleu	NOUN	_	Number=Sing	3	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	rouge	rouge	ADJ	_	Number=Sing	3	conj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	jaune	jaune	ADJ	_	Number=Sing	3	conj	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	couleur	couleur	NOUN	_	Number=Sing	2	nmod	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	Catalogne	Catalogne	PROPN	_	Gender=Fem|Number=Sing	11	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-53
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	0	root	_	_
+2	à	à	ADP	_	_	3	case	_	_
+3	quoi	quoi	PRON	_	PronType=Int	4	obl:arg	_	_
+4	ressemblait	ressembler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	1	ccomp	_	_
+5	Barcelone	Barcelone	PROPN	_	_	4	nsubj	_	_
+6	hier	hier	ADV	_	_	4	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-54
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	350 000	350 000	NUM	_	_	2	nummod	_	_
+2	personnes	personne	NOUN	_	Number=Plur	4	nsubj	_	_
+3	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	manifesté	manifester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-55
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	indépendantistes	indépendantiste	NOUN	_	Number=Plur	0	root	_	_
+3	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+4	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+5	décolèrent	décoler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	_
+7	après	après	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	incarcération	incarcération	NOUN	_	Number=Sing	5	obl:mod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	9	9	NUM	_	_	12	nummod	_	_
+12	dirigeants	dirigeant	NOUN	_	Number=Plur	9	nmod	_	_
+13	politiques	politique	ADJ	_	Number=Plur	12	amod	_	_
+14	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+15	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	œuvré	œuvrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	acl:relcl	_	_
+17	dans	dans	ADP	_	_	19	case	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	19	det	_	_
+19	tentatives	tentative	NOUN	_	Number=Plur	16	obl:mod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	sécession	sécession	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-56
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	cop	_	_
+3	en	en	ADP	_	_	4	case	_	_
+4	2017	2017	NUM	_	_	0	root	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-57
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Juliette	Juliette	PROPN	_	_	0	root	_	_
+2	G	G	PROPN	_	_	1	flat:name	_	_
+3	à	à	ADP	_	_	4	case	_	_
+4	Barcelone	Barcelone	PROPN	_	_	1	nmod	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-58
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	devise	devise	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	liberté	liberté	NOUN	_	Number=Sing	2	conj	_	_
+5	et	et	CCONJ	_	_	7	cc	_	_
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	mot	mot	NOUN	_	Number=Sing	2	conj	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	ordre	ordre	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	transversalité	transversalité	NOUN	_	Number=Sing	2	conj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-59
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Hier	hier	ADV	_	_	11	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	organisateurs	organisateur	NOUN	_	Number=Plur	11	nsubj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	manifestation	manifestation	NOUN	_	Number=Sing	4	nmod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	Barcelone	Barcelone	PROPN	_	_	7	nmod	_	_
+10	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	voulu	vouloir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+12	rassembler	rassembler	VERB	_	VerbForm=Inf	11	xcomp	_	_
+13	au-delà	au-delà	ADV	_	_	12	advmod	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	indépendantistes	indépendantiste	NOUN	_	Number=Plur	13	obl:arg	_	_
+16	tous	tout	ADJ	_	Gender=Masc|Number=Plur	18	amod	_	_
+17	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	18	det	_	_
+18	citoyens	citoyen	NOUN	_	Number=Plur	12	obj	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	considèrent	considérer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	acl:relcl	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	sentence	sentence	NOUN	_	Number=Sing	20	obj	_	_
+23	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	tribunal	tribunal	NOUN	_	Number=Sing	22	nmod	_	_
+25	espagnol	espagnol	ADJ	_	Gender=Masc|Number=Sing	24	amod	_	_
+26	injuste	injuste	ADJ	_	Number=Sing	24	amod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-60
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	cas	cas	NOUN	_	_	0	root	_	_
+5	d'	de	ADP	_	_	6	case	_	SpaceAfter=No
+6	Anna	Anna	PROPN	_	_	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	originaire	originaire	ADJ	_	Number=Sing	6	amod	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	banlieue	banlieue	NOUN	_	Number=Sing	8	obl:arg	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	Madrid	Madrid	PROPN	_	_	11	nmod	_	_
+14	et	et	CCONJ	_	_	17	cc	_	_
+15	contre	contre	ADP	_	_	17	case	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	indépendance	indépendance	NOUN	_	Number=Sing	11	conj	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-61
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	très	très	ADV	_	_	4	advmod	_	_
+4	injuste	injuste	ADJ	_	Number=Sing	0	root	_	_
+5	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	4	dislocated	_	_
+6	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+7	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pv	_	_
+8	passe	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	_
+11	ne	ne	ADV	_	Polarity=Neg	12	advmod	_	_
+12	devrait	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+13	pas	pas	ADV	_	Polarity=Neg	12	advmod	_	_
+14	être	être	AUX	_	VerbForm=Inf	15	cop	_	_
+15	légal	légal	ADJ	_	Gender=Masc|Number=Sing	12	xcomp	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	_
+18	ne	ne	ADV	_	Polarity=Neg	19	advmod	_	_
+19	devrais	devoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+20	pas	pas	ADV	_	Polarity=Neg	19	advmod	_	_
+21	pouvoir	pouvoir	VERB	_	VerbForm=Inf	19	xcomp	_	_
+22	être	être	AUX	_	VerbForm=Inf	23	aux:pass	_	_
+23	emprisonné	emprisonner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	21	xcomp	_	_
+24	pour	pour	ADP	_	_	26	mark	_	_
+25	avoir	avoir	AUX	_	VerbForm=Inf	26	aux:tense	_	_
+26	exprimé	exprimer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	23	advcl	_	_
+27	tes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=2|Poss=Yes|PronType=Prs	28	det	_	_
+28	idées	idée	NOUN	_	Number=Plur	26	obj	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-62
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Chaque	chaque	DET	_	Number=Sing|PronType=Ind	2	det	_	_
+2	peuple	peuple	NOUN	_	Number=Sing	3	nsubj	_	_
+3	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pouvoir	pouvoir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	obj	_	_
+6	défendre	défendre	VERB	_	VerbForm=Inf	4	xcomp	_	_
+7	et	et	CCONJ	_	_	8	cc	_	_
+8	voter	voter	VERB	_	VerbForm=Inf	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-63
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	4	dislocated	_	_
+2	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+3	ne	ne	ADV	_	Polarity=Neg	4	advmod	_	_
+4	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	pas	pas	ADV	_	Polarity=Neg	4	advmod	_	_
+6	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+7	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	8	nsubj	_	_
+8	sortent	sortir	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	Espagne	Espagne	PROPN	_	Number=Sing	8	obl:arg	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	18	punct	_	_
+13	mais	mais	CCONJ	_	_	18	cc	_	_
+14	en	en	ADP	_	_	16	case	_	_
+15	même	même	ADJ	_	Number=Sing	16	amod	_	_
+16	temps	temps	NOUN	_	_	18	obl:mod	_	_
+17	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	_
+18	comprends	comprendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	conj	_	_
+19	qu'	que	SCONJ	_	_	21	mark	_	SpaceAfter=No
+20	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	21	nsubj	_	_
+21	veulent	vouloir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	ccomp	_	_
+22	partir	partir	VERB	_	VerbForm=Inf	21	xcomp	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-64
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pour	pour	ADP	_	_	2	case	_	_
+2	Elena	Elena	PROPN	_	_	8	obl:mod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Barcelone	Barcelone	PROPN	_	_	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	problème	problème	NOUN	_	Number=Sing	8	nsubj	_	_
+8	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	absence	absence	NOUN	_	Number=Sing	8	obl:arg	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	réaction	réaction	NOUN	_	Number=Sing	11	nmod	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	gouvernement	gouvernement	NOUN	_	Number=Sing	13	nmod	_	_
+16	espagnol	espagnol	ADJ	_	Gender=Masc|Number=Sing	15	amod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-65
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	gouvernement	gouvernement	NOUN	_	Number=Sing	4	nsubj	_	_
+3	espagnol	espagnol	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	_
+4	ignore	ignorer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	complètement	complètement	ADV	_	_	4	advmod	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	demandes	demande	NOUN	_	Number=Plur	4	obj	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	case	_	_
+9	peuple	peuple	NOUN	_	Number=Sing	7	nmod	_	_
+10	catalan	catalan	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-66
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Si	si	SCONJ	_	_	11	mark	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	gouvernement	gouvernement	NOUN	_	Number=Sing	11	nsubj	_	_
+4	espagnol	espagnol	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	_
+5	et	et	CCONJ	_	_	8	cc	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+7	Premier	premier	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+8	ministre	ministre	NOUN	_	Number=Sing	3	conj	_	_
+9	Sanchez	Sanchez	PROPN	_	_	8	appos	_	_
+10	n'	ne	ADV	_	Polarity=Neg	11	advmod	_	SpaceAfter=No
+11	essayent	essayer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	advcl	_	_
+12	pas	pas	ADV	_	Polarity=Neg	11	advmod	_	_
+13	de	de	ADP	_	_	14	mark	_	_
+14	résoudre	résoudre	VERB	_	VerbForm=Inf	11	xcomp	_	_
+15	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	16	det	_	_
+16	problème	problème	NOUN	_	Number=Sing	14	obj	_	_
+17	essentiel	essentiel	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	_
+18	qu'	que	PRON	_	PronType=Rel	21	obj	_	SpaceAfter=No
+19	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	expl:subj	_	_
+20	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	21	expl:comp	_	_
+21	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	acl:relcl	_	_
+22	dans	dans	ADP	_	_	24	case	_	_
+23	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	24	det	_	_
+24	pays	pays	NOUN	_	_	21	obl:mod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	11	punct	_	_
+26	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	27	nsubj	_	_
+27	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+28	qu'	que	SCONJ	_	_	31	mark	_	SpaceAfter=No
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	nsubj	_	_
+30	ne	ne	ADV	_	Polarity=Neg	31	advmod	_	_
+31	remplit	remplir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	ccomp	_	_
+32	pas	pas	ADV	_	Polarity=Neg	31	advmod	_	_
+33	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	34	det	_	_
+34	devoir	devoir	NOUN	_	Number=Sing	31	obj	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	27	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-67
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	président	président	NOUN	_	Number=Sing	20	nsubj	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	gouvernement	gouvernement	NOUN	_	Number=Sing	2	nmod	_	_
+5	catalan	catalan	ADJ	_	Gender=Masc|Number=Sing	2	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nmod	_	_
+8	aussi	aussi	ADV	_	_	7	advmod	_	_
+9	en	en	ADP	_	_	10	case	_	_
+10	cause	cause	NOUN	_	Number=Sing	7	nmod	_	_
+11	face	face	NOUN	_	ExtPos=ADP	14	case	_	_
+12	à	à	ADP	_	_	11	fixed	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	absence	absence	NOUN	_	Number=Sing	10	nmod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	solution	solution	NOUN	_	Number=Sing	14	nmod	_	_
+17	politique	politique	ADJ	_	Number=Sing	16	amod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	7	punct	_	_
+19	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	participé	participer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+21	à	à	ADP	_	_	23	case	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	manifestation	manifestation	NOUN	_	Number=Sing	20	obl:arg	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-68
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	affirmé	affirmer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+6	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+7	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	expl:comp	_	_
+8	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	ccomp	_	_
+9	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	_
+10	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	11	det	_	_
+11	retour	retour	NOUN	_	Number=Sing	8	obj	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	arrière	arrière	NOUN	_	Number=Sing	11	nmod	_	_
+14	possible	possible	ADJ	_	Number=Sing	11	amod	_	_
+15	sur	sur	ADP	_	_	17	case	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	chemin	chemin	NOUN	_	Number=Sing	11	nmod	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	20	det	_	SpaceAfter=No
+20	autodétermination	autodétermination	NOUN	_	Number=Sing	17	nmod	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	Catalogne	Catalogne	PROPN	_	Gender=Fem|Number=Sing	20	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-69
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	idée	idée	NOUN	_	Number=Sing	0	root	_	_
+3	qui	qui	PRON	_	PronType=Rel	8	nsubj	_	_
+4	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+6	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	goût	goût	NOUN	_	Number=Sing	2	acl:relcl	_	_
+9	de	de	ADP	_	_	12	case	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+11	autre	autre	ADJ	_	Number=Sing	12	amod	_	_
+12	moitié	moitié	NOUN	_	Number=Sing	8	nmod	_	_
+13	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+14	citoyens	citoyen	NOUN	_	Number=Plur	8	nmod	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	région	région	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	unionistes	unioniste	NOUN	_	Number=Plur	14	appos	_	_
+21	qui	qui	PRON	_	PronType=Rel	23	nsubj	_	_
+22	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux:tense	_	_
+23	décidé	décider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	20	acl:relcl	_	_
+24	de	de	ADP	_	_	25	mark	_	_
+25	répondre	répondre	VERB	_	VerbForm=Inf	23	xcomp	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-70
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	organisent	organiser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	aujourd'hui	aujourd'hui	ADV	_	_	2	advmod	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	midi	midi	NOUN	_	Number=Sing	2	obl:mod	_	_
+6	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+7	premier	premier	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+8	grand	grand	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+9	rassemblement	rassemblement	NOUN	_	Number=Sing	2	obj	_	_
+10	pour	pour	ADP	_	_	11	mark	_	_
+11	soutenir	soutenir	VERB	_	VerbForm=Inf	2	advcl	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	sentence	sentence	NOUN	_	Number=Sing	11	obj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-71
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	reportage	reportage	NOUN	_	Number=Sing	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Juliet	Juliet	PROPN	_	_	2	nmod	_	_
+5	G	G	PROPN	_	_	4	flat:name	_	_
+6	à	à	ADP	_	_	7	case	_	_
+7	Barcelone	Barcelone	PROPN	_	_	2	nmod	_	_
+8	et	et	CCONJ	_	_	12	cc	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	tension	tension	NOUN	_	Number=Sing	12	nsubj:pass	_	_
+11	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:pass	_	_
+12	montée	monter	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	2	conj	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	fin	fin	NOUN	_	Number=Sing	12	obl:mod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	journée	journée	NOUN	_	Number=Sing	14	nmod	_	_
+17	hier	hier	ADV	_	_	12	advmod	_	_
+18	entre	entre	ADP	_	_	19	case	_	_
+19	manifestants	manifestant	NOUN	_	Number=Plur	12	obl:mod	_	_
+20	et	et	CCONJ	_	_	21	cc	_	_
+21	forces	force	NOUN	_	Number=Plur	19	conj	_	_
+22	de	de	ADP	_	_	24	case	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	ordre	ordre	NOUN	_	Number=Sing	21	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-72
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Boris	Boris	PROPN	_	_	4	nsubj	_	_
+2	Johnson	Johnson	PROPN	_	_	1	flat:name	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	en	en	ADP	_	ExtPos=ADJ	0	root	_	_
+5	train	train	NOUN	_	Number=Sing	4	fixed	_	_
+6	de	de	ADP	_	_	7	mark	_	_
+7	perdre	perdre	VERB	_	VerbForm=Inf	4	xcomp	_	_
+8	deux	deux	NUM	_	_	10	nummod	_	_
+9	précieux	précieux	ADJ	_	Gender=Masc	10	amod	_	_
+10	alliés	allié	NOUN	_	Number=Plur	7	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	unionistes	unioniste	NOUN	_	Number=Plur	10	appos	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	parti	parti	NOUN	_	Number=Sing	13	appos	_	_
+16	DUP	DUP	PROPN	_	_	15	appos	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	Irlande	Irlande	PROPN	_	_	13	nmod	_	_
+19	du	du	PROPN	_	_	20	case	_	_
+20	Nord	nord	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-73
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	2	det	_	_
+2	responsables	responsable	NOUN	_	Number=Plur	4	nsubj	_	_
+3	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	déclaré	déclarer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	en	en	ADP	_	ExtPos=ADV	6	case	_	_
+6	privé	privé	NOUN	_	Number=Sing	4	obl:mod	_	_
+7	qu'	que	SCONJ	_	_	10	mark	_	SpaceAfter=No
+8	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	expl:subj	_	_
+9	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	10	cop	_	_
+10	improbable	improbable	ADJ	_	Number=Sing	4	ccomp	_	_
+11	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No
+12	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
+13	soutiennent	soutenir	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	csubj	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	appel	appel	NOUN	_	Number=Sing	13	obj	_	_
+16	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+17	Premier	premier	ADJ	_	Gender=Masc|Number=Sing	18	amod	_	_
+18	ministre	ministre	NOUN	_	Number=Sing	15	nmod	_	_
+19	britannique	britannique	ADJ	_	Number=Sing	18	amod	_	_
+20	à	à	ADP	_	_	22	case	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	élections	élection	NOUN	_	Number=Plur	13	obl:arg	_	_
+23	législatives	législatif	ADJ	_	Gender=Fem|Number=Plur	22	amod	_	_
+24	anticipées	anticiper	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	22	acl	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	12	12	NUM	_	_	24	obl:mod	_	_
+27	décembre	décembre	NOUN	_	Number=Sing	26	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-74
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	0	root	_	_
+4	que	que	PRON	_	PronType=Rel	5	obj	_	_
+5	rapporte	rapporter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+6	aujourd'hui	aujourd'hui	ADV	_	_	5	advmod	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	Financial	Financial	PROPN	_	Gender=Masc|Number=Sing	5	nsubj	_	_
+9	Times	Times	PROPN	_	_	8	flat:name	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-75
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aucune	aucun	DET	_	Gender=Fem|Number=Sing|PronType=Neg	2	det	_	_
+2	décision	décision	NOUN	_	Number=Sing	8	nsubj:pass	_	_
+3	officielle	officiel	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+4	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+6	encore	encore	ADV	_	_	8	advmod	_	_
+7	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	8	aux:pass	_	_
+8	prise	prendre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	17	punct	_	_
+10	mais	mais	CCONJ	_	_	17	cc	_	_
+11	Emeline	Emeline	PROPN	_	_	17	nsubj	_	_
+12	Vins	Vins	PROPN	_	_	11	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	11	punct	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	dirigeants	dirigeant	NOUN	_	Number=Plur	11	conj	_	_
+16	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	acté	acter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	conj	_	_
+18	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	éloignement	éloignement	NOUN	_	Number=Sing	17	obj	_	_
+20	vis-à-vis	vis-à-vis	ADV	_	_	17	advmod	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+22	Premier	premier	ADJ	_	Gender=Masc|Number=Sing	23	amod	_	_
+23	ministre	ministre	NOUN	_	Number=Sing	20	obj	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-76
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	Premier	premier	ADJ	_	Gender=Masc|Number=Sing	3	amod	_	_
+3	ministre	ministre	NOUN	_	Number=Sing	4	nsubj	_	_
+4	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	demander	demander	VERB	_	VerbForm=Inf	4	xcomp	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	renégociation	renégociation	NOUN	_	Number=Sing	5	obj	_	_
+8	s'	si	SCONJ	_	_	10	mark	_	SpaceAfter=No
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+10	veut	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+11	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	SpaceAfter=No
+12	assurer	assurer	VERB	_	VerbForm=Inf	10	xcomp	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	soutien	soutien	NOUN	_	Number=Sing	12	obj	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	case	_	_
+16	DUP	DUP	NOUN	_	Number=Sing	14	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-77
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	chef	chef	NOUN	_	Number=Sing	9	nsubj	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	parti	parti	NOUN	_	Number=Sing	2	nmod	_	_
+5	ne	ne	ADV	_	Polarity=Neg	9	advmod	_	_
+6	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	expl:pv	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+9	encombrée	encombrer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	formules	formule	NOUN	_	Number=Plur	9	obl:arg	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	politesse	politesse	NOUN	_	Number=Sing	11	nmod	_	_
+14	dans	dans	ADP	_	_	16	case	_	_
+15	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+16	discours	discours	NOUN	_	_	9	obl:mod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	clôture	clôture	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-78
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Arlen	Arlen	PROPN	_	_	6	nsubj	_	_
+2	Foster	Foster	PROPN	_	_	1	flat:name	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	expl:pv	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	même	même	ADV	_	_	6	advmod	_	_
+6	félicité	féliciter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+8	avoir	avoir	AUX	_	VerbForm=Inf	9	aux:tense	_	_
+9	contribué	contribuer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	xcomp	_	_
+10	à	à	ADP	_	_	11	mark	_	_
+11	mettre	mettre	VERB	_	VerbForm=Inf	9	xcomp	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	échec	échec	NOUN	_	Number=Sing	11	obl:mod	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	deal	deal	NOUN	_	Number=Sing	11	obj	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	Boris	Boris	PROPN	_	_	15	nmod	_	_
+18	Johnson	Johnson	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-79
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quelques	quelque	DET	_	Number=Plur|PronType=Ind	2	det	_	_
+2	minutes	minute	NOUN	_	Number=Plur	20	obl:mod	_	_
+3	plus	plus	ADV	_	_	4	advmod	_	_
+4	tôt	tôt	ADV	_	_	2	advmod	_	_
+5	sur	sur	ADP	_	_	6	case	_	_
+6	scène	scène	NOUN	_	Number=Sing	20	obl:mod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	adjoint	adjoint	NOUN	_	Number=Sing	20	nsubj	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	tête	tête	NOUN	_	Number=Sing	9	nmod	_	_
+13	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	parti	parti	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Nigel	Nigel	PROPN	_	_	9	appos	_	_
+17	Dodds	Dodds	PROPN	_	_	16	flat:name	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	16	punct	_	_
+19	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:tense	_	_
+20	rappelé	rappeler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+21	que	que	SCONJ	_	_	24	mark	_	_
+22	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	23	det	_	SpaceAfter=No
+23	accord	accord	NOUN	_	Number=Sing	24	nsubj	_	_
+24	instaurait	instaurer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	20	ccomp	_	_
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	frontière	frontière	NOUN	_	Number=Sing	24	obj	_	_
+27	entre	entre	ADP	_	_	29	case	_	_
+28	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	29	det	_	SpaceAfter=No
+29	Irlande	Irlande	PROPN	_	Number=Sing	26	nmod	_	_
+30	du	du	ADP	_	_	31	case	_	_
+31	Nord	nord	NOUN	_	Number=Sing	29	nmod	_	_
+32	et	et	CCONJ	_	_	34	cc	_	_
+33	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+34	Grande-Bretagne	Grande-Bretagne	PROPN	_	Gender=Fem|Number=Sing	29	conj	_	_
+35	et	et	CCONJ	_	_	39	cc	_	_
+36	donc	donc	ADV	_	_	39	advmod	_	_
+37	qu'	que	SCONJ	_	_	39	mark	_	SpaceAfter=No
+38	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	39	nsubj	_	_
+39	mettait	mettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	24	conj	_	_
+40	en	en	ADP	_	_	41	case	_	_
+41	péril	péril	NOUN	_	Number=Sing	39	obl:mod	_	_
+42	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	43	det	_	SpaceAfter=No
+43	unité	unité	NOUN	_	Number=Sing	39	obj	_	_
+44	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	45	case	_	_
+45	royaume	royaume	NOUN	_	Number=Sing	43	nmod	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	20	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-80
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pour	pour	ADP	_	_	2	case	_	_
+2	Nigel	Nigel	PROPN	_	_	7	obl:mod	_	_
+3	Dodds	Dodds	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	_
+6	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pv	_	SpaceAfter=No
+7	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	là	là	ADV	_	_	7	advmod	_	_
+9	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+10	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	brèche	brèche	NOUN	_	Number=Sing	7	obl:arg	_	_
+12	dans	dans	ADP	_	_	14	case	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	accord	accord	NOUN	_	Number=Sing	11	nmod	_	_
+15	de	de	ADP	_	_	16	case	_	_
+16	coalition	coalition	NOUN	_	Number=Sing	14	nmod	_	_
+17	entre	entre	ADP	_	_	18	case	_	_
+18	conservateurs	conservateur	NOUN	_	Number=Plur	14	nmod	_	_
+19	et	et	CCONJ	_	_	20	cc	_	_
+20	unionistes	unioniste	NOUN	_	Number=Plur	18	conj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-81
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	expl:pv	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+4	d'	de	ADP	_	ExtPos=ADV	6	advmod	_	SpaceAfter=No
+5	ailleurs	ailleurs	ADV	_	_	4	fixed	_	_
+6	permis	permettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+8	petite	petit	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	_
+9	pique	pique	NOUN	_	Number=Sing	6	obj	_	_
+10	envers	envers	ADP	_	_	12	case	_	_
+11	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	partenaires	partenaire	NOUN	_	Number=Plur	6	obl:mod	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	coalition	coalition	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-82
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	indiqué	indiquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	avoir	avoir	AUX	_	VerbForm=Inf	5	aux:tense	_	_
+5	refusé	refuser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	xcomp	_	_
+6	d'	de	ADP	_	_	7	mark	_	SpaceAfter=No
+7	inviter	inviter	VERB	_	VerbForm=Inf	5	xcomp	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	secrétaire	secrétaire	NOUN	_	Number=Sing	7	obj	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	État	État	NOUN	_	Number=Sing	9	nmod	_	_
+12	au	au	ADP	_	_	13	case	_	_
+13	Brexit	brexit	NOUN	_	Number=Sing	9	nmod	_	_
+14	qui	qui	PRON	_	PronType=Rel	21	nsubj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	selon	selon	ADP	_	_	17	case	_	_
+17	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	21	obl:mod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	17	punct	_	_
+19	aurait	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	aux:tense	_	_
+20	bien	bien	ADV	_	_	21	advmod	_	_
+21	voulu	vouloir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	acl:relcl	_	_
+22	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	23	expl:pv	_	SpaceAfter=No
+23	exprimer	exprimer	VERB	_	VerbForm=Inf	21	xcomp	_	_
+24	lors	lors	ADV	_	_	23	advmod	_	_
+25	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	congrès	congrès	NOUN	_	_	24	obj	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-83
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Jusque	jusque	ADP	_	_	2	case	_	SpaceAfter=No
+2	-là	là	ADV	_	_	4	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	0	root	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	très	très	ADV	_	_	7	advmod	_	_
+7	nouveau	nouveau	ADJ	_	Gender=Masc|Number=Sing	4	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-84
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	position	position	NOUN	_	Number=Sing	8	nsubj	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	advmod	_	_
+4	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+5	Youpi	Youpi	PROPN	_	_	4	xcomp	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	très	très	ADV	_	_	8	advmod	_	_
+8	claire	clair	ADJ	_	Gender=Fem|Number=Sing	0	root	_	_
+9	depuis	depuis	ADP	_	_	8	advmod	_	_
+10	que	que	SCONJ	_	_	15	mark	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	accord	accord	NOUN	_	Number=Sing	15	nsubj:pass	_	_
+13	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+14	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	15	aux:pass	_	_
+15	trouvé	trouver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	advcl	_	_
+16	il	lui	PRON	_	Case=Nom|Emph=No|ExtPos=ADP|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	case	_	_
+17	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	16	fixed	_	_
+18	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	fixed	_	_
+19	une	un	NUM	_	Gender=Fem	20	nummod	_	_
+20	dizaine	dizaine	NOUN	_	Number=Sing	15	obl:mod	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	jours	jour	NOUN	_	Number=Plur	20	nmod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-85
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quant	quant	ADV	_	ExtPos=ADP	4	case	_	_
+2	à	à	ADP	_	_	1	fixed	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	tenue	tenue	NOUN	_	Number=Sing	0	root	_	_
+5	d'	de	ADP	_	_	6	case	_	SpaceAfter=No
+6	élections	élection	NOUN	_	Number=Plur	4	nmod	_	_
+7	anticipées	anticiper	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	6	acl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	là	là	ADV	_	_	12	advmod	_	_
+10	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	12	advmod	_	_
+11	plus	plus	ADV	_	Polarity=Neg	10	fixed	_	_
+12	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	4	conj	_	_
+13	de	de	ADP	_	ExtPos=ADV	14	case	_	_
+14	nouveau	nouveau	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-86
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Même	même	ADV	_	_	6	advmod	_	_
+2	si	si	SCONJ	_	_	6	mark	_	_
+3	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	parti	parti	NOUN	_	Number=Sing	6	nsubj	_	_
+5	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	6	obj	_	_
+6	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	advcl	_	_
+7	prêt	prêt	ADJ	_	Gender=Masc|Number=Sing	6	xcomp	_	_
+8	à	à	ADP	_	_	9	mark	_	_
+9	repartir	repartir	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	en	en	ADP	_	_	11	case	_	_
+11	campagne	campagne	NOUN	_	Number=Sing	9	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	6	punct	_	_
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	nsubj	_	_
+14	décidera	décider	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+15	s'	si	SCONJ	_	_	17	mark	_	SpaceAfter=No
+16	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+17	soutient	soutenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	ccomp	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	décision	décision	NOUN	_	Number=Sing	17	obj	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+21	Premier	premier	ADJ	_	Gender=Masc|Number=Sing	22	amod	_	_
+22	ministre	ministre	NOUN	_	Number=Sing	19	nmod	_	_
+23	lundi	lundi	NOUN	_	Number=Sing	17	obl:mod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	27	punct	_	_
+25	soit	soit	CCONJ	_	_	27	cc	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	jour	jour	NOUN	_	Number=Sing	17	obl:mod	_	_
+28	même	même	ADV	_	_	27	advmod	_	_
+29	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	vote	vote	NOUN	_	Number=Sing	27	nmod	_	_
+31	de	de	ADP	_	_	33	case	_	_
+32	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	motion	motion	NOUN	_	Number=Sing	30	nmod	_	_
+34	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	case	_	_
+35	Parlement	parlement	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+36	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-87
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Retour	retour	NOUN	_	Number=Sing	0	root	_	_
+2	en	en	ADP	_	_	3	case	_	_
+3	France	France	PROPN	_	_	1	nmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	Rouen	Rouen	PROPN	_	_	1	nmod	_	_
+7	où	où	PRON	_	PronType=Rel	11	obl:mod	_	_
+8	500	500	NUM	_	_	9	nummod	_	_
+9	personnes	personne	NOUN	_	Number=Plur	11	nsubj	_	_
+10	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	manifesté	manifester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	acl:relcl	_	_
+12	hier	hier	ADV	_	_	11	advmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-88
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	habitants	habitant	NOUN	_	Number=Plur	6	nsubj	_	_
+3	et	et	CCONJ	_	_	5	cc	_	_
+4	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	5	det	_	_
+5	élus	élu	NOUN	_	Number=Plur	2	conj	_	_
+6	dénoncent	dénoncer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	manque	manque	NOUN	_	Number=Sing	6	obj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	transparence	transparence	NOUN	_	Number=Sing	8	nmod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	Etat	état	NOUN	_	Number=Sing	10	nmod	_	_
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	mois	mois	NOUN	_	_	18	nmod	_	_
+16	après	après	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	incendie	incendie	NOUN	_	Number=Sing	6	obl:mod	_	_
+19	de	de	ADP	_	_	21	case	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	usine	usine	NOUN	_	Number=Sing	18	nmod	_	_
+22	chimique	chimique	ADJ	_	Number=Sing	21	amod	_	_
+23	Lubrizol	Lubrizol	PROPN	_	_	21	appos	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-89
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	enquête	enquête	NOUN	_	Number=Sing	9	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	santé	santé	NOUN	_	Number=Sing	2	nmod	_	_
+5	prévue	prévoir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+6	pour	pour	ADP	_	_	7	case	_	_
+7	mars	mars	NOUN	_	_	5	obl:mod	_	_
+8	2020	2020	NUM	_	_	7	nmod	_	_
+9	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	bien	bien	ADV	_	_	11	advmod	_	_
+11	trop	trop	ADV	_	_	12	advmod	_	_
+12	tard	tard	ADV	_	_	9	advmod	_	_
+13	selon	selon	ADP	_	_	15	case	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	manifestants	manifestant	NOUN	_	Number=Plur	9	obl:mod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-90
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	projet	projet	NOUN	_	Number=Sing	4	nsubj	_	_
+3	EuropaCity	EuropaCity	PROPN	_	_	2	appos	_	_
+4	continue	continuer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	de	de	ADP	_	_	6	mark	_	_
+6	déchaîner	déchaîner	VERB	_	VerbForm=Inf	4	xcomp	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	passions	passion	NOUN	_	Number=Plur	6	obj	_	_
+9	dans	dans	ADP	_	_	11	case	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	Val	Val	PROPN	_	Gender=Masc|Number=Sing	6	obl:mod	_	_
+12	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+13	Oise	Oise	PROPN	_	_	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	nord	nord	NOUN	_	Number=Sing	11	nmod	_	_
+17	de	de	ADP	_	_	18	case	_	_
+18	Paris	Paris	PROPN	_	_	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-91
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	200	200	NUM	_	_	2	nummod	_	_
+2	personnes	personne	NOUN	_	Number=Plur	4	nsubj	_	_
+3	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	manifesté	manifester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	hier	hier	ADV	_	_	4	advmod	_	_
+6	sur	sur	ADP	_	_	8	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	terrain	terrain	NOUN	_	Number=Sing	4	obl:mod	_	_
+9	où	où	PRON	_	PronType=Rel	12	obl:mod	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	multicomplexe	multicomplexe	NOUN	_	Number=Sing	12	nsubj	_	_
+12	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+13	sortir	sortir	VERB	_	VerbForm=Inf	12	xcomp	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	terre	terre	NOUN	_	Number=Sing	13	obl:arg	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-92
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	hôtels	hôtel	NOUN	_	Number=Plur	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	boutiques	boutique	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	centres	centre	NOUN	_	Number=Plur	2	conj	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	loisirs	loisir	NOUN	_	Number=Plur	8	nmod	_	_
+11	et	et	CCONJ	_	_	15	cc	_	_
+12	peut-être	peut-être	ADV	_	_	15	advmod	_	_
+13	à	à	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	clé	clé	NOUN	_	Number=Sing	2	conj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	10 000	10 000	NUM	_	_	18	nummod	_	_
+18	emplois	emploi	NOUN	_	Number=Plur	2	conj	_	_
+19	dans	dans	ADP	_	_	21	case	_	_
+20	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	zone	zone	NOUN	_	Number=Sing	18	nmod	_	_
+22	où	où	PRON	_	PronType=Rel	27	obl:mod	_	_
+23	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	chômage	chômage	NOUN	_	Number=Sing	27	nsubj	_	_
+25	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	_
+26	encore	encore	ADV	_	_	27	advmod	_	_
+27	élevé	élevé	ADJ	_	Gender=Masc|Number=Sing	21	acl:relcl	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-93
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	0	root	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	raison	raison	NOUN	_	Number=Sing	1	obj	_	_
+4	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+5	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+6	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	7	det	_	_
+7	mobilisation	mobilisation	NOUN	_	Number=Sing	5	obj	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	hier	hier	ADV	_	_	5	advmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-94
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	méga-complexe	méga-complexe	NOUN	_	Number=Sing	3	nsubj	_	_
+3	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	voir	voir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	jour	jour	NOUN	_	Number=Sing	4	obj	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	triangle	triangle	NOUN	_	Number=Sing	4	obl:mod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	Gonesse	Gonesse	PROPN	_	_	9	nmod	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	2027	2027	NUM	_	_	4	obl:mod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-95
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	nsubj	_	_
+3	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pv	_	_
+4	heurte	heurter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	_
+6	à	à	ADP	_	_	7	case	_	_
+7	beaucoup	beaucoup	ADV	_	ExtPos=PRON	4	obl:arg	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	opposition	opposition	NOUN	_	Number=Sing	7	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	Lilia	Lilia	PROPN	_	_	9	appos	_	_
+12	Taghi	Taghi	PROPN	_	_	11	flat:name	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-96
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	3	expl:comp	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	d'	de	ADP	_	ExtPos=ADV	3	advmod	_	SpaceAfter=No
+5	abord	abord	NOUN	_	Number=Sing	4	fixed	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	argument	argument	NOUN	_	Number=Sing	3	obj	_	_
+8	écologique	écologique	ADJ	_	Number=Sing	7	amod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-97
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	promoteurs	promoteur	NOUN	_	Number=Plur	3	nsubj	_	_
+3	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	planter	planter	VERB	_	VerbForm=Inf	3	xcomp	_	_
+5	beaucoup	beaucoup	ADV	_	ExtPos=PRON	4	obj	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	arbres	arbre	NOUN	_	Number=Plur	5	obl:arg	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	ensemble	ensemble	NOUN	_	Number=Sing	4	obl:mod	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	centre	centre	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-98
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	ces	ce	DET	_	Number=Plur|PronType=Dem	3	det	_	_
+3	arbres	arbre	NOUN	_	Number=Plur	4	nsubj	_	_
+4	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	être	être	AUX	_	VerbForm=Inf	6	aux:pass	_	_
+6	plantés	planter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	4	xcomp	_	_
+7	sur	sur	ADP	_	_	9	case	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	sol	sol	NOUN	_	Number=Sing	6	obl:mod	_	_
+10	artificialisé	artificialiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	terre	terre	NOUN	_	Number=Sing	9	appos	_	_
+14	agricole	agricole	ADJ	_	Number=Sing	13	amod	_	_
+15	convertie	convertir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+16	pour	pour	ADP	_	_	18	case	_	_
+17	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	milieu	milieu	NOUN	_	Number=Sing	15	obl:mod	_	_
+19	urbain	urbain	ADJ	_	Gender=Masc|Number=Sing	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-99
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	de	ADP	_	ExtPos=ADV	8	advmod	_	_
+2	plus	plus	ADV	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	afflux	afflux	NOUN	_	_	8	nsubj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	touristes	touriste	NOUN	_	Number=Plur	5	nmod	_	_
+8	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	générer	générer	VERB	_	VerbForm=Inf	8	xcomp	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	trafic	trafic	NOUN	_	Number=Sing	9	obj	_	_
+12	énorme	énorme	ADJ	_	Number=Sing	11	amod	_	_
+13	pour	pour	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	région	région	NOUN	_	Number=Sing	11	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	pas	pas	ADV	_	Polarity=Neg	18	advmod	_	_
+18	vraiment	vraiment	ADV	_	_	19	advmod	_	_
+19	écologique	écologique	ADJ	_	Number=Sing	11	amod	_	_
+20	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	19	advmod	_	_
+21	plus	plus	ADV	_	Polarity=Neg	20	fixed	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-100
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+2	autre	autre	ADJ	_	Number=Sing	3	amod	_	_
+3	problème	problème	NOUN	_	Number=Sing	5	nsubj:pass	_	_
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+5	souligné	souligner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+6	par	par	ADP	_	_	7	case	_	_
+7	Franck	Franck	PROPN	_	_	5	obl:agent	_	_
+8	Gintrand	Gintrand	PROPN	_	_	7	flat:name	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	délégué	délégué	NOUN	_	Number=Sing	7	appos	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	Institut	institut	NOUN	_	Number=Sing	10	nmod	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	Territoires	Territoires	NOUN	_	Number=Plur	13	nmod	_	_
+16	et	et	CCONJ	_	_	17	cc	_	_
+17	auteur	auteur	NOUN	_	Number=Sing	10	conj	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	livre	livre	NOUN	_	Number=Sing	17	nmod	_	_
+20	"	"	PUNCT	_	_	22	punct	_	_
+21	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	jour	jour	NOUN	_	Number=Sing	19	appos	_	_
+23	où	où	PRON	_	PronType=Rel	28	obl:mod	_	_
+24	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	25	det	_	_
+25	zones	zone	NOUN	_	Number=Plur	28	nsubj	_	_
+26	commerciales	commercial	ADJ	_	Gender=Fem|Number=Plur	25	amod	_	_
+27	auront	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	28	aux:tense	_	_
+28	dévoré	dévorer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	22	acl:relcl	_	_
+29	nos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	30	det	_	_
+30	villes	ville	NOUN	_	Number=Plur	28	obj	_	_
+31	"	"	PUNCT	_	_	22	punct	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-101
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourquoi	pourquoi	ADV	_	PronType=Int	5	advmod	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	promoteurs	promoteur	NOUN	_	Number=Plur	5	nsubj	_	_
+4	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pv	_	SpaceAfter=No
+5	accrochent	accrocher	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	8	det	_	_
+8	projet	projet	NOUN	_	Number=Sing	5	obl:arg	_	_
+9	?	?	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-102
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	à	à	ADP	_	_	5	case	_	_
+4	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	5	det	_	_
+5	sens	sens	NOUN	_	_	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	28	punct	_	_
+7	parce	parce	ADV	_	ExtPos=SCONJ	11	mark	_	_
+8	qu'	que	SCONJ	_	_	7	fixed	_	SpaceAfter=No
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	expl:subj	_	_
+10	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	11	expl:comp	_	_
+11	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	advcl	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	dimension	dimension	NOUN	_	Number=Sing	11	obj	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	case	_	_
+15	projet	projet	NOUN	_	Number=Sing	13	nmod	_	_
+16	qui	qui	PRON	_	PronType=Rel	20	nsubj:pass	_	_
+17	n'	ne	ADV	_	Polarity=Neg	20	advmod	_	SpaceAfter=No
+18	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	aux:pass	_	_
+19	jamais	jamais	ADV	_	Polarity=Neg	20	advmod	_	_
+20	évoquée	évoquer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	13	acl:relcl	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	11	punct	_	_
+22	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	28	nsubj:outer	_	SpaceAfter=No
+23	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	_
+24	que	que	SCONJ	_	_	28	mark	_	_
+25	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	26	det	_	_
+26	projet	projet	NOUN	_	Number=Sing	28	nsubj:pass	_	_
+27	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux:pass	_	_
+28	conçu	concevoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	5	advcl:cleft	_	_
+29	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	30	advmod	_	_
+30	pas	pas	ADV	_	Polarity=Neg	33	advmod	_	_
+31	pour	pour	ADP	_	_	33	case	_	_
+32	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	33	det	_	_
+33	Français	français	NOUN	_	Number=Plur	28	obl:mod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	38	punct	_	_
+35	mais	mais	CCONJ	_	_	38	cc	_	_
+36	pour	pour	ADP	_	_	38	case	_	_
+37	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	38	det	_	_
+38	Chinois	chinois	NOUN	_	Number=Plur	33	conj	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-103
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	objectif	objectif	NOUN	_	Number=Sing	10	dislocated	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	Europa	Europa	PROPN	_	_	2	nmod	_	_
+5	City	City	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	expl:subj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	touristes	touriste	NOUN	_	Number=Plur	0	root	_	_
+11	chinois	chinois	ADJ	_	Gender=Masc	10	amod	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	viennent	venir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	advcl:cleft	_	_
+14	sur	sur	ADP	_	_	15	case	_	_
+15	Paris	Paris	PROPN	_	_	13	obl:arg	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	et	et	CCONJ	_	_	19	cc	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	viennent	venir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	conj	_	_
+20	de	de	ADP	_	ExtPos=ADV	24	advmod	_	_
+21	plus	plus	ADV	_	_	20	fixed	_	_
+22	en	en	ADP	_	_	20	fixed	_	_
+23	plus	plus	ADV	_	_	20	fixed	_	_
+24	nombreux	nombreux	ADJ	_	Gender=Masc	19	xcomp	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	27	punct	_	_
+26	de	de	ADP	_	_	27	mark	_	_
+27	faire	faire	VERB	_	VerbForm=Inf	19	xcomp	_	_
+28	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	29	det	_	_
+29	achats	achat	NOUN	_	Number=Plur	27	obj	_	_
+30	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	34	advmod	_	_
+31	plus	plus	ADV	_	Polarity=Neg	30	fixed	_	_
+32	sur	sur	ADP	_	_	34	case	_	_
+33	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+34	capitale	capitale	NOUN	_	Number=Sing	27	obl:mod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	39	punct	_	_
+36	mais	mais	CCONJ	_	_	39	cc	_	_
+37	sur	sur	ADP	_	_	39	case	_	_
+38	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	39	det	_	_
+39	zone	zone	NOUN	_	Number=Sing	27	conj	_	_
+40	qui	qui	PRON	_	PronType=Rel	42	nsubj:pass	_	_
+41	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	42	aux:pass	_	_
+42	détenue	détenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	39	acl:relcl	_	_
+43	en	en	ADP	_	_	45	case	_	_
+44	grande	grand	ADJ	_	Gender=Fem|Number=Sing	45	amod	_	_
+45	partie	partie	NOUN	_	Number=Sing	42	obl:mod	_	_
+46	par	par	ADP	_	_	48	case	_	_
+47	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	actionnaire	actionnaire	NOUN	_	Number=Sing	42	obl:agent	_	_
+49	chinois	chinois	ADJ	_	Gender=Masc	48	amod	_	SpaceAfter=No
+50	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-104
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'est-à-dire	c'est-à-dire	CCONJ	_	_	3	cc	_	_
+2	de	de	ADP	_	_	3	mark	_	_
+3	faire	faire	VERB	_	VerbForm=Inf	0	root	_	_
+4	en	en	ADP	_	ExtPos=ADV	3	advmod	_	_
+5	sorte	sorte	NOUN	_	Number=Sing	4	fixed	_	_
+6	que	que	SCONJ	_	_	14	mark	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	argent	argent	NOUN	_	Number=Sing	14	nsubj	_	_
+9	qui	qui	PRON	_	PronType=Rel	11	nsubj:pass	_	_
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:pass	_	_
+11	dépensé	dépenser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	acl:relcl	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	France	France	PROPN	_	_	11	obl:mod	_	_
+14	retourne	retourner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+15	à	à	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	Chine	Chine	PROPN	_	Gender=Fem|Number=Sing	14	obl:arg	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-105
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	nature	nature	NOUN	_	Number=Sing	3	dislocated	_	_
+6	intrinsèque	intrinsèque	ADJ	_	Number=Sing	5	amod	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	projet	projet	NOUN	_	Number=Sing	5	nmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-106
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Si	si	SCONJ	_	_	5	mark	_	_
+2	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+3	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+4	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	obj	_	_
+5	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	advcl	_	_
+6	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	réalité	réalité	NOUN	_	Number=Sing	5	obl:mod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	9	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	projet	projet	NOUN	_	Number=Sing	15	nsubj	_	_
+13	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+14	totalement	totalement	ADV	_	_	15	advmod	_	_
+15	incompréhensible	incompréhensible	ADJ	_	Number=Sing	0	root	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-107
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Europa	Europa	PROPN	_	_	3	nsubj	_	_
+2	City	City	PROPN	_	_	1	flat:name	_	_
+3	vise	viser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	en	en	ADP	_	ExtPos=ADV	3	advmod	_	_
+5	effet	effet	NOUN	_	Number=Sing	4	fixed	_	_
+6	près	près	ADV	_	ExtPos=PRON	3	obj	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	30	30	NUM	_	_	9	nummod	_	_
+9	millions	million	NOUN	_	Number=Plur	6	obl:arg	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	visiteurs	visiteur	NOUN	_	Number=Plur	9	nmod	_	_
+12	par	par	ADP	_	_	13	case	_	_
+13	an	an	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-108
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	zone	zone	NOUN	_	Number=Sing	15	obl:mod	_	_
+4	où	où	PRON	_	PronType=Rel	11	obl:mod	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	chômage	chômage	NOUN	_	Number=Sing	11	nsubj	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	jeunes	jeune	NOUN	_	Number=Plur	6	nmod	_	_
+9	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	cop	_	_
+10	très	très	ADV	_	_	11	advmod	_	_
+11	élevé	élevé	ADJ	_	Gender=Masc|Number=Sing	3	acl:relcl	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	3	punct	_	_
+13	EuropaCity	EuropaCity	PROPN	_	_	15	nsubj	_	_
+14	ne	ne	ADV	_	Polarity=Neg	15	advmod	_	_
+15	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	_
+17	si	si	SCONJ	_	_	28	mark	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+19	10 000	10 000	NUM	_	_	20	nummod	_	_
+20	emplois	emploi	NOUN	_	Number=Plur	28	nsubj:pass	_	_
+21	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+22	doivent	devoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	acl:relcl	_	_
+23	être	être	AUX	_	VerbForm=Inf	24	aux:pass	_	_
+24	créés	créer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	22	xcomp	_	_
+25	leur	eux	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=3|PronType=Prs	28	iobj	_	_
+26	seront	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	28	aux:pass	_	_
+27	particulièrement	particulièrement	ADV	_	_	28	advmod	_	_
+28	destinés	destiner	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	15	ccomp	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-109
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	D'	de	ADP	_	ExtPos=ADV	0	root	_	SpaceAfter=No
+2	autant	autant	ADV	_	_	1	fixed	_	_
+3	qu'	que	SCONJ	_	_	5	mark	_	SpaceAfter=No
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+5	faudrait	falloir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	ccomp	_	_
+6	attendre	attendre	VERB	_	VerbForm=Inf	5	ccomp	_	_
+7	près	près	ADV	_	ExtPos=PRON	6	obj	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	10	10	NUM	_	_	10	nummod	_	_
+10	ans	an	NOUN	_	Number=Plur	7	obl:arg	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-110
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	S'	si	SCONJ	_	_	5	mark	_	SpaceAfter=No
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj:pass	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+4	finalement	finalement	ADV	_	_	5	advmod	_	_
+5	construit	construire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	10	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	centre	centre	NOUN	_	Number=Sing	10	nsubj	_	_
+9	ne	ne	ADV	_	Polarity=Neg	10	advmod	_	_
+10	verra	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	jour	jour	NOUN	_	Number=Sing	10	obj	_	_
+13	au	au	ADP	_	ExtPos=ADV	15	advmod	_	_
+14	plus	plus	ADV	_	_	15	advmod	_	_
+15	tôt	tôt	ADV	_	_	10	advmod	_	_
+16	qu'	que	ADV	_	Polarity=Neg	18	advmod	_	SpaceAfter=No
+17	en	en	ADP	_	_	18	case	_	_
+18	2027	2027	NUM	_	_	10	obl:mod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-111
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Lina	Lina	PROPN	_	_	0	root	_	_
+2	Taghi	Taghi	PROPN	_	_	1	flat:name	_	_
+3	pour	pour	ADP	_	_	4	case	_	_
+4	France	France	PROPN	_	_	1	nmod	_	_
+5	Culture	Culture	PROPN	_	_	4	flat:name	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-112
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	de	ADP	_	_	3	case	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	pluie	pluie	NOUN	_	Number=Sing	0	root	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	dimanche	dimanche	NOUN	_	Number=Sing	3	nmod	_	_
+6	matin	matin	NOUN	_	Number=Sing	5	nmod	_	_
+7	sur	sur	ADP	_	_	10	case	_	_
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+9	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+10	partie	partie	NOUN	_	Number=Sing	3	nmod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	France	France	PROPN	_	Gender=Fem|Number=Sing	10	nmod	_	_
+14	en	en	ADP	_	_	15	case	_	_
+15	Bretagne	Bretagne	PROPN	_	_	10	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_abou-bakr-al-baghdadi-le-leader-du-groupe-etat-islamique-aurait-ete-tue-dans-une-operation-americaine-5058609-113
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	2	case	_	_
+2	région	région	NOUN	_	Number=Sing	10	obl:mod	_	_
+3	parisienne	parisien	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+4	et	et	CCONJ	_	_	7	cc	_	_
+5	dans	dans	ADP	_	_	7	case	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	Hauts-de-France	Hauts-de-France	PROPN	_	Number=Plur	2	conj	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	2	punct	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	attend	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	11	11	NUM	_	_	14	nummod	_	_
+12	à	à	ADP	_	_	13	case	_	_
+13	15	15	NUM	_	_	11	nmod	_	_
+14	degrés	degré	NOUN	_	Number=Plur	10	obj	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	nord-ouest	nord-ouest	NOUN	_	_	10	obl:mod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	23	punct	_	_
+19	entre	entre	ADP	_	_	23	case	_	_
+20	20	20	NUM	_	_	23	nummod	_	_
+21	et	et	CCONJ	_	_	22	cc	_	_
+22	24	24	NUM	_	_	20	conj	_	_
+23	degrés	degré	NOUN	_	Number=Plur	10	obl:mod	_	_
+24	autour	autour	ADV	_	_	23	advmod	_	_
+25	de	de	ADP	_	_	27	case	_	_
+26	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+27	Méditerranée	Méditerranée	PROPN	_	Gender=Fem|Number=Sing	24	obl:arg	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	10	punct	_	SpaceAfter=No

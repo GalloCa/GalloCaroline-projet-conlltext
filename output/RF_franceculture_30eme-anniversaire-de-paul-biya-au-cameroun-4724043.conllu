@@ -1,0 +1,943 @@
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	À	à	ADP	_	_	3	case	_	_
+2	7	7	NUM	_	_	3	nummod	_	SpaceAfter=No
+3	h	h	NOUN	_	Number=Plur	9	obl:mod	_	SpaceAfter=No
+4	13	13	NUM	_	_	3	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	cop	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	heure	heure	NOUN	_	Number=Sing	0	root	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	trait	trait	NOUN	_	Number=Sing	9	nmod	_	_
+12	pour	pour	ADP	_	_	13	case	_	_
+13	trait	trait	NOUN	_	Number=Sing	11	nmod	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+16	fête	fêter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
+17	aujourd'hui	aujourd'hui	ADV	_	_	16	advmod	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+19	30	30	NUM	_	_	20	nummod	_	_
+20	ans	an	NOUN	_	Number=Plur	16	obj	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	pouvoir	pouvoir	NOUN	_	Number=Sing	20	nmod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	Paul	Paul	PROPN	_	_	20	nmod	_	_
+25	Biya	Biya	PROPN	_	_	24	flat:name	_	_
+26	à	à	ADP	_	_	28	case	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	présidence	présidence	NOUN	_	Number=Sing	16	obl:mod	_	_
+29	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	Cameroun	Cameroun	PROPN	_	Gender=Masc|Number=Sing	28	nmod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	30	30	NUM	_	_	2	nummod	_	_
+2	ans	an	NOUN	_	Number=Plur	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	pouvoir	pouvoir	NOUN	_	Number=Sing	2	nmod	_	_
+5	pour	pour	ADP	_	_	7	case	_	_
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	homme	homme	NOUN	_	Number=Sing	2	nmod	_	_
+8	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	acl	_	_
+9	donc	donc	ADV	_	_	8	advmod	_	_
+10	en	en	ADP	_	_	11	case	_	_
+11	1982	1982	NUM	_	_	8	obl:mod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	nsubj	_	_
+2	promettait	promettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	alors	alors	ADV	_	_	2	advmod	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	rigueur	rigueur	NOUN	_	Number=Sing	2	obl:arg	_	_
+7	et	et	CCONJ	_	_	10	cc	_	_
+8	de	de	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	morale	morale	NOUN	_	Number=Sing	6	conj	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	pays	pays	NOUN	_	_	2	obl:mod	_	_
+14	plombé	plomber	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+15	par	par	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	corruption	corruption	NOUN	_	Number=Sing	14	obl:agent	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aujourd'hui	aujourd'hui	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	héros	héros	NOUN	_	Number=Sing	0	root	_	_
+7	pour	pour	ADP	_	_	9	case	_	_
+8	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+9	uns	un	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	6	obl:mod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	dictateur	dictateur	NOUN	_	Number=Sing	6	appos	_	_
+13	pour	pour	ADP	_	_	15	case	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	12	nmod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	3	case	_	_
+2	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	3	det	_	_
+3	cas	cas	NOUN	_	_	6	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	nsubj	_	_
+6	restera	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	symbole	symbole	NOUN	_	Number=Sing	6	obj	_	_
+9	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+10	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	France-Afrique	France-Afrique	PROPN	_	Gender=Fem|Number=Sing	8	nmod	_	_
+12	et	et	CCONJ	_	_	15	cc	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	15	det	_	_
+15	dérives	dérive	NOUN	_	Number=Plur	11	conj	_	_
+16	politico-financières	politico-financier	ADJ	_	Gender=Fem|Number=Plur	15	amod	_	_
+17	que	que	PRON	_	PronType=Rel	23	obj	_	_
+18	François	François	PROPN	_	_	21	nsubj	_	_
+19	Hollande	Hollande	PROPN	_	_	18	flat:name	_	_
+20	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	aux:tense	_	_
+21	jugé	juger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	15	acl:relcl	_	_
+22	récemment	récemment	ADV	_	_	23	advmod	_	_
+23	enterré	enterrer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	21	xcomp	_	_
+24	pour	pour	ADP	_	_	27	case	_	_
+25	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	det	_	_
+26	bons	bon	ADJ	_	Gender=Masc|Number=Plur	27	amod	_	_
+27	portraits	portrait	NOUN	_	Number=Plur	23	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+2	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	3	det	_	_
+3	matin	matin	NOUN	_	Number=Sing	1	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Emmanuel	Emmanuel	PROPN	_	_	1	xcomp	_	_
+6	Leclerc	Leclerc	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	sphinx	sphinx	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	survécu	survivre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	advcl:cleft	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	tentative	tentative	NOUN	_	Number=Sing	7	obl:arg	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	coup	coup	NOUN	_	Number=Sing	10	nmod	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	État	État	NOUN	_	Number=Sing	12	nmod	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	prédécesseur	prédécesseur	NOUN	_	Number=Sing	10	nmod	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	1984	1984	NUM	_	_	7	obl:mod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	23	punct	_	_
+21	puis	puis	CCONJ	_	_	23	cc	_	_
+22	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	23	det	_	_
+23	manifestations	manifestation	NOUN	_	Number=Plur	10	conj	_	_
+24	qui	qui	PRON	_	PronType=Rel	27	nsubj	_	_
+25	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	27	obj	_	SpaceAfter=No
+26	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+27	contrainte	contraindre	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	23	acl:relcl	_	_
+28	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	case	_	_
+29	multipartisme	multipartisme	NOUN	_	Number=Sing	27	obl:arg	_	_
+30	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	début	début	NOUN	_	Number=Sing	27	obl:mod	_	_
+32	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	33	det	_	_
+33	années	année	NOUN	_	Number=Plur	31	nmod	_	_
+34	90	90	NUM	_	_	33	nmod	_	_
+35	et	et	CCONJ	_	_	38	cc	_	_
+36	que	que	SCONJ	_	_	38	obj	_	_
+37	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	38	nsubj	_	_
+38	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	conj	_	_
+39	aujourd'hui	aujourd'hui	ADV	_	_	38	advmod	_	_
+40	malade	malade	ADJ	_	Number=Sing	38	xcomp	_	_
+41	comme	comme	ADP	_	_	44	case	_	_
+42	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	44	det	_	_
+43	indispensable	indispensable	ADJ	_	Number=Sing	44	amod	_	_
+44	épouse	épouse	NOUN	_	Number=Sing	38	obl:mod	_	SpaceAfter=No
+45	,	,	PUNCT	_	_	46	punct	_	_
+46	Chantal	Chantal	PROPN	_	_	44	appos	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	49	punct	_	_
+48	actuellement	actuellement	ADV	_	_	49	advmod	_	_
+49	soignée	soigné	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	44	acl	_	_
+50	en	en	ADP	_	_	51	case	_	_
+51	France	France	PROPN	_	_	49	obl:mod	_	SpaceAfter=No
+52	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	7	cc	_	_
+2	si	si	SCONJ	_	_	7	mark	_	_
+3	madame	madame	NOUN	_	Number=Sing	7	nsubj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+5	toujours	toujours	ADV	_	_	7	advmod	_	_
+6	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	7	cop	_	_
+7	omniprésente	omniprésent	ADJ	_	Gender=Fem|Number=Sing	0	root	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	vie	vie	NOUN	_	Number=Sing	7	obl:mod	_	_
+11	politique	politique	ADJ	_	Number=Sing	10	amod	_	_
+12	camerounaise	camerounais	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+13	?	?	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Paul	Paul	PROPN	_	_	5	nsubj	_	_
+2	Biya	Biya	PROPN	_	_	1	flat:name	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	président	président	NOUN	_	Number=Sing	0	root	_	_
+6	presque	presque	ADV	_	_	7	advmod	_	_
+7	invisible	invisible	ADJ	_	Number=Sing	5	amod	_	_
+8	depuis	depuis	ADP	_	_	9	case	_	_
+9	longtemps	longtemps	ADV	_	_	7	advmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	sauf	sauf	CCONJ	_	_	13	cc	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	Suisse	Suisse	PROPN	_	_	9	conj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	suite	suite	NOUN	_	Number=Sing	5	nmod	_	_
+18	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+19	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+20	grand	grand	ADJ	_	Gender=Masc|Number=Sing	21	amod	_	_
+21	hôtel	hôtel	NOUN	_	Number=Sing	17	nmod	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	Genève	Genève	PROPN	_	_	21	nmod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Dans	dans	ADP	_	_	3	case	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	quartier	quartier	NOUN	_	Number=Sing	15	obl:mod	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	banques	banque	NOUN	_	Number=Plur	3	appos	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	pour	pour	ADP	_	_	9	mark	_	_
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	9	iobj	_	_
+9	voir	voir	VERB	_	VerbForm=Inf	15	advcl	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	enfants	enfant	NOUN	_	Number=Plur	9	obj	_	_
+12	grandir	grandir	VERB	_	VerbForm=Inf	11	acl	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	9	punct	_	_
+14	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	15	nsubj	_	_
+15	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+16	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+17	voir	voir	VERB	_	VerbForm=Inf	15	xcomp	_	_
+18	aussi	aussi	ADV	_	_	17	advmod	_	_
+19	en	en	ADP	_	_	20	case	_	_
+20	France	France	PROPN	_	_	17	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	23	punct	_	_
+22	à	à	ADP	_	_	23	case	_	_
+23	Neuilly-sur-Seine	Neuilly-sur-Seine	PROPN	_	Gender=Masc|Number=Sing	17	obl:mod	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	partisans	partisan	NOUN	_	Number=Plur	3	nsubj	_	_
+3	évoquent	évoquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	magicien	magicien	NOUN	_	Number=Sing	3	obj	_	_
+6	Biya	Biya	PROPN	_	_	5	appos	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	pouvoirs	pouvoir	NOUN	_	Number=Plur	5	conj	_	_
+10	mystiques	mystique	ADJ	_	Number=Plur	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	5	appos	_	_
+13	d'	de	ADP	_	_	15	case	_	SpaceAfter=No
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	homme	homme	NOUN	_	Number=Sing	12	nmod	_	_
+16	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+17	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	su	savoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	15	acl:relcl	_	_
+19	créer	créer	VERB	_	VerbForm=Inf	18	xcomp	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	21	punct	_	_
+21	amplifier	amplifier	VERB	_	VerbForm=Inf	19	conj	_	_
+22	et	et	CCONJ	_	_	23	cc	_	_
+23	gérer	gérer	VERB	_	VerbForm=Inf	19	conj	_	SpaceAfter=No
+24	...	...	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	De	de	ADP	_	_	2	case	_	_
+2	main	main	NOUN	_	Number=Sing	7	nmod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	maître	maître	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	administration	administration	NOUN	_	Number=Sing	0	root	_	_
+8	pléthorique	pléthorique	ADJ	_	Number=Sing	7	amod	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	forces	force	NOUN	_	Number=Plur	7	nmod	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	ordre	ordre	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	bien	bien	ADV	_	_	16	advmod	_	_
+16	équipées	équiper	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	10	acl	_	_
+17	et	et	CCONJ	_	_	18	cc	_	_
+18	rémunérées	rémunérer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	16	conj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	21	punct	_	_
+20	sur	sur	ADP	_	_	21	case	_	_
+21	fond	fond	NOUN	_	Number=Sing	7	nmod	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	réseaux	réseau	NOUN	_	Number=Plur	21	nmod	_	_
+24	ethnico-religieux	ethnico-religieux	ADJ	_	Number=Plur	23	amod	_	_
+25	très	très	ADV	_	_	26	advmod	_	_
+26	puissants	puissant	ADJ	_	Gender=Masc|Number=Plur	23	amod	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	2	det	_	_
+2	adversaires	adversaire	NOUN	_	Number=Plur	4	nsubj	_	_
+3	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	4	iobj	_	_
+4	reconnaissent	reconnaître	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	faculté	faculté	NOUN	_	Number=Sing	4	obj	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	celle	celui	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Dem	6	appos	_	_
+9	d'	de	ADP	_	_	11	mark	_	SpaceAfter=No
+10	avoir	avoir	AUX	_	VerbForm=Inf	11	aux:tense	_	_
+11	su	savoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	acl	_	_
+12	préserver	préserver	VERB	_	VerbForm=Inf	11	xcomp	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	paix	paix	NOUN	_	_	12	obj	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	pays	pays	NOUN	_	_	12	obl:mod	_	_
+18	quand	quand	SCONJ	_	_	22	mark	_	_
+19	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	SpaceAfter=No
+20	autres	autre	ADJ	_	Number=Plur	21	amod	_	_
+21	voisins	voisin	NOUN	_	Number=Plur	22	nsubj	_	_
+22	plongeaient	plonger	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	11	advcl	_	_
+23	dans	dans	ADP	_	_	25	case	_	_
+24	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	25	det	_	_
+25	abîmes	abîme	NOUN	_	Number=Plur	22	obl:arg	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	guerre	guerre	NOUN	_	Number=Sing	25	nmod	_	_
+29	civile	civil	ADJ	_	Gender=Fem|Number=Sing	28	amod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+3	n'	ne	ADV	_	Polarity=Neg	5	advmod	_	SpaceAfter=No
+4	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+5	aurait	avoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	là	là	ADV	_	_	5	advmod	_	_
+7	qu'	que	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+8	apparence	apparence	NOUN	_	Number=Sing	5	obj	_	_
+9	démocratique	démocratique	ADJ	_	Number=Sing	8	amod	_	_
+10	pour	pour	ADP	_	_	12	case	_	_
+11	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	détracteurs	détracteur	NOUN	_	Number=Plur	5	obl:mod	_	_
+13	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+14	avancent	avancer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	acl:relcl	_	_
+15	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	SpaceAfter=No
+16	autres	autre	ADJ	_	Number=Plur	17	amod	_	_
+17	explications	explication	NOUN	_	Number=Plur	14	obj	_	_
+18	plus	plus	ADV	_	_	19	advmod	_	_
+19	terre	terre	NOUN	_	Number=Sing	17	nmod	_	_
+20	à	à	ADP	_	_	21	case	_	_
+21	terre	terre	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Paul	Paul	PROPN	_	_	4	nsubj	_	_
+2	Biya	Biya	PROPN	_	_	1	flat:name	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	pouvoir	pouvoir	NOUN	_	Number=Sing	4	obl:mod	_	_
+7	parce	parce	ADV	_	ExtPos=SCONJ	12	mark	_	_
+8	que	que	SCONJ	_	_	7	fixed	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	France	France	PROPN	_	Gender=Fem|Number=Sing	12	nsubj	_	_
+11	ne	ne	ADV	_	Polarity=Neg	12	advmod	_	_
+12	voulait	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	4	advcl	_	_
+13	plus	plus	ADV	_	Polarity=Neg	12	advmod	_	_
+14	de	de	ADP	_	_	16	case	_	_
+15	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	16	det	_	_
+16	prédécesseur	prédécesseur	NOUN	_	Number=Sing	12	obl:arg	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	pays	pays	NOUN	_	_	4	nsubj:pass	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	considéré	considérer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+5	comme	comme	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	xcomp	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+9	plus	plus	ADV	_	_	10	advmod	_	_
+10	corrompus	corrompre	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	7	nmod	_	_
+11	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	monde	monde	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	31	punct	_	_
+14	mais	mais	CCONJ	_	_	31	cc	_	_
+15	Bolloré	Bolloré	PROPN	_	_	31	nsubj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	Total	Total	PROPN	_	_	15	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	19	punct	_	_
+19	Bouygues	Bouygues	PROPN	_	_	15	conj	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	BNP	BNP	PROPN	_	Gender=Fem|Number=Sing	15	conj	_	_
+23	ou	ou	CCONJ	_	_	25	cc	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	Société	société	NOUN	_	Number=Sing	15	conj	_	_
+26	Générale	général	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+27	ne	ne	ADV	_	Polarity=Neg	31	advmod	_	_
+28	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	obj	_	_
+29	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	31	aux:tense	_	_
+30	jamais	jamais	ADV	_	Polarity=Neg	31	advmod	_	_
+31	plaints	plaindre	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Act	4	conj	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Au	Au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	advmod	_	_
+2	contraire	contraire	NOUN	_	Number=Sing	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	France	France	PROPN	_	Gender=Fem|Number=Sing	10	nsubj	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+7	toujours	toujours	ADV	_	_	10	advmod	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+9	premier	premier	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+10	partenaire	partenaire	NOUN	_	Number=Sing	0	root	_	_
+11	commercial	commercial	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+12	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+13	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	Cameroun	Cameroun	PROPN	_	Gender=Masc|Number=Sing	10	nmod	_	_
+15	où	où	PRON	_	PronType=Rel	22	obl:mod	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	eau	eau	NOUN	_	Number=Sing	22	nsubj	_	_
+18	et	et	CCONJ	_	_	20	cc	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	pétrole	pétrole	NOUN	_	Number=Sing	17	conj	_	_
+21	ne	ne	ADV	_	Polarity=Neg	22	advmod	_	_
+22	manquent	manquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+23	pas	pas	ADV	_	Polarity=Neg	22	advmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	34	punct	_	_
+25	mais	mais	CCONJ	_	_	34	cc	_	_
+26	où	où	PRON	_	PronType=Rel	34	obl:mod	_	_
+27	plus	plus	ADV	_	ExtPos=PRON	34	nsubj	_	_
+28	d'	de	ADP	_	_	30	case	_	SpaceAfter=No
+29	un	un	NUM	_	_	30	nummod	_	_
+30	quart	quart	NOUN	_	Number=Sing	27	obl:arg	_	_
+31	de	de	ADP	_	_	33	case	_	_
+32	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	population	population	NOUN	_	Number=Sing	30	nmod	_	_
+34	vit	vivre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	conj	_	_
+35	avec	avec	ADP	_	_	36	case	_	_
+36	moins	moins	ADV	_	ExtPos=PRON	34	obl:mod	_	_
+37	de	de	ADP	_	_	39	case	_	_
+38	2	2	NUM	_	_	39	nummod	_	_
+39	dollars	dollar	NOUN	_	Number=Plur	36	obl:arg	_	_
+40	par	par	ADP	_	_	41	case	_	_
+41	jour	jour	NOUN	_	Number=Sing	39	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	nom	nom	NOUN	_	Number=Sing	7	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Paul	Paul	PROPN	_	_	2	nmod	_	_
+5	Biya	Biya	PROPN	_	_	4	flat:name	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	apparu	apparaître	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	lors	lors	ADV	_	_	7	advmod	_	_
+9	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	procès	procès	NOUN	_	_	8	obj	_	_
+11	Elf	Elf	PROPN	_	_	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	puis	puis	CCONJ	_	_	16	cc	_	_
+14	dans	dans	ADP	_	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	procédures	procédure	NOUN	_	Number=Plur	7	conj	_	_
+17	liées	lier	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	16	acl	_	_
+18	à	à	ADP	_	_	20	case	_	_
+19	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	biens	bien	NOUN	_	Number=Plur	17	obl:arg	_	_
+21	mal	mal	ADV	_	_	22	advmod	_	_
+22	acquis	acquérir	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	20	acl	_	_
+23	en	en	ADP	_	_	24	case	_	_
+24	France	France	PROPN	_	_	22	obl:mod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	5	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pv	_	SpaceAfter=No
+4	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+5	sort	sortir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	chaque	chaque	DET	_	Number=Sing|PronType=Ind	8	det	_	_
+8	fois	fois	NOUN	_	_	5	obl:mod	_	_
+9	mieux	mieux	ADV	_	_	5	advmod	_	_
+10	que	que	SCONJ	_	_	13	case	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+12	autres	autre	ADJ	_	Number=Plur	13	amod	_	_
+13	chefs	chef	NOUN	_	Number=Plur	9	obj	_	_
+14	d'	de	ADP	_	_	15	case	_	SpaceAfter=No
+15	État	État	NOUN	_	Number=Sing	13	nmod	_	_
+16	concernés	concerner	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	13	acl	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	doyenne	doyenne	NOUN	_	Number=Sing	15	nsubj	_	_
+3	française	français	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	juges	juge	NOUN	_	Number=Plur	2	nmod	_	_
+6	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+7	instruction	instruction	NOUN	_	Number=Sing	5	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	Sylvia	Sylvia	PROPN	_	_	2	appos	_	_
+10	Zimmermann	Zimmermann	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	9	punct	_	_
+12	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	aux:tense	_	_
+13	quand	quand	SCONJ	_	ExtPos=ADV	15	advmod	_	_
+14	même	même	ADV	_	_	13	fixed	_	_
+15	tenté	tenter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+16	de	de	ADP	_	_	18	mark	_	_
+17	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	obj	_	_
+18	poursuivre	poursuivre	VERB	_	VerbForm=Inf	15	xcomp	_	_
+19	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	20	det	_	SpaceAfter=No
+20	année	année	NOUN	_	Number=Sing	18	obl:mod	_	_
+21	dernière	dernier	ADJ	_	Gender=Fem|NumType=Ord|Number=Sing	20	amod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	13	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	parquet	parquet	NOUN	_	Number=Sing	13	nsubj	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	Nanterre	Nanterre	PROPN	_	_	3	nmod	_	_
+6	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	temps	temps	NOUN	_	_	3	nmod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	Philippe	Philippe	PROPN	_	_	7	nmod	_	_
+10	Courrois	Courrois	PROPN	_	_	9	flat:name	_	_
+11	l'en	on	PRON	_	Emph=No|Person=3|PronType=Prs	13	iobj	_	_
+12	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	empêché	empêcher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	13	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	attend	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	décision	décision	NOUN	_	Number=Sing	2	obj	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	cour	cour	NOUN	_	Number=Sing	4	nmod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	cassation	cassation	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	mais	mais	CCONJ	_	_	13	cc	_	_
+12	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+13	traîne	traîner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+14	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	13	advmod	_	_
+15	peu	peu	NOUN	_	_	14	fixed	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	17	punct	_	_
+17	sans	sans	ADP	_	ExtPos=ADV	19	advmod	_	_
+18	doute	doute	NOUN	_	Number=Sing	17	fixed	_	_
+19	à	à	ADP	_	ExtPos=ADV	13	advmod	_	_
+20	cause	cause	NOUN	_	Number=Sing	19	fixed	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	vacances	vacance	NOUN	_	Number=Plur	19	obl:arg	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	Toussaint	Toussaint	PROPN	_	Gender=Fem|Number=Sing	22	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	chef	chef	NOUN	_	Number=Sing	9	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	État	État	NOUN	_	Number=Sing	2	nmod	_	_
+6	camerounais	camerounais	ADJ	_	Gender=Masc	2	amod	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+8	surtout	surtout	ADV	_	_	9	advmod	_	_
+9	réussi	réussir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	11	det	_	SpaceAfter=No
+11	exploit	exploit	NOUN	_	Number=Sing	9	obj	_	_
+12	de	de	ADP	_	_	15	mark	_	_
+13	ne	ne	ADV	_	Polarity=Neg	15	advmod	_	_
+14	jamais	jamais	ADV	_	Polarity=Neg	15	advmod	_	_
+15	avoir	avoir	VERB	_	VerbForm=Inf	11	acl	_	_
+16	d'	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	opposition	opposition	NOUN	_	Number=Sing	15	obj	_	_
+18	en	en	ADP	_	_	19	case	_	_
+19	ordre	ordre	NOUN	_	Number=Sing	15	obl:mod	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	marche	marche	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Trop	trop	ADV	_	ExtPos=PRON	0	root	_	_
+2	de	de	ADP	_	_	3	case	_	_
+3	partis	parti	NOUN	_	Number=Plur	1	obl:arg	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	trop	trop	ADV	_	ExtPos=PRON	1	conj	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	leaders	leader	NOUN	_	Number=Plur	5	obl:arg	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	12	punct	_	_
+9	dont	dont	PRON	_	PronType=Rel	14	nmod	_	_
+10	aucun	aucun	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	12	nsubj	_	_
+11	n'	ne	ADV	_	Polarity=Neg	12	advmod	_	SpaceAfter=No
+12	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+13	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	14	det	_	_
+14	épaules	épaule	NOUN	_	Number=Plur	12	obj	_	_
+15	pour	pour	ADP	_	_	17	mark	_	_
+16	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	obj	_	_
+17	contester	contester	VERB	_	VerbForm=Inf	12	advcl	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	12	cc	_	_
+2	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	12	nsubj	_	_
+3	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+4	auraient	avoir	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	pu	pouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+6	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	7	iobj	_	_
+7	disputer	disputer	VERB	_	VerbForm=Inf	5	xcomp	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	pouvoir	pouvoir	NOUN	_	Number=Sing	7	obj	_	_
+10	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	en	en	ADP	_	_	12	case	_	_
+12	prison	prison	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	ex-ministres	ex-ministre	NOUN	_	Number=Plur	0	root	_	_
+3	accusés	accuser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	2	acl	_	_
+4	puis	puis	CCONJ	_	_	5	cc	_	_
+5	condamnés	condamner	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	3	conj	_	_
+6	pour	pour	ADP	_	_	7	case	_	_
+7	détournement	détournement	NOUN	_	Number=Sing	5	obl:mod	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	fonds	fonds	NOUN	_	_	7	nmod	_	_
+10	publics	public	ADJ	_	Gender=Masc|Number=Plur	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	liste	liste	NOUN	_	Number=Sing	4	nsubj	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+4	longue	long	ADJ	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	caricature	caricature	NOUN	_	Number=Sing	4	conj	_	_
+8	d'	de	ADP	_	_	9	case	_	SpaceAfter=No
+9	opération	opération	NOUN	_	Number=Sing	7	nmod	_	_
+10	main-propre	main-propre	ADJ	_	Gender=Fem|Number=Sing	9	amod	_	_
+11	où	où	PRON	_	PronType=Rel	13	obl:mod	_	_
+12	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	13	nsubj	_	_
+13	jette	jeter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+14	aussi	aussi	ADV	_	_	13	advmod	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	conseillers	conseiller	NOUN	_	Number=Plur	13	obj	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	prison	prison	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	23	punct	_	_
+20	qu'	que	SCONJ	_	_	23	mark	_	SpaceAfter=No
+21	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	23	nsubj	_	_
+22	soient	être	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	cop	_	_
+23	camerounais	camerounais	ADJ	_	Gender=Masc	13	advcl	_	_
+24	ou	ou	CCONJ	_	_	25	cc	_	_
+25	français	français	ADJ	_	Gender=Masc	23	conj	_	_
+26	d'	de	ADP	_	ExtPos=ADV	23	advmod	_	SpaceAfter=No
+27	ailleurs	ailleurs	ADV	_	_	26	fixed	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	Quai	Quai	PROPN	_	Gender=Masc|Number=Sing	6	nsubj	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	Orsay	Orsay	PROPN	_	_	2	nmod	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	plaidé	plaider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	clémence	clémence	NOUN	_	Number=Sing	6	obj	_	_
+9	auprès	auprès	ADV	_	_	6	advmod	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	vieux	vieux	ADJ	_	Gender=Masc	12	amod	_	_
+12	chef	chef	NOUN	_	Number=Sing	9	obl:arg	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	État	État	NOUN	_	Number=Sing	12	nmod	_	_
+15	devenu	devenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	acl	_	_
+16	maître	maître	NOUN	_	Number=Sing	15	xcomp	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	jeu	jeu	NOUN	_	Number=Sing	16	nmod	_	_
+19	france-africain	france-africain	ADJ	_	Gender=Masc|Number=Sing	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_30eme-anniversaire-de-paul-biya-au-cameroun-4724043-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Paul	Paul	PROPN	_	_	0	root	_	_
+2	Biya	Biya	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	depuis	depuis	ADP	_	_	6	case	_	_
+5	30	30	NUM	_	_	6	nummod	_	_
+6	ans	an	NOUN	_	Number=Plur	1	nmod	_	_
+7	à	à	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	tête	tête	NOUN	_	Number=Sing	1	nmod	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	case	_	_
+11	Cameroun	Cameroun	PROPN	_	Gender=Masc|Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	portrait	portrait	NOUN	_	Number=Sing	1	appos	_	_
+14	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	13	acl	_	_
+15	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	16	det	_	_
+16	matin	matin	NOUN	_	Number=Sing	14	obl:mod	_	_
+17	Emmanuel	Emmanuel	PROPN	_	_	14	xcomp	_	_
+18	Leclerc	Leclerc	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	1	punct	_	SpaceAfter=No

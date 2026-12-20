@@ -1,0 +1,3261 @@
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	8	cc	_	_
+2	d'	de	ADP	_	ExtPos=ADV	8	advmod	_	SpaceAfter=No
+3	abord	abord	NOUN	_	Number=Sing	2	fixed	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	actualité	actualité	NOUN	_	Number=Sing	0	root	_	_
+9	culturelle	culturel	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	journal	journal	NOUN	_	Number=Sing	8	appos	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	culture	culture	NOUN	_	Number=Sing	12	nmod	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	Zoé	Zoé	PROPN	_	_	15	nmod	_	_
+18	Sfez	Sfez	PROPN	_	_	17	flat:name	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	22	punct	_	_
+20	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+21	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	22	expl:pass	_	SpaceAfter=No
+22	ouvre	ouvrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	advcl:cleft	_	_
+23	sur	sur	ADP	_	_	25	case	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	son	son	NOUN	_	Number=Sing	22	obl:mod	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	jour	jour	NOUN	_	Number=Sing	25	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	parler	parler	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	foot	foot	NOUN	_	Number=Sing	3	obl:arg	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	13	punct	_	_
+7	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	dislocated	_	_
+8	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	case	_	_
+9	moins	moins	ADV	_	_	7	fixed	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	_
+11	ne	ne	ADV	_	Polarity=Neg	13	advmod	_	_
+12	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	13	obj	_	_
+13	intéresse	intéresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	conj	_	_
+14	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	_
+15	non	non	ADV	_	ExtPos=ADV|Polarity=Neg	16	case	_	_
+16	plus	plus	ADV	_	Polarity=Neg	13	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	bon	bon	INTJ	_	_	16	discourse	_	_
+19	bah	bah	INTJ	_	_	20	discourse	_	_
+20	écoutez	écoutrir	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	16	discourse	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	foot	foot	NOUN	_	Number=Sing	2	obl:arg	_	_
+5	avec	avec	ADP	_	_	7	case	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	gens	gens	NOUN	_	Number=Plur	2	obl:mod	_	_
+8	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+9	connaissent	connaître	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	foot	foot	NOUN	_	Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	voilà	voilà	VERB	_	_	17	discourse	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	pas	pas	ADV	_	Polarity=Neg	17	advmod	_	_
+16	avec	avec	ADP	_	_	17	case	_	_
+17	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	24	obl:mod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	_
+20	parlais	parler	VERB	_	Mood=Ind|Number=Sing|Tense=Imp|VerbForm=Fin	24	reparandum	_	_
+21	quoi	quoi	PRON	_	PronType=Int	20	obj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	20	punct	_	_
+23	je	moi	PRON	_	Case=Nom|Emph=No|Person=1|PronType=Prs	24	nsubj	_	_
+24	parlais	parler	VERB	_	Mood=Ind|Number=Sing|Tense=Imp|VerbForm=Fin	2	conj	_	_
+25	avec	avec	ADP	_	_	27	case	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	mec	mec	NOUN	_	Number=Sing	24	obl:arg	_	_
+28	qui	qui	PRON	_	PronType=Rel	29	nsubj	_	_
+29	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	acl:relcl	_	_
+30	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	31	det	_	SpaceAfter=No
+31	oreillette	oreillette	NOUN	_	Number=Sing	29	obj	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	2	nsubj	_	_
+2	savez	savoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	2	obj	_	_
+4	qu'	que	PRON	_	PronType=Rel	7	obj	_	SpaceAfter=No
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+6	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl:relcl	_	_
+7	faire	faire	VERB	_	VerbForm=Inf	6	xcomp	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	2	punct	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+11	lancer	lancer	VERB	_	VerbForm=Inf	10	xcomp	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	page	page	NOUN	_	Number=Sing	11	obj	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	pub	pub	NOUN	_	Number=Sing	13	nmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	20	punct	_	_
+17	et	et	CCONJ	_	ExtPos=CCONJ	20	cc	_	_
+18	puis	puis	CCONJ	_	_	17	fixed	_	_
+19	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	20	nsubj	_	_
+20	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	conj	_	_
+21	clore	clore	VERB	_	VerbForm=Inf	20	xcomp	_	_
+22	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	23	det	_	_
+23	interview	interview	NOUN	_	Number=Sing	21	obj	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mickaël	Mickaël	PROPN	_	Gender=Masc|Number=Sing	3	nsubj	_	_
+2	Darmon	Darmon	PROPN	_	_	1	flat:name	_	_
+3	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	là	là	ADV	_	_	3	obl:arg	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	peut-être	peut-être	ADV	_	_	4	advmod	_	_
+7	que	que	SCONJ	_	_	9	mark	_	_
+8	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	9	nsubj	_	_
+9	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	6	ccomp	_	_
+10	répondre	répondre	VERB	_	VerbForm=Inf	9	xcomp	_	_
+11	à	à	ADP	_	_	13	case	_	_
+12	ces	ce	DET	_	Number=Plur|PronType=Dem	13	det	_	_
+13	questions	question	NOUN	_	Number=Plur	10	obl:arg	_	_
+14	à	à	ADP	_	_	15	case	_	_
+15	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	obl:arg	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	NOUN	_	Number=Sing	0	root	_	_
+2	Zoé	Zoé	PROPN	_	_	1	flat:name	_	_
+3	Sfez	Sfez	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	NOUN	_	Number=Sing	0	root	_	_
+2	Laurent	Laurent	PROPN	_	_	1	nmod:appos	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	bonsoir	bonsoir	NOUN	_	Number=Sing	1	nmod	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	4	det	_	_
+4	son	son	NOUN	_	Number=Sing	0	root	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	jour	jour	NOUN	_	Number=Sing	4	nmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	son	son	NOUN	_	Number=Sing	0	root	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	case	_	_
+6	jour	jour	NOUN	_	Number=Sing	4	nmod	_	_
+7	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+8	ne	ne	ADV	_	Polarity=Neg	9	advmod	_	_
+9	date	dater	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+10	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+11	d'	de	ADP	_	_	12	case	_	SpaceAfter=No
+12	aujourd'hui	aujourd'hui	ADV	_	_	9	advmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	expl:subj	_	_
+15	date	dater	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	octobre	octobre	NOUN	_	Number=Sing	15	obl:arg	_	_
+18	2014	2014	NUM	_	_	17	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	26	punct	_	_
+20	à	à	ADP	_	_	22	case	_	_
+21	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	22	det	_	_
+22	moment	moment	NOUN	_	Number=Sing	26	obl:mod	_	SpaceAfter=No
+23	-là	là	ADV	_	_	22	advmod	_	_
+24	Audrey	Audrey	PROPN	_	_	26	nsubj	_	_
+25	Pulvar	Pulvar	PROPN	_	_	24	flat:name	_	_
+26	reçoit	recevoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+27	Bernard	Bernard	PROPN	_	_	26	obj	_	_
+28	Tapie	Tapie	PROPN	_	_	27	flat:name	_	_
+29	dans	dans	ADP	_	_	31	case	_	_
+30	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	31	det	_	_
+31	émission	émission	NOUN	_	Number=Sing	26	obl:arg	_	_
+32	18	18	NUM	_	_	33	nummod	_	SpaceAfter=No
+33	h	h	NOUN	_	Number=Plur	31	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	35	punct	_	_
+35	politique	politique	NOUN	_	Number=Sing	26	parataxis	_	_
+36	qui	qui	PRON	_	PronType=Rel	37	nsubj	_	_
+37	porte	porter	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	acl:relcl	_	_
+38	bien	bien	ADV	_	_	37	advmod	_	_
+39	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	40	det	_	_
+40	nom	nom	NOUN	_	Number=Sing	37	obj	_	_
+41	sur	sur	ADP	_	_	42	case	_	_
+42	I-Télé	I-Télé	PROPN	_	_	37	obl:mod	_	_
+43	et	et	CCONJ	_	_	47	cc	_	_
+44	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	47	nsubj	_	_
+45	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	47	obj	_	SpaceAfter=No
+46	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	47	aux:tense	_	_
+47	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	37	conj	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	50	punct	_	_
+49	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	50	nsubj	_	_
+50	refuse	refuser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	conj	_	_
+51	de	de	ADP	_	_	52	mark	_	_
+52	répondre	répondre	VERB	_	VerbForm=Inf	50	xcomp	_	_
+53	à	à	ADP	_	_	55	case	_	_
+54	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	55	det	_	_
+55	questions	question	NOUN	_	Number=Plur	52	obl:arg	_	_
+56	sur	sur	ADP	_	_	59	case	_	_
+57	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	59	det	_	_
+58	différentes	différent	ADJ	_	Gender=Fem|Number=Plur	59	amod	_	_
+59	affaires	affaire	NOUN	_	Number=Plur	55	nmod	_	_
+60	judiciaires	judiciaire	ADJ	_	Number=Plur	59	amod	_	_
+61	où	où	PRON	_	PronType=Rel	64	obl:mod	_	_
+62	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	64	nsubj:pass	_	_
+63	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	64	aux:pass	_	_
+64	mis	mettre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	59	acl:relcl	_	_
+65	en	en	ADP	_	_	66	case	_	_
+66	cause	cause	NOUN	_	Number=Sing	64	obl:mod	_	SpaceAfter=No
+67	,	,	PUNCT	_	_	71	punct	_	_
+68	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	69	det	_	_
+69	débat	débat	NOUN	_	Number=Sing	71	nsubj:pass	_	_
+70	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	71	expl:pass	_	SpaceAfter=No
+71	échauffe	échauffer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	50	conj	_	_
+72	et	et	CCONJ	_	_	74	cc	_	_
+73	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	74	expl:pass	_	_
+74	termine	terminer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	71	conj	_	_
+75	comme	comme	SCONJ	_	_	78	mark	_	_
+76	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	78	nsubj	_	_
+77	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	78	obj	_	_
+78	voyez	voir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	74	advcl	_	_
+79	sur	sur	ADP	_	_	81	case	_	_
+80	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	81	det	_	_
+81	remarque	remarque	NOUN	_	Number=Sing	78	obl:mod	_	SpaceAfter=No
+82	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	assez	assez	ADV	_	_	2	advmod	_	_
+2	sexiste	sexiste	ADJ	_	_	4	advcl	_	_
+3	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	4	nsubj	_	_
+4	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	6	obj	_	_
+6	dire	dire	VERB	_	VerbForm=Inf	4	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	19	punct	_	_
+8	alors	alors	ADV	_	_	19	advmod	_	_
+9	aujourd'hui	aujourd'hui	ADV	_	_	19	advmod	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	journal	journal	NOUN	_	_	19	obl:mod	_	_
+13	Libération	Libération	PROPN	_	_	12	nmod:appos	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	12	punct	_	_
+15	40	40	NUM	_	_	16	nummod	_	_
+16	femmes	femme	NOUN	_	_	19	nsubj	_	_
+17	journalistes	journaliste	NOUN	_	_	16	nmod	_	_
+18	politiques	politique	ADJ	_	_	17	amod	_	_
+19	dénoncent	dénoncer	VERB	_	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	4	advcl	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	sexisme	sexisme	NOUN	_	_	19	obj	_	_
+22	et	et	CCONJ	_	_	24	cc	_	_
+23	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
+24	attitudes	attitude	NOUN	_	_	21	conj	_	_
+25	auxquelles	auxquelles	SCONJ	_	_	27	mark	_	_
+26	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|PronType=Prs	27	nsubj	_	_
+27	doivent	devoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	_
+28	faire	faire	VERB	_	VerbForm=Inf	27	xcomp	_	_
+29	face	face	NOUN	_	_	28	obj:lvc	_	_
+30	quand	quand	SCONJ	_	_	32	mark	_	_
+31	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|PronType=Prs	32	nsubj	_	_
+32	sont	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	advcl	_	_
+33	face	face	NOUN	_	ExtPos=ADP	36	case	_	_
+34	à	à	ADP	_	_	33	fixed	_	_
+35	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	36	det	_	_
+36	hommes	homme	NOUN	_	_	32	obl:arg	_	_
+37	politiques	politique	ADJ	_	_	36	amod	_	_
+38	qui	qui	PRON	_	PronType=Rel	44	nsubj	_	_
+39	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	44	cop	_	_
+40	le	le	DET	_	Definite=Def|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	42	advmod	_	_
+41	plus	plus	ADV	_	_	40	fixed	_	_
+42	souvent	souvent	ADV	_	_	44	advmod	_	_
+43	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+44	hommes	homme	NOUN	_	_	36	acl:relcl	_	_
+45	blancs	blanc	ADJ	_	Gender=Masc	44	amod	_	_
+46	et	et	CCONJ	_	_	48	cc	_	_
+47	parfois	parfois	ADV	_	_	48	advmod	_	_
+48	âgés	âgé	ADJ	_	Gender=Masc	45	conj	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	50	punct	_	_
+50	signées	signer	VERB	_	VerbForm=Part	44	acl	_	_
+51	notamment	notamment	ADV	_	_	50	advmod	_	_
+52	par	par	ADP	_	_	53	case	_	_
+53	Karine	Karine	PROPN	_	_	50	obl:agent	_	_
+54	Bécard	Bécard	PROPN	_	_	53	flat:name	_	_
+55	de	de	ADP	_	_	56	case	_	_
+56	France	France	PROPN	_	_	53	nmod	_	_
+57	Inter	Inter	PROPN	_	_	56	flat:name	_	SpaceAfter=No
+58	,	,	PUNCT	_	_	59	punct	_	_
+59	Christine	Christine	PROPN	_	_	53	conj	_	_
+60	Monclat	Monclat	PROPN	_	_	59	flat:name	_	_
+61	de	de	ADP	_	_	62	case	_	_
+62	France	France	PROPN	_	_	59	nmod	_	_
+63	Culture	Culture	PROPN	_	_	62	flat:name	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	65	punct	_	_
+65	Ruth	Ruth	PROPN	_	_	53	conj	_	_
+66	Elkrieff	Elkrieff	PROPN	_	_	65	flat:name	_	_
+67	de	de	ADP	_	_	68	case	_	_
+68	BFM	BFM	PROPN	_	_	65	nmod	_	_
+69	et	et	CCONJ	_	_	72	cc	_	_
+70	j'	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	72	nsubj	_	SpaceAfter=No
+71	en	en	PRON	_	PronType=Prs	72	expl:comp	_	_
+72	passe	passer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	50	conj	_	SpaceAfter=No
+73	,	,	PUNCT	_	_	82	punct	_	_
+74	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	75	det	_	_
+75	tribune	tribune	NOUN	_	_	82	nsubj	_	_
+76	intitulée	intituler	VERB	_	VerbForm=Part	75	acl	_	_
+77	"	"	PUNCT	_	_	80	punct	_	_
+78	Bas	bas	INTJ	_	_	80	advmod	_	_
+79	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	80	det	_	_
+80	pattes	patte	NOUN	_	_	76	xcomp	_	_
+81	"	"	PUNCT	_	_	80	punct	_	_
+82	appelle	appeler	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	19	conj	_	_
+83	à	à	ADP	_	_	85	case	_	_
+84	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	85	det	_	_
+85	changement	changement	NOUN	_	_	82	obl:arg	_	_
+86	de	de	ADP	_	_	87	case	_	_
+87	comportement	comportement	NOUN	_	_	85	nmod	_	_
+88	en	en	ADP	_	_	89	case	_	_
+89	urgence	urgence	NOUN	_	_	85	nmod	_	SpaceAfter=No
+90	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	7	cc	_	_
+2	tout	tout	ADV	_	ExtPos=ADV	4	advmod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	suite	suite	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+7	passe	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	dossier	dossier	NOUN	_	Number=Sing	7	obj	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	jour	jour	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	37	punct	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	Pen	Pen	PROPN	_	Gender=Masc|Number=Sing	37	nsubj	_	_
+15	Club	Club	PROPN	_	_	14	flat:name	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	rassemble	rassembler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+19	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	20	det	_	_
+20	centaines	centaine	NOUN	_	Number=Plur	18	obj	_	_
+21	d'	de	ADP	_	_	22	case	_	SpaceAfter=No
+22	écrivains	écrivain	NOUN	_	Number=Plur	20	nmod	_	_
+23	américains	américain	ADJ	_	Gender=Masc|Number=Plur	22	amod	_	_
+24	pour	pour	ADP	_	_	25	mark	_	_
+25	défendre	défendre	VERB	_	VerbForm=Inf	18	advcl	_	_
+26	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	27	det	_	_
+27	valeurs	valeur	NOUN	_	Number=Plur	25	obj	_	_
+28	de	de	ADP	_	_	29	case	_	_
+29	tolérance	tolérance	NOUN	_	Number=Sing	27	nmod	_	_
+30	et	et	CCONJ	_	_	32	cc	_	_
+31	de	de	ADP	_	_	32	case	_	_
+32	liberté	liberté	NOUN	_	Number=Sing	29	conj	_	_
+33	d'	de	ADP	_	_	34	case	_	SpaceAfter=No
+34	expression	expression	NOUN	_	Number=Sing	32	nmod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	18	punct	_	_
+36	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	37	aux:tense	_	_
+37	annoncé	annoncer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	parataxis	_	_
+38	en	en	ADP	_	_	39	case	_	_
+39	mars	mars	NOUN	_	_	37	obl:mod	_	_
+40	dernier	dernier	ADJ	_	Gender=Masc|NumType=Ord|Number=Sing	39	amod	_	_
+41	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	42	det	_	_
+42	intention	intention	NOUN	_	Number=Sing	37	obj	_	_
+43	d'	de	ADP	_	_	44	mark	_	SpaceAfter=No
+44	attribuer	attribuer	VERB	_	VerbForm=Inf	42	acl	_	_
+45	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	46	det	_	SpaceAfter=No
+46	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	44	obj	_	_
+47	de	de	ADP	_	_	49	case	_	_
+48	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	49	det	_	_
+49	prix	prix	NOUN	_	_	46	nmod	_	_
+50	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	52	det	_	_
+51	plus	plus	ADV	_	_	52	advmod	_	_
+52	importants	important	ADJ	_	Gender=Masc|Number=Plur	49	nmod	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	54	punct	_	_
+54	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	46	appos	_	_
+55	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	56	det	_	_
+56	courage	courage	NOUN	_	Number=Sing	54	nmod	_	_
+57	et	et	CCONJ	_	_	60	cc	_	_
+58	de	de	ADP	_	_	60	case	_	_
+59	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	60	det	_	_
+60	liberté	liberté	NOUN	_	Number=Sing	56	conj	_	_
+61	d'	de	ADP	_	_	62	case	_	SpaceAfter=No
+62	expression	expression	NOUN	_	Number=Sing	60	nmod	_	SpaceAfter=No
+63	,	,	PUNCT	_	_	65	punct	_	_
+64	à	à	ADP	_	_	65	case	_	_
+65	Charlie	Charlie	PROPN	_	_	46	nmod	_	_
+66	Hebdo	Hebdo	PROPN	_	_	65	flat:name	_	SpaceAfter=No
+67	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	remise	remise	NOUN	_	Number=Sing	5	nsubj	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	prix	prix	NOUN	_	_	2	nmod	_	_
+5	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	avoir	avoir	VERB	_	VerbForm=Inf	5	xcomp	_	_
+7	lieu	lieu	NOUN	_	Number=Sing	6	obj:lvc	_	_
+8	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	9	det	_	_
+9	soir	soir	NOUN	_	Number=Sing	6	obl:mod	_	_
+10	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	dîner	dîner	NOUN	_	Number=Sing	6	obl:mod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	gala	gala	NOUN	_	Number=Sing	11	nmod	_	_
+14	annuel	annuel	ADJ	_	Gender=Masc|Number=Sing	13	amod	_	_
+15	de	de	ADP	_	_	17	case	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	association	association	NOUN	_	Number=Sing	11	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	34	punct	_	_
+19	mais	mais	CCONJ	_	_	34	cc	_	_
+20	fin	fin	NOUN	_	Number=Sing	34	obl:mod	_	_
+21	avril	avril	NOUN	_	Number=Sing	20	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	20	punct	_	_
+23	six	six	NUM	_	_	24	nummod	_	_
+24	auteurs	auteur	NOUN	_	Number=Plur	34	nsubj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	26	punct	_	_
+26	membres	membre	NOUN	_	Number=Plur	24	appos	_	_
+27	donc	donc	ADV	_	_	26	advmod	_	_
+28	de	de	ADP	_	_	31	case	_	_
+29	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	31	det	_	_
+30	fameux	fameux	ADJ	_	Gender=Masc	31	amod	_	_
+31	Penn	Penn	PROPN	_	Gender=Masc|Number=Sing	26	nmod	_	_
+32	Club	Club	PROPN	_	_	31	flat:name	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	26	punct	_	_
+34	annoncent	annoncer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	conj	_	_
+35	qu'	que	SCONJ	_	_	37	mark	_	SpaceAfter=No
+36	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	37	nsubj	_	_
+37	boycottent	boycottre	VERB	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	34	ccomp	_	_
+38	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	39	det	_	_
+39	cérémonie	cérémonie	NOUN	_	Number=Sing	37	obj	_	_
+40	et	et	CCONJ	_	_	44	cc	_	_
+41	qu'	que	SCONJ	_	_	44	mark	_	SpaceAfter=No
+42	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	44	nsubj	_	_
+43	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	44	expl:pv	_	SpaceAfter=No
+44	opposent	opposer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	37	conj	_	_
+45	à	à	ADP	_	_	47	case	_	_
+46	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	47	det	_	SpaceAfter=No
+47	attribution	attribution	NOUN	_	Number=Sing	44	obl:arg	_	_
+48	de	de	ADP	_	_	50	case	_	_
+49	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	50	det	_	_
+50	prisonnier	prisonnier	NOUN	_	Number=Sing	47	nmod	_	SpaceAfter=No
+51	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	et	et	CCONJ	_	_	5	cc	_	_
+4	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	_
+5	lancent	lancer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	32	advcl	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	pétition	pétition	NOUN	_	Number=Sing	5	obj	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	site	site	NOUN	_	Number=Sing	7	nmod	_	_
+11	américain	américain	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+12	The	The	PROPN	_	_	10	appos	_	_
+13	Intercept	Intercept	PROPN	_	_	12	flat:name	_	_
+14	qui	qui	PRON	_	PronType=Rel	17	nsubj:pass	_	_
+15	bientôt	bientôt	ADV	_	_	17	advmod	_	_
+16	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	17	aux:pass	_	_
+17	signée	signer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	10	acl:relcl	_	_
+18	par	par	ADP	_	_	20	case	_	_
+19	204	204	NUM	_	_	20	nummod	_	_
+20	écrivains	écrivain	NOUN	_	Number=Plur	17	obl:agent	_	_
+21	américains	américain	ADJ	_	Gender=Masc|Number=Plur	20	amod	_	_
+22	en	en	ADP	_	ExtPos=ADV	20	advmod	_	_
+23	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	22	fixed	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	tous	tout	DET	_	Gender=Masc|Number=Plur|PronType=Ind	26	det	_	_
+26	membres	membre	NOUN	_	Number=Plur	20	appos	_	_
+27	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	Penn	Penn	PROPN	_	Gender=Masc|Number=Sing	26	nmod	_	_
+29	Club	Club	PROPN	_	_	28	flat:name	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	26	punct	_	_
+31	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	32	nsubj	_	_
+32	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+33	beaucoup	beaucoup	ADV	_	_	32	advmod	_	_
+34	parmi	parmi	ADP	_	_	35	case	_	_
+35	lesquels	lequel	PRON	_	Gender=Masc|Number=Plur|PronType=Rel	32	obl:mod	_	_
+36	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	39	det	_	_
+37	très	très	ADV	_	_	38	advmod	_	_
+38	grands	grand	ADJ	_	Gender=Masc|Number=Plur	39	amod	_	_
+39	noms	nom	NOUN	_	Number=Plur	32	obj	_	_
+40	de	de	ADP	_	_	42	case	_	_
+41	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	42	det	_	_
+42	littérature	littérature	NOUN	_	Number=Sing	39	nmod	_	SpaceAfter=No
+43	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	de	de	ADP	_	_	2	case	_	_
+2	gauche	gauche	NOUN	_	_	23	obl:mod	_	_
+3	américaine	américain	ADJ	_	Gender=Fem	2	amod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	Joey	Joey	PROPN	_	_	2	appos	_	_
+6	Scarlett	Scarlett	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	Peter	Peter	PROPN	_	_	5	conj	_	_
+9	Carré	Carré	PROPN	_	_	8	flat:name	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	Junot	Junot	PROPN	_	_	5	conj	_	_
+12	Diaz	Diaz	PROPN	_	_	11	flat:name	_	_
+13	ou	ou	CCONJ	_	_	15	cc	_	_
+14	encore	encore	ADV	_	_	15	advmod	_	_
+15	Michael	Michael	PROPN	_	_	5	conj	_	_
+16	Ondatje	Ondatje	PROPN	_	_	15	flat:name	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	20	punct	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	20	det	_	_
+20	pétition	pétition	NOUN	_	_	5	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	20	punct	_	_
+22	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|PronType=Prs	23	nsubj	_	_
+23	accusent	accuser	VERB	_	Mood=Ind|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+24	Charlie	Charlie	PROPN	_	_	23	obj	_	_
+25	Hebdo	Hebdo	PROPN	_	_	24	flat:name	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	28	punct	_	_
+27	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	28	nsubj	_	_
+28	cite	citer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	23	conj	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	32	punct	_	_
+30	d'	de	ADP	_	_	32	mark	_	SpaceAfter=No
+31	avoir	avoir	AUX	_	VerbForm=Inf	32	aux:tense	_	_
+32	pu	pouvoir	VERB	_	VerbForm=Part|Voice=Act	28	xcomp	_	_
+33	causer	causer	VERB	_	VerbForm=Inf	32	xcomp	_	_
+34	avec	avec	ADP	_	_	36	case	_	_
+35	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	36	det	_	_
+36	caricatures	caricature	NOUN	_	_	33	obl:mod	_	_
+37	de	de	ADP	_	_	38	case	_	_
+38	Mohammed	Mohammed	PROPN	_	_	36	nmod	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	43	punct	_	_
+40	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	43	det	_	_
+41	plus	plus	ADV	_	_	42	advmod	_	_
+42	grande	grand	ADJ	_	Gender=Fem	43	amod	_	_
+43	humiliation	humiliation	NOUN	_	_	33	obj	_	_
+44	et	et	CCONJ	_	_	48	cc	_	_
+45	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	48	det	_	_
+46	plus	plus	ADV	_	_	47	advmod	_	_
+47	grande	grand	ADJ	_	Gender=Fem	48	amod	_	_
+48	souffrance	souffrance	NOUN	_	_	43	conj	_	_
+49	à	à	ADP	_	_	51	case	_	_
+50	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	51	det	_	_
+51	catégorie	catégorie	NOUN	_	_	48	nmod	_	_
+52	de	de	ADP	_	_	54	case	_	_
+53	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	54	det	_	_
+54	population	population	NOUN	_	_	51	nmod	_	_
+55	française	français	ADJ	_	Gender=Fem	54	amod	_	SpaceAfter=No
+56	.	.	PUNCT	_	_	23	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+2	large	large	ADJ	_	Number=Sing	3	amod	_	_
+3	partie	partie	NOUN	_	Number=Sing	0	root	_	_
+4	musulmane	musulman	ADJ	_	Gender=Fem	3	amod	_	_
+5	pratiquante	pratiquant	ADJ	_	Gender=Fem	3	amod	_	_
+6	déjà	déjà	ADV	_	_	7	advmod	_	_
+7	marginalisée	marginaliser	VERB	_	VerbForm=Part|Voice=Pass	3	acl	_	_
+8	et	et	CCONJ	_	_	9	cc	_	_
+9	rendue	rendre	VERB	_	VerbForm=Part|Voice=Pass	7	conj	_	_
+10	victime	victime	ADJ	_	Number=Sing	9	xcomp	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	signataires	signataire	NOUN	_	Number=Plur	3	nsubj	_	_
+3	indiquent	indiquer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	qu'	que	SCONJ	_	_	7	mark	_	SpaceAfter=No
+5	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	7	nsubj	_	_
+6	ne	ne	ADV	_	Polarity=Neg	7	advmod	_	_
+7	combattent	combattre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+8	pas	pas	ADV	_	Polarity=Neg	7	advmod	_	_
+9	Charlie	Charlie	PROPN	_	_	7	obj	_	_
+10	Hebdo	Hebdo	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	14	punct	_	_
+12	mais	mais	CCONJ	_	_	14	cc	_	_
+13	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	_
+14	cite	citer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	conj	_	_
+15	qu'	que	SCONJ	_	_	18	mark	_	SpaceAfter=No
+16	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	expl:subj	_	_
+17	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	18	expl:comp	_	_
+18	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	ccomp	_	_
+19	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	différence	différence	NOUN	_	Number=Sing	18	obj	_	_
+21	entre	entre	ADP	_	_	22	mark	_	_
+22	soutenir	soutenir	VERB	_	VerbForm=Inf	20	acl	_	_
+23	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	liberté	liberté	NOUN	_	Number=Sing	22	obj	_	_
+25	d'	de	ADP	_	_	26	case	_	SpaceAfter=No
+26	expression	expression	NOUN	_	Number=Sing	24	nmod	_	_
+27	qui	qui	PRON	_	PronType=Rel	28	nsubj	_	_
+28	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	acl:relcl	_	_
+29	à	à	ADP	_	_	31	case	_	_
+30	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	31	det	_	SpaceAfter=No
+31	encontre	encontre	NOUN	_	Number=Sing	28	obl:arg	_	_
+32	de	de	ADP	_	_	34	case	_	_
+33	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	34	det	_	SpaceAfter=No
+34	acceptable	acceptable	ADJ	_	Number=Sing	31	nmod	_	_
+35	et	et	CCONJ	_	_	36	cc	_	_
+36	récompenser	récompenser	VERB	_	VerbForm=Inf	28	conj	_	_
+37	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	39	det	_	_
+38	telle	tel	ADJ	_	Gender=Fem|Number=Sing	39	amod	_	_
+39	liberté	liberté	NOUN	_	Number=Sing	36	obj	_	_
+40	d'	de	ADP	_	_	41	case	_	SpaceAfter=No
+41	expression	expression	NOUN	_	Number=Sing	39	nmod	_	SpaceAfter=No
+42	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	4	mark	_	_
+2	parmi	parmi	ADP	_	_	4	case	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	signataires	signataire	NOUN	_	Number=Plur	11	obl:mod	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	7	det	_	_
+7	appel	appel	NOUN	_	Number=Sing	4	nmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	4	punct	_	_
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	expl:subj	_	_
+10	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	11	expl:comp	_	_
+11	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+12	aussi	aussi	ADV	_	_	11	advmod	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	écrivain	écrivain	NOUN	_	Number=Sing	11	obj	_	_
+15	Russell	Russell	PROPN	_	_	14	appos	_	_
+16	Banks	Banks	PROPN	_	_	15	flat:name	_	_
+17	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+18	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+19	que	que	SCONJ	_	_	38	mark	_	_
+20	même	même	ADV	_	_	23	advmod	_	_
+21	s'	si	SCONJ	_	_	23	mark	_	SpaceAfter=No
+22	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	nsubj	_	_
+23	était	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	38	advcl	_	_
+24	à	à	ADP	_	_	25	case	_	_
+25	Paris	Paris	PROPN	_	_	23	obl:arg	_	_
+26	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	moment	moment	NOUN	_	Number=Sing	23	obl:mod	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	Turrique	Turrique	PROPN	_	Gender=Fem|Number=Sing	27	nmod	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	23	punct	_	_
+32	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	38	nsubj:pass	_	_
+33	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	38	aux:tense	_	_
+34	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	38	aux:pass	_	_
+35	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	38	obl:mod	_	_
+36	aussi	aussi	ADV	_	_	35	advmod	_	_
+37	très	très	ADV	_	_	38	advmod	_	_
+38	ému	émouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	18	ccomp	_	_
+39	et	et	CCONJ	_	_	40	cc	_	_
+40	choqué	choquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	38	conj	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	49	punct	_	_
+42	eh	eh	INTJ	_	ExtPos=INTJ	49	discourse	_	_
+43	bien	bien	ADV	_	_	42	fixed	_	_
+44	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	49	nsubj	_	_
+45	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	49	aux:tense	_	_
+46	tout	tout	ADV	_	ExtPos=ADV	49	advmod	_	_
+47	de	de	ADP	_	_	46	fixed	_	_
+48	suite	suite	NOUN	_	Number=Sing	46	fixed	_	_
+49	été	être	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	38	conj	_	_
+50	contre	contre	ADP	_	_	52	case	_	_
+51	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	52	det	_	SpaceAfter=No
+52	armiste	armiste	NOUN	_	Number=Sing	49	obl:mod	_	_
+53	de	de	ADP	_	_	55	case	_	_
+54	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	55	det	_	_
+55	prix	prix	NOUN	_	_	52	nmod	_	SpaceAfter=No
+56	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	3	det	_	_
+2	première	premier	ADJ	_	Gender=Fem|Number=Sing	3	amod	_	_
+3	réaction	réaction	NOUN	_	Number=Sing	9	dislocated	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+7	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	9	cop	_	_
+8	de	de	ADP	_	_	9	mark	_	_
+9	penser	penser	VERB	_	VerbForm=Inf	0	root	_	_
+10	que	que	SCONJ	_	_	15	mark	_	_
+11	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	Penn	Penn	PROPN	_	Gender=Masc|Number=Sing	15	nsubj	_	_
+13	Club	Club	PROPN	_	_	12	flat:name	_	_
+14	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	cop	_	_
+15	en	en	ADP	_	ExtPos=ADJ	9	ccomp	_	_
+16	train	train	NOUN	_	Number=Sing	15	fixed	_	_
+17	de	de	ADP	_	_	18	mark	_	_
+18	mettre	mettre	VERB	_	VerbForm=Inf	15	xcomp	_	_
+19	en	en	ADP	_	_	20	case	_	_
+20	jeu	jeu	NOUN	_	Number=Sing	18	obl:mod	_	_
+21	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	22	det	_	_
+22	respectabilité	respectabilité	NOUN	_	Number=Sing	18	obj	_	_
+23	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	point	point	NOUN	_	Number=Sing	18	obl:mod	_	_
+25	de	de	ADP	_	_	26	case	_	_
+26	vue	vue	NOUN	_	Number=Sing	24	nmod	_	_
+27	moral	moral	ADJ	_	Gender=Masc|Number=Sing	24	amod	_	_
+28	et	et	CCONJ	_	_	29	cc	_	_
+29	politique	politique	ADJ	_	Number=Sing	27	conj	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Historiquement	historiquement	ADV	_	_	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+4	prix	prix	NOUN	_	_	8	nsubj:pass	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+6	toujours	toujours	ADV	_	_	8	advmod	_	_
+7	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	8	aux:pass	_	_
+8	donné	donner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	journalistes	journaliste	NOUN	_	Number=Plur	8	obl:arg	_	_
+12	qui	qui	PRON	_	PronType=Rel	14	nsubj	_	_
+13	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	11	acl:relcl	_	_
+15	en	en	ADP	_	_	16	case	_	_
+16	jeu	jeu	NOUN	_	Number=Sing	14	obl:mod	_	_
+17	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	vie	vie	NOUN	_	Number=Sing	14	obj	_	_
+19	pour	pour	ADP	_	_	20	mark	_	_
+20	améliorer	améliorer	VERB	_	VerbForm=Inf	14	advcl	_	_
+21	vraiment	vraiment	ADV	_	_	20	advmod	_	_
+22	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	sort	sort	NOUN	_	Number=Sing	20	obj	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	citoyens	citoyen	NOUN	_	Number=Plur	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	impression	impression	NOUN	_	Number=Sing	3	obj:lvc	_	_
+7	que	que	SCONJ	_	_	9	case	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	dessins	dessin	NOUN	_	Number=Plur	6	nmod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	presse	presse	NOUN	_	Number=Sing	9	nmod	_	_
+12	qui	qui	PRON	_	PronType=Rel	15	nsubj	_	_
+13	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+14	délibérément	délibérément	ADV	_	_	15	advmod	_	_
+15	provoquants	provoquant	ADJ	_	Gender=Masc|Number=Plur	9	acl:relcl	_	_
+16	et	et	CCONJ	_	_	18	cc	_	_
+17	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:pass	_	_
+18	faits	faire	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	15	conj	_	_
+19	pour	pour	ADP	_	_	20	mark	_	_
+20	insulter	insulter	VERB	_	VerbForm=Inf	18	advcl	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	24	punct	_	_
+22	pas	pas	ADV	_	Polarity=Neg	24	advmod	_	_
+23	pour	pour	ADP	_	_	24	mark	_	_
+24	rééduquer	rééduquer	VERB	_	VerbForm=Inf	20	conj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	30	punct	_	_
+26	ni	ni	CCONJ	_	_	30	cc	_	_
+27	pour	pour	ADP	_	_	30	mark	_	_
+28	être	être	AUX	_	VerbForm=Inf	30	cop	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	œuvres	œuvre	NOUN	_	Number=Plur	20	conj	_	_
+31	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+32	art	art	NOUN	_	Number=Sing	30	nmod	_	_
+33	comme	comme	ADP	_	_	34	case	_	_
+34	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	30	nmod	_	_
+35	que	que	PRON	_	PronType=Rel	36	obj	_	_
+36	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	acl:relcl	_	_
+37	Charlie	Charlie	PROPN	_	_	36	nsubj	_	_
+38	Hebdo	Hebdo	PROPN	_	_	37	flat:name	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	45	punct	_	_
+40	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	45	nsubj	_	_
+41	n'	ne	ADV	_	Polarity=Neg	45	advmod	_	SpaceAfter=No
+42	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	45	cop	_	_
+43	plus	plus	ADV	_	Polarity=Neg	45	advmod	_	_
+44	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	45	det	_	_
+45	question	question	NOUN	_	Number=Sing	30	conj	_	_
+46	de	de	ADP	_	_	47	case	_	_
+47	liberté	liberté	NOUN	_	Number=Sing	45	nmod	_	_
+48	d'	de	ADP	_	_	49	case	_	SpaceAfter=No
+49	expression	expression	NOUN	_	Number=Sing	47	nmod	_	SpaceAfter=No
+50	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	_
+2	que	que	PRON	_	PronType=Rel	3	obj	_	_
+3	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	acl:relcl	_	_
+4	Charlie	Charlie	PROPN	_	_	3	nsubj	_	_
+5	Hebdo	Hebdo	PROPN	_	_	4	flat:name	_	_
+6	n'	ne	ADV	_	Polarity=Neg	7	advmod	_	SpaceAfter=No
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	7	obj	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	essentiel	essentiel	ADJ	_	Gender=Masc|Number=Sing	8	amod	_	_
+11	pour	pour	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	population	population	NOUN	_	Number=Sing	7	obl:mod	_	_
+14	française	français	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	_
+15	ou	ou	CCONJ	_	_	16	cc	_	_
+16	celle	celui	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Dem	13	conj	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	monde	monde	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
+2	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+3	tout	tout	ADV	_	ExtPos=ADV	6	advmod	_	_
+4	à	à	ADP	_	_	3	fixed	_	_
+5	fait	fait	NOUN	_	Number=Sing	3	fixed	_	_
+6	libres	libre	ADJ	_	Number=Plur	0	root	_	_
+7	de	de	ADP	_	_	9	mark	_	_
+8	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	faire	faire	VERB	_	VerbForm=Inf	6	xcomp	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	14	punct	_	_
+11	mais	mais	CCONJ	_	_	14	cc	_	_
+12	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	14	nsubj	_	_
+13	n'	ne	ADV	_	Polarity=Neg	14	advmod	_	SpaceAfter=No
+14	avons	avoir	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	6	conj	_	_
+15	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	_
+16	à	à	ADP	_	_	18	mark	_	_
+17	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	18	obj	_	_
+18	récompenser	récompenser	VERB	_	VerbForm=Inf	14	xcomp	_	_
+19	pour	pour	ADP	_	_	20	case	_	_
+20	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	18	obl:mod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	pétition	pétition	NOUN	_	Number=Sing	14	nsubj:pass	_	_
+3	et	et	CCONJ	_	_	6	cc	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+5	204	204	NUM	_	_	6	nummod	_	_
+6	auteurs	auteur	NOUN	_	Number=Plur	2	conj	_	_
+7	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+8	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	10	obj	_	SpaceAfter=No
+9	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	acl:relcl	_	_
+11	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+12	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	14	aux:pass	_	_
+13	aussitôt	aussitôt	ADV	_	_	14	advmod	_	_
+14	dénoncés	dénoncer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	_
+15	par	par	ADP	_	_	17	case	_	_
+16	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	17	det	_	_
+17	intellectuels	intellectuel	NOUN	_	Number=Plur	14	obl:agent	_	_
+18	comme	comme	ADP	_	_	19	case	_	_
+19	Salman	Salman	PROPN	_	_	17	nmod	_	_
+20	Rushdie	Rushdie	PROPN	_	_	19	flat:name	_	_
+21	et	et	CCONJ	_	_	23	cc	_	_
+22	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	23	det	_	_
+23	éditorialistes	éditorialiste	NOUN	_	Number=Plur	19	conj	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	17	discourse	_	_
+2	effectivement	effectivement	ADV	_	_	17	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	alors	alors	ADV	_	_	9	mark	_	_
+5	parmi	parmi	ADP	_	_	6	case	_	_
+6	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	9	obl:mod	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	9	expl:comp	_	_
+9	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	_
+10	Michael	Michael	PROPN	_	_	9	obj	_	_
+11	C.	C.	PROPN	_	_	10	flat:name	_	_
+12	Moynihan	Moynihan	PROPN	_	_	10	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	9	punct	_	_
+14	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	SpaceAfter=No
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
+16	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	éditorialiste	éditorialiste	NOUN	_	Number=Sing	0	root	_	_
+18	américain	américain	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	_
+19	pour	pour	ADP	_	_	21	case	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	film	film	NOUN	_	Number=Sing	17	nmod	_	_
+22	The	The	X	_	Foreign=Yes	21	appos	_	_
+23	Daily	Daily	X	_	Foreign=Yes	22	flat:foreign	_	_
+24	Beast	Beast	X	_	Foreign=Yes	22	flat:foreign	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	28	punct	_	_
+26	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	nsubj	_	_
+27	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	_
+28	proche	proche	ADJ	_	Number=Sing	17	conj	_	_
+29	de	de	ADP	_	_	30	case	_	_
+30	Salman	Salman	PROPN	_	_	28	obl:arg	_	_
+31	Rushdie	Rushdie	PROPN	_	_	30	flat:name	_	_
+32	et	et	CCONJ	_	_	36	cc	_	_
+33	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	36	nsubj	_	_
+34	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	36	expl:pv	_	SpaceAfter=No
+35	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	aux:tense	_	_
+36	vendu	vendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	17	conj	_	_
+37	aujourd'hui	aujourd'hui	ADV	_	_	36	advmod	_	_
+38	d'	de	ADP	_	_	40	case	_	SpaceAfter=No
+39	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	40	det	_	_
+40	tribune	tribune	NOUN	_	Number=Sing	36	obl:arg	_	_
+41	très	très	ADV	_	_	42	advmod	_	_
+42	très	très	ADV	_	_	43	advmod	_	_
+43	énervé	énervé	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	40	amod	_	_
+44	contre	contre	ADP	_	_	46	case	_	_
+45	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	46	det	_	_
+46	position	position	NOUN	_	Number=Sing	43	obl:mod	_	_
+47	et	et	CCONJ	_	_	50	cc	_	_
+48	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	50	det	_	_
+49	204	204	NUM	_	_	50	nummod	_	_
+50	écrivains	écrivain	NOUN	_	Number=Plur	46	conj	_	SpaceAfter=No
+51	,	,	PUNCT	_	_	53	punct	_	_
+52	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	53	nsubj	_	_
+53	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	conj	_	_
+54	qu'	que	SCONJ	_	_	58	mark	_	SpaceAfter=No
+55	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	58	expl:subj	_	_
+56	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	58	cop	_	_
+57	totalement	totalement	ADV	_	_	58	advmod	_	_
+58	ironique	ironique	ADJ	_	Number=Sing	53	ccomp	_	_
+59	que	que	SCONJ	_	_	75	mark	_	_
+60	Charlie	Charlie	PROPN	_	_	75	nsubj:pass	_	_
+61	Hebdo	Hebdo	PROPN	_	_	60	flat:name	_	SpaceAfter=No
+62	,	,	PUNCT	_	_	67	punct	_	_
+63	qui	qui	PRON	_	PronType=Rel	67	nsubj	_	_
+64	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	67	aux:tense	_	_
+65	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	67	cop	_	_
+66	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	67	det	_	_
+67	journal	journal	NOUN	_	Number=Sing	60	acl:relcl	_	_
+68	par	par	ADP	_	_	69	case	_	_
+69	essence	essence	NOUN	_	Number=Sing	67	nmod	_	_
+70	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	71	det	_	_
+71	68ards	68ard	NOUN	_	Number=Plur	67	nmod	_	_
+72	français	français	ADJ	_	Gender=Masc	71	amod	_	SpaceAfter=No
+73	,	,	PUNCT	_	_	67	punct	_	_
+74	soit	être	AUX	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	75	aux:pass	_	_
+75	peinté	peinter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	58	csubj	_	_
+76	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	77	det	_	_
+77	doigt	doigt	NOUN	_	Number=Sing	75	obl:mod	_	_
+78	par	par	ADP	_	_	80	case	_	_
+79	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	80	det	_	_
+80	écrivains	écrivain	NOUN	_	Number=Plur	75	obl:agent	_	_
+81	qui	qui	PRON	_	PronType=Rel	86	nsubj	_	_
+82	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	86	cop	_	_
+83	majoritairement	majoritairement	ADV	_	_	86	advmod	_	_
+84	tous	tout	ADJ	_	Gender=Masc|Number=Plur	86	amod	_	_
+85	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	86	det	_	_
+86	écrivains	écrivain	NOUN	_	Number=Plur	80	acl:relcl	_	_
+87	très	très	ADV	_	_	88	advmod	_	_
+88	respectés	respecter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	86	acl	_	_
+89	de	de	ADP	_	_	90	case	_	_
+90	gauche	gauche	NOUN	_	Number=Sing	88	obl:mod	_	SpaceAfter=No
+91	,	,	PUNCT	_	_	99	punct	_	_
+92	qui	qui	PRON	_	PronType=Rel	99	nsubj	_	_
+93	pour	pour	ADP	_	_	95	case	_	_
+94	beaucoup	beaucoup	ADV	_	_	95	advmod	_	_
+95	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	99	obl:mod	_	_
+96	aussi	aussi	ADV	_	_	95	advmod	_	_
+97	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	99	cop	_	_
+98	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	99	det	_	_
+99	68ards	68ard	NOUN	_	Number=Plur	86	acl:relcl	_	SpaceAfter=No
+100	,	,	PUNCT	_	_	108	punct	_	_
+101	mais	mais	CCONJ	_	_	108	cc	_	_
+102	pour	pour	ADP	_	_	103	case	_	_
+103	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	108	obl:mod	_	SpaceAfter=No
+104	,	,	PUNCT	_	_	103	punct	_	_
+105	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	106	det	_	_
+106	position	position	NOUN	_	Number=Sing	108	nsubj:pass	_	_
+107	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	108	expl:pass	_	SpaceAfter=No
+108	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	99	conj	_	_
+109	par	par	ADP	_	_	112	case	_	_
+110	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	112	det	_	_
+111	profonde	profond	ADJ	_	Gender=Fem|Number=Sing	112	amod	_	_
+112	méconnaissance	méconnaissance	NOUN	_	Number=Sing	108	obl:arg	_	_
+113	de	de	ADP	_	_	114	case	_	_
+114	Charlie	Charlie	PROPN	_	_	112	nmod	_	_
+115	Hebdo	Hebdo	PROPN	_	_	114	flat:name	_	SpaceAfter=No
+116	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	13	mark	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	plupart	plupart	NOUN	_	Number=Sing	13	nsubj	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	ces	ce	DET	_	Number=Plur|PronType=Dem	8	det	_	_
+8	gens	gens	NOUN	_	Number=Plur	5	nmod	_	_
+9	n'	ne	ADV	_	Polarity=Neg	13	advmod	_	SpaceAfter=No
+10	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+11	absolument	absolument	ADV	_	_	13	advmod	_	_
+12	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	13	obj	_	_
+13	compris	comprendre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	2	ccomp	_	_
+14	à	à	ADP	_	_	15	case	_	_
+15	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	13	obl:arg	_	_
+16	qu'	que	PRON	_	PronType=Rel	15	acl:relcl	_	SpaceAfter=No
+17	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+18	Charlie	Charlie	PROPN	_	_	16	nsubj	_	_
+19	Hebdo	Hebdo	PROPN	_	_	18	flat:name	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	6	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	6	advmod	_	SpaceAfter=No
+3	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	7	iobj	_	_
+4	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	6	aux:tense	_	_
+5	jamais	jamais	ADV	_	Polarity=Neg	6	advmod	_	_
+6	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	parler	parler	VERB	_	VerbForm=Inf	6	xcomp	_	_
+8	avant	avant	ADP	_	_	10	case	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	massacre	massacre	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+5	pétition	pétition	NOUN	_	Number=Sing	3	obj	_	_
+6	en	en	ADP	_	_	7	mark	_	_
+7	faisant	faire	VERB	_	VerbForm=Part	3	advcl	_	_
+8	confiance	confiance	NOUN	_	Number=Sing	7	obj:lvc	_	_
+9	à	à	ADP	_	_	11	case	_	_
+10	leurs	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	11	det	_	_
+11	amis	ami	NOUN	_	Number=Plur	8	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	sans	sans	ADP	_	_	15	mark	_	_
+14	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	15	iobj	_	_
+15	poser	poser	VERB	_	VerbForm=Inf	7	conj	_	_
+16	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	questions	question	NOUN	_	Number=Plur	15	obj	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pour	pour	ADP	_	_	5	mark	_	_
+2	ne	ne	ADV	_	Polarity=Neg	5	advmod	_	_
+3	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	_
+4	être	être	AUX	_	VerbForm=Inf	5	cop	_	_
+5	racistes	raciste	ADJ	_	Number=Plur	8	advcl	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+8	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	dire	dire	VERB	_	VerbForm=Inf	8	ccomp	_	_
+10	que	que	SCONJ	_	_	19	mark	_	_
+11	juste	juste	ADV	_	_	14	advmod	_	_
+12	après	après	ADP	_	_	14	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	tuerie	tuerie	NOUN	_	Number=Sing	19	obl:mod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	14	punct	_	_
+16	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	19	expl:subj	_	_
+17	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	19	expl:comp	_	_
+18	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+19	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	9	ccomp	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	article	article	NOUN	_	Number=Sing	19	obj	_	_
+22	qui	qui	PRON	_	PronType=Rel	24	nsubj	_	_
+23	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+24	dénoncé	dénoncer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	21	acl:relcl	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	racisme	racisme	NOUN	_	Number=Sing	24	obj	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	Charlie	Charlie	PROPN	_	_	26	nmod	_	_
+29	en	en	ADP	_	_	30	mark	_	_
+30	publiant	publier	VERB	_	VerbForm=Part	24	advcl	_	_
+31	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	32	det	_	_
+32	caricatures	caricature	NOUN	_	Number=Plur	30	obj	_	_
+33	entre	entre	ADP	_	_	35	case	_	_
+34	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	35	det	_	_
+35	contexte	contexte	NOUN	_	Number=Sing	30	obl:mod	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	39	punct	_	_
+37	notamment	notamment	ADV	_	_	39	advmod	_	_
+38	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	39	det	_	SpaceAfter=No
+39	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	35	appos	_	_
+40	où	où	PRON	_	PronType=Rel	42	obl:mod	_	_
+41	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	42	nsubj	_	_
+42	voyait	voir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	39	acl:relcl	_	_
+43	Christiane	Christiane	PROPN	_	_	42	obj	_	_
+44	Taubira	Taubira	PROPN	_	_	43	flat:name	_	_
+45	dessinée	dessiner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	43	acl	_	_
+46	comme	comme	ADP	_	_	48	case	_	_
+47	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	singe	singe	NOUN	_	Number=Sing	45	obl:mod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	50	punct	_	_
+50	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	43	parataxis	_	_
+51	qui	qui	PRON	_	PronType=Rel	52	nsubj	_	_
+52	semble	sembler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	50	acl:relcl	_	_
+53	très	très	ADV	_	_	54	advmod	_	_
+54	raciste	raciste	ADJ	_	Number=Sing	52	xcomp	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	60	punct	_	_
+56	et	et	CCONJ	_	_	60	cc	_	_
+57	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	60	nsubj	_	_
+58	n'	ne	ADV	_	Polarity=Neg	60	advmod	_	SpaceAfter=No
+59	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	60	aux:tense	_	_
+60	vu	voir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	42	conj	_	_
+61	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	62	det	_	_
+62	logo	logo	NOUN	_	Number=Sing	60	obj	_	_
+63	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	64	det	_	_
+64	FN	FN	PROPN	_	Gender=Masc|Number=Sing	62	nmod	_	_
+65	dessiné	dessiner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	62	acl	_	_
+66	au-dessus	au-dessus	ADV	_	_	65	advmod	_	_
+67	et	et	CCONJ	_	_	70	cc	_	_
+68	n'	ne	ADV	_	Polarity=Neg	70	advmod	_	SpaceAfter=No
+69	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	70	aux:tense	_	_
+70	compris	comprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	60	conj	_	_
+71	qu'	que	SCONJ	_	_	74	mark	_	SpaceAfter=No
+72	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	74	expl:subj	_	_
+73	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	74	expl:pv	_	SpaceAfter=No
+74	agissait	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	70	ccomp	_	_
+75	de	de	ADP	_	_	77	case	_	_
+76	second	second	ADJ	_	Gender=Masc|Number=Sing	77	amod	_	_
+77	degré	degré	NOUN	_	Number=Sing	74	obl:arg	_	SpaceAfter=No
+78	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	2	expl:subj	_	_
+2	semblerait	sembler	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	aussi	aussi	ADV	_	_	2	advmod	_	_
+4	que	que	SCONJ	_	_	19	mark	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+6	204	204	NUM	_	_	7	nummod	_	_
+7	écrivains	écrivain	NOUN	_	Number=Plur	19	nsubj	_	_
+8	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+9	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+11	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	12	det	_	_
+12	pétition	pétition	NOUN	_	Number=Sing	10	obj	_	_
+13	ne	ne	ADV	_	Polarity=Neg	19	advmod	_	_
+14	soient	être	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	_
+15	pas	pas	ADV	_	Polarity=Neg	19	advmod	_	_
+16	tout	tout	ADV	_	ExtPos=ADV	19	advmod	_	_
+17	à	à	ADP	_	_	16	fixed	_	_
+18	fait	fait	NOUN	_	Number=Sing	16	fixed	_	_
+19	d'	de	ADP	_	ExtPos=ADJ	2	ccomp	_	SpaceAfter=No
+20	accord	accord	NOUN	_	Number=Sing	19	fixed	_	_
+21	entre	entre	ADP	_	_	22	case	_	_
+22	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	19	obl:mod	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	21	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	alors	alors	ADV	_	_	21	advmod	_	_
+4	par	par	ADP	_	ExtPos=ADV	21	advmod	_	_
+5	exemple	exemple	NOUN	_	Number=Sing	21	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	Russell	Russell	PROPN	_	_	21	nsubj	_	_
+8	Banks	Banks	PROPN	_	_	7	flat:name	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	13	punct	_	_
+10	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	13	nsubj	_	_
+11	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	13	obj	_	SpaceAfter=No
+12	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	13	aux:tense	_	_
+13	entendu	entendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	21	parataxis:insert	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	n'	ne	ADV	_	Polarity=Neg	21	advmod	_	SpaceAfter=No
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	cop	_	_
+17	pas	pas	ADV	_	Polarity=Neg	21	advmod	_	_
+18	tout	tout	ADV	_	ExtPos=ADV	21	advmod	_	_
+19	à	à	ADP	_	_	18	fixed	_	_
+20	fait	fait	NOUN	_	Number=Sing	18	fixed	_	_
+21	fan	fan	NOUN	_	Number=Sing	0	root	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	Charlie	Charlie	PROPN	_	_	21	obl:arg	_	_
+24	Hebdo	Hebdo	PROPN	_	_	23	flat:name	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	29	punct	_	_
+26	mais	mais	CCONJ	_	_	29	cc	_	_
+27	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	_
+28	ne	ne	ADV	_	Polarity=Neg	29	advmod	_	_
+29	souscrit	souscrire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	21	conj	_	_
+30	pas	pas	ADV	_	Polarity=Neg	29	advmod	_	_
+31	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	29	obl:mod	_	_
+33	à	à	ADP	_	_	35	case	_	_
+34	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	35	det	_	SpaceAfter=No
+35	accusation	accusation	NOUN	_	Number=Sing	29	obl:arg	_	_
+36	d'	de	ADP	_	_	37	case	_	SpaceAfter=No
+37	islamophobie	islamophobie	NOUN	_	Number=Sing	35	nmod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	41	punct	_	_
+39	voire	voire	CCONJ	_	_	41	cc	_	_
+40	de	de	ADP	_	_	41	case	_	_
+41	racisme	racisme	NOUN	_	Number=Sing	37	conj	_	_
+42	contre	contre	ADP	_	_	43	case	_	_
+43	Charlie	Charlie	PROPN	_	_	41	nmod	_	_
+44	Hebdo	Hebdo	PROPN	_	_	43	flat:name	_	SpaceAfter=No
+45	.	.	PUNCT	_	_	21	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	D'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	SpaceAfter=No
+2	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	14	nsubj	_	_
+3	en	en	ADP	_	_	4	case	_	_
+4	revanche	revanche	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	comme	comme	ADP	_	_	7	case	_	_
+7	Joyce	Joyce	PROPN	_	_	2	nmod	_	_
+8	Carol	Carol	PROPN	_	_	7	flat:name	_	_
+9	Holt	Holt	PROPN	_	_	7	flat:name	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	_	_
+11	n'	ne	ADV	_	Polarity=Neg	14	advmod	_	SpaceAfter=No
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+13	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	_
+14	hésité	hésiter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+15	à	à	ADP	_	_	16	mark	_	_
+16	comparer	comparer	VERB	_	VerbForm=Inf	14	xcomp	_	_
+17	Charlie	Charlie	PROPN	_	_	16	obj	_	_
+18	Hebdo	Hebdo	PROPN	_	_	17	flat:name	_	_
+19	à	à	ADP	_	_	20	case	_	_
+20	Mein	Mein	PROPN	_	_	16	obl:arg	_	_
+21	Kampf	Kampf	PROPN	_	_	20	flat:name	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Autre	autre	ADJ	_	Number=Sing	2	amod	_	_
+2	exemple	exemple	NOUN	_	Number=Sing	19	advcl	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	discordance	discordance	NOUN	_	Number=Sing	2	nmod	_	_
+5	entre	entre	ADP	_	_	7	case	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	romanciers	romancier	NOUN	_	Number=Plur	4	nmod	_	_
+8	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+9	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+10	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+11	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	12	det	_	_
+12	pétition	pétition	NOUN	_	Number=Sing	10	obj	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	2	punct	_	_
+14	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	romancier	romancier	NOUN	_	Number=Sing	19	nsubj	_	_
+16	Tejuko	Tejuko	PROPN	_	_	15	appos	_	_
+17	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	19	obj	_	SpaceAfter=No
+18	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+19	expliqué	expliquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+20	que	que	SCONJ	_	_	25	mark	_	_
+21	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	dislocated	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	21	punct	_	_
+23	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nsubj	_	_
+24	aurait	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+25	préféré	préférer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	19	ccomp	_	_
+26	qu'	que	SCONJ	_	_	28	mark	_	SpaceAfter=No
+27	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	28	nsubj	_	_
+28	attribue	attribuer	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	ccomp	_	_
+29	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	30	det	_	_
+30	prix	prix	NOUN	_	_	28	obj	_	_
+31	aux	aux	ADP	_	_	32	case	_	_
+32	étudiants	étudiant	NOUN	_	Number=Plur	28	obl:arg	_	_
+33	kenyan	kenyan	ADJ	_	Gender=Masc|Number=Sing	32	amod	_	_
+34	qui	qui	PRON	_	PronType=Rel	37	nsubj:pass	_	_
+35	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	37	aux:tense	_	_
+36	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	37	aux:pass	_	_
+37	assassinés	assassiner	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	32	acl:relcl	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	41	punct	_	_
+39	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	41	det	_	_
+40	147	147	NUM	_	_	41	nummod	_	_
+41	étudiants	étudiant	NOUN	_	Number=Plur	32	appos	_	_
+42	kenyan	kenyan	ADJ	_	Gender=Masc|Number=Sing	41	amod	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	44	punct	_	_
+44	plutôt	plutôt	ADV	_	ExtPos=CCONJ	37	advmod	_	_
+45	qu'	que	SCONJ	_	_	47	mark	_	SpaceAfter=No
+46	à	à	ADP	_	_	47	case	_	_
+47	Charlie	Charlie	PROPN	_	_	44	ccomp	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	19	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Russell	Russell	PROPN	_	_	7	vocative	_	_
+2	Banks	Banks	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	obl:mod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	nsubj	_	_
+7	estime	estimer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	case	_	_
+9	contraire	contraire	NOUN	_	Number=Sing	7	obl:mod	_	_
+10	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	_
+12	ne	ne	ADV	_	Polarity=Neg	13	advmod	_	_
+13	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	ccomp	_	_
+14	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	_
+15	récompenser	récompenser	VERB	_	VerbForm=Inf	13	ccomp	_	_
+16	Charlie	Charlie	PROPN	_	_	15	obj	_	_
+17	pour	pour	ADP	_	_	18	mark	_	_
+18	éviter	éviter	VERB	_	VerbForm=Inf	15	advcl	_	_
+19	justement	justement	ADV	_	_	18	advmod	_	_
+20	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	confusion	confusion	NOUN	_	Number=Sing	18	obj	_	_
+22	de	de	ADP	_	ExtPos=ADV	26	advmod	_	_
+23	plus	plus	ADV	_	_	22	fixed	_	_
+24	en	en	ADP	_	_	22	fixed	_	_
+25	plus	plus	ADV	_	_	22	fixed	_	_
+26	dangereuse	dangereux	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	_
+27	et	et	CCONJ	_	_	28	cc	_	_
+28	systématique	systématique	ADJ	_	Number=Sing	26	conj	_	_
+29	entre	entre	ADP	_	_	30	case	_	_
+30	héros	héros	NOUN	_	Number=Plur	21	nmod	_	_
+31	et	et	CCONJ	_	_	32	cc	_	_
+32	victimes	victime	NOUN	_	Number=Plur	30	conj	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+3	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	4	cop	_	_
+4	témoin	témoin	NOUN	_	Number=Sing	0	root	_	_
+5	de	de	ADP	_	_	7	case	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	hypocrisie	hypocrisie	NOUN	_	Number=Sing	4	nmod	_	_
+8	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+9	chefs	chef	NOUN	_	Number=Plur	7	nmod	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	État	État	NOUN	_	Number=Sing	9	nmod	_	_
+12	et	et	CCONJ	_	_	15	cc	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	certains	certain	DET	_	Gender=Masc|Number=Plur|PronType=Ind	15	det	_	_
+15	politiciens	politicien	NOUN	_	Number=Plur	11	conj	_	_
+16	quand	quand	SCONJ	_	_	19	mark	_	_
+17	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	19	nsubj	_	_
+18	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+19	marché	marcher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	advcl	_	_
+20	pour	pour	ADP	_	_	21	case	_	_
+21	Charlie	Charlie	PROPN	_	_	19	obl:mod	_	_
+22	Hebdo	Hebdo	PROPN	_	_	21	flat:name	_	SpaceAfter=No
+23	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	sensation	sensation	NOUN	_	Number=Sing	3	obj	_	_
+6	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	9	expl:comp	_	_
+9	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	acl	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	même	même	ADJ	_	Number=Sing	12	amod	_	_
+12	type	type	NOUN	_	Number=Sing	9	obj	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	hypocrisie	hypocrisie	NOUN	_	Number=Sing	12	nmod	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+17	démarche	démarche	NOUN	_	Number=Sing	9	obl:mod	_	_
+18	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	case	_	_
+19	Penn	Penn	PROPN	_	Gender=Masc|Number=Sing	17	nmod	_	_
+20	Club	Club	PROPN	_	_	19	flat:name	_	_
+21	que	que	SCONJ	_	_	29	mark	_	_
+22	finalement	finalement	ADV	_	_	29	advmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	22	punct	_	_
+24	récompenser	récompenser	VERB	_	VerbForm=Inf	29	dislocated	_	_
+25	Charlie	Charlie	PROPN	_	_	24	obj	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	24	punct	_	_
+27	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	29	nsubj	_	SpaceAfter=No
+28	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	29	cop	_	_
+29	glamour	glamour	ADJ	_	Number=Sing	17	acl:relcl	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No
+2	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	impression	impression	NOUN	_	Number=Sing	2	obj:lvc	_	_
+5	surtout	surtout	ADV	_	_	2	advmod	_	_
+6	qu'	que	SCONJ	_	_	12	mark	_	SpaceAfter=No
+7	avec	avec	ADP	_	_	9	case	_	_
+8	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	9	det	_	_
+9	prix	prix	NOUN	_	_	12	obl:mod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	9	punct	_	_
+11	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	12	nsubj	_	_
+12	détruit	détruire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	ccomp	_	_
+13	encore	encore	ADV	_	_	14	advmod	_	_
+14	plus	plus	ADV	_	_	12	advmod	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	16	det	_	_
+16	différence	différence	NOUN	_	Number=Sing	12	obj	_	_
+17	fondamentale	fondamental	ADJ	_	Gender=Fem|Number=Sing	16	amod	_	_
+18	entre	entre	ADP	_	_	19	case	_	_
+19	victimes	victime	NOUN	_	Number=Plur	16	nmod	_	_
+20	et	et	CCONJ	_	_	21	cc	_	_
+21	héros	héros	NOUN	_	Number=Plur	19	conj	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aux	al	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	11	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	depuis	depuis	ADP	_	_	6	case	_	_
+5	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	11	11	NUM	_	_	11	obl:mod	_	_
+7	septembre	septembre	NOUN	_	Number=Sing	6	nmod	_	_
+8	2001	2001	NUM	_	_	7	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	6	punct	_	_
+10	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	11	nsubj	_	_
+11	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+12	tendance	tendance	NOUN	_	Number=Sing	11	obj:lvc	_	_
+13	à	à	ADP	_	_	14	mark	_	_
+14	confondre	confondre	VERB	_	VerbForm=Inf	12	xcomp	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	deux	deux	NUM	_	_	14	obj	_	_
+17	de	de	ADP	_	ExtPos=ADV	14	advmod	_	_
+18	plus	plus	ADV	_	_	17	fixed	_	_
+19	en	en	ADP	_	_	17	fixed	_	_
+20	plus	plus	ADV	_	_	17	fixed	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ici	ici	ADV	_	_	8	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	pour	pour	ADP	_	_	4	case	_	_
+4	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	8	obl:mod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	Charlie	Charlie	PROPN	_	_	8	nsubj	_	_
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	victime	victime	NOUN	_	Number=Sing	0	root	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	pas	pas	ADV	_	Polarity=Neg	11	advmod	_	_
+11	héros	héros	NOUN	_	Number=Sing	8	conj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Parmi	parmi	ADP	_	_	3	case	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	signataires	signataire	NOUN	_	Number=Plur	7	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	7	expl:subj	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	7	expl:comp	_	_
+7	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+8	aussi	aussi	ADV	_	_	7	advmod	_	_
+9	certains	certain	DET	_	Gender=Masc|Number=Plur|PronType=Ind	10	det	_	_
+10	auteurs	auteur	NOUN	_	Number=Plur	7	obj	_	_
+11	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	11	punct	_	_
+13	eux-mêmes	eux-mêmes	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs|Reflex=Yes	16	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	13	punct	_	_
+15	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	pu	pouvoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	10	acl:relcl	_	_
+17	être	être	AUX	_	VerbForm=Inf	18	aux:pass	_	_
+18	taxés	taxer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	16	xcomp	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	racisme	racisme	NOUN	_	Number=Sing	18	obl:arg	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Eh	eh	INTJ	_	ExtPos=INTJ	7	discourse	_	_
+2	bien	bien	ADV	_	_	1	fixed	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	expl:subj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+5	justement	justement	ADV	_	_	7	advmod	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	cas	cas	NOUN	_	_	0	root	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	Joyce	Joyce	PROPN	_	_	7	nmod	_	_
+10	Carol	Carol	PROPN	_	_	9	flat:name	_	_
+11	Haute	Haute	PROPN	_	_	9	flat:name	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	19	punct	_	_
+13	dont	dont	PRON	_	PronType=Rel	15	nmod	_	_
+14	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	15	det	_	_
+15	tweets	tweet	NOUN	_	Number=Plur	19	nsubj:pass	_	_
+16	récemment	récemment	ADV	_	_	19	advmod	_	_
+17	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	aux:tense	_	_
+18	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	19	aux:pass	_	_
+19	taxés	taxer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	9	acl:relcl	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	islamophobie	islamophobie	NOUN	_	Number=Sing	19	obl:arg	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	ExtPos=ADV	29	advmod	_	_
+2	fait	fait	NOUN	_	Number=Sing	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	1	punct	_	_
+4	pour	pour	ADP	_	_	5	case	_	_
+5	Michael	Michael	PROPN	_	_	29	obl:mod	_	_
+6	C.	C.	PROPN	_	_	5	flat:name	_	_
+7	Moynihan	Moynihan	PROPN	_	_	5	flat:name	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	10	punct	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	éditorialiste	éditorialiste	NOUN	_	Number=Sing	5	appos	_	_
+11	dont	dont	PRON	_	PronType=Rel	14	iobj	_	_
+12	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	14	nsubj	_	_
+13	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	14	iobj	_	_
+14	parlais	parler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	10	acl:relcl	_	_
+15	tout	tout	ADV	_	_	18	advmod	_	_
+16	à	à	ADP	_	_	18	case	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	heure	heure	NOUN	_	Number=Sing	14	obl:mod	_	_
+19	et	et	CCONJ	_	_	23	cc	_	_
+20	que	que	SCONJ	_	_	23	mark	_	_
+21	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	23	nsubj	_	SpaceAfter=No
+22	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	23	aux:tense	_	_
+23	interviewé	intervenir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	14	conj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	5	punct	_	_
+25	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	26	det	_	_
+26	pétition	pétition	NOUN	_	Number=Sing	29	obl:mod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	26	punct	_	_
+28	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	29	nsubj	_	_
+29	témoigne	témoigner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+30	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+31	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	glissement	glissement	NOUN	_	Number=Sing	29	obl:arg	_	_
+33	d'	de	ADP	_	_	36	case	_	SpaceAfter=No
+34	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	36	det	_	_
+35	certaine	certain	ADJ	_	Gender=Fem|Number=Sing	36	amod	_	_
+36	gauche	gauche	NOUN	_	Number=Sing	32	nmod	_	_
+37	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	36	amod	_	_
+38	qui	qui	PRON	_	PronType=Rel	47	nsubj	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	41	punct	_	_
+40	de	de	ADP	_	_	41	case	_	_
+41	68	68	NUM	_	_	47	obl:mod	_	_
+42	tard	tard	ADV	_	_	41	advmod	_	_
+43	et	et	CCONJ	_	_	44	cc	_	_
+44	anticléricale	anticlérical	ADJ	_	Gender=Fem|Number=Sing	42	conj	_	SpaceAfter=No
+45	,	,	PUNCT	_	_	41	punct	_	_
+46	serait	être	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	aux:tense	_	_
+47	devenue	devenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	36	acl:relcl	_	_
+48	particulièrement	particulièrement	ADV	_	_	49	advmod	_	_
+49	attentive	attentif	ADJ	_	Gender=Fem|Number=Sing	47	xcomp	_	_
+50	et	et	CCONJ	_	_	51	cc	_	_
+51	respectueuse	respectueux	ADJ	_	Gender=Fem|Number=Sing	49	conj	_	_
+52	de	de	ADP	_	_	54	case	_	_
+53	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	54	det	_	_
+54	religion	religion	NOUN	_	Number=Sing	49	obl:arg	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	59	punct	_	_
+56	notamment	notamment	ADV	_	_	59	advmod	_	_
+57	de	de	ADP	_	_	59	case	_	_
+58	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	59	det	_	SpaceAfter=No
+59	islam	islam	NOUN	_	Number=Sing	54	conj	_	_
+60	dans	dans	ADP	_	_	62	case	_	_
+61	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	62	det	_	_
+62	pays	pays	NOUN	_	_	47	obl:mod	_	_
+63	où	où	PRON	_	PronType=Rel	74	obl:mod	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	67	punct	_	_
+65	depuis	depuis	ADP	_	_	67	case	_	_
+66	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	67	det	_	_
+67	11	11	NUM	_	_	74	obl:mod	_	_
+68	septembre	septembre	NOUN	_	Number=Sing	67	nmod	_	SpaceAfter=No
+69	,	,	PUNCT	_	_	67	punct	_	_
+70	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	71	det	_	SpaceAfter=No
+71	islam	islam	NOUN	_	Number=Sing	74	nsubj:pass	_	_
+72	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	74	aux:pass	_	_
+73	extrêmement	extrêmement	ADV	_	_	74	advmod	_	_
+74	diabolisé	diaboliser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	62	acl:relcl	_	SpaceAfter=No
+75	.	.	PUNCT	_	_	29	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tout	tout	ADV	_	_	2	advmod	_	_
+2	simplement	simplement	ADV	_	_	5	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	_
+5	font	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	lecture	lecture	NOUN	_	Number=Sing	5	obj	_	_
+8	trop	trop	ADV	_	_	9	advmod	_	_
+9	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	13	punct	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	ces	ce	DET	_	Number=Plur|PronType=Dem	13	det	_	_
+13	événements	événement	NOUN	_	Number=Plur	7	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Écoutez	écoutre	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+2	Michael	Michael	PROPN	_	_	1	obj	_	_
+3	C.	C.	PROPN	_	_	2	flat:name	_	_
+4	Moynihan	Moynihan	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+5	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	comprends	comprendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	très	très	ADV	_	_	4	advmod	_	_
+4	bien	bien	ADV	_	_	2	advmod	_	_
+5	que	que	SCONJ	_	_	10	mark	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	islam	islam	NOUN	_	Number=Sing	10	nsubj:pass	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	aux:tense	_	_
+9	été	être	AUX	_	Number=Sing|VerbForm=Part	10	aux:pass	_	_
+10	traité	traiter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	ccomp	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	manière	manière	NOUN	_	Number=Sing	10	obl:mod	_	_
+13	très	très	ADV	_	_	14	advmod	_	_
+14	injuste	injuste	ADJ	_	Number=Sing	12	amod	_	_
+15	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	16	det	_	_
+16	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	10	obl:mod	_	_
+17	depuis	depuis	ADP	_	_	19	case	_	_
+18	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	11	11	NUM	_	NumType=Card	10	obl:mod	_	_
+20	septembre	septembre	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	plupart	plupart	NOUN	_	Number=Sing	7	nsubj	_	_
+3	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	4	det	_	_
+4	Américains	américain	NOUN	_	Number=Plur	2	nmod	_	_
+5	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	absolument	absolument	ADV	_	_	7	advmod	_	_
+7	ignorants	ignorant	ADJ	_	Gender=Masc|Number=Plur	0	root	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	islam	islam	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	16	punct	_	_
+12	qu'	que	SCONJ	_	_	16	mark	_	SpaceAfter=No
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	16	expl:subj	_	_
+14	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	16	expl:comp	_	_
+15	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	aux:tense	_	_
+16	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	7	advcl	_	_
+17	beaucoup	beaucoup	ADV	_	ExtPos=PRON	16	obj	_	_
+18	d'	de	ADP	_	_	19	case	_	SpaceAfter=No
+19	amalgame	amalgame	NOUN	_	Number=Sing	17	obl:arg	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	24	punct	_	_
+21	mais	mais	CCONJ	_	_	24	cc	_	_
+22	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	24	nsubj	_	_
+23	ne	ne	ADV	_	Polarity=Neg	24	advmod	_	_
+24	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+25	pas	pas	ADV	_	Polarity=Neg	24	advmod	_	_
+26	combattre	combattre	VERB	_	VerbForm=Inf	24	xcomp	_	_
+27	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	28	det	_	_
+28	bigoterie	bigoterie	NOUN	_	Number=Sing	26	obj	_	_
+29	et	et	CCONJ	_	_	31	cc	_	_
+30	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	31	det	_	_
+31	ignorance	ignorance	NOUN	_	Number=Sing	28	conj	_	_
+32	américaine	américain	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	_
+33	en	en	ADP	_	_	34	mark	_	_
+34	accusant	accuser	VERB	_	VerbForm=Part	26	advcl	_	_
+35	violemment	violemment	ADV	_	_	34	advmod	_	_
+36	Charlie	Charlie	PROPN	_	_	34	obj	_	_
+37	Hebdo	Hebdo	PROPN	_	_	36	flat:name	_	_
+38	et	et	CCONJ	_	_	40	cc	_	_
+39	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
+40	Pen	Pen	PROPN	_	Gender=Masc|Number=Sing	36	conj	_	_
+41	Club	Club	PROPN	_	_	40	flat:name	_	_
+42	d'	de	ADP	_	_	43	mark	_	SpaceAfter=No
+43	avoir	avoir	VERB	_	VerbForm=Inf	34	xcomp	_	_
+44	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	45	det	_	_
+45	tendances	tendance	NOUN	_	Number=Plur	43	obj	_	_
+46	racistes	raciste	ADJ	_	Number=Plur	45	amod	_	SpaceAfter=No
+47	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pv	_	SpaceAfter=No
+3	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ici	ici	ADV	_	_	3	advmod	_	_
+5	d'	de	ADP	_	_	7	case	_	SpaceAfter=No
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	gauche	gauche	NOUN	_	Number=Sing	3	obl:arg	_	_
+8	bien	bien	ADV	_	_	9	advmod	_	_
+9	pensante	pensant	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+10	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+11	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	grosse	gros	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	erreur	erreur	NOUN	_	Number=Sing	11	obj	_	_
+15	en	en	ADP	_	_	18	mark	_	_
+16	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	18	expl:pv	_	SpaceAfter=No
+17	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	18	expl:comp	_	_
+18	prenant	prendre	VERB	_	VerbForm=Part	11	advcl	_	_
+19	à	à	ADP	_	_	21	case	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	France	France	PROPN	_	Gender=Fem|Number=Sing	18	obl:arg	_	_
+22	parce	parce	ADV	_	ExtPos=SCONJ	26	mark	_	_
+23	que	que	SCONJ	_	_	22	fixed	_	_
+24	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	26	nsubj	_	SpaceAfter=No
+25	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	cop	_	_
+26	facile	facile	ADJ	_	Number=Sing	18	advcl	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	25	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	alors	alors	ADV	_	_	25	advmod	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+5	204	204	NUM	_	NumType=Card	6	nummod	_	_
+6	auteurs	auteur	NOUN	_	Number=Plur	25	nsubj	_	_
+7	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+8	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	signé	signer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	6	acl:relcl	_	_
+10	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	11	det	_	_
+11	pétition	pétition	NOUN	_	Number=Sing	9	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	16	punct	_	_
+13	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+14	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	16	cop	_	_
+15	tous	tout	DET	_	Gender=Masc|Number=Plur|PronType=Ind	16	det	_	_
+16	membres	membre	NOUN	_	Number=Plur	6	acl:relcl	_	_
+17	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	Pain	Pain	PROPN	_	Gender=Masc|Number=Sing	16	nmod	_	_
+19	Club	Club	PROPN	_	_	18	flat:name	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	16	punct	_	_
+21	n'	ne	ADV	_	Polarity=Neg	25	advmod	_	SpaceAfter=No
+22	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+23	pas	pas	ADV	_	Polarity=Neg	25	advmod	_	_
+24	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	25	obl:mod	_	_
+25	décidé	décider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+26	de	de	ADP	_	_	27	mark	_	_
+27	boycotter	boycotter	VERB	_	VerbForm=Inf	25	xcomp	_	_
+28	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	29	det	_	_
+29	dîner	dîner	NOUN	_	Number=Sing	27	obj	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	33	punct	_	_
+31	certains	certain	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	33	nsubj	_	_
+32	seront	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	33	cop	_	_
+33	présents	présent	ADJ	_	Gender=Masc|Number=Plur	25	conj	_	_
+34	et	et	CCONJ	_	_	36	cc	_	_
+35	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	36	nsubj	_	_
+36	attend	attendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	conj	_	_
+37	de	de	ADP	_	_	38	mark	_	_
+38	voir	voir	VERB	_	VerbForm=Inf	36	xcomp	_	_
+39	justement	justement	ADV	_	_	38	advmod	_	_
+40	comment	comment	ADV	_	PronType=Int	43	advmod	_	_
+41	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	43	nsubj	_	_
+42	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	43	obj	_	_
+43	conduiront	conduire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	38	ccomp	_	_
+44	quand	quand	SCONJ	_	_	46	mark	_	_
+45	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	46	nsubj	_	_
+46	remettra	remettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	43	advcl	_	_
+47	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	48	det	_	_
+48	prix	prix	NOUN	_	_	46	obj	_	_
+49	à	à	ADP	_	_	50	case	_	_
+50	Sébastien	Sébastien	PROPN	_	_	46	obl:arg	_	_
+51	Torré	Torré	PROPN	_	_	50	flat:name	_	_
+52	qui	qui	PRON	_	PronType=Rel	53	nsubj	_	_
+53	vient	venir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	50	acl:relcl	_	_
+54	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	55	obj	_	_
+55	recevoir	recevoir	VERB	_	VerbForm=Inf	53	xcomp	_	_
+56	justement	justement	ADV	_	_	55	advmod	_	_
+57	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	58	det	_	_
+58	dîner	dîner	NOUN	_	Number=Sing	55	obl:mod	_	_
+59	de	de	ADP	_	_	60	case	_	_
+60	gala	gala	NOUN	_	Number=Sing	58	nmod	_	_
+61	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	62	det	_	_
+62	Pain	Pain	PROPN	_	Gender=Masc|Number=Sing	58	appos	_	_
+63	Club	Club	PROPN	_	_	62	flat:name	_	SpaceAfter=No
+64	.	.	PUNCT	_	_	25	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Peut-être	peut-être	ADV	_	_	3	advmod	_	_
+2	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	réaction	réaction	NOUN	_	Number=Sing	0	root	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	6	det	_	_
+6	part	part	NOUN	_	Number=Sing	3	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	Mathieu	Mathieu	PROPN	_	_	3	appos	_	_
+9	Pott-Bonneville	Pott-Bonneville	PROPN	_	_	8	flat:name	_	_
+10	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	4	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	_
+4	trouve	trouver	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	obj	_	_
+6	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	advmod	_	_
+7	tout	tout	ADV	_	_	8	advmod	_	_
+8	petit	petit	ADJ	_	Gender=Masc|Number=Sing	6	fixed	_	_
+9	peu	peu	NOUN	_	_	6	fixed	_	_
+10	problématique	problématique	ADJ	_	Number=Sing	4	xcomp	_	_
+11	de	de	ADP	_	_	12	mark	_	_
+12	rabattre	rabattre	VERB	_	VerbForm=Inf	10	advcl	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	problème	problème	NOUN	_	Number=Sing	12	obj	_	_
+15	sur	sur	ADP	_	_	17	case	_	_
+16	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	fait	fait	NOUN	_	Number=Sing	12	obl:mod	_	_
+18	que	que	SCONJ	_	_	23	mark	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	Américains	américain	NOUN	_	Number=Plur	23	nsubj:pass	_	_
+21	seraient	être	AUX	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux:pass	_	_
+22	mal	mal	ADV	_	_	23	advmod	_	_
+23	informés	informer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	acl	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	31	punct	_	_
+25	parce	parce	ADV	_	ExtPos=SCONJ	31	mark	_	_
+26	que	que	SCONJ	_	_	25	fixed	_	_
+27	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	31	nsubj	_	_
+28	ne	ne	ADV	_	Polarity=Neg	31	advmod	_	_
+29	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	31	cop	_	_
+30	pas	pas	ADV	_	Polarity=Neg	31	advmod	_	_
+31	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	4	advcl	_	_
+32	que	que	SCONJ	_	_	38	mark	_	_
+33	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	30	obj	_	_
+34	qui	qui	PRON	_	PronType=Rel	38	nsubj:pass	_	_
+35	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	38	aux:pass	_	_
+36	très	très	ADV	_	_	37	advmod	_	_
+37	bien	bien	ADV	_	_	38	advmod	_	_
+38	informés	informer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	33	acl:relcl	_	_
+39	soyons	être	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	38	xcomp	_	_
+40	moins	moins	ADV	_	_	42	advmod	_	_
+41	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	42	case	_	_
+42	rouet	rouet	NOUN	_	Number=Sing	39	obl:arg	_	_
+43	dans	dans	ADP	_	_	45	case	_	_
+44	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	45	det	_	_
+45	histoire	histoire	NOUN	_	Number=Sing	42	nmod	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-50
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	crois	croire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	6	mark	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+6	Scott	Scott	PROPN	_	_	2	ccomp	_	_
+7	Federer	Federer	PROPN	_	_	6	flat:name	_	_
+8	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+9	disait	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	6	advcl:cleft	_	_
+10	que	que	SCONJ	_	_	22	mark	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	marque	marque	NOUN	_	Number=Sing	22	dislocated	_	_
+13	d'	de	ADP	_	_	16	case	_	SpaceAfter=No
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+15	grand	grand	ADJ	_	Gender=Masc|Number=Sing	16	amod	_	_
+16	esprit	esprit	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	12	punct	_	_
+18	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	22	nsubj:outer	_	SpaceAfter=No
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
+20	qu'	que	SCONJ	_	_	22	mark	_	SpaceAfter=No
+21	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	22	nsubj	_	_
+22	devraient	devoir	VERB	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	9	ccomp	_	_
+23	pouvoir	pouvoir	VERB	_	VerbForm=Inf	22	xcomp	_	_
+24	penser	penser	VERB	_	VerbForm=Inf	23	xcomp	_	_
+25	deux	deux	NUM	_	_	26	nummod	_	_
+26	choses	chose	NOUN	_	Number=Plur	24	obj	_	_
+27	contradictoires	contradictoire	ADJ	_	Number=Plur	26	amod	_	_
+28	sans	sans	ADP	_	_	29	mark	_	_
+29	cesser	cesser	VERB	_	VerbForm=Inf	24	advcl	_	_
+30	de	de	ADP	_	_	31	mark	_	_
+31	fonctionner	fonctionner	VERB	_	VerbForm=Inf	29	xcomp	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-51
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	crois	croire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	5	mark	_	_
+4	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	5	nsubj	_	_
+5	sommes	être	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+6	très	très	ADV	_	_	7	advmod	_	_
+7	exactement	exactement	ADV	_	_	5	advmod	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	10	det	_	_
+10	difficulté	difficulté	NOUN	_	Number=Sing	5	obl:arg	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	15	punct	_	_
+12	et	et	CCONJ	_	_	15	cc	_	_
+13	depuis	depuis	ADP	_	_	15	case	_	_
+14	plusieurs	plusieurs	DET	_	Number=Plur|PronType=Ind	15	det	_	_
+15	mois	mois	NOUN	_	_	10	conj	_	_
+16	maintenant	maintenant	ADV	_	_	15	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	15	punct	_	_
+18	d'	de	ADP	_	_	19	mark	_	SpaceAfter=No
+19	avoir	avoir	VERB	_	VerbForm=Inf	5	conj	_	_
+20	à	à	ADP	_	_	21	mark	_	_
+21	affirmer	affirmer	VERB	_	VerbForm=Inf	19	xcomp	_	_
+22	avec	avec	ADP	_	_	25	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+24	même	même	ADJ	_	Number=Sing	25	amod	_	_
+25	force	force	NOUN	_	Number=Sing	21	obl:mod	_	_
+26	et	et	CCONJ	_	_	29	cc	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+28	même	même	ADJ	_	Number=Sing	29	amod	_	_
+29	inquiétude	inquiétude	NOUN	_	Number=Sing	25	conj	_	_
+30	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	SpaceAfter=No
+31	absolue	absolu	ADJ	_	Gender=Fem|Number=Sing	32	amod	_	_
+32	défense	défense	NOUN	_	Number=Sing	21	obj	_	_
+33	de	de	ADP	_	_	35	case	_	_
+34	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	35	det	_	_
+35	liberté	liberté	NOUN	_	Number=Sing	32	nmod	_	_
+36	d'	de	ADP	_	_	37	case	_	SpaceAfter=No
+37	expression	expression	NOUN	_	Number=Sing	35	nmod	_	_
+38	et	et	CCONJ	_	_	40	cc	_	_
+39	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
+40	caractère	caractère	NOUN	_	Number=Sing	32	conj	_	_
+41	absolument	absolument	ADV	_	_	42	advmod	_	_
+42	intolérable	intolérable	ADJ	_	Number=Sing	40	amod	_	_
+43	de	de	ADP	_	_	44	case	_	_
+44	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	40	nmod	_	_
+45	qui	qui	PRON	_	PronType=Rel	48	nsubj	_	_
+46	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	48	expl:pv	_	SpaceAfter=No
+47	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	48	aux:tense	_	_
+48	produit	produire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	44	acl:relcl	_	_
+49	et	et	CCONJ	_	_	51	cc	_	_
+50	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	51	det	_	_
+51	caractère	caractère	NOUN	_	Number=Sing	32	conj	_	_
+52	problématique	problématique	ADJ	_	Number=Sing	51	amod	_	_
+53	qui	qui	PRON	_	PronType=Rel	56	nsubj:pass	_	_
+54	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	56	aux:tense	_	_
+55	été	être	AUX	_	VerbForm=Part	56	aux:pass	_	_
+56	posé	poser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	51	acl:relcl	_	_
+57	avant	avant	ADP	_	_	59	case	_	_
+58	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	59	det	_	_
+59	événements	événement	NOUN	_	Number=Plur	56	obl:mod	_	_
+60	à	à	ADP	_	_	62	case	_	_
+61	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	62	det	_	SpaceAfter=No
+62	encontre	encontre	NOUN	_	Number=Sing	59	nmod	_	_
+63	d'	de	ADP	_	_	66	case	_	SpaceAfter=No
+64	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	66	det	_	_
+65	certaine	certain	ADJ	_	Gender=Fem|Number=Sing	66	amod	_	_
+66	politique	politique	NOUN	_	Number=Sing	62	nmod	_	_
+67	éditoriale	éditorial	ADJ	_	Gender=Fem|Number=Sing	66	amod	_	_
+68	de	de	ADP	_	_	69	case	_	_
+69	Charlie	Charlie	PROPN	_	_	66	nmod	_	_
+70	Hebdo	Hebdo	PROPN	_	_	69	flat:name	_	_
+71	qui	qui	PRON	_	PronType=Rel	83	nsubj	_	SpaceAfter=No
+72	,	,	PUNCT	_	_	71	punct	_	_
+73	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	83	dislocated	_	SpaceAfter=No
+74	,	,	PUNCT	_	_	73	punct	_	_
+75	à	à	ADP	_	_	77	case	_	_
+76	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	77	det	_	SpaceAfter=No
+77	époque	époque	NOUN	_	Number=Sing	83	obl:mod	_	SpaceAfter=No
+78	,	,	PUNCT	_	_	79	punct	_	_
+79	avant	avant	ADV	_	_	83	advmod	_	SpaceAfter=No
+80	,	,	PUNCT	_	_	79	punct	_	_
+81	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	83	iobj	_	SpaceAfter=No
+82	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	83	aux:tense	_	_
+83	posé	poser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	66	acl:relcl	_	_
+84	problème	problème	NOUN	_	Number=Sing	83	obj:lvc	_	SpaceAfter=No
+85	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-52
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	A	à	ADP	_	_	5	case	_	_
+2	tout	tout	ADV	_	_	5	advmod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	suite	suite	NOUN	_	Number=Sing	2	fixed	_	_
+5	Zoé	Zoé	PROPN	_	_	10	dislocated	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	et	et	CCONJ	_	_	10	cc	_	_
+8	bien	bien	ADV	_	_	7	fixed	_	_
+9	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+10	passe	passer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	bref	bref	NOUN	_	Number=Sing	10	obl:arg	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-53
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	3	nsubj	_	_
+3	ouvre	ouvrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	avec	avec	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	attribution	attribution	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	prix	prix	NOUN	_	_	6	nmod	_	_
+9	Goncourt	Goncourt	PROPN	_	_	8	appos	_	_
+10	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	premier	premier	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
+12	roman	roman	NOUN	_	Number=Sing	8	appos	_	_
+13	à	à	ADP	_	_	14	case	_	_
+14	Kamel	Kamel	PROPN	_	_	8	nmod	_	_
+15	Daoud	Daoud	PROPN	_	_	14	flat:name	_	_
+16	pour	pour	ADP	_	_	18	case	_	_
+17	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	18	det	_	_
+18	roman	roman	NOUN	_	Number=Sing	3	obl:mod	_	_
+19	"	"	PUNCT	_	_	20	punct	_	_
+20	Marceaux	Marceaux	PROPN	_	_	18	appos	_	_
+21	contre	contre	ADP	_	_	22	case	_	_
+22	enquête	enquête	NOUN	_	Number=Sing	20	nmod	_	_
+23	"	"	PUNCT	_	_	20	punct	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	25	punct	_	_
+25	sorte	sorte	NOUN	_	Number=Sing	18	appos	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	réponse	réponse	NOUN	_	Number=Sing	25	nmod	_	_
+28	de	de	ADP	_	_	29	case	_	_
+29	continuation	continuation	NOUN	_	Number=Sing	27	nmod	_	_
+30	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	roman	roman	NOUN	_	Number=Sing	29	nmod	_	_
+32	d'	de	ADP	_	_	33	case	_	SpaceAfter=No
+33	Albert	Albert	PROPN	_	_	31	nmod	_	_
+34	Camus	Camus	PROPN	_	_	33	flat:name	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	38	punct	_	_
+36	"	"	PUNCT	_	_	38	punct	_	_
+37	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	38	det	_	SpaceAfter=No
+38	étranger	étranger	NOUN	_	Number=Sing	31	appos	_	_
+39	"	"	PUNCT	_	_	38	punct	_	SpaceAfter=No
+40	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-54
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	nsubj	_	_
+2	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	cop	_	_
+3	favori	favori	ADJ	_	Gender=Masc|Number=Sing	0	root	_	_
+4	à	à	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	antenne	antenne	NOUN	_	Number=Sing	3	obl:mod	_	_
+7	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	dans	dans	ADP	_	_	11	case	_	_
+9	bien	bien	ADV	_	ExtPos=PRON	11	amod	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	prix	prix	NOUN	_	_	3	obl:mod	_	_
+12	et	et	CCONJ	_	_	15	cc	_	_
+13	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	15	nsubj	_	_
+14	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	aux:tense	_	_
+15	passé	passer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	conj	_	_
+16	justement	justement	ADV	_	_	15	advmod	_	_
+17	à	à	ADP	_	ExtPos=ADV	15	obl:arg	_	_
+18	côté	côté	NOUN	_	Number=Sing	17	fixed	_	_
+19	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	Goncourt	Goncourt	PROPN	_	Number=Sing	17	obl:arg	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-55
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Régis	Régis	PROPN	_	_	11	nsubj	_	_
+2	Debré	Debré	PROPN	_	_	1	flat:name	_	_
+3	lundi	lundi	NOUN	_	Number=Sing	1	nmod	_	_
+4	juré	juré	NOUN	_	Number=Sing	1	appos	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	prix	prix	NOUN	_	_	4	nmod	_	_
+7	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	11	obj	_	SpaceAfter=No
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+9	d'	de	ADP	_	ExtPos=ADV	11	advmod	_	SpaceAfter=No
+10	ailleurs	ailleurs	ADV	_	_	9	fixed	_	_
+11	évoqué	évoquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+12	en	en	ADP	_	_	13	mark	_	_
+13	annonçant	annoncer	VERB	_	VerbForm=Part	11	advcl	_	_
+14	"	"	PUNCT	_	_	17	punct	_	_
+15	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	17	nsubj	_	SpaceAfter=No
+16	aurais	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	aimé	aimer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	13	ccomp	_	_
+18	que	que	SCONJ	_	_	21	mark	_	_
+19	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	21	nsubj	_	_
+20	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	21	iobj	_	_
+21	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	ccomp	_	_
+22	plus	plus	ADV	_	_	23	advmod	_	_
+23	tôt	tôt	ADV	_	_	21	advmod	_	_
+24	"	"	PUNCT	_	_	17	punct	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-56
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	D'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	3	det	_	SpaceAfter=No
+2	autres	autre	ADJ	_	Number=Plur	3	amod	_	_
+3	prix	prix	NOUN	_	_	0	root	_	_
+4	encore	encore	ADV	_	_	3	advmod	_	_
+5	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-57
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	10	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	Patrice	Patrice	PROPN	_	_	10	nsubj:pass	_	_
+4	Franceschini	Franceschini	PROPN	_	_	3	flat:name	_	_
+5	et	et	CCONJ	_	_	6	cc	_	_
+6	William	William	PROPN	_	_	3	conj	_	_
+7	Cleese	Cleese	PROPN	_	_	6	flat:name	_	_
+8	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	aux:pass	_	_
+9	aussi	aussi	ADV	_	_	10	advmod	_	_
+10	recompensés	recompenser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	17	punct	_	_
+12	puisque	puisque	SCONJ	_	_	17	mark	_	_
+13	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	expl:subj	_	SpaceAfter=No
+14	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	cop	_	_
+15	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+16	première	premier	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	_
+17	fois	fois	NOUN	_	_	10	advcl	_	_
+18	que	que	SCONJ	_	_	29	mark	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	22	det	_	_
+20	trois	trois	NUM	_	_	22	nummod	_	_
+21	petits	petit	ADJ	_	Gender=Masc|Number=Plur	22	amod	_	_
+22	Goncourt	Goncourt	PROPN	_	Number=Plur	29	nsubj:pass	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	dix	dix	NUM	_	_	26	nummod	_	_
+25	petits	petit	ADJ	_	Gender=Masc|Number=Plur	26	amod	_	_
+26	Goncourt	Goncourt	PROPN	_	Number=Plur	22	appos	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	26	punct	_	_
+28	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	29	aux:pass	_	_
+29	remis	remettre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	17	advcl:cleft	_	_
+30	en	en	ADP	_	_	32	case	_	_
+31	même	même	ADJ	_	Number=Sing	32	amod	_	_
+32	temps	temps	NOUN	_	_	29	obl:mod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	38	punct	_	_
+34	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	38	nsubj	_	_
+35	de	de	ADP	_	_	37	case	_	_
+36	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	37	det	_	_
+37	Nouvelle	Nouvelle	PROPN	_	Gender=Fem|Number=Sing	34	nmod	_	_
+38	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	conj	_	_
+39	donc	donc	ADV	_	_	38	advmod	_	_
+40	à	à	ADP	_	_	41	case	_	_
+41	Patrice	Patrice	PROPN	_	_	38	obl:arg	_	_
+42	Franceschini	Franceschini	PROPN	_	_	41	flat:name	_	_
+43	pour	pour	ADP	_	_	45	case	_	_
+44	première	premier	ADJ	_	Gender=Fem|Number=Sing	45	amod	_	_
+45	personne	personne	NOUN	_	Number=Sing	38	obl:mod	_	_
+46	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	singulier	singulier	NOUN	_	Number=Sing	38	obl:mod	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	50	punct	_	_
+49	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	50	det	_	_
+50	nouvelle	nouvelle	NOUN	_	Number=Sing	38	parataxis	_	_
+51	parue	paraître	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	50	acl	_	_
+52	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	53	det	_	_
+53	éditions	édition	NOUN	_	Number=Plur	51	obl:mod	_	_
+54	Point	Point	PROPN	_	_	53	appos	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	57	punct	_	_
+56	et	et	CCONJ	_	_	57	cc	_	_
+57	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	50	conj	_	_
+58	de	de	ADP	_	_	60	case	_	_
+59	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	60	det	_	_
+60	poésie	poésie	NOUN	_	Number=Sing	57	nmod	_	_
+61	à	à	ADP	_	_	63	case	_	_
+62	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	63	det	_	SpaceAfter=No
+63	œuvre	œuvre	NOUN	_	Number=Sing	57	nmod	_	_
+64	de	de	ADP	_	_	65	case	_	_
+65	William	William	PROPN	_	_	63	nmod	_	_
+66	Cleese	Cleese	PROPN	_	_	65	flat:name	_	SpaceAfter=No
+67	,	,	PUNCT	_	_	68	punct	_	_
+68	poète	poète	NOUN	_	Number=Sing	65	appos	_	_
+69	qui	qui	PRON	_	PronType=Rel	71	nsubj	_	_
+70	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	71	expl:pv	_	_
+71	réclame	réclamer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	68	acl:relcl	_	_
+72	autant	autant	ADV	_	ExtPos=PRON	71	advmod	_	_
+73	de	de	ADP	_	_	74	case	_	_
+74	François	François	PROPN	_	_	72	obl:arg	_	_
+75	Villon	Villon	PROPN	_	_	74	flat:name	_	_
+76	que	que	SCONJ	_	_	78	mark	_	_
+77	de	de	ADP	_	_	78	case	_	_
+78	Baudelaire	Baudelaire	PROPN	_	_	72	ccomp	_	SpaceAfter=No
+79	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-58
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	SNCF	SNCF	PROPN	_	Gender=Fem|Number=Sing	3	nsubj	_	_
+3	offre	offrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	16	16	NUM	_	_	5	nummod	_	_
+5	espaces	espace	NOUN	_	Number=Plur	3	obj	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	artistes	artiste	NOUN	_	Number=Plur	3	obl:arg	_	_
+9	en	en	ADP	_	_	10	case	_	_
+10	résidence	résidence	NOUN	_	Number=Sing	3	obl:mod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-59
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	Compagnie	compagnie	NOUN	_	Number=Sing	6	nsubj	_	_
+3	ferroviaire	ferroviaire	ADJ	_	Number=Sing	2	amod	_	_
+4	française	français	ADJ	_	Gender=Fem|Number=Sing	2	amod	_	_
+5	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	sélectionné	sélectionner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	16	16	NUM	_	_	8	nummod	_	_
+8	bâtiments	bâtiment	NOUN	_	Number=Plur	6	obj	_	_
+9	et	et	CCONJ	_	_	10	cc	_	_
+10	jardins	jardin	NOUN	_	Number=Plur	8	conj	_	_
+11	qu'	que	PRON	_	PronType=Rel	13	obj	_	SpaceAfter=No
+12	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	13	nsubj	_	_
+13	possède	posséder	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+14	mais	mais	CCONJ	_	_	18	cc	_	_
+15	qui	qui	PRON	_	PronType=Rel	18	nsubj:pass	_	_
+16	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:pass	_	_
+17	totalement	totalement	ADV	_	_	18	advmod	_	_
+18	inutilisés	inutiliser	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	13	conj	_	_
+19	pour	pour	ADP	_	_	21	case	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	moment	moment	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-60
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	2	nsubj	_	_
+2	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	être	être	AUX	_	VerbForm=Inf	4	aux:pass	_	_
+4	mis	mettre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Pass	2	xcomp	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	disposition	disposition	NOUN	_	Number=Sing	4	obl:arg	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	projets	projet	NOUN	_	Number=Plur	6	nmod	_	_
+9	culturels	culturel	ADJ	_	Gender=Masc|Number=Plur	8	amod	_	_
+10	et	et	CCONJ	_	_	11	cc	_	_
+11	artistiques	artistique	ADJ	_	Number=Plur	9	conj	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+14	durer	durer	VERB	_	VerbForm=Inf	13	xcomp	_	_
+15	certains	certain	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	14	obl:mod	_	_
+16	quelques	quelque	DET	_	Number=Plur|PronType=Ind	17	det	_	_
+17	heures	heure	NOUN	_	Number=Plur	14	obj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	certains	certain	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	20	obl:mod	_	_
+20	plus	plus	ADV	_	ExtPos=PRON	14	obl:mod	_	_
+21	de	de	ADP	_	_	23	case	_	_
+22	6	6	NUM	_	_	23	nummod	_	_
+23	mois	mois	NOUN	_	_	20	obl:arg	_	SpaceAfter=No
+24	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-61
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Si	si	SCONJ	_	_	4	mark	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	4	nsubj:pass	_	_
+3	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	aux:pass	_	_
+4	tenté	tenter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	sachant	savoir	VERB	_	VerbForm=Part	4	advcl	_	_
+7	qu'	que	SCONJ	_	_	17	mark	_	SpaceAfter=No
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	appel	appel	NOUN	_	Number=Sing	17	nsubj:pass	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	manifestation	manifestation	NOUN	_	Number=Sing	9	nmod	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	intérêt	intérêt	NOUN	_	Number=Sing	12	nmod	_	_
+15	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+16	été	être	AUX	_	VerbForm=Part	17	aux:pass	_	_
+17	lancé	lancer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	ccomp	_	_
+18	aujourd'hui	aujourd'hui	ADV	_	_	17	advmod	_	_
+19	et	et	CCONJ	_	_	25	cc	_	_
+20	que	que	SCONJ	_	_	25	mark	_	_
+21	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	23	det	_	_
+22	heureux	heureux	ADJ	_	Gender=Masc	23	amod	_	_
+23	élus	élu	NOUN	_	Number=Plur	25	nsubj:pass	_	_
+24	seront	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	25	aux:pass	_	_
+25	annoncés	annoncer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	conj	_	_
+26	début	début	NOUN	_	Number=Sing	25	obl:mod	_	_
+27	décembre	décembre	NOUN	_	Number=Sing	26	nmod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-62
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	3	cc	_	_
+2	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	3	det	_	_
+3	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	0	root	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	9	punct	_	_
+5	parce	parce	ADV	_	ExtPos=SCONJ	9	mark	_	_
+6	qu'	que	SCONJ	_	_	5	fixed	_	SpaceAfter=No
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+8	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	10	nmod	_	_
+9	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	acl	_	_
+10	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	9	obj	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-63
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+3	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+4	petite	petit	ADJ	_	Gender=Fem|Number=Sing	5	amod	_	_
+5	histoire	histoire	NOUN	_	Number=Sing	0	root	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	journalisme	journalisme	NOUN	_	Number=Sing	5	nmod	_	_
+8	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+9	n'	ne	ADV	_	Polarity=Neg	10	advmod	_	SpaceAfter=No
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+11	peur	peur	NOUN	_	Number=Sing	10	obj:lvc	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	11	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	là	là	ADV	_	_	10	advmod	_	_
+16	encore	encore	ADV	_	_	15	advmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	21	punct	_	_
+18	alors	alors	ADV	_	_	21	cc	_	_
+19	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	21	nsubj	_	_
+20	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	21	iobj	_	_
+21	pose	poser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	parataxis	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	question	question	NOUN	_	Number=Sing	21	obj	_	_
+24	de	de	ADP	_	_	26	case	_	_
+25	bon	bon	ADJ	_	Gender=Masc|Number=Sing	26	amod	_	_
+26	goût	goût	NOUN	_	Number=Sing	23	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	30	punct	_	_
+28	de	de	ADP	_	_	30	case	_	_
+29	mauvais	mauvais	ADJ	_	Gender=Masc	30	amod	_	_
+30	goût	goût	NOUN	_	Number=Sing	26	conj	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	33	punct	_	_
+32	de	de	ADP	_	_	33	case	_	_
+33	courage	courage	NOUN	_	Number=Sing	26	conj	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	40	punct	_	_
+35	mais	mais	CCONJ	_	_	40	cc	_	_
+36	aussi	aussi	ADV	_	_	38	advmod	_	_
+37	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	38	det	_	_
+38	fois	fois	NOUN	_	_	40	orphan	_	_
+39	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	40	det	_	_
+40	côté	côté	NOUN	_	Number=Sing	23	conj	_	_
+41	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	42	det	_	_
+42	journalistes	journaliste	NOUN	_	Number=Plur	40	nmod	_	_
+43	et	et	CCONJ	_	_	46	cc	_	_
+44	surtout	surtout	ADV	_	_	46	advmod	_	_
+45	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
+46	côté	côté	NOUN	_	Number=Sing	40	conj	_	_
+47	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	48	det	_	_
+48	lecteurs	lecteur	NOUN	_	Number=Plur	46	nmod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	54	punct	_	_
+50	puisque	puisque	SCONJ	_	_	54	mark	_	_
+51	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	54	expl:subj	_	SpaceAfter=No
+52	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	cop	_	_
+53	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	54	det	_	SpaceAfter=No
+54	histoire	histoire	NOUN	_	Number=Sing	21	advcl	_	_
+55	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	56	det	_	_
+56	trimestriel	trimestriel	NOUN	_	Number=Sing	54	nmod	_	_
+57	vangardiste	vangardiste	ADJ	_	Gender=Masc|Number=Sing	56	amod	_	SpaceAfter=No
+58	,	,	PUNCT	_	_	60	punct	_	_
+59	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	60	det	_	_
+60	trimestriel	trimestriel	NOUN	_	Number=Sing	56	appos	_	_
+61	autrichien	autrichien	ADJ	_	Gender=Masc|Number=Sing	60	amod	_	_
+62	qui	qui	PRON	_	PronType=Rel	65	nsubj	_	_
+63	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	65	cop	_	_
+64	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	65	det	_	_
+65	bilingue	bilingue	NOUN	_	Number=Sing	60	acl:relcl	_	_
+66	allemand-anglais	allemand-anglais	ADJ	_	Gender=Masc|Number=Sing	65	amod	_	SpaceAfter=No
+67	,	,	PUNCT	_	_	70	punct	_	_
+68	qui	qui	PRON	_	PronType=Rel	70	nsubj	_	_
+69	n'	ne	ADV	_	Polarity=Neg	70	advmod	_	SpaceAfter=No
+70	existe	exister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	65	acl:relcl	_	_
+71	normalement	normalement	ADV	_	_	70	advmod	_	_
+72	qu'	que	ADV	_	Polarity=Neg	74	advmod	_	SpaceAfter=No
+73	en	en	ADP	_	_	74	case	_	_
+74	éducation	éducation	NOUN	_	Number=Sing	70	obl:mod	_	_
+75	numérique	numérique	ADJ	_	Number=Sing	74	amod	_	SpaceAfter=No
+76	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-64
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	9	cc	_	_
+2	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	3	det	_	_
+3	fois	fois	NOUN	_	_	9	obl:mod	_	SpaceAfter=No
+4	-ci	ci	ADV	_	_	3	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	journal	journal	NOUN	_	Number=Sing	9	nsubj	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	décidé	décider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	de	de	ADP	_	_	11	mark	_	_
+11	faire	faire	VERB	_	VerbForm=Inf	9	xcomp	_	_
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+13	petite	petit	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+14	exception	exception	NOUN	_	Number=Sing	11	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+17	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	conj	_	_
+18	paraître	paraître	VERB	_	VerbForm=Inf	17	xcomp	_	_
+19	en	en	ADP	_	_	20	case	_	_
+20	papier	papier	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	27	punct	_	_
+22	pas	pas	ADV	_	Polarity=Neg	27	advmod	_	_
+23	sous	sous	ADP	_	_	27	case	_	_
+24	n'	ne	ADV	_	ExtPos=PRON|Polarity=Neg	27	det	_	SpaceAfter=No
+25	importe	importer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	fixed	_	_
+26	quelle	quel	DET	_	Gender=Fem|Number=Sing|PronType=Int	24	fixed	_	_
+27	forme	forme	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	35	punct	_	_
+29	alors	alors	ADV	_	_	35	cc	_	_
+30	en	en	ADP	_	ExtPos=ADV	35	discourse	_	_
+31	fait	fait	NOUN	_	Number=Sing	30	fixed	_	_
+32	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	35	nsubj	_	SpaceAfter=No
+33	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	35	cop	_	_
+34	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	numéro	numéro	NOUN	_	Number=Sing	9	parataxis	_	_
+36	qui	qui	PRON	_	PronType=Rel	38	nsubj:pass	_	_
+37	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	38	aux:pass	_	_
+38	dédié	dédier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	35	acl:relcl	_	_
+39	à	à	ADP	_	_	41	case	_	_
+40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+41	question	question	NOUN	_	Number=Sing	38	obl:arg	_	_
+42	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
+43	sida	sida	NOUN	_	Number=Sing	41	nmod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	46	punct	_	_
+45	au	au	ADP	_	_	46	case	_	_
+46	héros	héros	NOUN	_	Number=Sing	41	nmod	_	_
+47	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	48	det	_	_
+48	sida	sida	NOUN	_	Number=Sing	46	nmod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	51	punct	_	_
+50	qui	qui	PRON	_	PronType=Rel	51	nsubj	_	_
+51	évoque	évoquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	48	acl:relcl	_	_
+52	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	53	det	_	_
+53	progrès	progrès	NOUN	_	_	51	obj	_	_
+54	qui	qui	PRON	_	PronType=Rel	57	nsubj:pass	_	_
+55	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	57	aux:tense	_	_
+56	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	57	aux:pass	_	_
+57	faits	faire	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	53	acl:relcl	_	_
+58	en	en	ADP	_	_	59	case	_	_
+59	matière	matière	NOUN	_	Number=Sing	57	obl:mod	_	_
+60	de	de	ADP	_	_	61	mark	_	_
+61	soigner	soigner	VERB	_	VerbForm=Inf	59	acl	_	SpaceAfter=No
+62	,	,	PUNCT	_	_	65	punct	_	_
+63	enfin	enfin	ADV	_	_	65	advmod	_	_
+64	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	65	det	_	_
+65	fait	fait	NOUN	_	Number=Sing	53	conj	_	_
+66	de	de	ADP	_	_	67	mark	_	_
+67	soigner	soigner	VERB	_	VerbForm=Inf	65	acl	_	_
+68	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	69	det	_	_
+69	maladie	maladie	NOUN	_	Number=Sing	67	obj	_	SpaceAfter=No
+70	,	,	PUNCT	_	_	74	punct	_	_
+71	mais	mais	CCONJ	_	_	74	cc	_	_
+72	surtout	surtout	ADV	_	_	74	advmod	_	_
+73	qui	qui	PRON	_	PronType=Rel	74	nsubj	_	_
+74	évoque	évoquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	67	conj	_	_
+75	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	76	det	_	_
+76	regard	regard	NOUN	_	Number=Sing	74	obj	_	_
+77	de	de	ADP	_	_	79	case	_	_
+78	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	79	det	_	_
+79	société	société	NOUN	_	Number=Sing	76	nmod	_	_
+80	sur	sur	ADP	_	_	82	case	_	_
+81	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	82	det	_	_
+82	séropositifs	séropositif	NOUN	_	Number=Plur	76	nmod	_	_
+83	et	et	CCONJ	_	_	85	cc	_	_
+84	qui	qui	PRON	_	PronType=Rel	85	nsubj	_	_
+85	dresse	dresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	74	conj	_	_
+86	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	87	det	_	_
+87	constat	constat	NOUN	_	Number=Sing	85	obj	_	_
+88	très	très	ADV	_	_	89	advmod	_	_
+89	alarmant	alarmant	ADJ	_	Gender=Masc|Number=Sing	87	amod	_	SpaceAfter=No
+90	,	,	PUNCT	_	_	96	punct	_	_
+91	car	car	CCONJ	_	_	96	cc	_	_
+92	encore	encore	ADV	_	_	93	advmod	_	_
+93	aujourd'hui	aujourd'hui	ADV	_	_	96	advmod	_	_
+94	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	95	det	_	_
+95	malades	malade	NOUN	_	Number=Plur	96	nsubj	_	_
+96	font	faire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	85	conj	_	_
+97	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	98	det	_	SpaceAfter=No
+98	objet	objet	NOUN	_	Number=Sing	96	obj	_	_
+99	d'	de	ADP	_	_	102	case	_	SpaceAfter=No
+100	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	102	det	_	_
+101	grande	grand	ADJ	_	Gender=Fem|Number=Sing	102	amod	_	_
+102	stigmatisation	stigmatisation	NOUN	_	Number=Sing	98	nmod	_	SpaceAfter=No
+103	,	,	PUNCT	_	_	109	punct	_	_
+104	en	en	ADP	_	_	106	case	_	_
+105	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	106	det	_	_
+106	cas	cas	NOUN	_	_	109	nmod	_	_
+107	dans	dans	ADP	_	_	109	case	_	_
+108	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	109	det	_	_
+109	pays	pays	NOUN	_	_	102	nmod	_	_
+110	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	111	case	_	_
+111	Nord	nord	NOUN	_	Number=Sing	109	nmod	_	SpaceAfter=No
+112	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-65
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	pour	pour	ADP	_	_	3	mark	_	_
+3	dénoncer	dénoncer	VERB	_	VerbForm=Inf	9	advcl	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	obj	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	trimestriel	trimestriel	NOUN	_	Number=Sing	9	nsubj	_	_
+8	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	décidé	décider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+10	donc	donc	ADV	_	_	9	advmod	_	_
+11	de	de	ADP	_	_	13	mark	_	_
+12	faire	faire	AUX	_	VerbForm=Inf	13	aux:caus	_	_
+13	paraître	paraître	VERB	_	VerbForm=Inf	9	xcomp	_	_
+14	en	en	ADP	_	_	15	mark	_	_
+15	imprimé	imprimer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	13	advcl	_	_
+16	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	17	det	_	_
+17	journal	journal	NOUN	_	Number=Sing	13	obj:agent	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	32	punct	_	_
+19	sauf	sauf	CCONJ	_	_	32	cc	_	_
+20	que	que	SCONJ	_	_	32	mark	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	encre	encre	NOUN	_	Number=Sing	32	nsubj:pass	_	_
+23	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	_
+24	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+25	servi	servir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	22	acl:relcl	_	_
+26	à	à	ADP	_	_	27	mark	_	_
+27	imprimer	imprimer	VERB	_	VerbForm=Inf	25	xcomp	_	_
+28	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	29	det	_	_
+29	journaux	journal	NOUN	_	Number=Plur	27	obj	_	_
+30	aura	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	32	aux:tense	_	_
+31	été	être	AUX	_	VerbForm=Part	32	aux:pass	_	_
+32	mélangé	mélanger	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	9	conj	_	_
+33	avec	avec	ADP	_	_	35	case	_	_
+34	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	35	det	_	_
+35	sang	sang	NOUN	_	Number=Sing	32	obl:arg	_	_
+36	de	de	ADP	_	_	38	case	_	_
+37	trois	trois	NUM	_	NumType=Card	38	nummod	_	_
+38	personnes	personne	NOUN	_	Number=Plur	35	nmod	_	_
+39	séropositives	séropositif	ADJ	_	Gender=Fem|Number=Plur	38	amod	_	SpaceAfter=No
+40	,	,	PUNCT	_	_	55	punct	_	_
+41	c'est-à-dire	c'est-à-dire	CCONJ	_	ExtPos=CCONJ	55	cc	_	_
+42	que	que	SCONJ	_	_	41	fixed	_	_
+43	quand	quand	SCONJ	_	_	46	mark	_	_
+44	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	46	nsubj	_	_
+45	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	46	obj	_	_
+46	touchez	toucher	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	50	advcl	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	46	punct	_	_
+48	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	50	expl:subj	_	_
+49	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	50	expl:comp	_	_
+50	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	55	advcl	_	_
+51	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	50	obj	_	SpaceAfter=No
+52	,	,	PUNCT	_	_	50	punct	_	_
+53	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	54	det	_	_
+54	couverture	couverture	NOUN	_	Number=Sing	55	nsubj	_	_
+55	rend	rendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	conj	_	_
+56	hommage	hommage	NOUN	_	Number=Sing	55	obj:lvc	_	_
+57	aux	aux	ADP	_	_	58	case	_	_
+58	HIV	HIV	PROPN	_	_	55	obl:arg	_	_
+59	heroes	heroe	NOUN	_	Number=Plur	58	flat:name	_	SpaceAfter=No
+60	,	,	PUNCT	_	_	79	punct	_	_
+61	donc	donc	ADV	_	_	63	cc	_	_
+62	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	63	det	_	_
+63	héros	héros	NOUN	_	Number=Plur	58	appos	_	_
+64	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	65	det	_	_
+65	HIV	HIV	PROPN	_	Gender=Masc|Number=Sing	63	nmod	_	_
+66	qui	qui	PRON	_	PronType=Rel	68	nsubj	_	_
+67	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	68	aux:tense	_	_
+68	accepté	accepter	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	63	acl:relcl	_	_
+69	de	de	ADP	_	_	70	mark	_	_
+70	donner	donner	VERB	_	VerbForm=Inf	68	xcomp	_	_
+71	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	72	det	_	_
+72	son	son	NOUN	_	Number=Sing	70	obj	_	_
+73	pour	pour	ADP	_	_	75	case	_	_
+74	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	75	det	_	_
+75	couverture	couverture	NOUN	_	Number=Sing	70	obl:mod	_	SpaceAfter=No
+76	,	,	PUNCT	_	_	63	punct	_	_
+77	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	79	nsubj	_	_
+78	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	79	aux:tense	_	_
+79	voulu	vouloir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	55	conj	_	_
+80	prendre	prendre	VERB	_	VerbForm=Inf	79	xcomp	_	_
+81	position	position	NOUN	_	Number=Sing	80	obj:lvc	_	_
+82	contre	contre	ADP	_	_	84	case	_	_
+83	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	84	det	_	_
+84	stigmatisation	stigmatisation	NOUN	_	Number=Sing	80	obl:mod	_	SpaceAfter=No
+85	...	...	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-66
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	28	cc	_	_
+2	contre	contre	ADP	_	_	4	case	_	_
+3	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	4	det	_	_
+4	peurs	peur	NOUN	_	Number=Plur	28	obl:mod	_	_
+5	irrationnelles	irrationnel	ADJ	_	Gender=Fem|Number=Plur	4	amod	_	_
+6	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+7	entourent	entourer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+8	encore	encore	ADV	_	_	7	advmod	_	_
+9	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	VLIA	VLIA	PROPN	_	Gender=Masc|Number=Sing	7	obj	_	_
+11	chez	chez	ADP	_	_	13	case	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	séropositifs	séropositif	NOUN	_	Number=Plur	7	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	quand	quand	SCONJ	_	_	17	mark	_	_
+16	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	17	nsubj	_	_
+17	tient	tenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	advcl	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	20	det	_	_
+20	main	main	NOUN	_	Number=Sing	17	obl:mod	_	_
+21	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	22	det	_	_
+22	magazine	magazine	NOUN	_	Number=Sing	17	obj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	17	punct	_	_
+24	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	28	nsubj	_	SpaceAfter=No
+25	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	cop	_	_
+26	comme	comme	SCONJ	_	_	28	mark	_	_
+27	à	à	ADP	_	_	28	mark	_	_
+28	tenir	tenir	VERB	_	VerbForm=Inf	0	root	_	_
+29	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	séropositif	séropositif	NOUN	_	Number=Sing	28	obj	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	33	det	_	_
+33	bras	bras	NOUN	_	_	28	obl:mod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	37	punct	_	_
+35	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	37	nsubj	_	_
+36	ne	ne	ADV	_	Polarity=Neg	37	advmod	_	_
+37	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	conj	_	_
+38	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	39	expl:pv	_	_
+39	passer	passer	VERB	_	VerbForm=Inf	37	xcomp	_	SpaceAfter=No
+40	,	,	PUNCT	_	_	45	punct	_	_
+41	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	45	nsubj	_	_
+42	de	de	ADP	_	_	43	case	_	_
+43	mal	mal	NOUN	_	Number=Sing	41	obl:arg	_	_
+44	ne	ne	ADV	_	Polarity=Neg	45	advmod	_	_
+45	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	conj	_	_
+46	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	47	iobj	_	_
+47	arriver	arriver	VERB	_	VerbForm=Inf	45	xcomp	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	52	punct	_	_
+49	donc	donc	ADV	_	_	52	cc	_	_
+50	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	52	expl:subj	_	_
+51	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	52	expl:comp	_	_
+52	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	45	conj	_	_
+53	3000	3000	NUM	_	_	54	nummod	_	_
+54	exemplaires	exemplaire	NOUN	_	Number=Plur	52	obj	_	_
+55	imprimés	imprimer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	54	acl	_	_
+56	de	de	ADP	_	_	58	case	_	_
+57	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	58	det	_	_
+58	manière	manière	NOUN	_	Number=Sing	55	obl:mod	_	_
+59	qui	qui	PRON	_	PronType=Rel	60	nsubj	_	_
+60	peuvent	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	54	acl:relcl	_	_
+61	être	être	AUX	_	VerbForm=Inf	62	aux:pass	_	_
+62	commandés	commander	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	60	xcomp	_	_
+63	en	en	ADP	_	_	64	case	_	_
+64	ligne	ligne	NOUN	_	Number=Sing	62	obl:mod	_	_
+65	pour	pour	ADP	_	_	67	case	_	_
+66	50	50	NUM	_	_	67	nummod	_	_
+67	euros	euro	NOUN	_	Number=Plur	62	obl:mod	_	SpaceAfter=No
+68	,	,	PUNCT	_	_	72	punct	_	_
+69	et	et	CCONJ	_	_	72	cc	_	_
+70	puis	puis	CCONJ	_	_	69	fixed	_	_
+71	15 000	15 000	NUM	_	_	72	nummod	_	_
+72	exemplaires	exemplaire	NOUN	_	Number=Plur	67	conj	_	_
+73	normaux	normal	ADJ	_	Gender=Masc|Number=Plur	72	amod	_	_
+74	qui	qui	PRON	_	PronType=Rel	76	nsubj	_	_
+75	seront	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	76	cop	_	_
+76	disponibles	disponible	ADJ	_	Number=Plur	72	acl:relcl	_	_
+77	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	78	det	_	_
+78	prix	prix	NOUN	_	_	76	obl:mod	_	_
+79	de	de	ADP	_	_	81	case	_	_
+80	10	10	NUM	_	_	81	nummod	_	_
+81	euros	euro	NOUN	_	Number=Plur	78	nmod	_	SpaceAfter=No
+82	,	,	PUNCT	_	_	84	punct	_	_
+83	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	84	amod	_	_
+84	cela	cela	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	78	conj	_	SpaceAfter=No
+85	,	,	PUNCT	_	_	84	punct	_	_
+86	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	87	det	_	_
+87	prix	prix	NOUN	_	_	91	nsubj	_	_
+88	de	de	ADP	_	_	90	case	_	_
+89	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	90	det	_	_
+90	vente	vente	NOUN	_	Number=Sing	87	nmod	_	_
+91	iront	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	52	conj	_	_
+92	à	à	ADP	_	_	94	case	_	_
+93	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	94	det	_	_
+94	organisation	organisation	NOUN	_	Number=Sing	91	obl:arg	_	_
+95	caritative	caritatif	ADJ	_	Gender=Fem|Number=Sing	94	amod	_	SpaceAfter=No
+96	.	.	PUNCT	_	_	28	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-67
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	commentaire	commentaire	NOUN	_	Number=Sing	8	dislocated	_	_
+3	Mathieu	Mathieu	PROPN	_	_	2	appos	_	_
+4	Potte-Bonneville	Potte-Bonneville	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	_
+7	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	8	obj	_	_
+8	voyais	voir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+9	presque	presque	ADV	_	_	10	advmod	_	_
+10	effaré	effarer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	8	xcomp	_	_
+11	par	par	ADP	_	_	13	case	_	_
+12	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	13	det	_	_
+13	nouvelle	nouvelle	NOUN	_	Number=Sing	10	obl:agent	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	entre	entre	ADP	_	_	17	case	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	effarment	effarment	NOUN	_	Number=Sing	13	conj	_	_
+18	et	et	CCONJ	_	_	20	cc	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	stupéfaction	stupéfaction	NOUN	_	Number=Sing	17	conj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-68
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	3	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	effarment	effarmer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	case	_	_
+5	départ	départ	NOUN	_	Number=Sing	3	obl:mod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	7	punct	_	_
+7	intérêt	intérêt	NOUN	_	Number=Sing	3	conj	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	fin	fin	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	_
+13	trouve	trouver	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	parataxis	_	_
+14	qu'	que	SCONJ	_	_	17	mark	_	SpaceAfter=No
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	expl:subj	_	_
+16	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	17	expl:comp	_	_
+17	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	ccomp	_	_
+18	quelque	quelque	DET	_	Number=Sing|PronType=Ind	17	obj	_	_
+19	chose	chose	NOUN	_	Number=Sing	18	fixed	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	body	body	NOUN	_	Number=Sing	19	nmod	_	_
+22	art	art	NOUN	_	Number=Sing	21	fixed	_	_
+23	dans	dans	ADP	_	_	25	case	_	_
+24	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	25	det	_	_
+25	affaire	affaire	NOUN	_	Number=Sing	17	obl:mod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	34	punct	_	_
+27	peut-être	peut-être	ADV	_	_	34	advmod	_	_
+28	que	que	SCONJ	_	_	34	mark	_	_
+29	François	François	PROPN	_	_	34	nsubj	_	_
+30	Bayrou	Bayrou	PROPN	_	_	29	flat:name	_	_
+31	et	et	CCONJ	_	_	32	cc	_	_
+32	Nicolas	Nicolas	PROPN	_	_	29	conj	_	_
+33	Sarkozy	Sarkozy	PROPN	_	_	32	flat:name	_	_
+34	pourraient	pouvoir	VERB	_	Mood=Cnd|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	ccomp	_	_
+35	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	36	obj	_	SpaceAfter=No
+36	échanger	échanger	VERB	_	VerbForm=Inf	34	xcomp	_	_
+37	à	à	ADP	_	_	39	case	_	_
+38	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	39	det	_	_
+39	exemplaire	exemplaire	NOUN	_	Number=Sing	36	obl:arg	_	_
+40	par	par	ADP	_	ExtPos=ADV	34	advmod	_	_
+41	exemple	exemple	NOUN	_	Number=Sing	40	fixed	_	SpaceAfter=No
+42	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-69
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	7	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	cop	_	_
+5	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	7	det	_	_
+6	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	7	amod	_	_
+7	déclaration	déclaration	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-70
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Zoé	Zoé	PROPN	_	_	0	root	_	_
+2	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_204-ecrivains-americains-s-opposent-a-la-remise-d-un-prix-du-courage-a-charlie-hebdo-par-le-pen-club-5369002-71
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	N'	ne	ADV	_	Polarity=Neg	2	advmod	_	SpaceAfter=No
+2	oubliez	oublier	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	pas	pas	ADV	_	Polarity=Neg	2	advmod	_	_
+4	que	que	SCONJ	_	_	6	mark	_	_
+5	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	6	nsubj	_	_
+6	pouvez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+7	réécouter	réécouter	VERB	_	VerbForm=Inf	6	xcomp	_	_
+8	ou	ou	CCONJ	_	_	9	cc	_	_
+9	podcaster	podcaster	VERB	_	VerbForm=Inf	7	conj	_	_
+10	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	journal	journal	NOUN	_	Number=Sing	7	obj	_	_
+12	et	et	CCONJ	_	_	17	cc	_	_
+13	qu'	que	SCONJ	_	_	17	mark	_	SpaceAfter=No
+14	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
+16	évidemment	évidemment	ADV	_	_	17	advmod	_	_
+17	disponible	disponible	ADJ	_	Number=Sing	6	conj	_	_
+18	sur	sur	ADP	_	_	20	case	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	page	page	NOUN	_	Number=Sing	17	obl:mod	_	_
+21	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+22	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	23	det	_	_
+23	Journal	journal	NOUN	_	Number=Sing	20	nmod	_	_
+24	de	de	ADP	_	_	26	case	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	culture	culture	NOUN	_	Number=Sing	23	nmod	_	_
+27	sur	sur	ADP	_	_	29	case	_	_
+28	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	29	det	_	_
+29	site	site	NOUN	_	Number=Sing	17	obl:mod	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	France	France	PROPN	_	_	29	nmod	_	_
+32	Culture	Culture	PROPN	_	_	31	flat:name	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No

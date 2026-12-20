@@ -1,0 +1,2643 @@
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Parce	parce	ADV	_	ExtPos=SCONJ	6	mark	_	_
+2	qu'	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+4	n'	ne	ADV	_	Polarity=Neg	6	advmod	_	SpaceAfter=No
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	advcl	_	_
+7	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+8	que	que	ADV	_	Polarity=Neg	10	advmod	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	réussite	réussite	NOUN	_	Number=Sing	6	obj	_	_
+11	dans	dans	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	vie	vie	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	6	punct	_	_
+15	Superfail	Superfail	PROPN	_	_	18	nsubj	_	_
+16	ne	ne	ADV	_	Polarity=Neg	18	advmod	_	_
+17	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	18	expl:pv	_	SpaceAfter=No
+18	intéresse	intéresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+19	qu'	que	ADV	_	Polarity=Neg	22	advmod	_	SpaceAfter=No
+20	à	à	ADP	_	_	22	case	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	erreur	erreur	NOUN	_	Number=Sing	18	obl:arg	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	échec	échec	NOUN	_	Number=Sing	22	conj	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	28	punct	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	catastrophe	catastrophe	NOUN	_	Number=Sing	22	conj	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	30	punct	_	_
+30	Superfail	Superfail	PROPN	_	_	22	conj	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	39	punct	_	_
+32	parce	parce	ADV	_	ExtPos=SCONJ	39	mark	_	_
+33	que	que	SCONJ	_	_	32	fixed	_	_
+34	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	39	nsubj	_	_
+35	n'	ne	ADV	_	Polarity=Neg	39	advmod	_	SpaceAfter=No
+36	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	39	cop	_	_
+37	pas	pas	ADV	_	Polarity=Neg	39	advmod	_	_
+38	si	si	ADV	_	_	39	advmod	_	_
+39	facile	facile	ADJ	_	Number=Sing	18	advcl	_	_
+40	de	de	ADP	_	_	41	mark	_	_
+41	réussir	réussir	VERB	_	VerbForm=Inf	39	xcomp	_	_
+42	à	à	ADP	_	_	43	mark	_	_
+43	échouer	échouer	VERB	_	VerbForm=Inf	41	xcomp	_	SpaceAfter=No
+44	.	.	PUNCT	_	_	18	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	2	det	_	_
+2	Mondiaux	mondial	NOUN	_	Number=Plur	0	root	_	_
+3	d'	de	ADP	_	_	4	case	_	SpaceAfter=No
+4	athlétisme	athlétisme	NOUN	_	Number=Sing	2	nmod	_	_
+5	catastrophiques	catastrophique	ADJ	_	Number=Plur	2	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	11	punct	_	_
+7	comme	comme	SCONJ	_	_	11	mark	_	_
+8	s'	si	SCONJ	_	_	11	mark	_	SpaceAfter=No
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	11	expl:subj	_	_
+10	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	11	expl:pv	_	SpaceAfter=No
+11	agissait	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	2	acl	_	_
+12	d'	de	ADP	_	_	13	mark	_	SpaceAfter=No
+13	offrir	offrir	VERB	_	VerbForm=Inf	11	xcomp	_	_
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	sujet	sujet	NOUN	_	Number=Sing	13	obj	_	_
+16	à	à	ADP	_	_	17	case	_	_
+17	Superfail	Superfail	PROPN	_	_	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	Mondiaux	mondial	NOUN	_	Number=Plur	17	appos	_	_
+21	d'	de	ADP	_	_	22	case	_	SpaceAfter=No
+22	athlétisme	athlétisme	NOUN	_	Number=Sing	20	nmod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	dehors	dehors	NOUN	_	_	20	nmod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	conditions	condition	NOUN	_	Number=Plur	13	nsubj	_	_
+3	qu'	que	PRON	_	PronType=Rel	7	obj	_	SpaceAfter=No
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	nsubj	_	_
+5	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	acl:relcl	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	7	iobj	_	_
+7	avoir	avoir	VERB	_	VerbForm=Inf	5	xcomp	_	_
+8	ici	ici	ADV	_	_	7	advmod	_	_
+9	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+10	vraiment	vraiment	ADV	_	_	11	advmod	_	_
+11	plus	plus	ADV	_	ExtPos=ADV	13	advmod	_	_
+12	que	que	SCONJ	_	_	11	fixed	_	_
+13	difficiles	difficile	ADJ	_	Number=Plur	0	root	_	_
+14	pour	pour	ADP	_	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	disciplines	discipline	NOUN	_	Number=Plur	13	obl:mod	_	_
+17	hors	hors	ADP	_	_	18	case	_	_
+18	stade	stade	NOUN	_	Number=Sing	16	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	marathon	marathon	NOUN	_	Number=Sing	16	conj	_	_
+21	ou	ou	CCONJ	_	_	22	cc	_	_
+22	marche	marche	NOUN	_	Number=Sing	20	conj	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	29	punct	_	_
+24	alors	alors	ADV	_	ExtPos=SCONJ	29	mark	_	_
+25	que	que	SCONJ	_	_	24	fixed	_	_
+26	là	là	ADV	_	_	29	advmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	26	punct	_	_
+28	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	29	nsubj	_	_
+29	arrive	arriver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	advcl	_	SpaceAfter=No
+30	...	...	PUNCT	_	_	33	punct	_	_
+31	dans	dans	ADP	_	_	33	case	_	_
+32	quelque	quelque	DET	_	Number=Sing|PronType=Ind	33	det	_	_
+33	chose	chose	NOUN	_	Number=Sing	29	obl:mod	_	_
+34	où	où	PRON	_	PronType=Rel	37	obl:mod	_	_
+35	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	36	nsubj	_	_
+36	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	acl:relcl	_	_
+37	être	être	AUX	_	VerbForm=Inf	36	xcomp	_	_
+38	tout	tout	ADV	_	ExtPos=ADV	40	advmod	_	_
+39	de	de	ADP	_	_	40	case	_	_
+40	suite	suite	NOUN	_	Number=Sing	37	obl:mod	_	_
+41	sous	sous	ADP	_	_	43	case	_	_
+42	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	43	det	_	_
+43	chape	chape	NOUN	_	Number=Sing	37	obl:mod	_	_
+44	de	de	ADP	_	_	45	case	_	_
+45	plomb	plomb	NOUN	_	Number=Sing	43	nmod	_	SpaceAfter=No
+46	,	,	PUNCT	_	_	49	punct	_	_
+47	où	où	PRON	_	PronType=Rel	49	obl:mod	_	_
+48	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	49	nsubj	_	_
+49	étouffe	étouffer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	acl:relcl	_	SpaceAfter=No
+50	,	,	PUNCT	_	_	57	punct	_	_
+51	en	en	ADP	_	ExtPos=ADV	57	discourse	_	_
+52	fait	fait	NOUN	_	Number=Sing	51	fixed	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	51	punct	_	_
+54	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	57	nsubj	_	_
+55	ne	ne	ADV	_	Polarity=Neg	57	advmod	_	_
+56	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	57	expl:pv	_	_
+57	rendait	rendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	29	conj	_	_
+58	pas	pas	ADV	_	Polarity=Neg	57	advmod	_	_
+59	compte	compte	NOUN	_	Number=Sing	57	obj:lvc	_	_
+60	en	en	ADP	_	_	61	mark	_	_
+61	étant	être	VERB	_	VerbForm=Part	57	advcl	_	_
+62	chez	chez	ADP	_	_	63	case	_	_
+63	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	61	obl:arg	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	67	punct	_	_
+65	mais	mais	CCONJ	_	_	67	cc	_	_
+66	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	67	nsubj	_	SpaceAfter=No
+67	espère	espérer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	57	conj	_	_
+68	vraiment	vraiment	ADV	_	_	67	advmod	_	_
+69	qu'	que	SCONJ	_	_	77	mark	_	SpaceAfter=No
+70	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	71	det	_	_
+71	jour	jour	NOUN	_	Number=Sing	77	obl:mod	_	SpaceAfter=No
+72	,	,	PUNCT	_	_	71	punct	_	_
+73	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	74	det	_	_
+74	instances	instance	NOUN	_	Number=Plur	77	dislocated	_	SpaceAfter=No
+75	,	,	PUNCT	_	_	74	punct	_	_
+76	elles	eux	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Plur|Person=3|PronType=Prs	77	nsubj	_	_
+77	auront	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	67	ccomp	_	_
+78	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	79	det	_	SpaceAfter=No
+79	intelligence	intelligence	NOUN	_	Number=Sing	77	obj:lvc	_	_
+80	de	de	ADP	_	_	81	mark	_	_
+81	repenser	repenser	VERB	_	VerbForm=Inf	79	acl	_	_
+82	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	81	obj	_	SpaceAfter=No
+83	...	...	PUNCT	_	_	57	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Aux	al	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	athlètes	athlète	NOUN	_	Number=Plur	0	root	_	_
+3	et	et	CCONJ	_	_	8	cc	_	_
+4	pas	pas	ADV	_	Polarity=Neg	5	advmod	_	_
+5	forcément	forcément	ADV	_	_	8	advmod	_	_
+6	à	à	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	argent	argent	NOUN	_	Number=Sing	2	conj	_	_
+9	et	et	CCONJ	_	_	11	cc	_	_
+10	au	au	ADP	_	_	11	case	_	_
+11	business	business	NOUN	_	Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	26	punct	_	_
+13	parce	parce	ADV	_	ExtPos=SCONJ	26	mark	_	_
+14	que	que	SCONJ	_	_	13	fixed	_	_
+15	là	là	ADV	_	_	18	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	15	punct	_	_
+17	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	18	nsubj	_	_
+18	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	26	advcl	_	_
+19	pour	pour	ADP	_	_	21	case	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	hors-stade	hors-stade	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	18	punct	_	_
+23	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	26	nsubj	_	_
+24	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	cop	_	_
+25	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+26	cobayes	cobaye	NOUN	_	Number=Plur	2	conj	_	SpaceAfter=No
+27	.	.	PUNCT	_	_	26	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	2	amod	_	_
+2	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	0	root	_	_
+3	que	que	PRON	_	PronType=Rel	2	acl:relcl	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	catastrophe	catastrophe	NOUN	_	Number=Sing	2	acl:relcl	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	13	punct	_	_
+9	qu'	que	SCONJ	_	_	13	mark	_	SpaceAfter=No
+10	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	_
+11	n'	ne	ADV	_	Polarity=Neg	13	advmod	_	SpaceAfter=No
+12	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	13	expl:comp	_	_
+13	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	conj	_	_
+14	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	13	obj	_	_
+15	dans	dans	ADP	_	_	17	case	_	_
+16	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	tribunes	tribune	NOUN	_	Number=Plur	13	obl:mod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	13	punct	_	_
+19	que	que	SCONJ	_	_	27	mark	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	chaleur	chaleur	NOUN	_	Number=Sing	27	nsubj	_	_
+22	n'	ne	ADV	_	Polarity=Neg	27	advmod	_	SpaceAfter=No
+23	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	_
+24	pas	pas	ADV	_	Polarity=Neg	27	advmod	_	_
+25	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	27	obl:mod	_	_
+27	adaptée	adapter	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	7	conj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	47	punct	_	_
+29	qu'	que	SCONJ	_	_	34	mark	_	SpaceAfter=No
+30	hier	hier	ADV	_	_	34	advmod	_	_
+31	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	34	expl:subj	_	_
+32	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	34	expl:comp	_	_
+33	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	34	aux:tense	_	_
+34	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	27	advcl	_	_
+35	plus	plus	ADV	_	ExtPos=PRON	34	obj	_	_
+36	de	de	ADP	_	_	38	case	_	_
+37	30	30	NUM	_	_	38	nummod	_	_
+38	abandons	abandon	NOUN	_	Number=Plur	35	obl:arg	_	_
+39	sur	sur	ADP	_	_	41	case	_	_
+40	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
+41	marathon	marathon	NOUN	_	Number=Sing	38	nmod	_	SpaceAfter=No
+42	,	,	PUNCT	_	_	43	punct	_	_
+43	non	non	ADV	_	Polarity=Neg	47	discourse	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	43	punct	_	_
+45	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	47	nsubj	_	SpaceAfter=No
+46	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	47	cop	_	_
+47	triste	triste	ADJ	_	Number=Sing	27	conj	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Yoann	Yoann	PROPN	_	_	0	root	_	_
+2	Diniz	Diniz	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	marcheur	marcheur	NOUN	_	Number=Sing	1	appos	_	_
+6	qui	qui	PRON	_	PronType=Rel	9	nsubj	_	_
+7	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	9	expl:pv	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+9	écroulé	écrouler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	acl:relcl	_	_
+10	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	bout	bout	NOUN	_	Number=Sing	9	obl:mod	_	_
+12	de	de	ADP	_	_	14	case	_	_
+13	16	16	NUM	_	_	14	nummod	_	_
+14	kilomètres	kilomètre	NOUN	_	Number=Plur	11	nmod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Kevin	Kevin	PROPN	_	_	1	conj	_	_
+17	Mayer	Mayer	PROPN	_	_	16	flat:name	_	_
+18	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	22	obl:mod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	20	punct	_	_
+22	évoquait	évoquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	16	acl:relcl	_	_
+23	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
+24	difficultés	difficulté	NOUN	_	Number=Plur	22	obj	_	_
+25	qu'	que	PRON	_	PronType=Rel	30	obj	_	SpaceAfter=No
+26	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	expl:subj	_	_
+27	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	28	expl:comp	_	_
+28	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	24	acl:relcl	_	_
+29	à	à	ADP	_	_	30	mark	_	_
+30	trouver	trouver	VERB	_	VerbForm=Inf	28	xcomp	_	_
+31	à	à	ADP	_	_	33	case	_	_
+32	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	public	public	NOUN	_	Number=Sing	30	obl:arg	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	35	punct	_	_
+35	bonjour	bonjour	NOUN	_	Number=Sing	33	appos	_	_
+36	Cédric	Cédric	PROPN	_	_	35	appos	_	_
+37	Callier	Callier	PROPN	_	_	36	flat:name	_	SpaceAfter=No
+38	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+2	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	journaliste	journaliste	NOUN	_	Number=Sing	0	root	_	_
+4	à	à	ADP	_	_	5	case	_	_
+5	Sport	sport	NOUN	_	Number=Sing	3	nmod	_	_
+6	24	24	NUM	_	_	5	nmod	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	et	et	CCONJ	_	_	3	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	3	nsubj	_	_
+3	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	là	là	ADV	_	_	3	obl:arg	_	_
+5	pour	pour	ADP	_	_	7	mark	_	_
+6	nous	nous	PRON	_	Case=Acc|Emph=No|PronType=Prs	7	iobj	_	_
+7	expliquer	expliquer	VERB	_	VerbForm=Inf	3	advcl	_	_
+8	tout	tout	ADV	_	_	9	advmod	_	_
+9	d'	de	ADP	_	_	7	advmod	_	SpaceAfter=No
+10	abord	abord	NOUN	_	_	9	fixed	_	_
+11	quelles	quel	ADJ	_	Gender=Fem|Number=Plur|PronType=Int	7	ccomp	_	_
+12	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+13	été	être	AUX	_	Gender=Masc|Number=Sing|Tense=Past|VerbForm=Part	11	cop	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	catastrophes	catastrophe	NOUN	_	_	11	nsubj	_	_
+16	liées	lier	VERB	_	VerbForm=Part	15	acl	_	_
+17	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	climat	climat	NOUN	_	_	16	obj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	31	punct	_	_
+20	parce	parce	ADV	_	ExtPos=SCONJ	31	mark	_	_
+21	que	que	SCONJ	_	_	20	fixed	_	_
+22	Doha	Doha	PROPN	_	_	31	dislocated	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	22	punct	_	_
+24	évidemment	évidemment	ADV	_	_	31	advmod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	24	punct	_	_
+26	ça	ça	PRON	_	PronType=Dem	31	nsubj	_	_
+27	n'	ne	ADV	_	Polarity=Neg	31	advmod	_	SpaceAfter=No
+28	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	cop	_	_
+29	pas	pas	ADV	_	Polarity=Neg	31	advmod	_	_
+30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
+31	région	région	NOUN	_	_	3	advcl	_	_
+32	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	34	det	_	_
+33	plus	plus	ADV	_	_	34	advmod	_	_
+34	tempérée	tempéré	ADJ	_	Gender=Fem	31	nmod	_	_
+35	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	globe	globe	NOUN	_	_	31	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	dislocated	_	_
+2	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	certitude	certitude	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+8	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	obj	_	_
+9	savait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	parataxis	_	_
+10	depuis	depuis	ADP	_	_	9	advmod	_	_
+11	qu'	que	SCONJ	_	_	14	mark	_	SpaceAfter=No
+12	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	14	nsubj	_	_
+13	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	attribué	attribuer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	10	ccomp	_	_
+15	ces	ce	DET	_	Number=Plur|PronType=Dem	16	det	_	_
+16	Mondiaux	mondial	NOUN	_	Number=Plur	14	obj	_	_
+17	à	à	ADP	_	_	18	case	_	_
+18	Doha	Doha	PROPN	_	_	14	obl:arg	_	_
+19	que	que	SCONJ	_	_	22	mark	_	_
+20	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	21	det	_	_
+21	chaleur	chaleur	NOUN	_	Number=Sing	22	nsubj	_	_
+22	allait	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	14	conj	_	_
+23	poser	poser	VERB	_	VerbForm=Inf	22	xcomp	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	25	det	_	_
+25	problèmes	problème	NOUN	_	Number=Plur	23	obj	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	31	punct	_	_
+27	alors	alors	ADV	_	_	31	advmod	_	_
+28	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	expl:subj	_	_
+29	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	31	expl:comp	_	_
+30	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	31	aux:tense	_	_
+31	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	parataxis	_	_
+32	en	en	ADP	_	ExtPos=ADV	31	advmod	_	_
+33	fait	fait	NOUN	_	Number=Sing	32	fixed	_	_
+34	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	35	det	_	_
+35	Mondiaux	mondial	NOUN	_	Number=Plur	31	obj	_	_
+36	à	à	ADP	_	_	38	case	_	_
+37	deux	deux	NUM	_	_	38	nummod	_	_
+38	visages	visage	NOUN	_	Number=Plur	35	nmod	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	42	punct	_	_
+40	puisque	puisque	SCONJ	_	_	42	mark	_	_
+41	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	42	nsubj	_	_
+42	aviez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	31	advcl	_	_
+43	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+44	compétition	compétition	NOUN	_	Number=Sing	42	obj	_	_
+45	dans	dans	ADP	_	_	47	case	_	_
+46	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	stade	stade	NOUN	_	Number=Sing	42	obl:mod	_	SpaceAfter=No
+48	,	,	PUNCT	_	_	55	punct	_	_
+49	et	et	CCONJ	_	_	55	cc	_	_
+50	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	51	det	_	_
+51	stade	stade	NOUN	_	Number=Sing	55	nsubj:pass	_	_
+52	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	55	aux:pass	_	_
+53	lui	lui	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs	55	obl:mod	_	_
+54	totalement	totalement	ADV	_	_	55	advmod	_	_
+55	climatisé	climatiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	42	conj	_	SpaceAfter=No
+56	,	,	PUNCT	_	_	61	punct	_	_
+57	donc	donc	CCONJ	_	_	61	cc	_	_
+58	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	61	expl:subj	_	_
+59	n'	ne	ADV	_	Polarity=Neg	61	advmod	_	SpaceAfter=No
+60	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	61	expl:comp	_	_
+61	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	55	conj	_	_
+62	aucun	aucun	DET	_	Gender=Masc|Number=Sing|PronType=Neg	63	det	_	_
+63	problème	problème	NOUN	_	Number=Sing	61	obj	_	_
+64	de	de	ADP	_	_	65	case	_	_
+65	chaleur	chaleur	NOUN	_	Number=Sing	63	nmod	_	SpaceAfter=No
+66	,	,	PUNCT	_	_	71	punct	_	_
+67	par	par	ADP	_	ExtPos=ADV	71	advmod	_	_
+68	contre	contre	NOUN	_	_	67	fixed	_	_
+69	là	là	ADV	_	_	71	advmod	_	_
+70	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	71	nsubj	_	_
+71	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	61	conj	_	_
+72	parler	parler	VERB	_	VerbForm=Inf	71	xcomp	_	_
+73	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	76	det	_	_
+74	gros	gros	ADJ	_	Gender=Masc	76	amod	_	_
+75	gros	gros	ADJ	_	Gender=Masc	76	amod	_	_
+76	problèmes	problème	NOUN	_	Number=Plur	72	obj	_	_
+77	environnementaux	environnemental	ADJ	_	Gender=Masc|Number=Plur	76	amod	_	SpaceAfter=No
+78	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	ExtPos=CCONJ	8	cc	_	_
+2	puis	puis	CCONJ	_	_	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	8	punct	_	_
+4	par	par	ADP	_	ExtPos=ADV	8	advmod	_	_
+5	contre	contre	NOUN	_	_	4	fixed	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+8	aviez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	toutes	tout	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	disciplines	discipline	NOUN	_	Number=Plur	8	obj	_	_
+12	telles	tel	ADJ	_	Gender=Fem|Number=Plur	11	amod	_	_
+13	que	que	SCONJ	_	_	15	case	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	marathon	marathon	NOUN	_	Number=Sing	12	obj	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+18	50	50	NUM	_	_	19	nummod	_	_
+19	km	km	NOUN	_	Number=Plur	15	conj	_	_
+20	marche	marche	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	29	punct	_	_
+22	où	où	PRON	_	PronType=Rel	29	obl:mod	_	_
+23	là	là	ADV	_	_	29	advmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	23	punct	_	_
+25	effectivement	effectivement	ADV	_	_	29	advmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	25	punct	_	_
+27	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	28	det	_	_
+28	compétition	compétition	NOUN	_	Number=Sing	29	nsubj	_	_
+29	sortait	sortir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	acl:relcl	_	_
+30	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	det	_	_
+31	cadre	cadre	NOUN	_	Number=Sing	29	obj	_	_
+32	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	33	det	_	_
+33	stade	stade	NOUN	_	Number=Sing	31	nmod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	38	punct	_	_
+35	et	et	CCONJ	_	_	38	cc	_	_
+36	même	même	ADV	_	_	38	advmod	_	_
+37	en	en	ADP	_	_	38	mark	_	_
+38	lançant	lancer	VERB	_	VerbForm=Part	29	advcl	_	_
+39	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	40	det	_	_
+40	courses	course	NOUN	_	Number=Plur	38	obj	_	_
+41	très	très	ADV	_	_	42	advmod	_	_
+42	tard	tard	ADV	_	_	38	advmod	_	_
+43	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	44	det	_	_
+44	soir	soir	NOUN	_	Number=Sing	38	obl:mod	_	SpaceAfter=No
+45	,	,	PUNCT	_	_	48	punct	_	_
+46	à	à	ADP	_	_	48	case	_	_
+47	23	23	NUM	_	_	48	nummod	_	SpaceAfter=No
+48	h	h	NOUN	_	Number=Plur	38	obl:mod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	50	punct	_	_
+50	minuit	minuit	NOUN	_	Number=Sing	48	conj	_	SpaceAfter=No
+51	,	,	PUNCT	_	_	52	punct	_	_
+52	heure	heure	NOUN	_	Number=Sing	48	conj	_	_
+53	locale	local	ADJ	_	Gender=Fem|Number=Sing	52	amod	_	SpaceAfter=No
+54	,	,	PUNCT	_	_	56	punct	_	_
+55	pour	pour	ADP	_	_	56	mark	_	_
+56	essayer	essayer	VERB	_	VerbForm=Inf	38	advcl	_	_
+57	d'	de	ADP	_	_	58	mark	_	SpaceAfter=No
+58	être	être	AUX	_	VerbForm=Inf	56	xcomp	_	_
+59	entre	entre	ADP	_	_	60	case	_	_
+60	guillemets	guillemet	NOUN	_	Number=Plur	58	obl:arg	_	_
+61	à	à	ADP	_	_	63	case	_	_
+62	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	63	det	_	_
+63	fraîche	fraîche	NOUN	_	Number=Sing	60	nmod	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	69	punct	_	_
+65	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	69	nsubj	_	_
+66	n'	ne	ADV	_	Polarity=Neg	69	advmod	_	SpaceAfter=No
+67	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	69	aux:tense	_	_
+68	pas	pas	ADV	_	Polarity=Neg	69	advmod	_	_
+69	fonctionné	fonctionner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	8	conj	_	SpaceAfter=No
+70	,	,	PUNCT	_	_	74	punct	_	_
+71	parce	parce	ADV	_	ExtPos=SCONJ	74	mark	_	_
+72	qu'	que	SCONJ	_	_	71	fixed	_	SpaceAfter=No
+73	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	74	nsubj	_	_
+74	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	69	advcl	_	_
+75	encore	encore	ADV	_	_	74	advmod	_	_
+76	plus	plus	ADV	_	ExtPos=PRON	74	obj	_	_
+77	de	de	ADP	_	_	83	case	_	_
+78	30	30	NUM	_	_	83	nummod	_	SpaceAfter=No
+79	,	,	PUNCT	_	_	80	punct	_	_
+80	30	30	NUM	_	_	78	conj	_	SpaceAfter=No
+81	,	,	PUNCT	_	_	82	punct	_	_
+82	35	35	NUM	_	_	78	conj	_	_
+83	degrés	degré	NOUN	_	Number=Plur	76	obl:arg	_	SpaceAfter=No
+84	,	,	PUNCT	_	_	88	punct	_	_
+85	même	même	ADV	_	_	88	advmod	_	_
+86	avec	avec	ADP	_	_	88	case	_	_
+87	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	88	det	_	_
+88	taux	taux	NOUN	_	_	74	obl:mod	_	_
+89	d'	de	ADP	_	_	90	case	_	SpaceAfter=No
+90	humidité	humidité	NOUN	_	Number=Sing	88	nmod	_	_
+91	énorme	énorme	ADJ	_	Number=Sing	88	amod	_	SpaceAfter=No
+92	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	que	que	SCONJ	_	_	5	mark	_	_
+3	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	créé	créer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	donc	donc	ADV	_	_	5	advmod	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	courses	course	NOUN	_	Number=Plur	5	obj	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	14	punct	_	_
+10	notamment	notamment	ADV	_	_	14	advmod	_	_
+11	effectivement	effectivement	ADV	_	_	14	advmod	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+13	50	50	NUM	_	_	14	nummod	_	_
+14	km	km	NOUN	_	Number=Sing	8	appos	_	_
+15	marche	marche	NOUN	_	Number=Sing	14	nmod	_	_
+16	ou	ou	CCONJ	_	_	18	cc	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	marathon	marathon	NOUN	_	Number=Sing	14	conj	_	_
+19	chez	chez	ADP	_	_	21	case	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	femmes	femme	NOUN	_	Number=Plur	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	24	det	_	_
+24	courses	course	NOUN	_	Number=Plur	14	conj	_	_
+25	qui	qui	PRON	_	PronType=Rel	30	nsubj	_	_
+26	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	30	cop	_	_
+27	tout	tout	ADV	_	_	28	advmod	_	_
+28	simplement	simplement	ADV	_	_	30	advmod	_	_
+29	à	à	ADP	_	_	30	case	_	_
+30	élimination	élimination	NOUN	_	Number=Sing	24	acl:relcl	_	_
+31	et	et	CCONJ	_	_	34	cc	_	_
+32	qui	qui	PRON	_	PronType=Rel	34	nsubj	_	_
+33	n'	ne	ADV	_	Polarity=Neg	34	advmod	_	SpaceAfter=No
+34	avaient	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	30	conj	_	_
+35	pas	pas	ADV	_	Polarity=Neg	34	advmod	_	_
+36	de	un	DET	_	Definite=Ind|Number=Sing|PronType=Art	38	det	_	_
+37	vrai	vrai	ADJ	_	Gender=Masc|Number=Sing	38	amod	_	_
+38	intérêt	intérêt	NOUN	_	Number=Sing	34	obj	_	_
+39	sportif	sportif	ADJ	_	Gender=Masc|Number=Sing	38	amod	_	SpaceAfter=No
+40	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourquoi	pourquoi	ADV	_	PronType=Int	8	advmod	_	_
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	_
+4	que	que	SCONJ	_	_	8	mark	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	SpaceAfter=No
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	si	si	ADV	_	_	8	advmod	_	_
+8	difficile	difficile	ADJ	_	Number=Sing	0	root	_	_
+9	que	que	SCONJ	_	_	10	case	_	_
+10	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	obj	_	_
+11	de	de	ADP	_	_	12	mark	_	_
+12	courir	courir	VERB	_	VerbForm=Inf	7	ccomp	_	_
+13	dans	dans	ADP	_	_	15	case	_	_
+14	ces	ce	DET	_	Number=Plur|PronType=Dem	15	det	_	_
+15	conditions	condition	NOUN	_	Number=Plur	12	obl:mod	_	_
+16	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Parce	parce	ADV	_	ExtPos=SCONJ	5	mark	_	_
+2	qu'	que	SCONJ	_	_	1	fixed	_	SpaceAfter=No
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	5	nsubj	_	_
+4	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	5	expl:pv	_	_
+5	rappelle	rappeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	advcl	_	_
+6	quand	quand	SCONJ	_	ExtPos=ADV	5	advmod	_	_
+7	même	même	ADV	_	_	6	fixed	_	_
+8	qu'	que	SCONJ	_	_	12	mark	_	SpaceAfter=No
+9	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	expl:subj	_	_
+10	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	expl:comp	_	_
+11	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	aux:tense	_	_
+12	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	ccomp	_	_
+13	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	14	det	_	_
+14	lieux	lieu	NOUN	_	Number=Plur	12	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	17	punct	_	_
+16	par	par	ADP	_	ExtPos=ADV	17	case	_	_
+17	exemple	exemple	NOUN	_	Number=Sing	20	nmod	_	_
+18	pour	pour	ADP	_	_	20	case	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	Jeux	jeu	NOUN	_	Number=Plur	12	obl:mod	_	_
+21	Olympiques	olympique	ADJ	_	Number=Plur	20	amod	_	_
+22	à	à	ADP	_	_	23	case	_	_
+23	Mexico	Mexico	PROPN	_	_	20	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	5	punct	_	_
+25	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	27	nsubj	_	SpaceAfter=No
+26	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	27	cop	_	_
+27	haut	haut	ADJ	_	Gender=Masc|Number=Sing	0	root	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	31	punct	_	_
+29	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	31	nsubj	_	SpaceAfter=No
+30	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	31	cop	_	_
+31	pollué	polluer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	27	conj	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	41	punct	_	_
+33	bref	bref	INTJ	_	_	27	discourse	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	33	punct	_	_
+35	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	41	expl:subj	_	_
+36	n'	ne	ADV	_	Polarity=Neg	41	advmod	_	SpaceAfter=No
+37	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	41	cop	_	_
+38	pas	pas	ADV	_	Polarity=Neg	41	advmod	_	_
+39	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
+40	première	premier	ADJ	_	Gender=Fem|Number=Sing	41	amod	_	_
+41	fois	fois	NOUN	_	_	31	conj	_	_
+42	qu'	que	SCONJ	_	_	44	mark	_	SpaceAfter=No
+43	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	44	nsubj	_	_
+44	dispute	disputer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	41	advcl:cleft	_	_
+45	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	46	det	_	_
+46	compétitions	compétition	NOUN	_	Number=Plur	44	obj	_	_
+47	dans	dans	ADP	_	_	49	case	_	_
+48	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	49	det	_	_
+49	environnements	environnement	NOUN	_	Number=Plur	44	obl:mod	_	_
+50	qui	qui	PRON	_	PronType=Rel	55	nsubj	_	_
+51	ne	ne	ADV	_	Polarity=Neg	55	advmod	_	_
+52	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	55	cop	_	_
+53	pas	pas	ADV	_	Polarity=Neg	55	advmod	_	_
+54	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	55	det	_	_
+55	environnements	environnement	NOUN	_	Number=Plur	49	acl:relcl	_	_
+56	extrêmement	extrêmement	ADV	_	_	57	advmod	_	_
+57	faciles	facile	ADJ	_	Number=Plur	55	amod	_	SpaceAfter=No
+58	.	.	PUNCT	_	_	27	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+7	sans	sans	ADP	_	ExtPos=ADV	6	advmod	_	_
+8	doute	doute	NOUN	_	Number=Sing	7	fixed	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	humidité	humidité	NOUN	_	Number=Sing	6	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	taux	taux	NOUN	_	_	10	conj	_	_
+14	d'	de	ADP	_	_	15	case	_	SpaceAfter=No
+15	humidité	humidité	NOUN	_	Number=Sing	13	nmod	_	_
+16	qu'	que	PRON	_	PronType=Rel	18	obj	_	SpaceAfter=No
+17	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	nsubj	_	_
+18	joue	jouer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+19	beaucoup	beaucoup	ADV	_	_	18	advmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	en	en	ADP	_	_	2	case	_	_
+2	termes	terme	NOUN	_	_	5	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	5	nsubj	_	_
+5	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	dire	dire	VERB	_	VerbForm=Inf	5	xcomp	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	transpiration	transpiration	NOUN	_	_	6	obl:arg	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	déshydratation	déshydratation	NOUN	_	_	9	conj	_	_
+13	et	et	CCONJ	_	_	17	cc	_	_
+14	donc	donc	ADV	_	_	17	advmod	_	_
+15	de	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+16	possibles	possible	ADJ	_	_	17	amod	_	_
+17	défaillances	défaillance	NOUN	_	_	9	conj	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	22	punct	_	_
+19	alors	alors	ADV	_	_	22	cc	_	_
+20	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	22	nsubj	_	_
+21	ne	ne	ADV	_	Polarity=Neg	22	advmod	_	_
+22	saurais	savoir	VERB	_	Mood=Cnd|Number=Sing|Tense=Pres|VerbForm=Fin	5	conj	_	_
+23	pas	pas	ADV	_	Polarity=Neg	22	advmod	_	_
+24	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	25	det	_	_
+25	taux	taux	NOUN	_	_	22	obj	_	_
+26	d'	de	ADP	_	_	27	case	_	SpaceAfter=No
+27	humidité	humidité	NOUN	_	_	25	nmod	_	_
+28	à	à	ADP	_	_	29	case	_	_
+29	Mexico	Mexico	PROPN	_	_	25	nmod	_	_
+30	à	à	ADP	_	_	32	case	_	_
+31	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	32	det	_	SpaceAfter=No
+32	époque	époque	NOUN	_	_	22	obl:mod	_	_
+33	ou	ou	CCONJ	_	_	35	cc	_	_
+34	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	35	det	_	_
+35	choses	chose	NOUN	_	_	22	conj	_	_
+36	comme	comme	ADP	_	_	37	case	_	_
+37	ça	ça	PRON	_	PronType=Dem	35	nmod	_	SpaceAfter=No
+38	,	,	PUNCT	_	_	52	punct	_	_
+39	mais	mais	CCONJ	_	_	52	cc	_	_
+40	en	en	ADP	_	_	42	case	_	_
+41	tout	tout	ADJ	_	Gender=Masc	42	amod	_	_
+42	cas	cas	NOUN	_	_	52	obl:mod	_	_
+43	là	là	ADV	_	_	52	advmod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	42	punct	_	_
+45	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
+46	problème	problème	NOUN	_	_	52	nsubj	_	_
+47	n'	ne	ADV	_	Polarity=Neg	52	advmod	_	SpaceAfter=No
+48	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	52	cop	_	_
+49	pas	pas	ADV	_	Polarity=Neg	52	advmod	_	_
+50	uniquement	uniquement	ADV	_	_	52	advmod	_	_
+51	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	52	det	_	_
+52	chaleur	chaleur	NOUN	_	_	22	conj	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	55	punct	_	_
+54	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	55	det	_	_
+55	thé	thé	NOUN	_	_	52	conj	_	SpaceAfter=No
+56	,	,	PUNCT	_	_	57	punct	_	_
+57	effectivement	effectivement	ADV	_	_	60	advmod	_	SpaceAfter=No
+58	,	,	PUNCT	_	_	60	punct	_	_
+59	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	60	det	_	SpaceAfter=No
+60	une	un	PRON	_	Gender=Fem|PronType=Ind	52	conj	_	_
+61	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	62	det	_	_
+62	données	donnée	NOUN	_	_	60	nmod	_	SpaceAfter=No
+63	,	,	PUNCT	_	_	67	punct	_	_
+64	mais	mais	CCONJ	_	_	67	cc	_	_
+65	pas	pas	ADV	_	Polarity=Neg	67	advmod	_	_
+66	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	67	det	_	_
+67	seule	seul	ADJ	_	Gender=Fem	73	dislocated	_	SpaceAfter=No
+68	,	,	PUNCT	_	_	67	punct	_	_
+69	c'	ce	PRON	_	PronType=Dem	73	nsubj	_	SpaceAfter=No
+70	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	73	cop	_	_
+71	vraiment	vraiment	ADV	_	_	73	advmod	_	_
+72	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	73	det	_	_
+73	taux	taux	NOUN	_	_	52	conj	_	_
+74	d'	de	ADP	_	_	75	case	_	SpaceAfter=No
+75	humidité	humidité	NOUN	_	_	73	nmod	_	SpaceAfter=No
+76	,	,	PUNCT	_	_	78	punct	_	_
+77	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	78	det	_	_
+78	sensation	sensation	NOUN	_	_	73	conj	_	_
+79	d'	de	ADP	_	_	80	case	_	SpaceAfter=No
+80	étouffement	étouffement	NOUN	_	_	78	nmod	_	_
+81	que	que	PRON	_	PronType=Rel	83	obj	_	_
+82	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	83	nsubj	_	_
+83	ressentez	ressentir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	78	acl:relcl	_	_
+84	à	à	ADP	_	_	85	case	_	_
+85	Doha	Doha	PROPN	_	_	83	obl:mod	_	_
+86	dès	dès	ADP	_	_	89	mark	_	_
+87	que	que	SCONJ	_	_	89	mark	_	_
+88	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	89	nsubj	_	_
+89	êtes	être	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	83	advcl	_	_
+90	dehors	dehors	ADV	_	_	89	advmod	_	SpaceAfter=No
+91	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	6	advmod	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+4	vraiment	vraiment	ADV	_	_	5	advmod	_	_
+5	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+6	propice	propice	ADJ	_	_	0	root	_	_
+7	à	à	ADP	_	_	9	case	_	_
+8	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	effort	effort	NOUN	_	_	6	obl:arg	_	_
+10	sportif	sportif	ADJ	_	Gender=Masc	9	amod	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	8	cc	_	_
+2	donc	donc	ADV	_	_	8	cc	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	coup	coup	NOUN	_	Number=Sing	8	discourse	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	expl:comp	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	énormément	énormément	ADV	_	_	8	obj	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	abandons	abandon	NOUN	_	Number=Plur	9	obl:arg	_	_
+12	Cédric	Cédric	PROPN	_	_	11	nmod:appos	_	_
+13	Callier	Callier	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	8	discourse	_	_
+2	tout	tout	ADV	_	ExtPos=ADV	8	advmod	_	_
+3	à	à	ADP	_	_	2	fixed	_	_
+4	fait	fait	NOUN	_	Number=Sing	2	fixed	_	_
+5	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	expl:subj	_	_
+6	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	8	expl:comp	_	_
+7	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	aux:tense	_	_
+8	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+9	alors	alors	ADV	_	_	12	advmod	_	_
+10	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	12	nsubj	_	_
+11	n'	ne	ADV	_	Polarity=Neg	12	advmod	_	SpaceAfter=No
+12	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	8	ccomp	_	_
+13	plus	plus	ADV	_	Polarity=Neg	12	advmod	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	chiffres	chiffre	NOUN	_	Number=Plur	12	obj	_	_
+16	en	en	ADP	_	ExtPos=ADV	12	advmod	_	_
+17	tête	tête	NOUN	_	Number=Sing	16	fixed	_	_
+18	mais	mais	CCONJ	_	_	20	cc	_	_
+19	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	_
+20	crois	croire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	conj	_	_
+21	que	que	SCONJ	_	_	23	mark	_	_
+22	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	23	nsubj	_	SpaceAfter=No
+23	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	cop	_	_
+24	notamment	notamment	ADV	_	_	27	advmod	_	_
+25	dans	dans	ADP	_	_	27	case	_	_
+26	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	marathon	marathon	NOUN	_	Number=Sing	20	ccomp	_	_
+28	femmes	femme	NOUN	_	Number=Plur	27	nmod	_	_
+29	où	où	PRON	_	PronType=Rel	33	obl:mod	_	_
+30	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	33	expl:subj	_	_
+31	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	33	expl:comp	_	_
+32	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	33	iobj	_	_
+33	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	acl:relcl	_	_
+34	vraiment	vraiment	ADV	_	_	33	advmod	_	_
+35	beaucoup	beaucoup	ADV	_	ExtPos=PRON	33	obj	_	_
+36	d'	de	ADP	_	_	37	case	_	SpaceAfter=No
+37	athlètes	athlète	NOUN	_	Number=Plur	35	obl:arg	_	_
+38	qui	qui	PRON	_	PronType=Rel	42	nsubj	_	_
+39	n'	ne	ADV	_	Polarity=Neg	42	advmod	_	SpaceAfter=No
+40	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	42	aux:tense	_	_
+41	pas	pas	ADV	_	Polarity=Neg	42	advmod	_	_
+42	fini	finir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	37	acl:relcl	_	_
+43	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+44	course	course	NOUN	_	Number=Sing	42	obj	_	_
+45	Johann	Johann	PROPN	_	Gender=Masc|Number=Sing	52	nsubj	_	_
+46	Diniz	Diniz	PROPN	_	_	45	flat:name	_	_
+47	effectivement	effectivement	ADV	_	_	52	advmod	_	_
+48	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	52	iobj	_	_
+49	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	52	iobj	_	_
+50	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	52	aux:tense	_	_
+51	beaucoup	beaucoup	ADV	_	_	52	advmod	_	_
+52	parlé	parler	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	27	acl:relcl	_	_
+53	puisque	puisque	SCONJ	_	_	57	mark	_	_
+54	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	57	nsubj	_	SpaceAfter=No
+55	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	57	cop	_	_
+56	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	57	det	_	_
+57	prisme	prisme	NOUN	_	Number=Sing	52	advcl	_	_
+58	français	français	ADJ	_	Gender=Masc	57	amod	_	SpaceAfter=No
+59	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Qu'	que	PRON	_	PronType=Int	0	root	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	1	cop	_	SpaceAfter=No
+3	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	1	expl:subj	_	_
+4	qui	qui	PRON	_	PronType=Rel	7	nsubj	_	_
+5	lui	lui	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=3|PronType=Prs	7	iobj	_	_
+6	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	1	advcl:cleft	_	_
+8	?	?	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	dirais	dire	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+7	à	à	ADP	_	ExtPos=ADV	10	advmod	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	fixed	_	_
+9	fois	fois	NOUN	_	_	7	fixed	_	_
+10	deux	deux	NUM	_	_	11	nummod	_	_
+11	choses	chose	NOUN	_	Number=Plur	6	obj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	17	punct	_	_
+13	donc	donc	ADV	_	_	17	cc	_	_
+14	évidemment	évidemment	ADV	_	_	17	advmod	_	_
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	17	nsubj	_	_
+16	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	souffert	souffer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	conj	_	_
+18	de	de	ADP	_	_	20	case	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	chaleur	chaleur	NOUN	_	Number=Sing	17	obl:arg	_	_
+21	et	et	CCONJ	_	_	23	cc	_	_
+22	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	23	nsubj	_	_
+23	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
+24	que	que	SCONJ	_	_	31	mark	_	_
+25	de	de	ADP	_	_	27	case	_	_
+26	toute	tout	DET	_	Gender=Fem|Number=Sing|PronType=Ind	27	det	_	_
+27	façon	façon	NOUN	_	Number=Sing	31	obl:mod	_	_
+28	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	31	nsubj	_	_
+29	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	31	obj	_	SpaceAfter=No
+30	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	31	aux:tense	_	_
+31	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	23	ccomp	_	_
+32	dès	dès	ADP	_	_	36	mark	_	_
+33	qu'	que	SCONJ	_	_	36	mark	_	SpaceAfter=No
+34	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	36	nsubj	_	_
+35	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	aux:tense	_	_
+36	arrivé	arriver	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	31	advcl	_	_
+37	à	à	ADP	_	_	38	case	_	_
+38	Doha	Doha	PROPN	_	_	36	obl:arg	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	36	punct	_	_
+40	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	43	nsubj	_	_
+41	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	43	aux:tense	_	_
+42	déjà	déjà	ADV	_	_	43	advmod	_	_
+43	exprimé	exprimer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	23	ccomp	_	_
+44	son	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	45	det	_	_
+45	mécontentement	mécontentement	NOUN	_	Number=Sing	43	obj	_	_
+46	par	par	ADP	_	_	47	case	_	_
+47	rapport	rapport	NOUN	_	Number=Sing	43	obl:mod	_	_
+48	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	49	det	_	_
+49	conditions	condition	NOUN	_	Number=Plur	47	nmod	_	_
+50	de	de	ADP	_	_	51	case	_	_
+51	course	course	NOUN	_	Number=Sing	49	nmod	_	_
+52	et	et	CCONJ	_	_	54	cc	_	_
+53	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	54	expl:subj	_	_
+54	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	conj	_	_
+55	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	56	expl:pv	_	_
+56	rappeler	rappeler	VERB	_	VerbForm=Inf	54	ccomp	_	_
+57	que	que	SCONJ	_	_	61	mark	_	_
+58	Johan	Johan	PROPN	_	_	61	nsubj	_	_
+59	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	61	aux:tense	_	_
+60	été	être	AUX	_	VerbForm=Part	61	cop	_	_
+61	victime	victime	NOUN	_	Number=Sing	56	ccomp	_	_
+62	aussi	aussi	ADV	_	_	61	advmod	_	_
+63	d'	de	ADP	_	_	65	case	_	SpaceAfter=No
+64	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	65	det	_	_
+65	défaillance	défaillance	NOUN	_	Number=Sing	61	nmod	_	_
+66	à	à	ADP	_	_	67	case	_	_
+67	Rio	Rio	PROPN	_	Gender=Masc|Number=Sing	65	nmod	_	_
+68	dans	dans	ADP	_	_	70	case	_	_
+69	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	70	det	_	_
+70	conditions	condition	NOUN	_	Number=Plur	65	nmod	_	_
+71	de	de	ADP	_	_	72	case	_	_
+72	chaleur	chaleur	NOUN	_	Number=Sing	70	nmod	_	_
+73	qui	qui	PRON	_	PronType=Rel	77	nsubj	_	_
+74	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	77	cop	_	_
+75	aussi	aussi	ADV	_	_	77	advmod	_	_
+76	assez	assez	ADV	_	_	77	advmod	_	_
+77	étouffantes	étouffant	ADJ	_	Gender=Fem|Number=Plur	70	acl:relcl	_	SpaceAfter=No
+78	,	,	PUNCT	_	_	82	punct	_	_
+79	alors	alors	ADV	_	_	82	advmod	_	_
+80	sans	sans	ADP	_	ExtPos=ADV	82	advmod	_	_
+81	doute	doute	NOUN	_	Number=Sing	80	fixed	_	_
+82	moins	moins	ADV	_	_	77	advmod	_	_
+83	qu'	que	SCONJ	_	_	85	mark	_	SpaceAfter=No
+84	à	à	ADP	_	_	85	case	_	_
+85	Doha	Doha	PROPN	_	Gender=Masc|Number=Sing	82	ccomp	_	_
+86	mais	mais	CCONJ	_	_	85	cc	_	SpaceAfter=No
+87	...	...	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	course	course	NOUN	_	Number=Sing	5	nsubj:pass	_	_
+3	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	aux:tense	_	_
+4	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	5	aux:pass	_	_
+5	lancée	lancer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	9	punct	_	_
+7	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	9	nsubj	_	_
+8	ne	ne	ADV	_	Polarity=Neg	9	advmod	_	_
+9	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	parataxis	_	_
+10	plus	plus	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	13	punct	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	fin	fin	NOUN	_	Number=Sing	9	obl:mod	_	_
+14	de	de	ADP	_	_	15	case	_	_
+15	matinée	matinée	NOUN	_	Number=Sing	13	nmod	_	_
+16	ou	ou	CCONJ	_	_	18	cc	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	début	début	NOUN	_	Number=Sing	13	conj	_	_
+19	d'	de	ADP	_	_	20	case	_	SpaceAfter=No
+20	après-midi	après-midi	NOUN	_	Number=Sing	18	nmod	_	_
+21	à	à	ADP	_	_	22	case	_	_
+22	Rio	Rio	PROPN	_	Gender=Masc|Number=Sing	18	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	et	et	CCONJ	_	_	26	cc	_	_
+25	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	26	nsubj	_	_
+26	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	conj	_	_
+27	vous	vous	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=2|PronType=Prs	28	iobj	_	_
+28	assurer	assurer	VERB	_	VerbForm=Inf	26	xcomp	_	_
+29	pour	pour	ADP	_	_	30	case	_	_
+30	hier	hier	ADV	_	_	28	advmod	_	_
+31	qu'	que	SCONJ	_	_	33	mark	_	SpaceAfter=No
+32	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	33	nsubj	_	_
+33	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	28	ccomp	_	_
+34	très	très	ADV	_	_	35	advmod	_	_
+35	chaud	chaud	ADJ	_	Gender=Masc|Number=Sing	33	xcomp	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	39	punct	_	_
+37	et	et	CCONJ	_	_	39	cc	_	_
+38	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	39	nsubj	_	_
+39	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	33	conj	_	_
+40	qu'	que	SCONJ	_	_	43	mark	_	SpaceAfter=No
+41	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	43	nsubj	_	_
+42	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	aux:tense	_	_
+43	gardé	garder	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	39	ccomp	_	_
+44	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	46	det	_	_
+45	mauvais	mauvais	ADJ	_	Gender=Masc	46	amod	_	_
+46	souvenir	souvenir	NOUN	_	Number=Sing	43	obj	_	_
+47	en	en	ADP	_	_	43	advmod	_	_
+48	tête	tête	NOUN	_	Number=Sing	47	fixed	_	_
+49	et	et	CCONJ	_	_	56	cc	_	_
+50	que	que	SCONJ	_	_	56	mark	_	_
+51	mentalement	mentalement	ADV	_	_	56	advmod	_	SpaceAfter=No
+52	,	,	PUNCT	_	_	51	punct	_	_
+53	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	56	nsubj	_	_
+54	l'	lui	PRON	_	Case=Acc|Emph=No|Number=Sing|Person=3|PronType=Prs	56	obj	_	SpaceAfter=No
+55	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	56	aux:tense	_	_
+56	perturbé	perturber	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	43	conj	_	_
+57	et	et	CCONJ	_	_	60	cc	_	_
+58	que	que	SCONJ	_	_	60	mark	_	_
+59	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	60	nsubj	_	_
+60	sommes	être	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	56	conj	_	_
+61	à	à	ADP	_	_	63	case	_	_
+62	un	un	NUM	_	_	63	nummod	_	_
+63	an	an	NOUN	_	Number=Sing	60	obl:arg	_	_
+64	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	65	det	_	_
+65	Jeux	jeu	NOUN	_	Number=Plur	60	obl:mod	_	_
+66	Olympiques	olympique	ADJ	_	Number=Plur	65	amod	_	_
+67	de	de	ADP	_	_	68	case	_	_
+68	Tokyo	Tokyo	PROPN	_	_	65	nmod	_	_
+69	et	et	CCONJ	_	_	73	cc	_	_
+70	qu'	que	SCONJ	_	_	73	mark	_	SpaceAfter=No
+71	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	73	nsubj	_	_
+72	n'	ne	ADV	_	Polarity=Neg	73	advmod	_	SpaceAfter=No
+73	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	60	conj	_	_
+74	pas	pas	ADV	_	Polarity=Neg	73	advmod	_	_
+75	envie	envie	NOUN	_	Number=Sing	73	obj:lvc	_	_
+76	de	de	ADP	_	_	80	mark	_	SpaceAfter=No
+77	...	...	PUNCT	_	_	76	punct	_	_
+78	de	de	ADP	_	_	80	mark	_	_
+79	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	80	obj	_	_
+80	mettre	mettre	VERB	_	VerbForm=Inf	75	xcomp	_	_
+81	en	en	ADP	_	_	82	case	_	_
+82	danger	danger	NOUN	_	Number=Sing	80	obl:mod	_	SpaceAfter=No
+83	,	,	PUNCT	_	_	85	punct	_	_
+84	entre	entre	ADP	_	_	85	case	_	_
+85	guillemets	guillemet	NOUN	_	Number=Plur	80	obl:mod	_	SpaceAfter=No
+86	,	,	PUNCT	_	_	88	punct	_	_
+87	d'	de	ADP	_	_	88	mark	_	SpaceAfter=No
+88	aller	aller	VERB	_	VerbForm=Inf	80	conj	_	_
+89	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	90	det	_	_
+90	bout	bout	NOUN	_	Number=Sing	88	obl:mod	_	_
+91	de	de	ADP	_	_	92	case	_	_
+92	lui-même	lui-même	PRON	_	Emph=Yes|Gender=Masc|Number=Sing|Person=3|PronType=Prs|Reflex=Yes	90	nmod	_	SpaceAfter=No
+93	,	,	PUNCT	_	_	96	punct	_	_
+94	tout	tout	ADV	_	_	96	advmod	_	_
+95	en	en	ADP	_	_	96	mark	_	_
+96	sachant	savoir	VERB	_	VerbForm=Part	80	advcl	_	_
+97	qu'	que	SCONJ	_	_	100	mark	_	SpaceAfter=No
+98	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	100	nsubj	_	_
+99	n'	ne	ADV	_	Polarity=Neg	100	advmod	_	SpaceAfter=No
+100	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	96	ccomp	_	_
+101	peu	peu	ADV	_	ExtPos=PRON	100	obj	_	_
+102	de	de	ADP	_	_	103	case	_	_
+103	chance	chance	NOUN	_	Number=Sing	101	obl:arg	_	_
+104	de	de	ADP	_	_	105	mark	_	_
+105	monter	monter	VERB	_	VerbForm=Inf	103	acl	_	_
+106	sur	sur	ADP	_	_	108	case	_	_
+107	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	108	det	_	_
+108	podium	podium	NOUN	_	Number=Sing	105	obl:mod	_	_
+109	dans	dans	ADP	_	_	111	case	_	_
+110	ces	ce	DET	_	Number=Plur|PronType=Dem	111	det	_	_
+111	conditions	condition	NOUN	_	Number=Plur	105	obl:mod	_	SpaceAfter=No
+112	-là	là	ADV	_	_	111	advmod	_	SpaceAfter=No
+113	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	absence	absence	NOUN	_	Number=Sing	10	dislocated	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	public	public	NOUN	_	Number=Sing	2	nmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	2	punct	_	_
+6	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	nsubj	_	SpaceAfter=No
+7	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+8	également	également	ADV	_	_	10	advmod	_	_
+9	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	problème	problème	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	Cédric	Cédric	PROPN	_	_	10	vocative	_	_
+13	Callier	Callier	PROPN	_	_	12	flat:name	_	_
+14	?	?	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+3	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	4	cop	_	_
+4	catastrophique	catastrophique	ADJ	_	Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	_
+7	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	parataxis	_	_
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	finale	finale	NOUN	_	Number=Sing	7	obj	_	_
+10	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+11	un	un	NUM	_	_	13	det	_	_
+12	100	100	NUM	_	_	13	nummod	_	_
+13	mètres	mètre	NOUN	_	Number=Plur	9	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	32	punct	_	_
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	reparandum	_	_
+17	normalement	normalement	ADV	_	_	16	advmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	19	punct	_	_
+19	bon	bon	INTJ	_	_	17	discourse	_	_
+20	certes	certes	ADV	_	_	17	advmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	24	punct	_	_
+22	avec	avec	ADP	_	_	24	case	_	_
+23	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	retraite	retraite	NOUN	_	Number=Sing	32	obl:mod	_	_
+25	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	Saint-Bolt	Saint-Bolt	PROPN	_	Number=Sing	24	nmod	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	24	punct	_	_
+28	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	32	nsubj	_	_
+29	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	aux:tense	_	_
+30	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	32	advmod	_	_
+31	peu	peu	NOUN	_	_	30	fixed	_	_
+32	perdu	perdre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+33	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	34	det	_	_
+34	prestige	prestige	NOUN	_	Number=Sing	32	obj	_	_
+35	que	que	PRON	_	PronType=Rel	37	obj	_	_
+36	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	37	nsubj	_	_
+37	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	34	acl:relcl	_	_
+38	avant	avant	ADV	_	_	37	advmod	_	SpaceAfter=No
+39	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	3	cc	_	_
+2	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	3	nsubj	_	_
+3	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	obj	_	_
+5	devant	devant	ADP	_	_	7	case	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	travaux	travail	NOUN	_	Number=Plur	3	obl:mod	_	_
+8	complètement	complètement	ADV	_	_	9	advmod	_	_
+9	vides	vide	ADJ	_	Number=Plur	7	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	pareil	pareil	ADJ	_	Gender=Masc|Number=Sing	9	conj	_	_
+12	pour	pour	ADP	_	_	15	case	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+14	100	100	NUM	_	_	15	nummod	_	_
+15	mètres	mètre	NOUN	_	Number=Plur	11	obl:mod	_	_
+16	féminin	féminin	ADJ	_	Gender=Masc|Number=Sing	15	amod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	21	punct	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+19	4-5	4-5	NUM	_	_	21	nummod	_	_
+20	premiers	premier	ADJ	_	Gender=Masc|Number=Plur	21	amod	_	_
+21	jours	jour	NOUN	_	Number=Plur	7	conj	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	compétition	compétition	NOUN	_	Number=Sing	21	nmod	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	28	punct	_	_
+25	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	28	expl:subj	_	_
+26	n'	ne	ADV	_	Polarity=Neg	28	advmod	_	SpaceAfter=No
+27	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	28	expl:comp	_	_
+28	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	3	conj	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	32	punct	_	_
+30	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	32	nsubj	_	_
+31	ne	ne	ADV	_	Polarity=Neg	32	advmod	_	_
+32	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	28	parataxis	_	_
+33	pas	pas	ADV	_	Polarity=Neg	32	advmod	_	_
+34	dire	dire	VERB	_	VerbForm=Inf	32	xcomp	_	_
+35	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	34	obj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	39	punct	_	_
+37	mais	mais	CCONJ	_	_	39	cc	_	_
+38	quasi	quasi	ADV	_	_	39	advmod	_	_
+39	personne	personne	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	28	conj	_	_
+40	dans	dans	ADP	_	_	42	case	_	_
+41	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	stade	stade	NOUN	_	Number=Sing	39	nmod	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	46	punct	_	_
+44	normalement	normalement	ADV	_	_	45	advmod	_	_
+45	potentiellement	potentiellement	ADV	_	_	46	advmod	_	_
+46	prévu	prévoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	39	acl	_	_
+47	pour	pour	ADP	_	_	49	case	_	_
+48	45 000	45 000	NUM	_	_	49	nummod	_	_
+49	personnes	personne	NOUN	_	Number=Plur	46	obl:mod	_	SpaceAfter=No
+50	,	,	PUNCT	_	_	55	punct	_	_
+51	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	55	nsubj	_	_
+52	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	55	aux:tense	_	_
+53	très	très	ADV	_	_	54	advmod	_	_
+54	rapidement	rapidement	ADV	_	_	55	advmod	_	_
+55	compris	comprendre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	3	parataxis	_	_
+56	que	que	SCONJ	_	_	58	mark	_	_
+57	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	58	nsubj	_	_
+58	allait	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	55	ccomp	_	_
+59	être	être	AUX	_	VerbForm=Inf	60	cop	_	_
+60	vide	vide	ADJ	_	Number=Sing	58	xcomp	_	SpaceAfter=No
+61	,	,	PUNCT	_	_	65	punct	_	_
+62	donc	donc	CCONJ	_	_	65	cc	_	_
+63	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	65	nsubj	_	_
+64	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	65	aux:tense	_	_
+65	mis	mettre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	55	conj	_	_
+66	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	67	det	_	_
+67	espèces	espèce	NOUN	_	Number=Plur	65	obj	_	_
+68	de	de	ADP	_	_	70	case	_	_
+69	grands	grand	ADJ	_	Gender=Masc|Number=Plur	70	amod	_	_
+70	panneaux	panneau	NOUN	_	Number=Plur	67	nmod	_	_
+71	sur	sur	ADP	_	_	73	case	_	_
+72	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	73	det	_	_
+73	tribunes	tribune	NOUN	_	Number=Plur	65	obl:mod	_	_
+74	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	75	det	_	_
+75	haut	haut	NOUN	_	Number=Sing	73	nmod	_	_
+76	pour	pour	ADP	_	_	78	mark	_	_
+77	déjà	déjà	ADV	_	_	78	advmod	_	_
+78	essayer	essayer	VERB	_	VerbForm=Inf	65	advcl	_	_
+79	de	de	ADP	_	_	80	mark	_	_
+80	masquer	masquer	VERB	_	VerbForm=Inf	78	xcomp	_	_
+81	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	80	advmod	_	_
+82	peu	peu	NOUN	_	_	81	fixed	_	_
+83	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	84	det	_	_
+84	vides	vide	NOUN	_	Number=Plur	80	obj	_	SpaceAfter=No
+85	,	,	PUNCT	_	_	92	punct	_	_
+86	mais	mais	CCONJ	_	_	92	cc	_	_
+87	malgré	malgré	ADP	_	_	88	case	_	_
+88	tout	tout	ADJ	_	Gender=Masc|Number=Sing	92	amod	_	_
+89	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	92	nsubj	_	SpaceAfter=No
+90	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	92	cop	_	_
+91	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	92	det	_	_
+92	catastrophe	catastrophe	NOUN	_	Number=Sing	78	conj	_	SpaceAfter=No
+93	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADV	_	_	14	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	lors	lors	ADV	_	_	14	advmod	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+5	trois	trois	NUM	_	NumType=Card	7	nummod	_	_
+6	derniers	dernier	ADJ	_	Gender=Masc|NumType=Ord|Number=Plur	7	amod	_	_
+7	jours	jour	NOUN	_	Number=Plur	3	obj	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	compétition	compétition	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	7	punct	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	14	expl:subj	_	_
+12	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	14	expl:comp	_	_
+13	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	aux:tense	_	_
+14	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	det	_	_
+16	monde	monde	NOUN	_	Number=Sing	14	obj	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	22	punct	_	_
+18	mais	mais	CCONJ	_	_	22	cc	_	_
+19	bon	bon	INTJ	_	_	22	discourse	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	19	punct	_	_
+21	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	22	nsubj	_	_
+22	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	14	conj	_	_
+23	comment	comment	ADV	_	PronType=Int	25	advmod	_	_
+24	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	nsubj	_	_
+25	fonctionne	fonctionner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	ccomp	_	_
+26	à	à	ADP	_	_	27	case	_	_
+27	Doha	Doha	PROPN	_	_	25	obl:mod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	33	punct	_	_
+29	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	plupart	plupart	NOUN	_	Number=Sing	33	nsubj	_	_
+31	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	33	cop	_	_
+32	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	33	det	_	_
+33	travailleurs	travailleur	NOUN	_	Number=Plur	14	conj	_	_
+34	étrangers	étranger	ADJ	_	Gender=Masc|Number=Plur	33	amod	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	37	punct	_	_
+36	d'	de	ADP	_	_	37	case	_	SpaceAfter=No
+37	origine	origine	NOUN	_	Number=Sing	33	nmod	_	_
+38	kenyanne	kenyan	ADJ	_	Gender=Fem|Number=Sing	37	amod	_	SpaceAfter=No
+39	,	,	PUNCT	_	_	40	punct	_	_
+40	éthiopienne	éthiopien	ADJ	_	Gender=Fem|Number=Sing	38	conj	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	44	punct	_	_
+42	ou	ou	CCONJ	_	_	44	cc	_	_
+43	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+44	choses	chose	NOUN	_	Number=Plur	33	conj	_	_
+45	comme	comme	ADP	_	_	46	case	_	_
+46	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	44	nmod	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	50	punct	_	_
+48	qui	qui	PRON	_	PronType=Rel	50	nsubj:pass	_	_
+49	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	50	aux:pass	_	_
+50	invités	inviter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	44	acl:relcl	_	_
+51	à	à	ADP	_	_	52	mark	_	_
+52	venir	venir	VERB	_	VerbForm=Inf	50	xcomp	_	_
+53	remplir	remplir	VERB	_	VerbForm=Inf	52	xcomp	_	_
+54	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	55	det	_	_
+55	tribunes	tribune	NOUN	_	Number=Plur	53	obj	_	SpaceAfter=No
+56	,	,	PUNCT	_	_	60	punct	_	_
+57	sinon	sinon	CCONJ	_	_	60	cc	_	_
+58	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	60	nsubj	_	_
+59	serait	être	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	60	aux:tense	_	_
+60	resté	rester	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	50	conj	_	_
+61	vide	vide	ADJ	_	Number=Sing	60	xcomp	_	_
+62	sans	sans	ADP	_	ExtPos=ADV	66	case	_	_
+63	doute	doute	NOUN	_	Number=Sing	62	fixed	_	_
+64	jusqu'	jusque	ADP	_	_	66	case	_	SpaceAfter=No
+65	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	66	det	_	_
+66	bout	bout	NOUN	_	Number=Sing	60	obl:mod	_	SpaceAfter=No
+67	.	.	PUNCT	_	_	14	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	25	cc	_	_
+2	alors	alors	ADV	_	_	25	advmod	_	_
+3	là	là	ADV	_	_	25	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	évidemment	évidemment	ADV	_	_	3	discourse	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	5	punct	_	_
+7	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	8	det	_	_
+8	question	question	NOUN	_	Number=Sing	25	dislocated	_	_
+9	discrète	discret	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	11	punct	_	_
+11	Cédric	Cédric	PROPN	_	_	8	appos	_	_
+12	Callier	Callier	PROPN	_	_	11	flat:name	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	11	punct	_	_
+14	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	16	nsubj	_	_
+15	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	iobj	_	_
+16	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	reparandum	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	25	punct	_	_
+18	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	SpaceAfter=No
+19	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	expl:subj	_	_
+20	qu'	que	SCONJ	_	_	25	mark	_	SpaceAfter=No
+21	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	25	nsubj	_	_
+22	n'	ne	ADV	_	Polarity=Neg	25	advmod	_	SpaceAfter=No
+23	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	25	aux:tense	_	_
+24	pas	pas	ADV	_	Polarity=Neg	25	advmod	_	_
+25	prévu	prévoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+26	qu'	que	SCONJ	_	_	30	mark	_	SpaceAfter=No
+27	à	à	ADP	_	_	28	case	_	_
+28	Doha	Doha	PROPN	_	_	30	obl:arg	_	_
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	30	nsubj	_	_
+30	ferait	faire	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	ccomp	_	_
+31	chaud	chaud	ADJ	_	Gender=Masc|Number=Sing	30	xcomp	_	_
+32	?	?	PUNCT	_	_	25	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	3	aux:tense	_	_
+3	prévu	prévoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	presse	presse	NOUN	_	Number=Sing	3	obj	_	_
+6	et	et	CCONJ	_	_	10	cc	_	_
+7	aujourd'hui	aujourd'hui	ADV	_	_	10	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	10	nsubj	_	_
+10	avez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	3	conj	_	_
+11	malheureusement	malheureusement	ADV	_	_	10	advmod	_	_
+12	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	13	det	_	_
+13	considérations	considération	NOUN	_	Number=Plur	10	obj	_	_
+14	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+15	ne	ne	ADV	_	Polarity=Neg	19	advmod	_	_
+16	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	19	cop	_	_
+17	pas	pas	ADV	_	Polarity=Neg	19	advmod	_	_
+18	uniquement	uniquement	ADV	_	_	19	advmod	_	_
+19	sportives	sportif	ADJ	_	Gender=Fem|Number=Plur	13	acl:relcl	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	23	punct	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	Qatar	Qatar	PROPN	_	Gender=Masc|Number=Sing	23	nsubj	_	_
+23	met	mettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+24	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	maximum	maximum	NOUN	_	Number=Sing	23	obj	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	pression	pression	NOUN	_	Number=Sing	25	nmod	_	_
+28	pour	pour	ADP	_	_	29	mark	_	_
+29	essayer	essayer	VERB	_	VerbForm=Inf	23	advcl	_	_
+30	d'	de	ADP	_	_	31	mark	_	SpaceAfter=No
+31	organiser	organiser	VERB	_	VerbForm=Inf	29	xcomp	_	_
+32	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	34	det	_	_
+33	grands	grand	ADJ	_	Gender=Masc|Number=Plur	34	amod	_	_
+34	événements	événement	NOUN	_	Number=Plur	31	obj	_	_
+35	sportifs	sportif	ADJ	_	Gender=Masc|Number=Plur	34	amod	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	38	punct	_	_
+37	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	38	nsubj	_	_
+38	parle	parler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	conj	_	_
+39	de	de	ADP	_	_	40	case	_	_
+40	diplomatie	diplomatie	NOUN	_	Number=Sing	38	obl:arg	_	_
+41	par	par	ADP	_	_	43	case	_	_
+42	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	43	det	_	_
+43	sport	sport	NOUN	_	Number=Sing	38	obl:arg	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	46	punct	_	_
+45	d'	de	ADP	_	_	46	case	_	SpaceAfter=No
+46	ouverture	ouverture	NOUN	_	Number=Sing	43	conj	_	_
+47	sur	sur	ADP	_	_	49	case	_	_
+48	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	49	det	_	_
+49	monde	monde	NOUN	_	Number=Sing	46	nmod	_	_
+50	par	par	ADP	_	_	52	case	_	_
+51	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	52	det	_	_
+52	sport	sport	NOUN	_	Number=Sing	46	nmod	_	SpaceAfter=No
+53	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	5	advmod	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+4	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	aux:tense	_	_
+5	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	championnats	championnat	NOUN	_	Number=Plur	5	obj	_	_
+8	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	monde	monde	NOUN	_	Number=Sing	7	nmod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	handball	handball	NOUN	_	Number=Sing	7	nmod	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	2015	2015	NUM	_	_	5	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	18	punct	_	_
+15	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	18	expl:subj	_	_
+16	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	18	expl:comp	_	_
+17	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	5	conj	_	_
+19	déjà	déjà	ADV	_	_	18	advmod	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+21	énorme	énorme	ADJ	_	Number=Sing	22	amod	_	_
+22	flop	flop	NOUN	_	Number=Sing	18	obj	_	_
+23	quand	quand	SCONJ	_	_	27	mark	_	_
+24	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	27	expl:subj	_	_
+25	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	27	expl:comp	_	_
+26	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	27	aux:tense	_	_
+27	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	18	advcl	_	_
+28	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	29	det	_	_
+29	championnats	championnat	NOUN	_	Number=Plur	27	obj	_	_
+30	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	31	case	_	_
+31	monde	monde	NOUN	_	Number=Sing	29	nmod	_	_
+32	de	de	ADP	_	_	33	case	_	_
+33	cyclisme	cyclisme	NOUN	_	Number=Sing	29	nmod	_	_
+34	à	à	ADP	_	_	35	case	_	_
+35	Doha	Doha	PROPN	_	_	29	nmod	_	_
+36	aussi	aussi	ADV	_	_	27	advmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bien	bien	ADV	_	ExtPos=ADV	17	advmod	_	_
+2	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	_
+3	qu'	que	SCONJ	_	_	5	mark	_	SpaceAfter=No
+4	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	5	nsubj	_	_
+5	savaient	savoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	17	advcl	_	_
+6	qu'	que	SCONJ	_	_	9	mark	_	SpaceAfter=No
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+8	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	9	expl:comp	_	_
+9	avait	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	5	ccomp	_	_
+10	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	risque	risque	NOUN	_	Number=Sing	9	obj	_	SpaceAfter=No
+12	-là	là	ADV	_	_	11	advmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	5	punct	_	_
+14	maintenant	maintenant	ADV	_	_	17	advmod	_	_
+15	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	_
+16	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	décidé	décider	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+18	de	de	ADP	_	_	20	mark	_	_
+19	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	20	obj	_	_
+20	prendre	prendre	VERB	_	VerbForm=Inf	17	xcomp	_	_
+21	sans	sans	ADP	_	ExtPos=ADV	25	case	_	_
+22	doute	doute	NOUN	_	Number=Sing	21	fixed	_	_
+23	en	en	ADP	_	_	25	case	_	_
+24	grande	grand	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+25	partie	partie	NOUN	_	Number=Sing	20	obl:mod	_	_
+26	pour	pour	ADP	_	_	28	case	_	_
+27	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	28	det	_	_
+28	considérations	considération	NOUN	_	Number=Plur	20	obl:mod	_	_
+29	financières	financier	ADJ	_	Gender=Fem|Number=Plur	28	amod	_	_
+30	et	et	CCONJ	_	ExtPos=CCONJ	37	cc	_	_
+31	puis	puis	CCONJ	_	_	30	fixed	_	_
+32	aussi	aussi	ADV	_	_	34	advmod	_	_
+33	peut-être	peut-être	ADV	_	_	34	advmod	_	_
+34	quand	quand	SCONJ	_	ExtPos=ADV	37	advmod	_	_
+35	même	même	ADV	_	_	34	fixed	_	_
+36	pour	pour	ADP	_	_	37	mark	_	_
+37	essayer	essayer	VERB	_	VerbForm=Inf	20	conj	_	_
+38	de	de	ADP	_	_	39	mark	_	_
+39	développer	développer	VERB	_	VerbForm=Inf	37	xcomp	_	_
+40	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
+41	sport	sport	NOUN	_	Number=Sing	39	obj	_	_
+42	dans	dans	ADP	_	_	44	case	_	_
+43	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	44	det	_	_
+44	partie	partie	NOUN	_	Number=Sing	39	obl:mod	_	_
+45	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
+46	globe	globe	NOUN	_	Number=Sing	44	nmod	_	SpaceAfter=No
+47	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	9	cc	_	_
+2	bon	bon	INTJ	_	_	9	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	9	nsubj	_	_
+5	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	aux:tense	_	_
+7	malheureusement	malheureusement	ADV	_	_	8	advmod	_	_
+8	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+9	fonctionné	fonctionner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	_
+3	qu'	que	SCONJ	_	_	6	mark	_	SpaceAfter=No
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+5	ne	ne	ADV	_	Polarity=Neg	6	advmod	_	_
+6	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+8	avoir	avoir	VERB	_	VerbForm=Inf	6	xcomp	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	idées	idée	NOUN	_	Number=Plur	8	obj	_	_
+11	plus	plus	ADV	_	_	12	advmod	_	_
+12	mal	mal	ADV	_	_	13	advmod	_	_
+13	placées	placer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	10	acl	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	expl:pv	_	_
+16	dire	dire	VERB	_	VerbForm=Inf	8	conj	_	_
+17	quand	quand	SCONJ	_	ExtPos=ADV	16	advmod	_	_
+18	même	même	ADV	_	_	17	fixed	_	_
+19	que	que	SCONJ	_	_	27	mark	_	_
+20	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	choix	choix	NOUN	_	_	27	nsubj	_	_
+22	si	si	ADV	_	_	23	advmod	_	_
+23	fantaisiste	fantaisiste	ADJ	_	Number=Sing	21	amod	_	_
+24	de	de	ADP	_	_	26	case	_	_
+25	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	26	det	_	_
+26	lieu	lieu	NOUN	_	Number=Sing	21	nmod	_	_
+27	doit	devoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	16	ccomp	_	SpaceAfter=No
+28	...	...	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	7	advmod	_	_
+2	en	en	ADP	_	ExtPos=ADV	7	advmod	_	_
+3	plus	plus	ADV	_	_	2	fixed	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	7	nsubj	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	repoussé	repousser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	compétition	compétition	NOUN	_	Number=Sing	7	obj	_	_
+10	parce	parce	ADV	_	ExtPos=SCONJ	24	mark	_	_
+11	que	que	SCONJ	_	_	10	fixed	_	_
+12	si	si	SCONJ	_	_	15	mark	_	_
+13	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	15	nsubj	_	_
+14	avait	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	15	aux:tense	_	_
+15	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	24	advcl	_	_
+16	lieu	lieu	NOUN	_	Number=Sing	15	obj:lvc	_	_
+17	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	18	det	_	SpaceAfter=No
+18	été	été	NOUN	_	Number=Sing	15	obl:mod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	15	punct	_	_
+20	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	24	nsubj	_	_
+21	aurait	avoir	AUX	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+22	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	24	cop	_	_
+23	encore	encore	ADV	_	_	24	advmod	_	_
+24	pire	pire	ADJ	_	Number=Sing	7	advcl	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	29	punct	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	coup	coup	NOUN	_	Number=Sing	29	discourse	_	_
+28	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	29	nsubj	_	_
+29	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	24	conj	_	_
+30	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	31	obj	_	_
+31	retrouver	retrouver	VERB	_	VerbForm=Inf	29	xcomp	_	_
+32	avec	avec	ADP	_	_	34	case	_	_
+33	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	34	det	_	_
+34	épreuves	épreuve	NOUN	_	Number=Plur	31	obl:mod	_	_
+35	parce	parce	ADV	_	ExtPos=SCONJ	38	mark	_	_
+36	que	que	SCONJ	_	_	35	fixed	_	_
+37	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	38	nsubj	_	_
+38	continue	continuer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	31	advcl	_	_
+39	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	40	case	_	_
+40	Qatar	Qatar	PROPN	_	Gender=Masc|Number=Sing	38	obl:mod	_	SpaceAfter=No
+41	,	,	PUNCT	_	_	43	punct	_	_
+42	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	43	expl:subj	_	_
+43	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	29	conj	_	_
+44	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	45	expl:comp	_	_
+45	avoir	avoir	VERB	_	VerbForm=Inf	43	xcomp	_	_
+46	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	foot	foot	NOUN	_	Number=Sing	45	obj	_	_
+48	là-bas	là-bas	ADV	_	_	45	advmod	_	SpaceAfter=No
+49	,	,	PUNCT	_	_	51	punct	_	_
+50	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	51	nsubj	_	_
+51	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	43	conj	_	_
+52	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	53	obj	_	_
+53	jouer	jouer	VERB	_	VerbForm=Inf	51	xcomp	_	_
+54	en	en	ADP	_	_	55	case	_	_
+55	hiver	hiver	NOUN	_	Number=Sing	53	obl:mod	_	SpaceAfter=No
+56	,	,	PUNCT	_	_	57	punct	_	_
+57	bref	bref	INTJ	_	_	51	discourse	_	SpaceAfter=No
+58	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	SpaceAfter=No
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	_
+3	que	que	SCONJ	_	_	0	root	_	SpaceAfter=No
+4	...	...	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	8	advmod	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+4	quand	quand	SCONJ	_	ExtPos=ADV	8	advmod	_	_
+5	même	même	ADV	_	_	4	fixed	_	_
+6	pas	pas	ADV	_	Polarity=Neg	8	advmod	_	_
+7	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	choix	choix	NOUN	_	_	0	root	_	_
+9	qui	qui	PRON	_	PronType=Rel	10	nsubj	_	_
+10	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+11	nourrir	nourrir	VERB	_	VerbForm=Inf	10	xcomp	_	_
+12	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	13	det	_	_
+13	suspicions	suspicion	NOUN	_	Number=Plur	11	obj	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+15	plus	plus	ADV	_	_	16	advmod	_	_
+16	grandes	grand	ADJ	_	Gender=Fem|Number=Plur	13	nmod	_	SpaceAfter=No
+17	,	,	PUNCT	_	_	18	punct	_	_
+18	Cédric	Cédric	PROPN	_	_	13	appos	_	_
+19	Callier	Callier	PROPN	_	_	18	flat:name	_	_
+20	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bien	bien	ADV	_	ExtPos=ADV	10	advmod	_	_
+2	sûr	sûr	ADJ	_	Gender=Masc|Number=Sing	1	fixed	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	de	de	ADP	_	_	6	case	_	_
+5	toute	tout	DET	_	Gender=Fem|Number=Sing|PronType=Ind	6	det	_	_
+6	façon	façon	NOUN	_	Number=Sing	10	obl:mod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	10	expl:subj	_	_
+9	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	10	expl:comp	_	_
+10	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	enquêtes	enquête	NOUN	_	Number=Plur	10	obj	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	cours	cours	NOUN	_	_	12	nmod	_	_
+15	actuellement	actuellement	ADV	_	_	10	advmod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	20	punct	_	_
+17	donc	donc	ADV	_	_	20	cc	_	_
+18	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	_
+19	ne	ne	ADV	_	Polarity=Neg	20	advmod	_	_
+20	peux	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	10	conj	_	_
+21	pas	pas	ADV	_	Polarity=Neg	20	advmod	_	_
+22	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	23	iobj	_	_
+23	répondre	répondre	VERB	_	VerbForm=Inf	20	xcomp	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	manière	manière	NOUN	_	Number=Sing	23	obl:mod	_	_
+26	tranchée	trancher	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	25	amod	_	_
+27	et	et	CCONJ	_	_	28	cc	_	_
+28	affirmée	affirmer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	26	conj	_	SpaceAfter=No
+29	,	,	PUNCT	_	_	36	punct	_	_
+30	parce	parce	ADV	_	ExtPos=SCONJ	36	mark	_	_
+31	que	que	SCONJ	_	_	30	fixed	_	_
+32	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	36	nsubj	_	_
+33	n'	ne	ADV	_	Polarity=Neg	36	advmod	_	SpaceAfter=No
+34	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	cop	_	_
+35	pas	pas	ADV	_	Polarity=Neg	36	advmod	_	_
+36	possible	possible	ADJ	_	Number=Sing	20	advcl	_	SpaceAfter=No
+37	,	,	PUNCT	_	_	41	punct	_	_
+38	mais	mais	CCONJ	_	_	41	cc	_	_
+39	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	41	expl:subj	_	_
+40	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	41	expl:comp	_	_
+41	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	conj	_	_
+42	effectivement	effectivement	ADV	_	_	41	advmod	_	_
+43	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+44	suspicions	suspicion	NOUN	_	Number=Plur	41	obj	_	_
+45	de	de	ADP	_	_	46	case	_	_
+46	corruption	corruption	NOUN	_	Number=Sing	44	nmod	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	49	punct	_	_
+48	de	de	ADP	_	_	49	case	_	_
+49	choses	chose	NOUN	_	Number=Plur	46	conj	_	_
+50	comme	comme	ADP	_	_	51	case	_	_
+51	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	49	nmod	_	SpaceAfter=No
+52	,	,	PUNCT	_	_	55	punct	_	_
+53	pour	pour	ADP	_	_	55	case	_	_
+54	quelle	quel	DET	_	Gender=Fem|Number=Sing|PronType=Int	55	det	_	_
+55	raison	raison	NOUN	_	Number=Sing	59	obl:mod	_	_
+56	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	59	nsubj	_	_
+57	les	eux	PRON	_	Case=Acc|Emph=No|Number=Plur|Person=3|PronType=Prs	59	obj	_	_
+58	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	59	aux:tense	_	_
+59	données	donner	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Act	41	advcl	_	_
+60	?	?	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	que	que	SCONJ	_	_	8	mark	_	_
+4	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	5	det	_	_
+5	enquêtes	enquête	NOUN	_	Number=Plur	8	nsubj	_	SpaceAfter=No
+6	...	...	PUNCT	_	_	8	punct	_	_
+7	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	8	obj	_	_
+8	détermineront	déterminer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	2	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	12	punct	_	_
+10	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	expl:subj	_	_
+11	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	12	expl:comp	_	_
+12	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	ccomp	_	_
+13	évidemment	évidemment	ADV	_	_	12	advmod	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	doutes	doute	NOUN	_	Number=Plur	12	obj	_	_
+16	également	également	ADV	_	_	15	advmod	_	_
+17	sur	sur	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	Coupe	coupe	NOUN	_	Number=Sing	15	nmod	_	_
+20	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	21	det	_	_
+21	Monde	monde	NOUN	_	Number=Sing	19	nmod	_	_
+22	2022	2022	NUM	_	_	19	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	27	punct	_	_
+24	voilà	voilà	VERB	_	_	2	discourse	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	27	punct	_	_
+26	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	27	nsubj	_	_
+27	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	2	conj	_	_
+28	qu'	que	SCONJ	_	_	30	mark	_	SpaceAfter=No
+29	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	30	expl:subj	_	_
+30	faudra	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	27	ccomp	_	_
+31	attendre	attendre	VERB	_	VerbForm=Inf	30	ccomp	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	36	punct	_	_
+33	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	36	expl:subj	_	_
+34	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	36	expl:comp	_	_
+35	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	36	aux:tense	_	_
+36	eu	avoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	ccomp	_	_
+37	moins	moins	ADV	_	ExtPos=PRON	36	obj	_	_
+38	de	de	ADP	_	_	39	case	_	_
+39	doutes	doute	NOUN	_	Number=Plur	37	obl:arg	_	_
+40	pour	pour	ADP	_	_	42	case	_	_
+41	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	handball	handball	NOUN	_	Number=Sing	36	obl:mod	_	SpaceAfter=No
+43	,	,	PUNCT	_	_	54	punct	_	_
+44	sans	sans	ADP	_	ExtPos=ADV	54	advmod	_	_
+45	doute	doute	NOUN	_	Number=Sing	44	fixed	_	_
+46	parce	parce	ADV	_	ExtPos=SCONJ	54	mark	_	_
+47	que	que	SCONJ	_	_	46	fixed	_	_
+48	déjà	déjà	ADV	_	_	54	advmod	_	_
+49	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	50	det	_	_
+50	enjeux	enjeu	NOUN	_	Number=Plur	54	nsubj	_	_
+51	financiers	financier	ADJ	_	Gender=Masc|Number=Plur	50	amod	_	_
+52	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	54	cop	_	_
+53	bien	bien	ADV	_	_	54	advmod	_	_
+54	moindres	moindre	ADJ	_	Number=Plur	36	advcl	_	_
+55	que	que	SCONJ	_	_	58	mark	_	_
+56	sur	sur	ADP	_	_	58	case	_	_
+57	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	58	det	_	_
+58	Mondiaux	mondial	NOUN	_	Number=Plur	54	dep	_	_
+59	d'	de	ADP	_	_	60	case	_	SpaceAfter=No
+60	athlétisme	athlétisme	NOUN	_	Number=Sing	58	nmod	_	_
+61	ou	ou	CCONJ	_	_	63	cc	_	_
+62	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	63	det	_	_
+63	Mondial	Mondial	PROPN	_	Gender=Masc|Number=Sing	58	conj	_	_
+64	de	de	ADP	_	_	65	case	_	_
+65	foot	foot	NOUN	_	Number=Sing	63	nmod	_	SpaceAfter=No
+66	,	,	PUNCT	_	_	72	punct	_	_
+67	et	et	CCONJ	_	ExtPos=CCONJ	72	cc	_	_
+68	puis	puis	CCONJ	_	_	67	fixed	_	_
+69	bon	bon	INTJ	_	_	72	discourse	_	SpaceAfter=No
+70	,	,	PUNCT	_	_	69	punct	_	_
+71	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	72	nsubj	_	_
+72	fait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	54	conj	_	_
+73	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	74	det	_	_
+74	sport	sport	NOUN	_	Number=Sing	72	obj	_	_
+75	de	de	ADP	_	_	76	case	_	_
+76	salle	salle	NOUN	_	Number=Sing	74	nmod	_	SpaceAfter=No
+77	,	,	PUNCT	_	_	85	punct	_	_
+78	donc	donc	ADV	_	_	85	cc	_	_
+79	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	80	det	_	_
+80	problème	problème	NOUN	_	Number=Sing	85	nsubj:pass	_	_
+81	de	de	ADP	_	_	83	case	_	_
+82	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	83	det	_	_
+83	chaleur	chaleur	NOUN	_	Number=Sing	80	nmod	_	_
+84	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	85	expl:pass	_	_
+85	posait	poser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	72	conj	_	_
+86	nettement	nettement	ADV	_	_	87	advmod	_	_
+87	moins	moins	ADV	_	_	85	advmod	_	SpaceAfter=No
+88	,	,	PUNCT	_	_	94	punct	_	_
+89	mais	mais	CCONJ	_	_	94	cc	_	_
+90	effectivement	effectivement	ADV	_	_	94	advmod	_	SpaceAfter=No
+91	,	,	PUNCT	_	_	90	punct	_	_
+92	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	94	expl:subj	_	_
+93	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	94	expl:comp	_	_
+94	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	85	conj	_	SpaceAfter=No
+95	...	...	PUNCT	_	_	98	punct	_	_
+96	tout	tout	ADJ	_	Gender=Masc|Number=Sing	98	amod	_	_
+97	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	98	det	_	_
+98	tas	tas	NOUN	_	_	94	obj	_	_
+99	de	de	ADP	_	_	100	case	_	_
+100	choses	chose	NOUN	_	Number=Plur	98	nmod	_	_
+101	à	à	ADP	_	_	102	mark	_	_
+102	voir	voir	VERB	_	VerbForm=Inf	100	acl	_	_
+103	et	et	CCONJ	_	_	105	cc	_	_
+104	à	à	ADP	_	_	105	mark	_	_
+105	attendre	attendre	VERB	_	VerbForm=Inf	102	conj	_	_
+106	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	105	advmod	_	_
+107	peu	peu	NOUN	_	_	106	fixed	_	_
+108	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	109	det	_	_
+109	conclusions	conclusion	NOUN	_	Number=Plur	105	obj	_	_
+110	de	de	ADP	_	_	112	case	_	_
+111	certaines	certain	DET	_	Gender=Fem|Number=Plur|PronType=Ind	112	det	_	_
+112	enquêtes	enquête	NOUN	_	Number=Plur	109	nmod	_	SpaceAfter=No
+113	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	10	cc	_	_
+2	Cédric	Cédric	PROPN	_	_	10	dislocated	_	_
+3	Callier	Callier	PROPN	_	_	2	flat:name	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	SpaceAfter=No
+6	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	10	expl:subj	_	_
+7	qu'	que	SCONJ	_	_	10	mark	_	SpaceAfter=No
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	10	nsubj	_	_
+9	ne	ne	ADV	_	Polarity=Neg	10	advmod	_	_
+10	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	pas	pas	ADV	_	Polarity=Neg	10	advmod	_	_
+12	imaginer	imaginer	VERB	_	VerbForm=Inf	10	xcomp	_	_
+13	aussi	aussi	ADV	_	_	12	advmod	_	_
+14	que	que	SCONJ	_	_	18	mark	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	Français	français	NOUN	_	Number=Plur	18	nsubj	_	_
+17	aient	avoir	AUX	_	Mood=Sub|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	18	aux:tense	_	_
+18	instrumentalisé	instrumentaliser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	12	ccomp	_	_
+19	ces	ce	DET	_	Number=Plur|PronType=Dem	20	det	_	_
+20	conditions	condition	NOUN	_	Number=Plur	18	obj	_	_
+21	climatiques	climatique	ADJ	_	Number=Plur	20	amod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	25	punct	_	_
+23	peut-être	peut-être	ADV	_	_	25	advmod	_	_
+24	pour	pour	ADP	_	_	25	mark	_	_
+25	justifier	justifier	VERB	_	VerbForm=Inf	18	advcl	_	_
+26	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	échec	échec	NOUN	_	Number=Sing	25	obj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	30	punct	_	_
+29	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	30	det	_	_
+30	contre-performance	contre-performance	NOUN	_	Number=Sing	27	conj	_	_
+31	?	?	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Oui	oui	INTJ	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	oui	oui	INTJ	_	_	6	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	que	que	SCONJ	_	_	13	mark	_	_
+8	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No
+9	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	13	cop	_	_
+10	en	en	ADP	_	_	11	case	_	_
+11	partie	partie	NOUN	_	Number=Sing	13	obl:mod	_	_
+12	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	message	message	NOUN	_	Number=Sing	6	ccomp	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	président	président	NOUN	_	Number=Sing	13	nmod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	Fédération	fédération	NOUN	_	Number=Sing	15	nmod	_	_
+19	Française	français	ADJ	_	Gender=Fem|Number=Sing	18	amod	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	athlétisme	athlétisme	NOUN	_	Number=Sing	18	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	qui	qui	PRON	_	PronType=Rel	3	nsubj	_	_
+2	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	déclaré	déclarer	VERB	_	VerbForm=Part|Voice=Act	0	root	_	_
+4	que	que	SCONJ	_	_	11	mark	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	Français	français	NOUN	_	_	11	nsubj	_	_
+7	avaient	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	11	aux:tense	_	_
+8	sans	sans	ADP	_	_	11	advmod	_	_
+9	doute	doute	NOUN	_	_	8	fixed	_	_
+10	mal	mal	ADV	_	_	11	advmod	_	_
+11	préparé	préparer	VERB	_	VerbForm=Part|Voice=Act	3	ccomp	_	_
+12	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	13	det	_	_
+13	compétition	compétition	NOUN	_	_	11	obj	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	20	punct	_	_
+15	qu'	que	SCONJ	_	_	20	mark	_	SpaceAfter=No
+16	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|PronType=Prs	20	nsubj	_	_
+17	n'	ne	ADV	_	Polarity=Neg	20	advmod	_	SpaceAfter=No
+18	étaient	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	20	cop	_	_
+19	pas	pas	ADV	_	Polarity=Neg	20	advmod	_	_
+20	prêts	prêt	ADJ	_	Gender=Masc	11	conj	_	_
+21	ou	ou	CCONJ	_	_	28	cc	_	_
+22	qu'	que	SCONJ	_	_	28	mark	_	SpaceAfter=No
+23	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|PronType=Prs	28	nsubj	_	_
+24	ne	ne	ADV	_	Polarity=Neg	28	advmod	_	_
+25	se	soi	PRON	_	PronType=Prs|Reflex=Yes	28	obj	_	_
+26	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+27	pas	pas	ADV	_	Polarity=Neg	28	advmod	_	_
+28	mis	mettre	VERB	_	Gender=Masc|VerbForm=Part|Voice=Act	20	conj	_	_
+29	dans	dans	ADP	_	_	32	case	_	_
+30	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	32	det	_	_
+31	bonnes	bon	ADJ	_	Gender=Fem	32	amod	_	_
+32	conditions	condition	NOUN	_	_	28	obl:arg	_	_
+33	pour	pour	ADP	_	_	34	mark	_	_
+34	réussir	réussir	VERB	_	VerbForm=Inf	28	advcl	_	SpaceAfter=No
+35	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Maintenant	maintenant	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	excuse	excuse	NOUN	_	Number=Sing	0	root	_	_
+7	qu'	que	PRON	_	PronType=Rel	10	obj	_	SpaceAfter=No
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+9	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+10	entendre	entendre	VERB	_	VerbForm=Inf	9	xcomp	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	14	punct	_	_
+12	qu'	que	PRON	_	PronType=Rel	15	obj	_	SpaceAfter=No
+13	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	14	nsubj	_	_
+14	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	acl:relcl	_	_
+15	comprendre	comprendre	VERB	_	VerbForm=Inf	14	xcomp	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	19	punct	_	_
+17	mais	mais	CCONJ	_	_	19	cc	_	_
+18	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	19	nsubj	_	_
+19	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	conj	_	_
+20	que	que	SCONJ	_	_	25	mark	_	_
+21	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	25	nsubj	_	SpaceAfter=No
+22	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	cop	_	_
+23	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+24	fausse	faux	ADJ	_	Gender=Fem|Number=Sing	25	amod	_	_
+25	excuse	excuse	NOUN	_	Number=Sing	19	ccomp	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	33	punct	_	_
+27	et	et	CCONJ	_	_	33	cc	_	_
+28	en	en	ADP	_	_	30	case	_	_
+29	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	30	det	_	_
+30	cas	cas	NOUN	_	_	33	obl:mod	_	SpaceAfter=No
+31	,	,	PUNCT	_	_	30	punct	_	_
+32	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	33	nsubj	_	_
+33	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	19	conj	_	_
+34	qu'	que	SCONJ	_	_	36	mark	_	SpaceAfter=No
+35	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	36	nsubj	_	_
+36	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	33	ccomp	_	_
+37	intérêt	intérêt	NOUN	_	Number=Sing	36	obj:lvc	_	_
+38	à	à	ADP	_	_	41	mark	_	_
+39	très	très	ADV	_	_	40	advmod	_	_
+40	vite	vite	ADV	_	_	41	advmod	_	_
+41	tirer	tirer	VERB	_	VerbForm=Inf	37	xcomp	_	_
+42	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	43	det	_	_
+43	enseignements	enseignement	NOUN	_	Number=Plur	41	obj	_	_
+44	de	de	ADP	_	_	46	case	_	_
+45	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	46	det	_	_
+46	échec	échec	NOUN	_	Number=Sing	43	nmod	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	77	punct	_	_
+48	puisque	puisque	SCONJ	_	_	77	mark	_	SpaceAfter=No
+49	...	...	PUNCT	_	_	77	punct	_	_
+50	Dans	dans	ADP	_	_	52	case	_	_
+51	un	un	NUM	_	_	52	det	_	_
+52	an	an	NOUN	_	Number=Sing	77	obl:mod	_	SpaceAfter=No
+53	,	,	PUNCT	_	_	52	punct	_	_
+54	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	55	det	_	_
+55	Jeux	jeu	NOUN	_	Number=Plur	77	nsubj:pass	_	_
+56	Olympiques	olympique	ADJ	_	Number=Plur	55	amod	_	_
+57	de	de	ADP	_	_	58	case	_	_
+58	Tokyo	Tokyo	PROPN	_	_	55	nmod	_	_
+59	qui	qui	PRON	_	PronType=Rel	60	nsubj	_	_
+60	auront	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	55	acl:relcl	_	_
+61	lieu	lieu	NOUN	_	Number=Sing	60	obj:lvc	_	_
+62	en	en	ADP	_	_	63	case	_	_
+63	juillet	juillet	NOUN	_	Number=Sing	60	obl:mod	_	SpaceAfter=No
+64	,	,	PUNCT	_	_	65	punct	_	_
+65	fin	fin	NOUN	_	Number=Sing	60	obl:mod	_	_
+66	juillet	juillet	NOUN	_	Number=Sing	65	nmod	_	SpaceAfter=No
+67	,	,	PUNCT	_	_	68	punct	_	_
+68	début	début	NOUN	_	Number=Sing	65	nmod	_	_
+69	août	août	NOUN	_	Number=Sing	68	nmod	_	SpaceAfter=No
+70	,	,	PUNCT	_	_	72	punct	_	_
+71	en	en	ADP	_	_	72	case	_	_
+72	termes	terme	NOUN	_	Number=Plur	60	obl:mod	_	_
+73	de	de	ADP	_	_	74	case	_	_
+74	chaleur	chaleur	NOUN	_	Number=Sing	72	nmod	_	SpaceAfter=No
+75	,	,	PUNCT	_	_	72	punct	_	_
+76	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	77	expl:pass	_	SpaceAfter=No
+77	annoncent	annoncer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	36	conj	_	_
+78	également	également	ADV	_	_	77	advmod	_	_
+79	très	très	ADV	_	_	80	advmod	_	_
+80	compliqué	compliquer	ADJ	_	Gender=Masc|Number=Sing	77	xcomp	_	SpaceAfter=No
+81	,	,	PUNCT	_	_	86	punct	_	_
+82	en	en	ADP	_	ExtPos=ADV	86	advmod	_	_
+83	plus	plus	ADV	_	_	82	fixed	_	_
+84	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	86	nsubj	_	_
+85	ne	ne	ADV	_	Polarity=Neg	86	advmod	_	_
+86	sais	savoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	77	conj	_	_
+87	pas	pas	ADV	_	Polarity=Neg	86	advmod	_	_
+88	si	si	SCONJ	_	_	96	mark	_	_
+89	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	90	det	_	_
+90	stade	stade	NOUN	_	Number=Sing	96	nsubj	_	_
+91	à	à	ADP	_	_	92	case	_	_
+92	Tokyo	Tokyo	PROPN	_	_	90	nmod	_	_
+93	sera	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	96	cop	_	_
+94	aussi	aussi	ADV	_	ExtPos=ADV	95	advmod	_	_
+95	bien	bien	ADV	_	_	96	advmod	_	_
+96	climatisé	climatiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	86	ccomp	_	_
+97	que	que	SCONJ	_	_	98	case	_	_
+98	celui	celui	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	95	obj	_	_
+99	de	de	ADP	_	_	100	case	_	_
+100	Doha	Doha	PROPN	_	_	98	nmod	_	SpaceAfter=No
+101	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	3	advmod	_	_
+2	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+3	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	intérêt	intérêt	NOUN	_	Number=Sing	3	obj:lvc	_	_
+5	à	à	ADP	_	_	8	mark	_	_
+6	très	très	ADV	_	_	7	advmod	_	_
+7	vite	vite	ADV	_	_	8	advmod	_	_
+8	tirer	tirer	VERB	_	VerbForm=Inf	4	xcomp	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	enseignements	enseignement	NOUN	_	Number=Plur	8	obj	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	13	det	_	_
+13	échec	échec	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	17	punct	_	_
+15	sinon	sinon	CCONJ	_	_	17	cc	_	_
+16	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	17	nsubj	_	_
+17	pourrez	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	3	conj	_	_
+18	faire	faire	VERB	_	VerbForm=Inf	17	xcomp	_	_
+19	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	émission	émission	NOUN	_	Number=Sing	18	obj	_	_
+21	sur	sur	ADP	_	_	23	case	_	_
+22	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	23	det	_	SpaceAfter=No
+23	athlétisme	athlétisme	NOUN	_	Number=Sing	18	obl:mod	_	_
+24	français	français	ADJ	_	Gender=Masc	23	amod	_	_
+25	dans	dans	ADP	_	_	27	case	_	_
+26	un	un	NUM	_	_	27	det	_	_
+27	an	an	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	33	cc	_	_
+2	justement	justement	ADV	_	_	33	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	6	punct	_	_
+4	lorsque	lorsque	SCONJ	_	_	6	mark	_	_
+5	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	nsubj	_	_
+6	prend	prendre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	advcl	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	9	det	_	_
+8	prochains	prochain	ADJ	_	Gender=Masc|Number=Plur	9	amod	_	_
+9	Jeux	jeu	NOUN	_	Number=Plur	6	obj	_	_
+10	Olympiques	olympique	ADJ	_	Number=Plur	9	amod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	14	punct	_	_
+12	alors	alors	ADV	_	_	14	advmod	_	_
+13	pas	pas	ADV	_	Polarity=Neg	14	advmod	_	_
+14	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	9	appos	_	_
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+16	viennent	venir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	14	acl:relcl	_	_
+17	immédiatement	immédiatement	ADV	_	_	16	advmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	mais	mais	CCONJ	_	_	20	cc	_	_
+20	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	14	conj	_	_
+21	de	de	ADP	_	_	22	case	_	_
+22	2025	2025	NUM	_	_	20	nmod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	25	punct	_	_
+24	qui	qui	PRON	_	PronType=Rel	25	nsubj	_	_
+25	vont	aller	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	20	acl:relcl	_	_
+26	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	27	expl:pv	_	_
+27	dérouler	dérouler	VERB	_	VerbForm=Inf	25	xcomp	_	_
+28	à	à	ADP	_	_	29	case	_	_
+29	Paris	Paris	PROPN	_	_	27	obl:arg	_	SpaceAfter=No
+30	,	,	PUNCT	_	_	6	punct	_	_
+31	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	33	nsubj	_	_
+32	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	33	iobj	_	_
+33	dit	dire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+34	que	que	SCONJ	_	_	39	mark	_	_
+35	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	36	det	_	_
+36	été	été	NOUN	_	Number=Sing	39	obl:mod	_	_
+37	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	39	nsubj	_	_
+38	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	39	aux:tense	_	_
+39	fait	faire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	33	ccomp	_	_
+40	43	43	NUM	_	_	41	nummod	_	_
+41	degrés	degré	NOUN	_	Number=Plur	39	obj	_	_
+42	à	à	ADP	_	_	43	case	_	_
+43	Paris	Paris	PROPN	_	_	39	obl:mod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	49	punct	_	_
+45	si	si	SCONJ	_	_	49	mark	_	_
+46	d'	de	ADP	_	_	47	case	_	SpaceAfter=No
+47	aventure	aventure	NOUN	_	Number=Sing	49	obl:mod	_	_
+48	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	49	nsubj	_	_
+49	faisait	faire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	39	advcl	_	_
+50	43	43	NUM	_	_	51	nummod	_	_
+51	degrés	degré	NOUN	_	Number=Plur	49	obj	_	_
+52	à	à	ADP	_	_	53	case	_	_
+53	Paris	Paris	PROPN	_	_	49	obl:mod	_	_
+54	?	?	PUNCT	_	_	39	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADV	_	_	17	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	a	a	ADP	_	ExtPos=ADV	17	advmod	_	_
+4	priori	priori	ADV	_	_	3	fixed	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	3	punct	_	_
+6	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	canicule	canicule	NOUN	_	Number=Sing	17	nsubj	_	_
+8	que	que	PRON	_	PronType=Rel	11	obj	_	_
+9	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	11	nsubj	_	_
+10	avons	avoir	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	11	aux:tense	_	_
+11	eue	avoir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	7	acl:relcl	_	_
+12	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	13	det	_	_
+13	été	été	NOUN	_	Number=Sing	11	obl:mod	_	_
+14	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	17	cop	_	_
+15	normalement	normalement	ADV	_	_	17	advmod	_	_
+16	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	phénomène	phénomène	NOUN	_	Number=Sing	0	root	_	_
+18	plus	plus	ADV	_	ExtPos=ADV	21	advmod	_	_
+19	ou	ou	CCONJ	_	_	18	fixed	_	_
+20	moins	moins	ADV	_	_	18	fixed	_	_
+21	exceptionnel	exceptionnel	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	26	punct	_	_
+23	même	même	ADV	_	_	26	advmod	_	_
+24	si	si	SCONJ	_	_	26	mark	_	_
+25	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	26	nsubj	_	_
+26	sait	savoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	advcl	_	_
+27	qu'	que	SCONJ	_	_	39	mark	_	SpaceAfter=No
+28	avec	avec	ADP	_	_	30	case	_	_
+29	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	réchauffement	réchauffement	NOUN	_	Number=Sing	39	obl:mod	_	_
+31	climatique	climatique	ADJ	_	Number=Sing	30	amod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	30	punct	_	_
+33	maintenant	maintenant	ADV	_	_	39	advmod	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	33	punct	_	_
+35	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	phénomène	phénomène	NOUN	_	Number=Sing	39	nsubj	_	_
+37	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	38	det	_	_
+38	canicules	canicule	NOUN	_	Number=Plur	36	nmod	_	_
+39	risque	risquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	ccomp	_	_
+40	de	de	ADP	_	_	42	mark	_	_
+41	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	42	expl:pass	_	_
+42	reproduire	reproduire	VERB	_	VerbForm=Inf	39	xcomp	_	SpaceAfter=No
+43	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADV	_	_	13	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	13	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	cop	_	_
+5	quand	quand	SCONJ	_	ExtPos=ADV	13	advmod	_	_
+6	même	même	ADV	_	_	5	fixed	_	_
+7	pour	pour	ADP	_	_	9	case	_	_
+8	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	9	det	_	SpaceAfter=No
+9	instant	instant	NOUN	_	Number=Sing	5	obl:mod	_	_
+10	à	à	ADP	_	_	11	case	_	_
+11	Paris	Paris	PROPN	_	_	13	obl:mod	_	_
+12	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	phénomène	phénomène	NOUN	_	Number=Sing	0	root	_	_
+14	qui	qui	PRON	_	PronType=Rel	15	nsubj	_	_
+15	reste	rester	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	SpaceAfter=No
+16	...	...	PUNCT	_	_	19	punct	_	_
+17	généralement	généralement	ADV	_	_	18	advmod	_	_
+18	assez	assez	ADV	_	_	19	advmod	_	_
+19	court	court	ADJ	_	Gender=Masc|Number=Sing	15	xcomp	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	22	punct	_	_
+21	qui	qui	PRON	_	PronType=Rel	22	nsubj	_	_
+22	concerne	concerner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+23	3-4	3-4	NUM	_	_	22	obj	_	SpaceAfter=No
+24	,	,	PUNCT	_	_	26	punct	_	_
+25	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	période	période	NOUN	_	Number=Sing	23	appos	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	4-5	4-5	NUM	_	_	29	nummod	_	_
+29	jours	jour	NOUN	_	Number=Plur	26	nmod	_	_
+30	en	en	ADP	_	_	31	case	_	_
+31	règle	règle	NOUN	_	Number=Sing	26	nmod	_	_
+32	générale	général	ADJ	_	Gender=Fem|Number=Sing	31	amod	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	38	punct	_	_
+34	bon	bon	INTJ	_	_	38	discourse	_	_
+35	effectivement	effectivement	ADV	_	_	38	advmod	_	_
+36	si	si	SCONJ	_	_	38	mark	_	_
+37	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	38	nsubj	_	_
+38	tombe	tomber	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	advcl	_	_
+39	pile	pile	NOUN	_	Number=Sing	38	obl:mod	_	_
+40	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
+41	moment	moment	NOUN	_	Number=Sing	38	obl:mod	_	_
+42	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	43	det	_	_
+43	Jeux	jeu	NOUN	_	Number=Plur	41	nmod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	47	punct	_	_
+45	pile	pile	NOUN	_	Number=Sing	47	case	_	_
+46	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	moment	moment	NOUN	_	Number=Sing	38	obl:mod	_	_
+48	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	49	det	_	_
+49	épreuves	épreuve	NOUN	_	Number=Plur	47	nmod	_	_
+50	d'	de	ADP	_	_	51	case	_	SpaceAfter=No
+51	athlétisme	athlétisme	NOUN	_	Number=Sing	49	nmod	_	SpaceAfter=No
+52	,	,	PUNCT	_	_	54	punct	_	_
+53	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	54	nsubj	_	_
+54	pourra	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	38	conj	_	_
+55	poser	poser	VERB	_	VerbForm=Inf	54	xcomp	_	_
+56	problème	problème	NOUN	_	Number=Sing	55	obj:lvc	_	SpaceAfter=No
+57	,	,	PUNCT	_	_	59	punct	_	_
+58	mais	mais	CCONJ	_	_	59	cc	_	_
+59	connaissant	connaître	VERB	_	VerbForm=Part	54	conj	_	_
+60	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	61	det	_	_
+61	climat	climat	NOUN	_	Number=Sing	59	obj	_	_
+62	Paris	Paris	PROPN	_	_	61	appos	_	_
+63	pour	pour	ADP	_	_	65	case	_	_
+64	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	65	det	_	SpaceAfter=No
+65	instant	instant	NOUN	_	Number=Sing	59	obl:mod	_	SpaceAfter=No
+66	,	,	PUNCT	_	_	59	punct	_	_
+67	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	68	nsubj	_	_
+68	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	54	conj	_	_
+69	que	que	SCONJ	_	_	75	mark	_	_
+70	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	75	nsubj	_	SpaceAfter=No
+71	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	75	cop	_	_
+72	pas	pas	ADV	_	Polarity=Neg	75	advmod	_	_
+73	encore	encore	ADV	_	_	75	advmod	_	_
+74	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	75	det	_	_
+75	inquiétude	inquiétude	NOUN	_	Number=Sing	68	ccomp	_	_
+76	pour	pour	ADP	_	_	78	case	_	_
+77	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	78	det	_	_
+78	comité	comité	NOUN	_	Number=Sing	75	nmod	_	_
+79	d'	de	ADP	_	_	80	case	_	SpaceAfter=No
+80	organisation	organisation	NOUN	_	Number=Sing	78	nmod	_	_
+81	français	français	ADJ	_	Gender=Masc	78	amod	_	SpaceAfter=No
+82	,	,	PUNCT	_	_	90	punct	_	_
+83	mais	mais	CCONJ	_	_	90	cc	_	_
+84	de	de	ADP	_	_	86	case	_	_
+85	toute	tout	DET	_	Gender=Fem|Number=Sing|PronType=Ind	86	det	_	_
+86	façon	façon	NOUN	_	Number=Sing	90	obl:mod	_	_
+87	oui	oui	INTJ	_	_	86	discourse	_	SpaceAfter=No
+88	,	,	PUNCT	_	_	86	punct	_	_
+89	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	90	nsubj	_	_
+90	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	75	conj	_	_
+91	devenir	devenir	VERB	_	VerbForm=Inf	90	xcomp	_	_
+92	compliqué	compliquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	91	xcomp	_	SpaceAfter=No
+93	.	.	PUNCT	_	_	68	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	dans	dans	ADP	_	_	2	case	_	_
+2	beaucoup	beaucoup	ADV	_	ExtPos=PRON	18	obl:mod	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	régions	région	NOUN	_	_	2	obl:arg	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	globe	globe	NOUN	_	_	4	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	9	punct	_	_
+8	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+9	organiser	organiser	VERB	_	VerbForm=Inf	4	acl	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	compétitions	compétition	NOUN	_	_	9	obj	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	été	été	NOUN	_	_	9	obl:mod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	2	punct	_	_
+15	ça	ça	PRON	_	PronType=Dem	18	dislocated	_	_
+16	c'	ce	PRON	_	PronType=Dem	18	nsubj	_	SpaceAfter=No
+17	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	_
+18	certain	certain	ADJ	_	Gender=Masc	0	root	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	18	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	donc	donc	ADV	_	_	6	cc	_	_
+4	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	6	expl:subj	_	_
+5	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	6	expl:comp	_	_
+6	aura	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	1	parataxis	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	8	det	_	_
+8	Jeux	jeu	NOUN	_	Number=Plur	6	obj	_	_
+9	olympiques	olympique	ADJ	_	Number=Plur	8	amod	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	été	été	NOUN	_	Number=Sing	8	nmod	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	hiver	hiver	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	beaucoup	beaucoup	ADV	_	_	1	advmod	_	_
+3	Cédric	Cédric	PROPN	_	_	1	obl:arg	_	_
+4	Callier	Callier	PROPN	_	_	3	flat:name	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	8	punct	_	_
+6	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	8	nsubj	_	_
+7	êtes	être	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	8	cop	_	_
+8	journaliste	journaliste	NOUN	_	Number=Sing	1	parataxis	_	_
+9	à	à	ADP	_	_	10	case	_	_
+10	Sport	sport	NOUN	_	Number=Sing	8	nmod	_	_
+11	24	24	NUM	_	_	10	nmod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1410-ou-2110-mondiaux-dathletisme-a-doha-un-bilan-catastrophique-7694504-49
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	"	"	PUNCT	_	_	2	punct	_	_
+2	Superfell	Superfell	PROPN	_	_	6	nsubj:pass	_	_
+3	"	"	PUNCT	_	_	2	punct	_	_
+4	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	été	être	AUX	_	Gender=Masc|Number=Sing|VerbForm=Part	6	aux:pass	_	_
+6	déglingué	déglinguer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	par	par	ADP	_	_	8	case	_	_
+8	Sylvia	Sylvia	PROPN	_	_	6	obl:agent	_	_
+9	Favre	Favre	PROPN	_	_	8	flat:name	_	_
+10	à	à	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	production	production	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	gâché	gâcher	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	6	conj	_	_
+15	par	par	ADP	_	_	16	case	_	_
+16	Laurie	Laurie	PROPN	_	_	14	obl:agent	_	_
+17	Vachon	Vachon	PROPN	_	_	16	flat:name	_	_
+18	à	à	ADP	_	_	20	case	_	_
+19	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	technique	technique	NOUN	_	Number=Sing	14	obl:arg	_	_
+21	et	et	CCONJ	_	_	23	cc	_	_
+22	complètement	complètement	ADV	_	_	23	advmod	_	_
+23	ruiné	ruiner	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	14	conj	_	_
+24	par	par	ADP	_	_	25	case	_	_
+25	David	David	PROPN	_	_	23	obl:agent	_	_
+26	Jacobovias	Jacobovias	PROPN	_	_	25	flat:name	_	_
+27	à	à	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	réalisation	réalisation	NOUN	_	Number=Sing	23	obl:arg	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No

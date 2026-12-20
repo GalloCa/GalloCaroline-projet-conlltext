@@ -1,0 +1,1325 @@
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Anaïs	Anaïs	PROPN	_	_	0	root	_	_
+2	Kien	Kien	PROPN	_	_	1	flat:name	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	bonjour	bonjour	NOUN	_	Number=Sing	1	appos	_	_
+5	!	!	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonjour	bonjour	INTJ	_	_	4	discourse	_	_
+2	Xavier	Xavier	PROPN	_	_	1	obl:arg	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	4	punct	_	_
+4	bonjour	bonjour	NOUN	_	Number=Sing	0	root	_	_
+5	à	à	ADP	_	_	6	case	_	_
+6	toutes	tout	PRON	_	Gender=Fem|Number=Plur|Person=3|PronType=Ind	4	nmod	_	_
+7	et	et	CCONJ	_	_	8	cc	_	_
+8	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	6	conj	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	2	case	_	_
+2	aujourd'hui	aujourd'hui	ADV	_	_	4	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	Anaïs	Anaïs	PROPN	_	_	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	9	punct	_	_
+6	dans	dans	ADP	_	_	9	case	_	_
+7	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+8	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	Journal	journal	NOUN	_	Number=Sing	4	nmod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	histoire	histoire	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	9	punct	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	histoire	histoire	NOUN	_	Number=Sing	4	appos	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	adolescents	adolescent	NOUN	_	Number=Plur	15	nmod	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	choisissent	choisser	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	_
+20	de	de	ADP	_	_	21	mark	_	_
+21	combattre	combattre	VERB	_	VerbForm=Inf	19	xcomp	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Pourquoi	pourquoi	ADV	_	PronType=Int	3	advmod	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	3	expl:pv	_	SpaceAfter=No
+3	engager	engager	VERB	_	VerbForm=Inf	0	root	_	_
+4	à	à	ADP	_	_	6	case	_	_
+5	14	14	NUM	_	_	6	nummod	_	_
+6	ans	an	NOUN	_	Number=Plur	3	obl:mod	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	guerre	guerre	NOUN	_	Number=Sing	3	obl:mod	_	_
+10	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+11	ne	ne	ADV	_	Polarity=Neg	13	advmod	_	_
+12	vous	vous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=2|PronType=Prs	13	obj	_	_
+13	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	9	acl:relcl	_	_
+14	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	_
+15	?	?	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	question	question	NOUN	_	Number=Sing	0	root	_	_
+5	que	que	PRON	_	PronType=Rel	7	obj	_	_
+6	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	7	expl:pv	_	_
+7	pose	poser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+8	Manon	Manon	PROPN	_	_	7	nsubj:pass	_	_
+9	Pignot	Pignot	PROPN	_	_	8	flat:name	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	12	det	_	_
+12	ouvrage	ouvrage	NOUN	_	Number=Sing	7	obl:mod	_	_
+13	"	"	PUNCT	_	_	15	punct	_	_
+14	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	appel	appel	NOUN	_	Number=Sing	12	appos	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	guerre	guerre	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	21	punct	_	_
+20	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	21	det	_	_
+21	adolescents	adolescent	NOUN	_	Number=Plur	15	conj	_	_
+22	au	au	ADP	_	_	23	case	_	_
+23	combat	combat	NOUN	_	Number=Sing	21	nmod	_	_
+24	1914-1918	1914-1918	NUM	_	NumType=Card	23	nmod	_	_
+25	"	"	PUNCT	_	_	15	punct	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	À	à	ADP	_	_	3	case	_	_
+2	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	3	det	_	SpaceAfter=No
+3	heure	heure	NOUN	_	Number=Sing	0	root	_	_
+4	où	où	ADV	_	PronType=Rel	11	obl:mod	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	offensive	offensive	NOUN	_	Number=Sing	11	nsubj:caus	_	_
+7	turque	turc	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	Irak	Irak	PROPN	_	Gender=Masc|Number=Sing	6	nmod	_	_
+10	fait	faire	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	aux:caus	_	_
+11	ressurgir	ressurgir	VERB	_	VerbForm=Inf	3	acl:relcl	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	question	question	NOUN	_	Number=Sing	11	obj:agent	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	case	_	_
+15	rapatriement	rapatriement	NOUN	_	Number=Sing	13	nmod	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	engagés	engagé	NOUN	_	Number=Plur	15	nmod	_	_
+18	volontaires	volontaire	ADJ	_	Number=Plur	17	amod	_	_
+19	armés	armer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	17	acl	_	_
+20	français	français	ADJ	_	Gender=Masc	17	amod	_	_
+21	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	11	advmod	_	_
+22	côtés	côté	NOUN	_	Number=Plur	21	fixed	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	Daesh	Daesh	PROPN	_	_	21	obl:arg	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	27	punct	_	_
+26	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	détour	détour	NOUN	_	Number=Sing	13	appos	_	_
+28	par	par	ADP	_	_	31	case	_	_
+29	ces	ce	DET	_	Number=Plur|PronType=Dem	31	det	_	_
+30	jeunes	jeune	ADJ	_	Number=Plur	31	amod	_	_
+31	combattants	combattant	NOUN	_	Number=Plur	27	nmod	_	_
+32	hors	hors	ADP	_	_	33	case	_	_
+33	normes	norme	NOUN	_	Number=Plur	31	nmod	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	11	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	2	det	_	_
+2	ville	ville	NOUN	_	Number=Sing	6	nsubj:pass	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	Trappes	Trappes	PROPN	_	_	2	nmod	_	_
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	aux:pass	_	_
+6	considérée	considérer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	0	root	_	_
+7	comme	comme	ADP	_	_	8	case	_	_
+8	un	un	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	6	xcomp	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	bastions	bastion	NOUN	_	Number=Plur	8	appos	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	case	_	_
+12	djihadisme	djihadisme	NOUN	_	Number=Sing	10	nmod	_	_
+13	en	en	ADP	_	_	14	case	_	_
+14	France	France	PROPN	_	_	10	nmod	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	expl:subj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	sein	sein	NOUN	_	Number=Sing	0	root	_	_
+5	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	6	det	_	_
+6	courant	courant	NOUN	_	Number=Sing	4	nmod	_	_
+7	djihadiste	djihadiste	ADJ	_	Number=Sing	6	amod	_	_
+8	une	un	PRON	_	Gender=Fem|Number=Sing|Person=3|PronType=Ind	6	appos	_	_
+9	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	10	det	_	_
+10	villes	ville	NOUN	_	Number=Plur	8	appos	_	_
+11	où	où	PRON	_	PronType=Rel	13	obl:mod	_	_
+12	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	13	nsubj	_	_
+13	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	10	acl:relcl	_	_
+14	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+15	plus	plus	ADV	_	_	16	advmod	_	_
+16	grand	grand	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	_
+17	nombre	nombre	NOUN	_	Number=Sing	13	obj	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	sympathisants	sympathisant	NOUN	_	Number=Plur	17	nmod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	3	advmod	_	_
+3	pense	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj:pass	_	_
+7	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	8	expl:pass	_	SpaceAfter=No
+8	explique	expliquer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+9	uniquement	uniquement	ADV	_	_	8	advmod	_	_
+10	pour	pour	ADP	_	_	12	case	_	_
+11	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	12	det	_	_
+12	raisons	raison	NOUN	_	Number=Plur	8	obl:mod	_	_
+13	sociales	social	ADJ	_	Gender=Fem|Number=Plur	12	amod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	27	punct	_	_
+15	parce	parce	ADV	_	ExtPos=SCONJ	27	mark	_	_
+16	que	que	SCONJ	_	_	15	fixed	_	_
+17	si	si	SCONJ	_	_	21	mark	_	_
+18	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+19	mêmes	même	ADJ	_	Number=Plur	20	amod	_	_
+20	causes	cause	NOUN	_	Number=Plur	21	nsubj	_	_
+21	produisaient	produire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	27	advcl	_	_
+22	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	24	det	_	_
+23	mêmes	même	ADJ	_	Number=Plur	24	amod	_	_
+24	effets	effet	NOUN	_	Number=Plur	21	obj	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	21	punct	_	_
+26	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	27	nsubj	_	_
+27	aurez	avoir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Fut|VerbForm=Fin	8	advcl	_	_
+28	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	29	det	_	_
+29	villes	ville	NOUN	_	Number=Plur	27	obj	_	_
+30	comme	comme	ADP	_	_	33	case	_	_
+31	par	par	ADP	_	ExtPos=ADV	33	advmod	_	_
+32	exemple	exemple	NOUN	_	Number=Sing	33	nmod	_	_
+33	Sartreville	Sartreville	PROPN	_	Gender=Masc|Number=Sing	29	appos	_	SpaceAfter=No
+34	,	,	PUNCT	_	_	35	punct	_	_
+35	Sarcelles	Sarcelles	PROPN	_	Gender=Masc|Number=Sing	33	conj	_	SpaceAfter=No
+36	,	,	PUNCT	_	_	40	punct	_	_
+37	où	où	ADV	_	PronType=Rel	40	obl:mod	_	_
+38	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	40	expl:subj	_	_
+39	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	40	expl:comp	_	_
+40	aurait	avoir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	33	acl:relcl	_	_
+41	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	42	det	_	_
+42	courant	courant	NOUN	_	Number=Sing	40	obj	_	_
+43	djihadiste	djihadiste	ADJ	_	Number=Sing	42	amod	_	_
+44	extrêmement	extrêmement	ADV	_	_	45	advmod	_	_
+45	fort	fort	ADJ	_	Gender=Masc|Number=Sing	42	amod	_	SpaceAfter=No
+46	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	3	expl:subj	_	_
+2	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	3	expl:comp	_	_
+3	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	SpaceAfter=No
+5	autres	autre	ADJ	_	Number=Plur	6	amod	_	_
+6	courants	courant	NOUN	_	Number=Plur	3	obj	_	_
+7	islamistes	islamiste	ADJ	_	Number=Plur	6	amod	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	ces	ce	DET	_	Number=Plur|PronType=Dem	10	det	_	_
+10	villes	ville	NOUN	_	Number=Plur	3	obl:mod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	20	punct	_	_
+12	mais	mais	CCONJ	_	_	20	cc	_	_
+13	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	14	det	_	_
+14	courant	courant	NOUN	_	Number=Sing	20	nsubj	_	_
+15	djihadiste	djihadiste	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	_
+16	n'	ne	ADV	_	Polarity=Neg	20	advmod	_	SpaceAfter=No
+17	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	20	cop	_	_
+18	pas	pas	ADV	_	Polarity=Neg	20	advmod	_	_
+19	aussi	aussi	ADV	_	_	20	advmod	_	_
+20	important	important	ADJ	_	Gender=Masc|Number=Sing	3	conj	_	_
+21	que	que	SCONJ	_	_	23	case	_	_
+22	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	ville	ville	NOUN	_	Number=Sing	19	obj	_	_
+24	de	de	ADP	_	_	25	case	_	_
+25	Trappes	Trappes	PROPN	_	_	23	nmod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Difficile	difficile	ADJ	_	Number=Sing	0	root	_	_
+2	de	de	ADP	_	_	3	mark	_	_
+3	trouver	trouver	VERB	_	VerbForm=Inf	1	csubj	_	_
+4	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	5	det	_	_
+5	causes	cause	NOUN	_	Number=Plur	3	obj	_	_
+6	sociales	social	ADJ	_	Gender=Fem|Number=Plur	5	amod	_	_
+7	ou	ou	CCONJ	_	_	9	cc	_	_
+8	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+9	établir	établir	VERB	_	VerbForm=Inf	3	conj	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	schéma	schéma	NOUN	_	Number=Sing	9	obj	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	expliquerait	expliquer	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	engagement	engagement	NOUN	_	Number=Sing	13	obj	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	adolescents	adolescent	NOUN	_	Number=Plur	15	nmod	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	20	det	_	_
+20	combat	combat	NOUN	_	Number=Sing	13	obl:mod	_	_
+21	armé	armer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	20	acl	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Si	si	SCONJ	_	_	5	mark	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	enfants	enfant	NOUN	_	Number=Plur	5	nsubj:pass	_	_
+4	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:pass	_	_
+5	sollicités	solliciter	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	25	advcl	_	_
+6	lors	lors	ADV	_	_	5	advmod	_	_
+7	de	de	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	mobilisation	mobilisation	NOUN	_	Number=Sing	6	obj	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	1914	1914	NUM	_	_	9	nmod	_	_
+12	pour	pour	ADP	_	_	13	mark	_	_
+13	endurer	endurer	VERB	_	VerbForm=Inf	5	advcl	_	_
+14	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	15	det	_	_
+15	privations	privation	NOUN	_	Number=Plur	13	obj	_	_
+16	engendrées	engendrer	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	15	acl	_	_
+17	par	par	ADP	_	_	19	case	_	_
+18	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	19	det	_	_
+19	guerre	guerre	NOUN	_	Number=Sing	16	obl:agent	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	5	punct	_	_
+21	aucun	aucun	DET	_	Gender=Masc|Number=Sing|PronType=Neg	22	det	_	_
+22	discours	discours	NOUN	_	_	25	nsubj	_	_
+23	ne	ne	ADV	_	Polarity=Neg	25	advmod	_	_
+24	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	25	expl:pv	_	SpaceAfter=No
+25	adresse	adresser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+26	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	case	_	_
+27	adolescents	adolescent	NOUN	_	Number=Plur	25	obl:arg	_	_
+28	définis	définir	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	27	acl	_	_
+29	par	par	ADP	_	_	30	case	_	_
+30	défaut	défaut	NOUN	_	Number=Sing	28	obl:mod	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	25	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	3	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	3	advmod	_	SpaceAfter=No
+3	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	plus	plus	ADV	_	Polarity=Neg	3	advmod	_	_
+5	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	6	det	_	SpaceAfter=No
+6	obligations	obligation	NOUN	_	Number=Plur	3	obj	_	_
+7	scolaires	scolaire	ADJ	_	Number=Plur	6	amod	_	_
+8	et	et	CCONJ	_	_	9	cc	_	_
+9	peuvent	pouvoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	3	conj	_	_
+10	travailler	travailler	VERB	_	VerbForm=Inf	9	xcomp	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	17	punct	_	_
+12	mais	mais	CCONJ	_	_	17	cc	_	_
+13	ils	eux	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Plur|Person=3|PronType=Prs	17	nsubj	_	_
+14	ne	ne	ADV	_	Polarity=Neg	17	advmod	_	_
+15	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
+16	pas	pas	ADV	_	Polarity=Neg	17	advmod	_	_
+17	majeurs	majeur	ADJ	_	Gender=Masc|Number=Plur	3	conj	_	_
+18	et	et	CCONJ	_	_	23	cc	_	_
+19	n'	ne	ADV	_	Polarity=Neg	23	advmod	_	SpaceAfter=No
+20	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	23	aux:tense	_	_
+21	pas	pas	ADV	_	Polarity=Neg	23	advmod	_	_
+22	encore	encore	ADV	_	_	21	advmod	_	_
+23	atteint	atteindre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	17	conj	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	âge	âge	NOUN	_	Number=Sing	23	obj	_	_
+26	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	27	det	_	_
+27	service	service	NOUN	_	Number=Sing	25	nmod	_	_
+28	militaire	militaire	ADJ	_	Number=Sing	27	amod	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ces	ce	DET	_	Number=Plur|PronType=Dem	2	det	_	_
+2	adolescents	adolescent	NOUN	_	Number=Plur	5	nsubj	_	_
+3	combattants	combattant	ADJ	_	Gender=Masc|Number=Plur	2	amod	_	_
+4	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	minoritaires	minoritaire	ADJ	_	Number=Plur	0	root	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	17	punct	_	_
+7	mais	mais	CCONJ	_	_	17	cc	_	_
+8	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	participation	participation	NOUN	_	Number=Sing	17	nsubj:pass	_	_
+10	au	au	ADP	_	_	11	case	_	_
+11	combat	combat	NOUN	_	Number=Sing	9	nmod	_	_
+12	de	de	ADP	_	_	15	case	_	_
+13	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+14	Grande	grand	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
+15	Guerre	guerre	NOUN	_	Number=Sing	11	nmod	_	_
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:pass	_	_
+17	attestée	attester	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	5	conj	_	_
+18	dans	dans	ADP	_	_	20	case	_	_
+19	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	20	det	_	_
+20	troupes	troupe	NOUN	_	Number=Plur	17	obl:mod	_	_
+21	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	22	det	_	_
+22	pays	pays	NOUN	_	_	20	appos	_	_
+23	belligérants	belligérant	ADJ	_	Gender=Masc|Number=Plur	22	amod	_	_
+24	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	26	det	_	_
+25	deux	deux	NUM	_	_	26	nummod	_	_
+26	côtés	côté	NOUN	_	Number=Plur	17	obl:mod	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	ligne	ligne	NOUN	_	Number=Sing	26	nmod	_	_
+30	de	de	ADP	_	_	31	case	_	_
+31	front	front	NOUN	_	Number=Sing	29	nmod	_	SpaceAfter=No
+32	,	,	PUNCT	_	_	34	punct	_	_
+33	et	et	CCONJ	_	_	34	cc	_	_
+34	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	17	conj	_	SpaceAfter=No
+35	,	,	PUNCT	_	_	39	punct	_	_
+36	même	même	ADV	_	_	39	advmod	_	_
+37	dans	dans	ADP	_	_	39	case	_	_
+38	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	39	det	_	_
+39	bataillons	bataillon	NOUN	_	Number=Plur	34	nmod	_	_
+40	américains	américain	ADJ	_	Gender=Masc|Number=Plur	39	amod	_	_
+41	formés	former	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	39	acl	_	_
+42	loin	loin	ADV	_	_	41	advmod	_	_
+43	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+44	champs	champ	NOUN	_	Number=Plur	41	obj	_	_
+45	de	de	ADP	_	_	46	case	_	_
+46	bataille	bataille	NOUN	_	Number=Sing	44	nmod	_	SpaceAfter=No
+47	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	S'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	2	expl:pv	_	SpaceAfter=No
+2	enrôler	enrôler	VERB	_	VerbForm=Inf	8	csubj	_	_
+3	et	et	CCONJ	_	_	4	cc	_	_
+4	déjouer	déjouer	VERB	_	VerbForm=Inf	2	conj	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	administration	administration	NOUN	_	Number=Sing	4	obj	_	_
+7	militaire	militaire	ADJ	_	Number=Sing	6	amod	_	_
+8	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	combat	combat	NOUN	_	Number=Sing	8	xcomp	_	_
+11	en	en	ADP	_	_	12	case	_	_
+12	soi	soi	PRON	_	Emph=Yes|Number=Sing|Person=3|PronType=Prs	10	nmod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	adolescents	adolescent	NOUN	_	Number=Plur	4	nsubj	_	_
+3	combattants	combattant	NOUN	_	Number=Plur	2	nmod	_	_
+4	restent	rester	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	invisibles	invisible	ADJ	_	Number=Plur	4	xcomp	_	_
+6	dans	dans	ADP	_	_	8	case	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	archives	archive	NOUN	_	Number=Plur	5	obl:mod	_	_
+9	militaires	militaire	ADJ	_	Number=Plur	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	17	punct	_	_
+11	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	17	nsubj	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	parviennent	parvenir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+14	à	à	ADP	_	_	16	mark	_	_
+15	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	16	obj	_	SpaceAfter=No
+16	enrôler	enrôler	VERB	_	VerbForm=Inf	13	xcomp	_	_
+17	dissimulent	dissimuler	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+18	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	19	det	_	_
+19	date	date	NOUN	_	Number=Sing	17	obj	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	naissance	naissance	NOUN	_	Number=Sing	19	nmod	_	SpaceAfter=No
+22	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Manon	Manon	PROPN	_	_	4	nsubj	_	_
+2	Pignot	Pignot	PROPN	_	_	1	flat:name	_	_
+3	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	dépouillé	dépouiller	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	archives	archive	NOUN	_	Number=Plur	4	obj	_	_
+7	photographiques	photographique	ADJ	_	Number=Plur	6	amod	_	_
+8	pour	pour	ADP	_	_	9	mark	_	_
+9	débusquer	débusquer	VERB	_	VerbForm=Inf	4	advcl	_	_
+10	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	11	det	_	_
+11	visages	visage	NOUN	_	Number=Plur	9	obj	_	_
+12	trop	trop	ADV	_	_	13	advmod	_	_
+13	juvéniles	juvénile	ADJ	_	Number=Plur	11	amod	_	_
+14	et	et	CCONJ	_	_	16	cc	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	mémoires	mémoire	NOUN	_	Number=Plur	11	conj	_	_
+17	d'	de	ADP	_	_	18	case	_	SpaceAfter=No
+18	après-guerre	après-guerre	NOUN	_	Number=Sing	16	nmod	_	_
+19	rédigées	rédiger	VERB	_	Gender=Fem|Number=Plur|VerbForm=Part|Voice=Pass	16	acl	_	_
+20	par	par	ADP	_	_	21	case	_	_
+21	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	19	obl:agent	_	_
+22	qui	qui	PRON	_	PronType=Rel	24	nsubj	_	_
+23	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	24	aux:tense	_	_
+24	survécu	survivre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	21	acl:relcl	_	_
+25	pour	pour	ADP	_	_	26	mark	_	_
+26	traquer	traquer	VERB	_	VerbForm=Inf	24	advcl	_	_
+27	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	28	det	_	_
+28	anomie	anomie	NOUN	_	Number=Sing	26	obj	_	_
+29	militaire	militaire	ADJ	_	Number=Sing	28	amod	_	_
+30	devenue	devenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	28	acl	_	_
+31	fait	fait	NOUN	_	Number=Sing	30	xcomp	_	_
+32	historique	historique	ADJ	_	Number=Sing	31	amod	_	SpaceAfter=No
+33	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mon	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	4	det	_	_
+2	cher	cher	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	_
+3	petit	petit	ADJ	_	Gender=Masc|Number=Sing	4	amod	_	_
+4	bonhomme	bonhomme	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	7	punct	_	_
+6	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	7	det	_	_
+7	sabres	sabre	NOUN	_	Number=Plur	4	conj	_	_
+8	et	et	CCONJ	_	_	10	cc	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	fusils	fusil	NOUN	_	Number=Plur	4	conj	_	_
+11	ne	ne	ADV	_	Polarity=Neg	15	advmod	_	_
+12	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	15	cop	_	_
+13	pas	pas	ADV	_	Polarity=Neg	15	advmod	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	jouets	jouet	NOUN	_	Number=Plur	4	conj	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	15	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Plus	plus	ADV	_	_	2	advmod	_	_
+2	tard	tard	ADV	_	_	5	advmod	_	_
+3	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	5	nsubj	_	_
+4	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	5	obj	_	_
+5	auras	avoir	VERB	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	quand	quand	SCONJ	_	_	10	mark	_	_
+7	tu	toi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=2|PronType=Prs	10	nsubj	_	_
+8	seras	être	AUX	_	Mood=Ind|Number=Sing|Person=2|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	10	det	_	_
+10	homme	homme	NOUN	_	Number=Sing	5	advcl	_	SpaceAfter=No
+11	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	3	advmod	_	_
+3	veux	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	pas	pas	ADV	_	Polarity=Neg	3	advmod	_	_
+5	voir	voir	VERB	_	VerbForm=Inf	3	xcomp	_	_
+6	ces	ce	DET	_	Number=Plur|PronType=Dem	7	det	_	_
+7	choses	chose	NOUN	_	Number=Plur	5	obj	_	_
+8	entre	entre	ADP	_	_	10	case	_	_
+9	tes	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=2|Poss=Yes|PronType=Prs	10	det	_	_
+10	doigts	doigt	NOUN	_	Number=Plur	5	obl:mod	_	_
+11	fluides	fluide	ADJ	_	Number=Plur	10	amod	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	2	mark	_	_
+2	pistant	pister	VERB	_	VerbForm=Part	9	advcl	_	_
+3	ses	son	DET	_	Number=Plur|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	4	det	_	_
+4	soldats	soldat	NOUN	_	Number=Plur	2	obj	_	_
+5	singuliers	singulier	ADJ	_	Gender=Masc|Number=Plur	4	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	2	punct	_	_
+7	Manon	Manon	PROPN	_	_	9	nsubj	_	_
+8	Pignot	Pignot	PROPN	_	_	7	flat:name	_	_
+9	trouve	trouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	parfois	parfois	ADV	_	_	9	advmod	_	_
+11	aussi	aussi	ADV	_	_	9	advmod	_	_
+12	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	13	det	_	_
+13	parcours	parcours	NOUN	_	_	9	obj	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Walter	Walter	PROPN	_	_	3	nsubj	_	_
+2	Williams	Williams	PROPN	_	_	1	flat:name	_	_
+3	photographiait	photographier	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	0	root	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+5	première	premier	ADJ	_	Gender=Fem|Number=Sing	6	amod	_	_
+6	fois	fois	NOUN	_	_	3	obl:mod	_	_
+7	dans	dans	ADP	_	_	9	case	_	_
+8	son	son	DET	_	Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	9	det	_	_
+9	uniforme	uniforme	NOUN	_	Number=Sing	3	obl:mod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	armée	armée	NOUN	_	Number=Sing	9	nmod	_	_
+13	royale	royal	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
+14	britannique	britannique	ADJ	_	Number=Sing	12	amod	_	_
+15	flambant	flambant	ADV	_	_	16	advmod	_	_
+16	neuf	neuf	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
+17	en	en	ADP	_	_	18	case	_	_
+18	1915	1915	NUM	_	_	3	obl:mod	_	_
+19	et	et	CCONJ	_	_	22	cc	_	_
+20	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+21	deuxième	deuxième	ADJ	_	Number=Sing	22	amod	_	_
+22	cliché	cliché	NOUN	_	Number=Sing	3	conj	_	_
+23	daté	dater	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	22	acl	_	_
+24	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	25	det	_	_
+25	fois	fois	NOUN	_	_	23	obl:mod	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	1917	1917	NUM	_	_	23	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Deux	deux	NUM	_	_	2	nummod	_	_
+2	années	année	NOUN	_	Number=Plur	0	root	_	_
+3	qui	qui	PRON	_	PronType=Rel	5	nsubj	_	_
+4	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	marqué	marquer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	2	acl:relcl	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	visage	visage	NOUN	_	Number=Sing	5	obj	_	_
+8	si	si	SCONJ	_	_	10	mark	_	_
+9	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
+10	venais	venir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	5	advcl	_	_
+11	deux	deux	NUM	_	_	12	nummod	_	_
+12	ans	an	NOUN	_	Number=Plur	10	obl:mod	_	_
+13	plus	plus	ADV	_	_	14	advmod	_	_
+14	tôt	tôt	ADV	_	_	12	advmod	_	_
+15	par	par	ADP	_	_	17	case	_	_
+16	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	atrocités	atrocité	NOUN	_	Number=Plur	10	obl:arg	_	_
+18	de	de	ADP	_	_	21	case	_	_
+19	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	21	det	_	_
+20	première	premier	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	_
+21	guerre	guerre	NOUN	_	Number=Sing	17	nmod	_	_
+22	industrielle	industriel	ADJ	_	Gender=Fem|Number=Sing	21	amod	_	SpaceAfter=No
+23	,	,	PUNCT	_	_	26	punct	_	_
+24	par	par	ADP	_	_	26	case	_	_
+25	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	26	det	_	_
+26	dureté	dureté	NOUN	_	Number=Sing	17	conj	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	vie	vie	NOUN	_	Number=Sing	26	nmod	_	_
+30	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	31	case	_	_
+31	front	front	NOUN	_	Number=Sing	29	nmod	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	4	cc	_	_
+2	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	4	expl:subj	_	_
+3	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	4	expl:comp	_	_
+4	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	aussi	aussi	ADV	_	_	4	advmod	_	_
+6	Marina	Marina	PROPN	_	_	4	obj	_	_
+7	Yurlova	Yurlova	PROPN	_	_	6	flat:name	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	9	punct	_	_
+9	engagée	engager	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	6	acl	_	_
+10	dans	dans	ADP	_	_	12	case	_	_
+11	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	12	det	_	SpaceAfter=No
+12	armée	armée	NOUN	_	Number=Sing	9	obl:arg	_	_
+13	russe	russe	ADJ	_	Number=Sing	12	amod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	18	punct	_	_
+15	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+16	fut	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Past|VerbForm=Fin	18	cop	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	révolution	révolution	NOUN	_	Number=Sing	6	acl:relcl	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	1917	1917	NUM	_	_	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	18	punct	_	_
+22	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	23	obj	_	_
+23	retrouve	retrouver	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	conj	_	_
+24	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	25	det	_	_
+25	Etats-Unis	Etats-Unis	PROPN	_	Number=Plur	23	obl:mod	_	_
+26	en	en	ADP	_	_	27	mark	_	_
+27	passant	passer	VERB	_	VerbForm=Part	23	advcl	_	_
+28	par	par	ADP	_	_	30	case	_	_
+29	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	30	det	_	_
+30	Japon	Japon	PROPN	_	Gender=Masc|Number=Sing	27	obl:arg	_	_
+31	et	et	CCONJ	_	_	32	cc	_	_
+32	devient	devenir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	conj	_	_
+33	danseuse	danseuse	NOUN	_	Number=Sing	32	xcomp	_	_
+34	à	à	ADP	_	_	35	case	_	_
+35	San	San	PROPN	_	_	32	obl:mod	_	_
+36	Francisco	Francisco	PROPN	_	_	35	flat:name	_	_
+37	avant	avant	ADV	_	_	32	advmod	_	_
+38	d'	de	ADP	_	_	39	mark	_	SpaceAfter=No
+39	épouser	épouser	VERB	_	VerbForm=Inf	37	xcomp	_	_
+40	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	41	det	_	_
+41	réalisateur	réalisateur	NOUN	_	Number=Sing	39	obj	_	_
+42	de	de	ADP	_	_	43	case	_	_
+43	cinéma	cinéma	NOUN	_	Number=Sing	41	nmod	_	SpaceAfter=No
+44	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	6	nsubj	_	_
+2	n'	ne	ADV	_	Polarity=Neg	6	advmod	_	SpaceAfter=No
+3	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+4	évidemment	évidemment	ADV	_	_	6	advmod	_	_
+5	pas	pas	ADV	_	Polarity=Neg	6	advmod	_	_
+6	survécu	survivre	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	motifs	motif	NOUN	_	Number=Plur	8	nsubj	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	5	det	_	SpaceAfter=No
+5	engagement	engagement	NOUN	_	Number=Sing	2	nmod	_	_
+6	sont	être	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	aussi	aussi	ADV	_	_	8	advmod	_	_
+8	nombreux	nombreux	ADJ	_	Gender=Masc	0	root	_	_
+9	que	que	SCONJ	_	_	11	case	_	_
+10	ces	ce	DET	_	Number=Plur|PronType=Dem	11	det	_	_
+11	jeunes	jeune	NOUN	_	Number=Plur	7	obj	_	SpaceAfter=No
+12	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Sentiment	sentiment	NOUN	_	Number=Sing	25	advcl	_	_
+2	patriotique	patriotique	ADJ	_	Number=Sing	1	amod	_	_
+3	exacerbé	exacerber	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	1	acl	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	5	punct	_	_
+5	désir	désir	NOUN	_	Number=Sing	1	conj	_	_
+6	de	de	ADP	_	_	7	mark	_	_
+7	marcher	marcher	VERB	_	VerbForm=Inf	5	acl	_	_
+8	dans	dans	ADP	_	_	10	case	_	_
+9	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	10	det	_	_
+10	traces	trace	NOUN	_	Number=Plur	7	obl:mod	_	_
+11	d'	de	ADP	_	_	13	case	_	SpaceAfter=No
+12	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	figure	figure	NOUN	_	Number=Sing	10	nmod	_	_
+14	paternelle	paternel	ADJ	_	Gender=Fem|Number=Sing	13	amod	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	Désir	Désir	NOUN	_	Number=Sing	1	conj	_	_
+17	d'	de	ADP	_	_	18	case	_	SpaceAfter=No
+18	aventure	aventure	NOUN	_	Number=Sing	16	nmod	_	_
+19	ou	ou	CCONJ	_	_	21	cc	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	dépaysement	dépaysement	NOUN	_	Number=Sing	18	conj	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	5	punct	_	_
+23	tous	tout	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Ind	25	nsubj	_	_
+24	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	25	aux:tense	_	_
+25	choisi	choisir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+26	de	de	ADP	_	_	27	mark	_	_
+27	porter	porter	VERB	_	VerbForm=Inf	25	xcomp	_	_
+28	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	29	det	_	_
+29	armes	arme	NOUN	_	Number=Plur	27	obj	_	_
+30	sans	sans	ADP	_	_	33	mark	_	_
+31	que	que	SCONJ	_	_	33	mark	_	_
+32	l'on	on	PRON	_	Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	33	nsubj	_	_
+33	puisse	pouvoir	VERB	_	Mood=Sub|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	25	advcl	_	_
+34	faire	faire	VERB	_	VerbForm=Inf	33	xcomp	_	_
+35	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	36	det	_	_
+36	portrait	portrait	NOUN	_	Number=Sing	34	obj	_	_
+37	type	type	NOUN	_	Number=Sing	36	nmod	_	_
+38	capable	capable	ADJ	_	Number=Sing	36	amod	_	_
+39	d'	de	ADP	_	_	40	mark	_	SpaceAfter=No
+40	expliquer	expliquer	VERB	_	VerbForm=Inf	38	xcomp	_	_
+41	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	42	det	_	_
+42	passage	passage	NOUN	_	Number=Sing	40	obj	_	_
+43	à	à	ADP	_	_	45	case	_	_
+44	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	45	det	_	SpaceAfter=No
+45	acte	acte	NOUN	_	Number=Sing	42	nmod	_	_
+46	qui	qui	PRON	_	PronType=Rel	47	nsubj	_	_
+47	scandalise	scandaliser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	45	acl:relcl	_	_
+48	toujours	toujours	ADV	_	_	49	advmod	_	_
+49	aujourd'hui	aujourd'hui	ADV	_	_	47	advmod	_	_
+50	malgré	malgré	ADP	_	_	51	case	_	_
+51	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	47	obl:mod	_	_
+52	qu'	que	PRON	_	PronType=Rel	54	obj	_	SpaceAfter=No
+53	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	54	iobj	_	_
+54	disent	dire	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	51	acl:relcl	_	_
+55	avec	avec	ADP	_	_	56	case	_	_
+56	malice	malice	NOUN	_	Number=Sing	54	obl:mod	_	_
+57	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	58	det	_	_
+58	fatales	fatale	NOUN	_	Number=Plur	54	nsubj	_	_
+59	picards	picard	ADJ	_	Gender=Masc|Number=Plur	58	amod	_	SpaceAfter=No
+60	.	.	PUNCT	_	_	25	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	17	cc	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	jeunes	jeune	NOUN	_	Number=Plur	17	dislocated	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	17	dislocated	_	_
+6	qu'	que	PRON	_	PronType=Rel	9	obj	_	SpaceAfter=No
+7	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	9	expl:subj	_	_
+8	leur	eux	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=3|PronType=Prs	9	iobj	_	_
+9	faudrait	falloir	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+10	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	jeunes	jeune	NOUN	_	Number=Plur	9	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	5	punct	_	_
+13	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	17	nsubj	_	SpaceAfter=No
+14	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	cop	_	_
+15	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	17	det	_	_
+16	bonne	bon	ADJ	_	Gender=Fem|Number=Sing	17	amod	_	_
+17	guerre	guerre	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	17	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	2	det	_	_
+2	soeur	soeur	NOUN	_	Number=Sing	3	nsubj	_	_
+3	apprendrait	apprendre	VERB	_	Mood=Cnd|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	à	à	ADP	_	_	5	mark	_	_
+5	vivre	vivre	VERB	_	VerbForm=Inf	3	xcomp	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Entre	entre	ADP	_	_	2	case	_	_
+2	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	9	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+5	n'	ne	ADV	_	Polarity=Neg	9	advmod	_	SpaceAfter=No
+6	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	9	cop	_	_
+7	pas	pas	ADV	_	Polarity=Neg	9	advmod	_	_
+8	si	si	ADV	_	_	9	advmod	_	_
+9	mal	mal	ADV	_	_	0	root	_	_
+10	que	que	SCONJ	_	_	11	case	_	_
+11	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	obj	_	_
+12	en	en	ADP	_	_	13	case	_	_
+13	40	40	NUM	_	_	9	obl:mod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Allez	aller	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	merci	merci	INTJ	_	_	1	discourse	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	6	punct	_	_
+5	au	au	ADP	_	_	6	mark	_	_
+6	revoir	revoir	VERB	_	VerbForm=Inf	1	xcomp	_	_
+7	d'	de	ADP	_	_	9	mark	_	SpaceAfter=No
+8	être	être	AUX	_	VerbForm=Inf	9	aux:tense	_	_
+9	venu	venir	VERB	_	Number=Sing|VerbForm=Part|Voice=Act	6	xcomp	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	_
+2	ne	ne	ADV	_	Polarity=Neg	3	advmod	_	_
+3	comprends	comprendre	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	rien	rien	PRON	_	Gender=Masc|Number=Sing|PronType=Neg	3	obj	_	_
+5	à	à	ADP	_	_	8	case	_	_
+6	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	8	det	_	_
+7	vieille	vieux	ADJ	_	Gender=Fem|Number=Sing	8	amod	_	_
+8	fatigue	fatigue	NOUN	_	Number=Sing	3	obl:arg	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	baptême	baptême	NOUN	_	Number=Sing	0	root	_	_
+3	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	feu	feu	NOUN	_	Number=Sing	2	nmod	_	_
+5	comme	comme	ADP	_	_	6	case	_	_
+6	initiation	initiation	NOUN	_	Number=Sing	2	nmod	_	_
+7	à	à	ADP	_	_	10	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+9	vraie	vrai	ADJ	_	Gender=Fem|Number=Sing	10	amod	_	_
+10	vie	vie	NOUN	_	Number=Sing	6	nmod	_	_
+11	donc	donc	ADV	_	_	2	advmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	22	punct	_	_
+13	car	car	CCONJ	_	_	22	cc	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	histoire	histoire	NOUN	_	Number=Sing	22	nsubj	_	_
+16	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	17	det	_	_
+17	adolescents	adolescent	NOUN	_	Number=Plur	15	nmod	_	_
+18	combattants	combattant	NOUN	_	Number=Plur	17	nmod	_	_
+19	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	22	cop	_	_
+20	aussi	aussi	ADV	_	_	22	advmod	_	_
+21	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	histoire	histoire	NOUN	_	Number=Sing	2	conj	_	_
+23	de	de	ADP	_	_	25	case	_	_
+24	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	25	det	_	SpaceAfter=No
+25	adolescence	adolescence	NOUN	_	Number=Sing	22	nmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	29	punct	_	_
+27	de	de	ADP	_	_	29	case	_	_
+28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
+29	construction	construction	NOUN	_	Number=Sing	25	conj	_	_
+30	de	de	ADP	_	_	32	case	_	_
+31	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	32	det	_	_
+32	catégorie	catégorie	NOUN	_	Number=Sing	29	nmod	_	_
+33	et	et	CCONJ	_	_	36	cc	_	_
+34	de	de	ADP	_	_	36	case	_	_
+35	sa	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=3|Poss=Yes|PronType=Prs	36	det	_	_
+36	prise	prise	NOUN	_	Number=Sing	25	conj	_	_
+37	en	en	ADP	_	_	38	case	_	_
+38	compte	compte	NOUN	_	Number=Sing	36	nmod	_	_
+39	sociale	social	ADJ	_	Gender=Fem|Number=Sing	38	amod	_	SpaceAfter=No
+40	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Après	après	ADP	_	_	4	case	_	_
+2	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	4	det	_	_
+3	première	premier	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	_
+4	guerre	guerre	NOUN	_	Number=Sing	12	obl:mod	_	_
+5	mondiale	mondial	ADJ	_	Gender=Fem|Number=Sing	4	amod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	engagement	engagement	NOUN	_	Number=Sing	12	nsubj	_	_
+9	militaire	militaire	ADJ	_	Number=Sing	8	amod	_	_
+10	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	11	det	_	_
+11	adolescents	adolescent	NOUN	_	Number=Plur	8	nmod	_	_
+12	persiste	persister	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+13	exclusivement	exclusivement	ADV	_	_	12	advmod	_	_
+14	dans	dans	ADP	_	_	16	case	_	_
+15	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	16	det	_	_
+16	régimes	régime	NOUN	_	Number=Plur	12	obl:mod	_	_
+17	totalitaires	totalitaire	ADJ	_	Number=Plur	16	amod	_	_
+18	ou	ou	CCONJ	_	_	21	cc	_	_
+19	dans	dans	ADP	_	_	21	case	_	_
+20	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	21	det	_	_
+21	états	état	NOUN	_	Number=Plur	16	conj	_	_
+22	nouveaux	nouveau	ADJ	_	Gender=Masc|Number=Plur	21	amod	_	_
+23	formés	former	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	21	acl	_	_
+24	après	après	ADP	_	_	26	case	_	_
+25	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	traité	traité	NOUN	_	Number=Sing	23	obl:mod	_	_
+27	de	de	ADP	_	_	28	case	_	_
+28	Versailles	Versailles	PROPN	_	_	26	nmod	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	2	det	_	_
+2	démocraties	démocratie	NOUN	_	Number=Plur	9	nsubj	_	_
+3	européennes	européen	ADJ	_	Gender=Fem|Number=Plur	2	amod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	quant	quant	ADV	_	ExtPos=ADP	7	case	_	_
+6	à	à	ADP	_	_	5	fixed	_	_
+7	elles	eux	PRON	_	Emph=Yes|Gender=Fem|Number=Plur|Person=3|PronType=Prs	9	obl:mod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	élaborent	élaborer	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	concept	concept	NOUN	_	Number=Sing	9	obj	_	_
+12	psychosocial	psychosocial	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	"	"	PUNCT	_	_	15	punct	_	_
+15	révolte	révolte	NOUN	_	Number=Sing	11	nmod	_	_
+16	adolescente	adolescente	ADJ	_	Gender=Fem|Number=Sing	15	amod	_	_
+17	"	"	PUNCT	_	_	15	punct	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	peine	peiner	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	11	acl:relcl	_	_
+20	toujours	toujours	ADV	_	_	19	advmod	_	_
+21	à	à	ADP	_	_	22	mark	_	_
+22	fournir	fournir	VERB	_	VerbForm=Inf	19	xcomp	_	_
+23	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	24	det	_	_
+24	explication	explication	NOUN	_	Number=Sing	22	obj	_	_
+25	satisfaisante	satisfaisant	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	_
+26	de	de	ADP	_	_	28	case	_	_
+27	ces	ce	DET	_	Number=Plur|PronType=Dem	28	det	_	_
+28	comportements	comportement	NOUN	_	Number=Plur	24	nmod	_	_
+29	morbides	morbide	ADJ	_	Number=Plur	28	amod	_	SpaceAfter=No
+30	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Initiation	initiation	NOUN	_	Number=Sing	18	advcl	_	_
+2	à	à	ADP	_	_	4	case	_	_
+3	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	4	det	_	SpaceAfter=No
+4	âge	âge	NOUN	_	Number=Sing	1	nmod	_	_
+5	adulte	adulte	ADJ	_	Number=Sing	4	amod	_	_
+6	par	par	ADP	_	_	7	case	_	_
+7	excellence	excellence	NOUN	_	Number=Sing	1	nmod	_	_
+8	en	en	ADP	_	_	9	case	_	_
+9	temps	temps	NOUN	_	_	1	nmod	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	guerre	guerre	NOUN	_	Number=Sing	9	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	1	punct	_	_
+13	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	14	det	_	SpaceAfter=No
+14	épreuve	épreuve	NOUN	_	Number=Sing	18	nsubj	_	_
+15	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	16	case	_	_
+16	feu	feu	NOUN	_	Number=Sing	14	nmod	_	_
+17	n'	ne	ADV	_	Polarity=Neg	18	advmod	_	SpaceAfter=No
+18	induit	induire	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+19	pourtant	pourtant	ADV	_	_	18	advmod	_	_
+20	pas	pas	ADV	_	Polarity=Neg	21	advmod	_	_
+21	mécaniquement	mécaniquement	ADV	_	_	18	advmod	_	_
+22	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	23	det	_	_
+23	vie	vie	NOUN	_	Number=Sing	18	obj	_	_
+24	marginale	marginal	ADJ	_	Gender=Fem|Number=Sing	23	amod	_	_
+25	par	par	ADP	_	_	27	case	_	_
+26	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	27	det	_	_
+27	suite	suite	NOUN	_	Number=Sing	18	obl:mod	_	SpaceAfter=No
+28	.	.	PUNCT	_	_	18	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Manon	Manon	PROPN	_	_	3	nsubj	_	_
+2	Pignot	Pignot	PROPN	_	_	1	flat:name	_	_
+3	propose	proposer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	exploration	exploration	NOUN	_	Number=Sing	3	obj	_	_
+6	de	de	ADP	_	_	8	case	_	_
+7	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	8	det	_	SpaceAfter=No
+8	influence	influence	NOUN	_	Number=Sing	5	nmod	_	_
+9	de	de	ADP	_	_	11	case	_	_
+10	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	11	det	_	_
+11	culture	culture	NOUN	_	Number=Sing	8	nmod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	guerre	guerre	NOUN	_	Number=Sing	11	nmod	_	_
+14	sur	sur	ADP	_	_	15	case	_	_
+15	ceux	celui	PRON	_	Gender=Masc|Number=Plur|Person=3|PronType=Dem	5	nmod	_	_
+16	qui	qui	PRON	_	PronType=Rel	18	nsubj	_	_
+17	n'	ne	ADV	_	Polarity=Neg	18	advmod	_	SpaceAfter=No
+18	avaient	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Imp|VerbForm=Fin	15	acl:relcl	_	_
+19	pas	pas	ADV	_	Polarity=Neg	18	advmod	_	_
+20	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	21	det	_	SpaceAfter=No
+21	âge	âge	NOUN	_	Number=Sing	18	obj	_	_
+22	de	de	ADP	_	_	24	mark	_	_
+23	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	24	obj	_	_
+24	livrer	livrer	VERB	_	VerbForm=Inf	21	acl	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	30	punct	_	_
+26	mais	mais	CCONJ	_	_	30	cc	_	_
+27	qui	qui	PRON	_	PronType=Rel	30	nsubj	_	_
+28	ont	avoir	AUX	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	30	aux:tense	_	_
+29	pourtant	pourtant	ADV	_	_	30	advmod	_	_
+30	choisi	choisir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	18	conj	_	_
+31	de	de	ADP	_	_	33	mark	_	_
+32	la	lui	PRON	_	Case=Acc|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	33	obj	_	_
+33	faire	faire	VERB	_	VerbForm=Inf	30	xcomp	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	histoire	histoire	NOUN	_	Number=Sing	0	root	_	_
+3	d'	de	ADP	_	_	5	case	_	SpaceAfter=No
+4	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	désir	désir	NOUN	_	Number=Sing	2	nmod	_	_
+6	de	de	ADP	_	_	7	case	_	_
+7	guerre	guerre	NOUN	_	Number=Sing	5	nmod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	beaucoup	beaucoup	ADV	_	_	1	advmod	_	_
+3	Anaïs	Anaïs	PROPN	_	_	1	obl:arg	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	appel	appel	NOUN	_	Number=Sing	0	root	_	_
+3	de	de	ADP	_	_	5	case	_	_
+4	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	guerre	guerre	NOUN	_	Number=Sing	2	nmod	_	_
+6	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	7	det	_	_
+7	adolescents	adolescent	NOUN	_	Number=Plur	5	nmod	_	_
+8	au	au	ADP	_	_	9	case	_	_
+9	combat	combat	NOUN	_	Number=Sing	2	nmod	_	_
+10	1914-1918	1914-1918	NUM	_	_	9	nmod	_	_
+11	de	de	ADP	_	_	12	case	_	_
+12	Manon	Manon	PROPN	_	_	9	nmod	_	_
+13	Pignot	Pignot	PROPN	_	_	12	flat:name	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	15	punct	_	_
+15	publié	publier	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	2	acl	_	_
+16	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	17	det	_	_
+17	éditions	édition	NOUN	_	Number=Plur	15	obl:mod	_	_
+18	Anamosa	Anamosa	PROPN	_	_	17	appos	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_1914-1918-adolescents-et-combattants-2757088-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Toutes	tout	ADJ	_	Gender=Fem|Number=Plur	3	amod	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	informations	information	NOUN	_	Number=Plur	0	root	_	_
+4	et	et	CCONJ	_	_	6	cc	_	_
+5	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	6	det	_	_
+6	liens	lien	NOUN	_	Number=Plur	3	conj	_	_
+7	utiles	utile	ADJ	_	Number=Plur	6	amod	_	_
+8	sur	sur	ADP	_	_	10	case	_	_
+9	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	10	det	_	_
+10	page	page	NOUN	_	Number=Sing	3	nmod	_	_
+11	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+12	journal	journal	NOUN	_	Number=Sing	10	nmod	_	_
+13	de	de	ADP	_	_	15	case	_	_
+14	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	15	det	_	SpaceAfter=No
+15	histoire	histoire	NOUN	_	Number=Sing	12	nmod	_	_
+16	franceculture.fr.	franceculture.fr.	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No

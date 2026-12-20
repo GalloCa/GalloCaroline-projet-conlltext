@@ -1,0 +1,1543 @@
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-1
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	9	cc	_	_
+2	comme	comme	SCONJ	_	_	4	case	_	_
+3	chaque	chaque	DET	_	Number=Sing|PronType=Ind	4	det	_	_
+4	soir	soir	NOUN	_	Number=Sing	9	obl:mod	_	_
+5	à	à	ADP	_	ExtPos=ADV	4	advmod	_	_
+6	présent	présent	NOUN	_	Number=Sing	5	fixed	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	4	punct	_	_
+8	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	9	nsubj	_	_
+9	quittons	quitter	VERB	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	11	det	_	_
+11	studio	studio	NOUN	_	Number=Sing	9	obj	_	_
+12	pour	pour	ADP	_	_	13	mark	_	_
+13	prendre	prendre	VERB	_	VerbForm=Inf	9	advcl	_	_
+14	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	15	det	_	_
+15	nouvelles	nouvelle	NOUN	_	Number=Plur	13	obj	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	artistes	artiste	NOUN	_	Number=Plur	15	nmod	_	_
+18	qui	qui	PRON	_	PronType=Rel	19	nsubj	_	_
+19	présentent	présenter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	17	acl:relcl	_	_
+20	leur	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=3|Poss=Yes|PronType=Prs	21	det	_	_
+21	travail	travail	NOUN	_	Number=Sing	19	obj	_	_
+22	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	24	advmod	_	_
+23	peu	peu	NOUN	_	_	22	fixed	_	_
+24	partout	partout	ADV	_	_	26	advmod	_	_
+25	en	en	ADP	_	_	26	case	_	_
+26	France	France	PROPN	_	_	19	obl:mod	_	_
+27	ou	ou	CCONJ	_	_	30	cc	_	_
+28	à	à	ADP	_	_	30	case	_	_
+29	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	30	det	_	SpaceAfter=No
+30	étranger	étranger	NOUN	_	Number=Sing	26	conj	_	SpaceAfter=No
+31	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-2
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	soir	soir	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	nous	nous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=1|PronType=Prs	7	nsubj	_	_
+5	sommes	être	AUX	_	Mood=Ind|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	7	cop	_	_
+6	en	en	ADP	_	_	7	case	_	_
+7	ligne	ligne	NOUN	_	Number=Sing	0	root	_	_
+8	avec	avec	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	autrice	autrice	NOUN	_	Number=Sing	7	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	illustratrice	illustratrice	NOUN	_	Number=Sing	10	appos	_	_
+13	Camille	Camille	PROPN	_	_	12	appos	_	_
+14	Lavaud	Lavaud	PROPN	_	_	13	flat:name	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-3
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Benito	Benito	PROPN	_	_	0	root	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	3	punct	_	_
+3	bonsoir	bonsoir	NOUN	_	Number=Sing	1	discourse	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-4
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Bonsoir	bonsoir	INTJ	_	_	0	root	_	SpaceAfter=No
+2	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-5
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	4	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	nsubj	_	_
+4	pourra	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Fut|VerbForm=Fin	0	root	_	_
+5	difficilement	difficilement	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	10	punct	_	_
+7	surtout	surtout	ADV	_	_	10	advmod	_	_
+8	en	en	ADP	_	_	10	case	_	_
+9	quelques	quelque	DET	_	Number=Plur|PronType=Ind	10	det	_	_
+10	minutes	minute	NOUN	_	Number=Plur	4	obl:mod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	circonscrire	circonscrire	VERB	_	VerbForm=Inf	4	xcomp	_	_
+13	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	14	det	_	_
+14	art	art	NOUN	_	Number=Sing	12	obj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-6
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Tant	tant	ADV	_	_	3	advmod	_	_
+2	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	3	det	_	_
+3	œuvre	œuvre	NOUN	_	Number=Sing	6	nsubj	_	_
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	œuvre	œuvre	NOUN	_	Number=Sing	0	root	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	débordement	débordement	NOUN	_	Number=Sing	6	nmod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	de	de	ADP	_	_	11	case	_	_
+11	saturation	saturation	NOUN	_	Number=Sing	8	conj	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	signes	signe	NOUN	_	Number=Plur	8	conj	_	SpaceAfter=No
+15	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-7
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	histoire	histoire	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	5	det	_	_
+5	cinéma	cinéma	NOUN	_	Number=Sing	2	conj	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	8	punct	_	_
+7	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	8	det	_	_
+8	faits	fait	NOUN	_	Number=Plur	2	conj	_	_
+9	divers	divers	ADJ	_	Gender=Masc	8	amod	_	SpaceAfter=No
+10	,	,	PUNCT	_	_	12	punct	_	_
+11	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	cultures	culture	NOUN	_	Number=Plur	2	conj	_	_
+13	populaires	populaire	ADJ	_	Number=Plur	12	amod	_	_
+14	en	en	ADP	_	_	16	case	_	_
+15	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	16	det	_	_
+16	genre	genre	NOUN	_	Number=Sing	12	nmod	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-8
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	2	det	_	_
+2	œuvre	œuvre	NOUN	_	Number=Sing	4	nsubj	_	_
+3	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pass	_	_
+4	nourrit	nourrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	de	de	ADP	_	_	6	case	_	_
+6	tout	tout	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Ind	4	obl:arg	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-9
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	2	det	_	_
+2	festival	festival	NOUN	_	Number=Sing	10	nsubj	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	bande	bande	NOUN	_	Number=Sing	2	nmod	_	_
+5	dessinée	dessiner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	4	acl	_	_
+6	et	et	CCONJ	_	_	7	cc	_	_
+7	arts	art	NOUN	_	Number=Plur	4	conj	_	_
+8	associés	associer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	7	acl	_	_
+9	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	10	expl:pv	_	_
+10	déroule	dérouler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	jusqu'	jusque	ADP	_	_	13	case	_	SpaceAfter=No
+12	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	13	det	_	_
+13	28	28	NUM	_	_	10	obl:mod	_	_
+14	mai	mai	NOUN	_	Number=Sing	13	nmod	_	_
+15	à	à	ADP	_	_	16	case	_	_
+16	Aix-en-Provence	Aix-en-Provence	PROPN	_	_	10	obl:mod	_	_
+17	et	et	CCONJ	_	_	20	cc	_	_
+18	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	20	nsubj	_	_
+19	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	20	obl:mod	_	_
+20	présentez	présenter	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	10	conj	_	_
+21	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	22	det	_	_
+22	exposition	exposition	NOUN	_	Number=Sing	20	obj	_	_
+23	intitulée	intituler	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	22	acl	_	_
+24	"	"	PUNCT	_	_	25	punct	_	_
+25	Cas	Cas	NOUN	_	_	23	xcomp	_	_
+26	de	de	ADP	_	_	27	case	_	_
+27	figure	figure	NOUN	_	Number=Sing	25	nmod	_	_
+28	"	"	PUNCT	_	_	25	punct	_	SpaceAfter=No
+29	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-10
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	SpaceAfter=No
+2	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	expl:subj	_	_
+3	que	que	SCONJ	_	_	6	mark	_	_
+4	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	5	det	_	_
+5	exposition	exposition	NOUN	_	Number=Sing	6	nsubj	_	_
+6	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	pour	pour	ADP	_	_	8	case	_	_
+8	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	6	obl:mod	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	10	punct	_	_
+10	Camille	Camille	PROPN	_	_	6	conj	_	_
+11	Laveau-Benito	Laveau-Benito	PROPN	_	_	10	flat:name	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	comme	comme	ADP	_	_	15	case	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	façon	façon	NOUN	_	Number=Sing	6	obl:mod	_	_
+16	de	de	ADP	_	_	17	mark	_	_
+17	montrer	montrer	VERB	_	VerbForm=Inf	15	acl	_	_
+18	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	19	det	_	SpaceAfter=No
+19	étendue	étendue	NOUN	_	Number=Sing	17	obj	_	_
+20	de	de	ADP	_	_	22	case	_	_
+21	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	22	det	_	_
+22	palette	palette	NOUN	_	Number=Sing	19	nmod	_	_
+23	?	?	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-11
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	En	en	ADP	_	_	3	case	_	_
+2	quelque	quelque	DET	_	Number=Sing|PronType=Ind	3	det	_	_
+3	sorte	sorte	NOUN	_	Number=Sing	5	obl:mod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	disons	dire	VERB	_	Mood=Imp|Number=Plur|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	qu'	que	SCONJ	_	_	8	mark	_	SpaceAfter=No
+7	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	8	nsubj	_	_
+8	marque	marquer	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	5	ccomp	_	SpaceAfter=No
+9	,	,	PUNCT	_	_	11	punct	_	_
+10	on	on	PRON	_	Case=Nom|Emph=No|PronType=Ind	11	nsubj	_	_
+11	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	discourse	_	_
+12	dire	dire	VERB	_	VerbForm=Inf	11	xcomp	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	15	punct	_	_
+14	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	15	det	_	_
+15	étape	étape	NOUN	_	Number=Sing	8	obj	_	_
+16	de	de	ADP	_	_	17	case	_	_
+17	travail	travail	NOUN	_	Number=Sing	15	nmod	_	SpaceAfter=No
+18	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-12
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	réalisé	réaliser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	5	det	_	_
+5	BD	BD	PROPN	_	Gender=Fem|Number=Sing	3	obj	_	_
+6	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	7	det	_	SpaceAfter=No
+7	an	an	NOUN	_	Number=Sing	3	obl:mod	_	_
+8	passé	passé	ADJ	_	Gender=Masc|Number=Sing	7	amod	_	_
+9	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+10	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	11	expl:pv	_	SpaceAfter=No
+11	appelle	appeler	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	acl:relcl	_	_
+12	"	"	PUNCT	_	_	14	punct	_	_
+13	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	14	det	_	_
+14	vie	vie	NOUN	_	Number=Sing	11	xcomp	_	_
+15	souterraine	souterrain	ADJ	_	Gender=Fem|Number=Sing	14	amod	_	_
+16	"	"	PUNCT	_	_	14	punct	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-13
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	6	cc	_	_
+2	donc	donc	ADV	_	_	6	advmod	_	_
+3	là	là	ADV	_	_	6	advmod	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	_
+6	travaille	travailler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	sur	sur	ADP	_	_	9	case	_	_
+8	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	9	det	_	_
+9	suite	suite	NOUN	_	Number=Sing	6	obl:mod	_	_
+10	de	de	ADP	_	_	12	case	_	_
+11	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	BD	BD	NOUN	_	Number=Sing	9	nmod	_	_
+13	et	et	CCONJ	_	_	15	cc	_	_
+14	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	15	nsubj	_	_
+15	signifie	signifier	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	conj	_	_
+16	à	à	ADP	_	_	18	case	_	_
+17	chaque	chaque	DET	_	Number=Sing|PronType=Ind	18	det	_	_
+18	fois	fois	NOUN	_	_	15	obl:mod	_	_
+19	qu'	que	SCONJ	_	_	30	mark	_	SpaceAfter=No
+20	entre	entre	ADP	_	_	22	case	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	premier	premier	ADJ	_	Gender=Masc|Number=Sing	30	obl:mod	_	_
+23	et	et	CCONJ	_	_	26	cc	_	_
+24	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+25	second	second	ADJ	_	Gender=Masc|Number=Sing	26	amod	_	_
+26	volume	volume	NOUN	_	Number=Sing	22	conj	_	SpaceAfter=No
+27	,	,	PUNCT	_	_	22	punct	_	_
+28	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	30	expl:subj	_	_
+29	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	30	expl:comp	_	_
+30	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	ccomp	_	_
+31	toute	tout	ADJ	_	Gender=Fem|Number=Sing	33	amod	_	_
+32	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	33	det	_	_
+33	séquence	séquence	NOUN	_	Number=Sing	30	obj	_	_
+34	de	de	ADP	_	_	35	case	_	_
+35	recherches	recherche	NOUN	_	Number=Plur	33	nmod	_	_
+36	graphiques	graphique	ADJ	_	Number=Plur	35	amod	_	SpaceAfter=No
+37	,	,	PUNCT	_	_	39	punct	_	_
+38	de	de	ADP	_	_	39	case	_	_
+39	recherches	recherche	NOUN	_	Number=Plur	35	conj	_	_
+40	aux	aux	ADP	_	_	41	case	_	_
+41	archives	archive	NOUN	_	Number=Plur	39	nmod	_	_
+42	de	de	ADP	_	_	44	case	_	_
+43	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	44	det	_	_
+44	Cinémathèque	cinémathèque	NOUN	_	Number=Sing	41	nmod	_	_
+45	à	à	ADP	_	_	46	case	_	_
+46	Paris	Paris	PROPN	_	_	39	nmod	_	_
+47	ou	ou	CCONJ	_	_	49	cc	_	_
+48	aux	aux	ADP	_	_	49	case	_	_
+49	archives	archive	NOUN	_	Number=Plur	35	conj	_	_
+50	départementales	départemental	ADJ	_	Gender=Fem|Number=Plur	49	amod	_	_
+51	de	de	ADP	_	_	53	case	_	_
+52	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	53	det	_	_
+53	Dordogne	Dordogne	PROPN	_	Gender=Fem|Number=Sing	49	nmod	_	SpaceAfter=No
+54	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-14
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	10	cc	_	_
+2	en	en	ADP	_	ExtPos=ADV	10	discourse	_	_
+3	fait	fait	NOUN	_	Number=Sing	2	fixed	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	2	punct	_	_
+5	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	6	det	_	_
+6	expo	expo	NOUN	_	Number=Sing	10	dislocated	_	SpaceAfter=No
+7	-là	là	ADV	_	_	6	advmod	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	6	punct	_	_
+9	elle	lui	PRON	_	Case=Nom|Emph=No|Gender=Fem|Number=Sing|Person=3|PronType=Prs	10	nsubj	_	_
+10	synthétise	synthétiser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+11	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	10	advmod	_	_
+12	peu	peu	NOUN	_	_	11	fixed	_	_
+13	cet	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	14	det	_	_
+14	entre-deux	entre-deux	NOUN	_	Number=Sing	10	obj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	16	punct	_	_
+16	quoi	quoi	INTJ	_	_	10	discourse	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	10	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-15
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	L'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	2	det	_	SpaceAfter=No
+2	instant	instant	NOUN	_	Number=Sing	0	root	_	_
+3	entre	entre	ADP	_	_	2	dep	_	SpaceAfter=No
+4	...	...	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-16
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	6	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	6	cop	_	_
+5	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	sorte	sorte	NOUN	_	Number=Sing	0	root	_	_
+7	d'	de	ADP	_	_	8	case	_	SpaceAfter=No
+8	étape	étape	NOUN	_	Number=Sing	6	nmod	_	_
+9	de	de	ADP	_	_	10	case	_	_
+10	travail	travail	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	en	en	ADP	_	ExtPos=ADV	6	discourse	_	_
+13	fait	fait	NOUN	_	Number=Sing	12	fixed	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-17
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	7	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	La	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	4	det	_	_
+4	Vie	vie	NOUN	_	Number=Sing	7	nsubj	_	_
+5	Souterraine	Souterraine	PROPN	_	_	4	appos	_	_
+6	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	aux:tense	_	_
+7	reçu	recevoir	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+8	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	9	det	_	_
+9	prix	prix	NOUN	_	_	7	obj	_	_
+10	Faux	faux	ADJ	_	Gender=Masc|Number=Sing	9	amod	_	_
+11	aux	aux	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
+12	Révélations	révélation	NOUN	_	Number=Plur	9	appos	_	SpaceAfter=No
+13	,	,	PUNCT	_	_	14	punct	_	_
+14	officier	officier	NOUN	_	Number=Sing	9	appos	_	_
+15	international	international	ADJ	_	Gender=Masc|Number=Sing	14	amod	_	_
+16	de	de	ADP	_	_	18	case	_	_
+17	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	bande	bande	NOUN	_	Number=Sing	14	nmod	_	_
+19	dessinée	dessiner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	18	acl	_	_
+20	d'	de	ADP	_	_	21	case	_	SpaceAfter=No
+21	Angoulême	Angoulême	PROPN	_	_	18	nmod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	24	punct	_	_
+23	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	24	det	_	SpaceAfter=No
+24	année	année	NOUN	_	Number=Sing	7	obl:mod	_	_
+25	dernière	dernier	ADJ	_	Gender=Fem|Number=Sing	24	amod	_	SpaceAfter=No
+26	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-18
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	album	album	NOUN	_	Number=Sing	0	root	_	_
+5	qui	qui	PRON	_	PronType=Rel	6	nsubj	_	_
+6	montre	montrer	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+7	notamment	notamment	ADV	_	_	6	advmod	_	_
+8	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	10	det	_	_
+9	grand	grand	ADJ	_	Gender=Masc|Number=Sing	10	amod	_	_
+10	intérêt	intérêt	NOUN	_	Number=Sing	6	obj	_	_
+11	pour	pour	ADP	_	_	13	case	_	_
+12	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	13	det	_	SpaceAfter=No
+13	histoire	histoire	NOUN	_	Number=Sing	10	nmod	_	SpaceAfter=No
+14	,	,	PUNCT	_	_	16	punct	_	_
+15	qui	qui	PRON	_	PronType=Rel	16	nsubj	_	_
+16	nourrit	nourrir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+17	vos	son	DET	_	Number=Plur|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	18	det	_	_
+18	images	image	NOUN	_	Number=Plur	16	obj	_	SpaceAfter=No
+19	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-19
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	8	cc	_	_
+2	comment	comment	ADV	_	PronType=Int	8	advmod	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	SpaceAfter=No
+4	-ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	_
+5	que	que	SCONJ	_	_	8	mark	_	_
+6	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	passé	passé	NOUN	_	Number=Sing	8	nsubj	_	_
+8	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	sur	sur	ADP	_	_	11	case	_	_
+10	votre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=2|Poss=Yes|PronType=Prs	11	det	_	_
+11	travail	travail	NOUN	_	Number=Sing	8	obl:mod	_	_
+12	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-20
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Quel	quel	DET	_	Gender=Masc|Number=Sing|PronType=Int	2	det	_	_
+2	type	type	NOUN	_	Number=Sing	8	dislocated	_	_
+3	de	de	ADP	_	_	4	case	_	_
+4	matériaux	matériau	NOUN	_	Number=Plur	2	nmod	_	_
+5	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	nsubj	_	SpaceAfter=No
+6	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+7	pour	pour	ADP	_	_	8	case	_	_
+8	vous	vous	PRON	_	Emph=Yes|Number=Plur|Person=2|PronType=Prs	0	root	_	_
+9	?	?	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-21
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	On	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	2	nsubj	_	_
+2	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	dire	dire	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	que	que	SCONJ	_	_	7	mark	_	_
+5	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	7	nsubj	_	_
+6	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	7	iobj	_	_
+7	permet	permettre	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	ccomp	_	_
+8	de	de	ADP	_	_	9	mark	_	_
+9	créer	créer	VERB	_	VerbForm=Inf	7	xcomp	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	11	det	_	_
+11	socle	socle	NOUN	_	Number=Sing	9	obj	_	_
+12	narratif	narratif	ADJ	_	Gender=Masc|Number=Sing	11	amod	_	SpaceAfter=No
+13	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-22
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	pars	partir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	toujours	toujours	ADV	_	_	2	advmod	_	_
+4	de	de	ADP	_	_	5	case	_	_
+5	faits	fait	NOUN	_	Number=Plur	2	obl:arg	_	_
+6	historiques	historique	ADJ	_	Number=Plur	5	amod	_	_
+7	ou	ou	CCONJ	_	_	10	cc	_	_
+8	alors	alors	ADV	_	_	10	advmod	_	_
+9	d'	de	ADP	_	_	10	case	_	SpaceAfter=No
+10	archives	archive	NOUN	_	Number=Plur	5	conj	_	_
+11	photos	photo	NOUN	_	Number=Plur	10	nmod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	14	punct	_	_
+13	soit	soit	CCONJ	_	_	14	cc	_	_
+14	personnelles	personnel	ADJ	_	Gender=Fem|Number=Plur	11	conj	_	SpaceAfter=No
+15	,	,	PUNCT	_	_	20	punct	_	_
+16	ou	ou	CCONJ	_	_	20	cc	_	_
+17	alors	alors	ADV	_	ExtPos=SCONJ	20	mark	_	_
+18	que	que	SCONJ	_	_	17	fixed	_	_
+19	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	20	nsubj	_	_
+20	consulte	consulter	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	14	conj	_	SpaceAfter=No
+21	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-23
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	dans	dans	ADP	_	_	3	case	_	_
+2	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	3	det	_	_
+3	lieux	lieu	NOUN	_	_	0	root	_	_
+4	destinés	destiner	VERB	_	VerbForm=Part|Voice=Pass	3	acl	_	_
+5	à	à	ADP	_	_	7	case	_	_
+6	ces	ce	DET	_	Number=Plur|PronType=Dem	7	det	_	_
+7	consultations	consultation	NOUN	_	_	4	obl:arg	_	SpaceAfter=No
+8	-là	là	ADV	_	_	7	advmod	_	SpaceAfter=No
+9	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-24
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	8	cc	_	_
+2	donc	donc	ADV	_	_	8	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	8	expl:subj	_	SpaceAfter=No
+5	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	cop	_	_
+6	vraiment	vraiment	ADV	_	_	8	advmod	_	_
+7	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	8	det	_	_
+8	recherche	recherche	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+9	-là	là	ADV	_	_	8	advmod	_	_
+10	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+11	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	8	advcl:cleft	_	_
+12	impulser	impulser	VERB	_	VerbForm=Inf	11	xcomp	_	_
+13	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	12	obj	_	_
+14	que	que	PRON	_	PronType=Rel	16	obj	_	_
+15	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	16	nsubj	_	_
+16	nomme	nommer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	13	acl:relcl	_	_
+17	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	18	det	_	_
+18	axes	axe	NOUN	_	Number=Plur	16	xcomp	_	_
+19	scénaristiques	scénaristique	ADJ	_	Number=Plur	18	amod	_	SpaceAfter=No
+20	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-25
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'est-à-dire	c'est-à-dire	CCONJ	_	_	4	cc	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	4	punct	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	4	nsubj	_	SpaceAfter=No
+4	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+5	toujours	toujours	ADV	_	_	4	advmod	_	_
+6	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	7	det	_	_
+7	idée	idée	NOUN	_	Number=Sing	4	obj	_	_
+8	de	de	ADP	_	_	9	case	_	_
+9	base	base	NOUN	_	Number=Sing	7	nmod	_	_
+10	où	où	PRON	_	PronType=Rel	13	obl:mod	_	_
+11	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	13	expl:subj	_	_
+12	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	13	expl:pv	_	SpaceAfter=No
+13	agit	agir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	7	acl:relcl	_	_
+14	de	de	ADP	_	_	15	mark	_	_
+15	traiter	traiter	VERB	_	VerbForm=Inf	13	csubj	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	histoire	histoire	NOUN	_	Number=Sing	15	obl:arg	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	de	de	ADP	_	_	20	case	_	_
+20	cinéma	cinéma	NOUN	_	Number=Sing	17	conj	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	23	punct	_	_
+22	de	de	ADP	_	_	23	case	_	_
+23	faits	fait	NOUN	_	Number=Plur	17	conj	_	_
+24	divers	divers	ADJ	_	Gender=Masc	23	amod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	30	punct	_	_
+26	mais	mais	CCONJ	_	_	30	cc	_	_
+27	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	30	nsubj	_	SpaceAfter=No
+28	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	30	cop	_	_
+29	surtout	surtout	ADV	_	_	30	advmod	_	_
+30	ce	ce	PRON	_	Gender=Masc|Person=3|PronType=Dem	4	conj	_	_
+31	que	que	PRON	_	PronType=Rel	34	obj	_	_
+32	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	33	nsubj	_	_
+33	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	30	acl:relcl	_	_
+34	trouver	trouver	VERB	_	VerbForm=Inf	33	xcomp	_	_
+35	sur	sur	ADP	_	_	37	case	_	_
+36	mon	son	DET	_	Gender=Masc|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	37	det	_	_
+37	chemin	chemin	NOUN	_	Number=Sing	34	obl:mod	_	_
+38	qui	qui	PRON	_	PronType=Rel	39	nsubj	_	_
+39	va	aller	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	37	acl:relcl	_	_
+40	me	moi	PRON	_	Case=Acc|Emph=No|PronType=Prs	42	expl:pass	_	_
+41	faire	faire	AUX	_	VerbForm=Inf	42	aux:caus	_	_
+42	dévier	dévier	VERB	_	VerbForm=Inf	39	xcomp	_	_
+43	et	et	CCONJ	_	_	44	cc	_	_
+44	orienter	orienter	VERB	_	VerbForm=Inf	42	conj	_	_
+45	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	46	det	_	_
+46	scénar	scénar	NOUN	_	Number=Sing	44	obj	_	_
+47	dans	dans	ADP	_	_	49	case	_	_
+48	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	49	det	_	SpaceAfter=No
+49	autres	autre	PRON	_	Number=Plur|Person=3|PronType=Ind	44	obl:mod	_	SpaceAfter=No
+50	...	...	PUNCT	_	_	54	punct	_	_
+51	Sur	sur	ADP	_	_	54	case	_	_
+52	d'	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	54	det	_	SpaceAfter=No
+53	autres	autre	ADJ	_	Number=Plur	54	amod	_	_
+54	pistes	piste	NOUN	_	Number=Plur	44	obl:mod	_	SpaceAfter=No
+55	,	,	PUNCT	_	_	56	punct	_	_
+56	quoi	quoi	INTJ	_	_	54	discourse	_	SpaceAfter=No
+57	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-26
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	5	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	5	expl:subj	_	_
+4	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	5	expl:comp	_	_
+5	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	beaucoup	beaucoup	ADV	_	ExtPos=PRON	5	obj	_	_
+7	de	de	ADP	_	_	8	case	_	_
+8	gens	gens	NOUN	_	Number=Plur	6	obl:arg	_	_
+9	qui	qui	PRON	_	PronType=Rel	11	nsubj	_	_
+10	nous	nous	PRON	_	Case=Dat|Emph=No|Number=Plur|Person=1|PronType=Prs	11	obj	_	_
+11	écoutent	écouter	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+12	qui	qui	PRON	_	PronType=Rel	13	nsubj	_	_
+13	ont	avoir	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Pres|VerbForm=Fin	8	acl:relcl	_	_
+14	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	Camille	Camille	PROPN	_	Gender=Masc|Number=Sing	13	obj	_	_
+16	Laveau-Benito	Laveau-Benito	PROPN	_	_	15	flat:name	_	_
+17	ou	ou	CCONJ	_	_	18	cc	_	_
+18	plusieurs	plusieurs	PRON	_	Number=Plur|Person=3|PronType=Ind	15	conj	_	_
+19	chez	chez	ADP	_	_	20	case	_	_
+20	eux	eux	PRON	_	Emph=Yes|Gender=Masc|Number=Plur|Person=3|PronType=Prs	18	nmod	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	24	punct	_	_
+22	puisque	puisque	SCONJ	_	_	24	mark	_	_
+23	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	24	nsubj	_	_
+24	réalisez	réaliser	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	5	advcl	_	_
+25	aussi	aussi	ADV	_	_	24	advmod	_	_
+26	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	27	det	_	_
+27	pochettes	pochette	NOUN	_	Number=Plur	24	obj	_	_
+28	pour	pour	ADP	_	_	29	case	_	_
+29	Born	Born	PROPN	_	_	24	obl:mod	_	_
+30	Bad	Bad	PROPN	_	_	29	flat:name	_	_
+31	Records	Records	PROPN	_	_	29	flat:name	_	SpaceAfter=No
+32	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-27
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Alors	alors	ADV	_	_	6	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	dislocated	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	3	punct	_	_
+5	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+6	ai	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+7	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	Camille	Camille	PROPN	_	Gender=Masc|Number=Sing	6	obj	_	_
+9	Laveau-Benito	Laveau-Benito	PROPN	_	_	8	nmod:appos	_	_
+10	chez	chez	ADP	_	_	11	case	_	_
+11	moi	moi	PRON	_	Emph=Yes|Number=Sing|Person=1|PronType=Prs	6	obl:mod	_	SpaceAfter=No
+12	,	,	PUNCT	_	_	15	punct	_	_
+13	dans	dans	ADP	_	_	15	case	_	_
+14	ma	son	DET	_	Gender=Fem|Number=Sing|Number[psor]=Sing|Person[psor]=1|Poss=Yes|PronType=Prs	15	det	_	_
+15	discothèque	discothèque	NOUN	_	Number=Sing	6	obl:mod	_	SpaceAfter=No
+16	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-28
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Mais	mais	CCONJ	_	_	12	cc	_	_
+2	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	3	det	_	_
+3	cinéma	cinéma	NOUN	_	Number=Sing	12	dislocated	_	SpaceAfter=No
+4	,	,	PUNCT	_	_	7	punct	_	_
+5	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	_
+6	en	en	PRON	_	Emph=No|Person=3|PronType=Prs	7	obj	_	_
+7	parlez	parler	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	12	reparandum	_	SpaceAfter=No
+8	,	,	PUNCT	_	_	7	punct	_	_
+9	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	SpaceAfter=No
+10	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	12	cop	_	_
+11	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	12	det	_	_
+12	source	source	NOUN	_	Number=Sing	0	root	_	_
+13	d'	de	ADP	_	_	14	case	_	SpaceAfter=No
+14	inspiration	inspiration	NOUN	_	Number=Sing	12	nmod	_	_
+15	importante	important	ADJ	_	Gender=Fem|Number=Sing	12	amod	_	_
+16	et	et	CCONJ	_	_	20	cc	_	_
+17	pas	pas	ADV	_	Polarity=Neg	18	advmod	_	_
+18	seulement	seulement	ADV	_	_	20	advmod	_	_
+19	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	20	det	_	_
+20	source	source	NOUN	_	Number=Sing	12	conj	_	SpaceAfter=No
+21	,	,	PUNCT	_	_	25	punct	_	_
+22	parce	parce	ADV	_	ExtPos=SCONJ	25	mark	_	_
+23	que	que	SCONJ	_	_	22	fixed	_	_
+24	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	25	nsubj	_	_
+25	pourrais	pouvoir	VERB	_	Mood=Cnd|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	12	advcl	_	_
+26	dire	dire	VERB	_	VerbForm=Inf	25	xcomp	_	_
+27	que	que	SCONJ	_	_	29	mark	_	_
+28	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	29	nsubj	_	_
+29	créez	créer	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	26	ccomp	_	_
+30	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	31	det	_	_
+31	films	film	NOUN	_	Number=Plur	29	obj	_	_
+32	ou	ou	CCONJ	_	_	37	cc	_	_
+33	en	en	ADP	_	_	35	case	_	_
+34	tout	tout	DET	_	Gender=Masc|Number=Sing|PronType=Ind	35	det	_	_
+35	cas	cas	NOUN	_	_	37	nmod	_	_
+36	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	37	amod	_	_
+37	ce	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	31	conj	_	_
+38	qu'	que	PRON	_	PronType=Rel	40	obj	_	SpaceAfter=No
+39	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	40	expl:subj	_	_
+40	faut	falloir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	37	acl:relcl	_	_
+41	pour	pour	ADP	_	_	42	mark	_	_
+42	faire	faire	VERB	_	VerbForm=Inf	40	advcl	_	_
+43	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	44	det	_	_
+44	films	film	NOUN	_	Number=Plur	42	obj	_	_
+45	avec	avec	ADP	_	_	47	case	_	_
+46	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	47	det	_	_
+47	maison	maison	NOUN	_	Number=Sing	42	obl:mod	_	_
+48	de	de	ADP	_	_	49	case	_	_
+49	production	production	NOUN	_	Number=Sing	47	nmod	_	_
+50	que	que	PRON	_	PronType=Rel	53	obj	_	_
+51	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	53	nsubj	_	_
+52	avez	avoir	AUX	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	53	aux:tense	_	_
+53	nommée	nommer	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	47	acl:relcl	_	_
+54	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	55	det	_	_
+55	Consortium	Consortium	PROPN	_	Gender=Masc|Number=Sing	53	xcomp	_	_
+56	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	57	det	_	_
+57	Prairies	prairie	NOUN	_	Number=Plur	55	appos	_	SpaceAfter=No
+58	.	.	PUNCT	_	_	12	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-29
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Comment	comment	ADV	_	PronType=Int	4	advmod	_	_
+2	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+3	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pass	_	SpaceAfter=No
+4	organise	organiser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	dislocated	_	_
+7	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-30
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	_
+2	s'	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	4	expl:pass	_	SpaceAfter=No
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	aux:tense	_	_
+4	organisé	organiser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	très	très	ADV	_	_	6	advmod	_	_
+6	simplement	simplement	ADV	_	_	4	advmod	_	SpaceAfter=No
+7	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-31
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	3	nsubj	_	SpaceAfter=No
+2	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	aux:tense	_	_
+3	amorcé	amorcer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	travail	travail	NOUN	_	Number=Sing	3	obj	_	_
+6	en	en	ADP	_	_	7	case	_	_
+7	2013	2013	NUM	_	_	3	obl:mod	_	SpaceAfter=No
+8	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-32
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	_
+2	voulais	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+3	aller	aller	VERB	_	VerbForm=Inf	2	xcomp	_	_
+4	vers	vers	ADP	_	_	6	case	_	_
+5	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	6	det	_	SpaceAfter=No
+6	animation	animation	NOUN	_	Number=Sing	3	obl:arg	_	_
+7	parce	parce	ADV	_	ExtPos=SCONJ	10	mark	_	_
+8	que	que	SCONJ	_	_	7	fixed	_	_
+9	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	10	nsubj	_	_
+10	dis	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	3	advcl	_	_
+11	toujours	toujours	ADV	_	_	10	advmod	_	_
+12	que	que	SCONJ	_	_	23	mark	_	_
+13	quand	quand	SCONJ	_	_	15	mark	_	_
+14	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	15	nsubj	_	_
+15	est	être	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	23	advcl	_	_
+16	dans	dans	ADP	_	_	18	case	_	_
+17	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	18	det	_	_
+18	dessin	dessin	NOUN	_	Number=Sing	15	obl:arg	_	_
+19	figé	figer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Pass	18	amod	_	SpaceAfter=No
+20	,	,	PUNCT	_	_	15	punct	_	_
+21	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	23	expl:subj	_	_
+22	y	y	PRON	_	Emph=No|Person=3|PronType=Prs	23	expl:comp	_	_
+23	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	ccomp	_	_
+24	toujours	toujours	ADV	_	_	23	advmod	_	_
+25	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	26	det	_	_
+26	moment	moment	NOUN	_	Number=Sing	23	obj	_	_
+27	où	où	PRON	_	PronType=Rel	30	obl:mod	_	_
+28	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	30	nsubj	_	_
+29	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	30	expl:comp	_	_
+30	lasse	lasser	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	26	acl:relcl	_	_
+31	de	de	ADP	_	_	33	case	_	_
+32	ces	ce	DET	_	Number=Plur|PronType=Dem	33	det	_	_
+33	moments	moment	NOUN	_	Number=Plur	30	obl:arg	_	SpaceAfter=No
+34	-là	là	ADV	_	_	33	advmod	_	_
+35	de	de	ADP	_	_	36	case	_	_
+36	création	création	NOUN	_	Number=Sing	33	nmod	_	SpaceAfter=No
+37	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-33
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	32	cc	_	_
+2	alors	alors	ADV	_	_	32	advmod	_	_
+3	vu	voir	VERB	_	VerbForm=Part|Voice=Pass	12	mark	_	_
+4	que	que	SCONJ	_	_	12	mark	_	_
+5	passer	passer	VERB	_	VerbForm=Inf	12	advcl	_	_
+6	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	7	det	_	_
+7	dessin	dessin	NOUN	_	Number=Sing	5	obj	_	_
+8	à	à	ADP	_	_	10	case	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	anime	anime	NOUN	_	Number=Sing	5	obl:arg	_	_
+11	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	nsubj	_	_
+12	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	32	advcl	_	_
+13	sembler	sembler	VERB	_	VerbForm=Inf	12	xcomp	_	_
+14	complexe	complexe	ADJ	_	Number=Sing	13	xcomp	_	_
+15	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+16	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	17	det	_	_
+17	point	point	NOUN	_	Number=Sing	14	obl:mod	_	_
+18	de	de	ADP	_	_	19	case	_	_
+19	vue	vue	NOUN	_	Number=Sing	17	nmod	_	_
+20	financier	financier	ADJ	_	Gender=Masc|Number=Sing	17	amod	_	_
+21	en	en	ADP	_	_	22	case	_	_
+22	termes	terme	NOUN	_	Number=Plur	13	obl:mod	_	_
+23	de	de	ADP	_	_	24	case	_	_
+24	subventions	subvention	NOUN	_	Number=Plur	22	nmod	_	_
+25	et	et	CCONJ	_	_	27	cc	_	_
+26	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	27	amod	_	_
+27	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	24	conj	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	12	punct	_	_
+29	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	32	nsubj	_	_
+30	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	32	iobj	_	_
+31	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	32	aux:tense	_	_
+32	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+33	en	en	ADP	_	_	34	mark	_	_
+34	attendant	attendre	VERB	_	VerbForm=Part	32	advcl	_	_
+35	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	36	nsubj	_	_
+36	vais	aller	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	32	ccomp	_	_
+37	réaliser	réaliser	VERB	_	VerbForm=Inf	36	xcomp	_	_
+38	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	39	det	_	_
+39	affiches	affiche	NOUN	_	Number=Plur	37	obj	_	_
+40	fictives	fictif	ADJ	_	Gender=Fem|Number=Plur	39	amod	_	_
+41	qui	qui	PRON	_	PronType=Rel	43	nsubj	_	_
+42	me	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	43	iobj	_	_
+43	permettront	permettre	VERB	_	Mood=Ind|Number=Plur|Person=3|Tense=Fut|VerbForm=Fin	39	acl:relcl	_	_
+44	d'	de	ADP	_	_	45	mark	_	SpaceAfter=No
+45	amorcer	amorcer	VERB	_	VerbForm=Inf	43	xcomp	_	_
+46	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	47	det	_	_
+47	projet	projet	NOUN	_	Number=Sing	45	obj	_	_
+48	à	à	ADP	_	_	50	case	_	_
+49	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	50	det	_	SpaceAfter=No
+50	envers	envers	NOUN	_	_	45	obl:mod	_	_
+51	en	en	ADP	_	ExtPos=ADV	45	discourse	_	_
+52	fait	fait	NOUN	_	Number=Sing	51	fixed	_	SpaceAfter=No
+53	.	.	PUNCT	_	_	32	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-34
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	5	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	SpaceAfter=No
+4	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	5	aux:tense	_	_
+5	commencé	commencer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+6	par	par	ADP	_	_	7	mark	_	_
+7	faire	faire	VERB	_	VerbForm=Inf	5	xcomp	_	_
+8	ces	ce	DET	_	Number=Plur|PronType=Dem	9	det	_	_
+9	affiches	affiche	NOUN	_	Number=Plur	7	obj	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-35
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ensuite	ensuite	ADV	_	_	6	advmod	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+4	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+5	même	même	ADV	_	_	6	advmod	_	_
+6	réalisé	réaliser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	9	det	_	_
+8	fausses	faux	ADJ	_	Gender=Fem|Number=Plur	9	amod	_	_
+9	bandes	bande	NOUN	_	Number=Plur	6	obj	_	_
+10	d'	de	ADP	_	_	11	case	_	SpaceAfter=No
+11	annonces	annonce	NOUN	_	Number=Plur	9	nmod	_	_
+12	de	de	ADP	_	_	13	case	_	_
+13	films	film	NOUN	_	Number=Plur	11	nmod	_	SpaceAfter=No
+14	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-36
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Et	et	CCONJ	_	_	5	cc	_	_
+2	voilà	voilà	VERB	_	_	5	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	5	nsubj	_	_
+5	dis	dire	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+6	toujours	toujours	ADV	_	_	5	advmod	_	_
+7	que	que	SCONJ	_	_	17	mark	_	_
+8	cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	9	det	_	_
+9	frustration	frustration	NOUN	_	Number=Sing	17	nsubj	_	_
+10	de	de	ADP	_	_	13	mark	_	_
+11	ne	ne	ADV	_	Polarity=Neg	13	advmod	_	_
+12	pas	pas	ADV	_	Polarity=Neg	13	advmod	_	_
+13	faire	faire	VERB	_	VerbForm=Inf	9	acl	_	_
+14	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	15	det	_	_
+15	ciné	ciné	NOUN	_	Number=Sing	13	obj	_	_
+16	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	17	aux:tense	_	_
+17	devenue	devenir	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Act	5	ccomp	_	_
+18	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	19	det	_	_
+19	moteur	moteur	NOUN	_	Number=Sing	17	obj	_	_
+20	plutôt	plutôt	ADV	_	_	21	advmod	_	_
+21	bénéfique	bénéfique	ADJ	_	Number=Sing	19	amod	_	SpaceAfter=No
+22	,	,	PUNCT	_	_	23	punct	_	_
+23	en	en	ADP	_	ExtPos=ADV	17	discourse	_	_
+24	fait	fait	NOUN	_	Number=Sing	23	fixed	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	29	punct	_	_
+26	parce	parce	ADV	_	ExtPos=SCONJ	29	mark	_	_
+27	que	que	SCONJ	_	_	26	fixed	_	_
+28	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	29	nsubj	_	SpaceAfter=No
+29	essaie	essayer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	17	advcl	_	_
+30	de	de	ADP	_	_	31	mark	_	_
+31	penser	penser	VERB	_	VerbForm=Inf	29	xcomp	_	_
+32	les	le	DET	_	Definite=Def|Number=Plur|PronType=Art	33	det	_	_
+33	narrations	narration	NOUN	_	Number=Plur	31	obj	_	SpaceAfter=No
+34	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-37
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	autrement	autrement	ADV	_	_	10	advmod	_	_
+2	et	et	CCONJ	_	_	10	cc	_	_
+3	pour	pour	ADP	_	_	4	case	_	_
+4	moi	moi	PRON	_	Emph=Yes|PronType=Prs	10	obl:mod	_	_
+5	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	6	det	_	_
+6	BD	BD	PROPN	_	_	10	dislocated	_	_
+7	c'	ce	PRON	_	PronType=Dem	10	nsubj	_	SpaceAfter=No
+8	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	10	cop	_	_
+9	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	10	det	_	SpaceAfter=No
+10	espace	espace	NOUN	_	_	0	root	_	_
+11	de	de	ADP	_	_	13	case	_	_
+12	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	13	det	_	_
+13	page	page	NOUN	_	_	10	nmod	_	_
+14	c'	ce	PRON	_	PronType=Dem	18	nsubj	_	SpaceAfter=No
+15	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	18	cop	_	_
+16	comme	comme	ADP	_	_	18	case	_	_
+17	une	un	DET	_	Definite=Ind|Gender=Fem|Number=Sing|PronType=Art	18	det	_	_
+18	scénographie	scénographie	NOUN	_	_	10	conj	_	_
+19	je	moi	PRON	_	Case=Nom|Emph=No|PronType=Prs	20	nsubj	_	_
+20	pense	penser	VERB	_	Mood=Ind|Number=Sing|Tense=Pres|VerbForm=Fin	10	conj	_	_
+21	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	22	det	_	_
+22	dessin	dessin	NOUN	_	_	20	obj	_	_
+23	comme	comme	ADP	_	_	25	case	_	_
+24	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	25	det	_	_
+25	film	film	NOUN	_	_	20	obl:mod	_	_
+26	qui	qui	PRON	_	PronType=Rel	28	nsubj	_	_
+27	se	soi	PRON	_	PronType=Prs|Reflex=Yes	28	expl:comp	_	_
+28	déroule	dérouler	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	25	acl:relcl	_	_
+29	et	et	CCONJ	_	_	33	cc	_	_
+30	voilà	voilà	VERB	_	_	33	discourse	_	_
+31	ça	ça	PRON	_	PronType=Dem	33	nsubj	_	_
+32	me	moi	PRON	_	Case=Dat|Emph=No|PronType=Prs	33	iobj	_	_
+33	permet	permettre	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin	20	conj	_	_
+34	d'	de	ADP	_	_	40	mark	_	SpaceAfter=No
+35	être	être	AUX	_	VerbForm=Inf	40	cop	_	_
+36	tout	tout	ADJ	_	Gender=Masc	38	amod	_	_
+37	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	temps	temps	NOUN	_	_	33	obl:mod	_	_
+39	en	en	ADP	_	_	40	case	_	_
+40	recherche	recherche	NOUN	_	_	33	xcomp	_	_
+41	ces	ce	DET	_	Number=Plur|PronType=Dem	43	det	_	_
+42	entre	entre	ADP	_	_	43	case	_	_
+43	deux	deux	NUM	_	_	40	nmod	_	SpaceAfter=No
+44	,	,	PUNCT	_	_	46	punct	_	_
+45	entre	entre	ADP	_	_	46	case	_	_
+46	dessin	dessin	NOUN	_	_	40	nmod	_	SpaceAfter=No
+47	,	,	PUNCT	_	_	48	punct	_	_
+48	film	film	NOUN	_	_	46	conj	_	_
+49	et	et	CCONJ	_	_	63	cc	_	_
+50	voilà	voilà	VERB	_	_	63	discourse	_	_
+51	Pour	pour	ADP	_	_	52	mark	_	_
+52	revenir	revenir	VERB	_	VerbForm=Inf	63	advcl	_	_
+53	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	54	det	_	_
+54	instant	instant	NOUN	_	_	52	obj	_	_
+55	à	à	ADP	_	_	57	case	_	_
+56	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	57	det	_	SpaceAfter=No
+57	exposition	exposition	NOUN	_	_	52	obl:arg	_	SpaceAfter=No
+58	,	,	PUNCT	_	_	59	punct	_	_
+59	Camille	Camille	PROPN	_	_	57	appos	_	_
+60	Lavaux-Beneteau	Lavaux-Beneteau	PROPN	_	_	59	flat:name	_	SpaceAfter=No
+61	,	,	PUNCT	_	_	52	punct	_	_
+62	vous	vous	PRON	_	Case=Nom|Emph=No|PronType=Prs	63	nsubj	_	_
+63	offrez	offrir	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	40	conj	_	_
+64	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	65	det	_	_
+65	visiteurs	visiteur	NOUN	_	_	63	obl:mod	_	_
+66	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	67	det	_	_
+67	journal	journal	NOUN	_	_	63	obj	_	SpaceAfter=No
+68	,	,	PUNCT	_	_	70	punct	_	_
+69	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	70	det	_	_
+70	numéro	numéro	NOUN	_	_	67	appos	_	_
+71	1	1	NUM	_	_	70	nmod	_	_
+72	de	de	ADP	_	_	73	case	_	_
+73	Détection	détection	NOUN	_	_	70	nmod	_	SpaceAfter=No
+74	,	,	PUNCT	_	_	79	punct	_	_
+75	alors	alors	ADV	_	ExtPos=SCONJ	79	mark	_	_
+76	qu'	que	SCONJ	_	_	75	fixed	_	SpaceAfter=No
+77	il	lui	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|PronType=Prs	79	nsubj	_	_
+78	n'	ne	ADV	_	Polarity=Neg	79	advmod	_	SpaceAfter=No
+79	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	63	advcl	_	_
+80	que	que	ADV	_	Polarity=Neg	81	advmod	_	_
+81	peu	peu	ADV	_	_	79	obj	_	_
+82	et	et	CCONJ	_	_	83	cc	_	_
+83	beaucoup	beaucoup	ADV	_	_	81	conj	_	_
+84	à	à	ADP	_	_	85	mark	_	_
+85	voir	voir	VERB	_	VerbForm=Inf	83	acl	_	_
+86	avec	avec	ADP	_	_	88	case	_	_
+87	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	88	det	_	_
+88	magazine	magazine	NOUN	_	_	85	obl:arg	_	_
+89	Détective	détective	NOUN	_	_	88	nmod	_	SpaceAfter=No
+90	.	.	PUNCT	_	_	63	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-38
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	projet	projet	NOUN	_	Number=Sing	0	root	_	_
+5	que	que	PRON	_	PronType=Rel	8	obj	_	_
+6	vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	7	nsubj	_	_
+7	allez	aller	VERB	_	Mood=Ind|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	4	acl:relcl	_	_
+8	poursuivre	poursuivre	VERB	_	VerbForm=Inf	7	xcomp	_	_
+9	?	?	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-39
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	J'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	2	nsubj	_	SpaceAfter=No
+2	aimerais	aimer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+3	beaucoup	beaucoup	ADV	_	_	2	advmod	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	2	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-40
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	4	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	4	cop	_	_
+3	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	4	det	_	_
+4	projet	projet	NOUN	_	Number=Sing	0	root	_	_
+5	que	que	PRON	_	PronType=Rel	8	obj	_	_
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+7	voulais	vouloir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	4	acl:relcl	_	_
+8	amorcer	amorcer	VERB	_	VerbForm=Inf	7	xcomp	_	_
+9	depuis	depuis	ADP	_	_	12	case	_	_
+10	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	12	det	_	_
+11	certain	certain	ADJ	_	Gender=Masc|Number=Sing	12	amod	_	_
+12	temps	temps	NOUN	_	_	8	obl:mod	_	_
+13	et	et	CCONJ	_	_	28	cc	_	_
+14	quand	quand	SCONJ	_	_	28	mark	_	_
+15	Serge	Serge	PROPN	_	_	28	nsubj	_	_
+16	d'	de	ADP	_	_	17	case	_	SpaceAfter=No
+17	Arpex	Arpex	PROPN	_	_	15	nmod	_	SpaceAfter=No
+18	,	,	PUNCT	_	_	20	punct	_	_
+19	qui	qui	PRON	_	PronType=Rel	20	nsubj	_	_
+20	a	avoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	15	acl:relcl	_	_
+21	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	22	det	_	SpaceAfter=No
+22	initiative	initiative	NOUN	_	Number=Sing	20	obj	_	_
+23	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	24	det	_	_
+24	festival	festival	NOUN	_	Number=Sing	22	nmod	_	SpaceAfter=No
+25	,	,	PUNCT	_	_	20	punct	_	_
+26	m'	moi	PRON	_	Case=Dat|Emph=No|Number=Sing|Person=1|PronType=Prs	28	iobj	_	SpaceAfter=No
+27	a	avoir	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	28	aux:tense	_	_
+28	proposé	proposer	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+29	de	de	ADP	_	_	30	mark	_	_
+30	faire	faire	VERB	_	VerbForm=Inf	28	xcomp	_	_
+31	un	un	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
+32	journal	journal	NOUN	_	Number=Sing	30	obj	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	37	punct	_	_
+34	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	37	nsubj	_	_
+35	me	moi	PRON	_	Emph=No|Number=Sing|Person=1|PronType=Prs|Reflex=Yes	37	iobj	_	_
+36	suis	être	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	37	aux:tense	_	_
+37	dit	dire	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	4	conj	_	_
+38	que	que	SCONJ	_	_	42	mark	_	_
+39	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	42	nsubj	_	SpaceAfter=No
+40	était	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Imp|VerbForm=Fin	42	cop	_	_
+41	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	42	det	_	SpaceAfter=No
+42	opportunité	opportunité	NOUN	_	Number=Sing	37	ccomp	_	_
+43	d'	de	ADP	_	_	45	mark	_	SpaceAfter=No
+44	enfin	enfin	ADV	_	_	45	advmod	_	_
+45	commencer	commencer	VERB	_	VerbForm=Inf	42	acl	_	_
+46	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	47	det	_	_
+47	projet	projet	NOUN	_	Number=Sing	45	obj	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	4	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-41
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	7	advmod	_	_
+2	voilà	voilà	VERB	_	_	7	discourse	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	initialement	initialement	ADV	_	_	7	advmod	_	SpaceAfter=No
+5	,	,	PUNCT	_	_	4	punct	_	_
+6	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	7	nsubj	_	_
+7	pensais	penser	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	0	root	_	_
+8	faire	faire	VERB	_	VerbForm=Inf	7	xcomp	_	_
+9	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	10	det	_	_
+10	projet	projet	NOUN	_	Number=Sing	8	obj	_	SpaceAfter=No
+11	,	,	PUNCT	_	_	12	punct	_	_
+12	parler	parler	VERB	_	VerbForm=Inf	8	conj	_	_
+13	de	de	ADP	_	_	14	case	_	_
+14	faits	fait	NOUN	_	Number=Plur	12	obl:arg	_	_
+15	divers	divers	ADJ	_	Gender=Masc	14	amod	_	SpaceAfter=No
+16	,	,	PUNCT	_	_	18	punct	_	_
+17	d'	de	ADP	_	_	18	case	_	SpaceAfter=No
+18	histoire	histoire	NOUN	_	Number=Sing	14	conj	_	SpaceAfter=No
+19	,	,	PUNCT	_	_	20	punct	_	_
+20	explorer	explorer	VERB	_	VerbForm=Inf	8	conj	_	_
+21	tous	tout	ADJ	_	Gender=Masc|Number=Plur	23	amod	_	_
+22	ces	ce	DET	_	Number=Plur|PronType=Dem	23	det	_	_
+23	aspects	aspect	NOUN	_	Number=Plur	20	obj	_	SpaceAfter=No
+24	-là	là	ADV	_	_	23	advmod	_	SpaceAfter=No
+25	.	.	PUNCT	_	_	7	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-42
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Puis	puis	CCONJ	_	_	6	cc	_	_
+2	là	là	ADV	_	_	6	advmod	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	2	punct	_	_
+4	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	6	nsubj	_	SpaceAfter=No
+5	ai	avoir	AUX	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	aux:tense	_	_
+6	digressé	digresser	VERB	_	Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+7	vraiment	vraiment	ADV	_	_	6	advmod	_	_
+8	vers	vers	ADP	_	_	10	case	_	_
+9	quelque	quelque	DET	_	Number=Sing|PronType=Ind	10	det	_	_
+10	chose	chose	NOUN	_	Number=Sing	6	obl:mod	_	_
+11	où	où	PRON	_	PronType=Rel	13	obl:mod	_	_
+12	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	13	nsubj	_	SpaceAfter=No
+13	avais	avoir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Imp|VerbForm=Fin	10	acl:relcl	_	_
+14	besoin	besoin	NOUN	_	Number=Sing	13	obj:lvc	_	_
+15	et	et	CCONJ	_	_	16	cc	_	_
+16	envie	envie	NOUN	_	Number=Sing	14	conj	_	_
+17	d'	de	ADP	_	_	18	mark	_	SpaceAfter=No
+18	expliquer	expliquer	VERB	_	VerbForm=Inf	16	acl	_	_
+19	aux	aux	DET	_	Definite=Ind|Number=Plur|PronType=Art	20	det	_	_
+20	gens	gens	NOUN	_	Number=Plur	18	obj	_	_
+21	comment	comment	ADV	_	PronType=Int	23	advmod	_	_
+22	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	23	nsubj	_	_
+23	travaille	travailler	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	18	ccomp	_	_
+24	et	et	CCONJ	_	_	30	cc	_	_
+25	comment	comment	ADV	_	PronType=Int	30	advmod	_	SpaceAfter=No
+26	,	,	PUNCT	_	_	25	punct	_	_
+27	justement	justement	ADV	_	_	30	advmod	_	SpaceAfter=No
+28	,	,	PUNCT	_	_	27	punct	_	_
+29	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	30	nsubj	_	_
+30	pars	partir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	6	conj	_	_
+31	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+32	histoire	histoire	NOUN	_	Number=Sing	30	obl:arg	_	SpaceAfter=No
+33	,	,	PUNCT	_	_	36	punct	_	_
+34	comment	comment	ADV	_	PronType=Int	36	advmod	_	_
+35	je	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	36	nsubj	_	_
+36	pars	partir	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	30	conj	_	SpaceAfter=No
+37	...	...	PUNCT	_	_	39	punct	_	_
+38	d'	de	ADP	_	_	39	case	_	SpaceAfter=No
+39	archives	archive	NOUN	_	Number=Plur	36	obl:mod	_	_
+40	réelles	réel	ADJ	_	Gender=Fem|Number=Plur	39	amod	_	_
+41	pour	pour	ADP	_	_	43	mark	_	_
+42	ensuite	ensuite	ADV	_	_	43	advmod	_	_
+43	bifurquer	bifurquer	VERB	_	VerbForm=Inf	36	advcl	_	_
+44	vers	vers	ADP	_	_	46	case	_	_
+45	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	46	det	_	_
+46	fiction	fiction	NOUN	_	Number=Sing	43	obl:mod	_	_
+47	en	en	ADP	_	ExtPos=ADV	43	discourse	_	_
+48	fait	fait	NOUN	_	Number=Sing	47	fixed	_	SpaceAfter=No
+49	.	.	PUNCT	_	_	6	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-43
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Donc	donc	ADV	_	_	8	advmod	_	_
+2	dans	dans	ADP	_	_	4	case	_	_
+3	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	4	det	_	_
+4	journal	journal	NOUN	_	Number=Sing	8	obl:mod	_	SpaceAfter=No
+5	-là	là	ADV	_	_	4	advmod	_	SpaceAfter=No
+6	,	,	PUNCT	_	_	4	punct	_	_
+7	j'	moi	PRON	_	Case=Nom|Emph=No|Number=Sing|Person=1|PronType=Prs	8	nsubj	_	SpaceAfter=No
+8	essaie	essayer	VERB	_	Mood=Ind|Number=Sing|Person=1|Tense=Pres|VerbForm=Fin	0	root	_	_
+9	un	un	DET	_	Definite=Ind|ExtPos=ADV|Gender=Masc|Number=Sing|PronType=Art	8	advmod	_	_
+10	peu	peu	NOUN	_	_	9	fixed	_	_
+11	d'	de	ADP	_	_	12	mark	_	SpaceAfter=No
+12	expliquer	expliquer	VERB	_	VerbForm=Inf	8	xcomp	_	_
+13	tout	tout	ADJ	_	Gender=Masc|Number=Sing|PronType=Ind	14	amod	_	_
+14	ça	ça	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	12	obj	_	_
+15	et	et	CCONJ	_	_	16	cc	_	_
+16	voilà	voilà	VERB	_	_	8	discourse	_	SpaceAfter=No
+17	.	.	PUNCT	_	_	8	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-44
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	C'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	3	nsubj	_	SpaceAfter=No
+2	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	3	cop	_	_
+3	détection	détection	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+4	.	.	PUNCT	_	_	3	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-45
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Voilà	voilà	VERB	_	_	5	discourse	_	SpaceAfter=No
+2	,	,	PUNCT	_	_	1	punct	_	_
+3	c'	ce	PRON	_	Gender=Masc|Number=Sing|Person=3|PronType=Dem	5	nsubj	_	SpaceAfter=No
+4	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+5	détection	détection	NOUN	_	Number=Sing	0	root	_	SpaceAfter=No
+6	.	.	PUNCT	_	_	5	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-46
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Merci	merci	INTJ	_	_	0	root	_	_
+2	Camille	Camille	PROPN	_	_	1	obl:arg	_	_
+3	Lavaud-Benito	Lavaud-Benito	PROPN	_	_	2	flat:name	_	_
+4	pour	pour	ADP	_	_	7	case	_	_
+5	ces	ce	DET	_	Number=Plur|PronType=Dem	7	det	_	_
+6	quelques	quelque	DET	_	Number=Plur|PronType=Ind	7	det	_	_
+7	minutes	minute	NOUN	_	Number=Plur	1	obl:arg	_	_
+8	avec	avec	ADP	_	_	9	case	_	_
+9	nous	nous	PRON	_	Emph=Yes|Number=Plur|Person=1|PronType=Prs	7	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	1	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-47
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	2	det	_	_
+2	magazine	magazine	NOUN	_	Number=Sing	9	dislocated	_	SpaceAfter=No
+3	,	,	PUNCT	_	_	5	punct	_	_
+4	ce	ce	DET	_	Gender=Masc|Number=Sing|PronType=Dem	5	det	_	_
+5	numéro	numéro	NOUN	_	Number=Sing	2	appos	_	_
+6	1	1	NUM	_	_	5	nmod	_	SpaceAfter=No
+7	,	,	PUNCT	_	_	5	punct	_	_
+8	on	on	PRON	_	Case=Nom|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Ind	9	nsubj	_	_
+9	peut	pouvoir	VERB	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	0	root	_	_
+10	se	soi	PRON	_	Person=3|PronType=Prs|Reflex=Yes	12	expl:pv	_	_
+11	le	lui	PRON	_	Case=Acc|Emph=No|Gender=Masc|Number=Sing|Person=3|PronType=Prs	12	obj	_	_
+12	procurer	procurer	VERB	_	VerbForm=Inf	9	xcomp	_	_
+13	en	en	ADP	_	_	14	mark	_	_
+14	allant	aller	VERB	_	VerbForm=Part	12	advcl	_	_
+15	visiter	visiter	VERB	_	VerbForm=Inf	14	xcomp	_	_
+16	l'	le	DET	_	Definite=Def|Number=Sing|PronType=Art	17	det	_	SpaceAfter=No
+17	exposition	exposition	NOUN	_	Number=Sing	15	obj	_	_
+18	"	"	PUNCT	_	_	19	punct	_	_
+19	Cas	Cas	NOUN	_	_	17	appos	_	_
+20	de	de	ADP	_	_	21	case	_	_
+21	figure	figure	NOUN	_	Number=Sing	19	nmod	_	_
+22	"	"	PUNCT	_	_	19	punct	_	_
+23	dans	dans	ADP	_	_	25	case	_	_
+24	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	25	det	_	_
+25	galerie	galerie	NOUN	_	Number=Sing	15	obl:mod	_	_
+26	gothique	gothique	ADJ	_	Number=Sing	25	amod	_	_
+27	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	28	det	_	_
+28	musée	musée	NOUN	_	Number=Sing	25	nmod	_	_
+29	des	un	DET	_	Definite=Ind|Number=Plur|PronType=Art	30	det	_	_
+30	tapisseries	tapisserie	NOUN	_	Number=Plur	28	appos	_	_
+31	d'	de	ADP	_	_	32	case	_	SpaceAfter=No
+32	Aix	Aix	PROPN	_	_	30	nmod	_	_
+33	en	en	ADP	_	_	34	case	_	_
+34	Provence	Provence	PROPN	_	_	28	nmod	_	_
+35	et	et	CCONJ	_	_	38	cc	_	_
+36	dans	dans	ADP	_	_	38	case	_	_
+37	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	38	det	_	_
+38	cadre	cadre	NOUN	_	Number=Sing	25	conj	_	_
+39	du	du	DET	_	Definite=Ind|Gender=Masc|Number=Sing|PronType=Art	40	case	_	_
+40	festival	festival	NOUN	_	Number=Sing	38	nmod	_	_
+41	"	"	PUNCT	_	_	42	punct	_	_
+42	Bande	bande	NOUN	_	Number=Sing	40	appos	_	_
+43	dessinée	dessiner	VERB	_	Gender=Fem|Number=Sing|VerbForm=Part|Voice=Pass	42	acl	_	_
+44	et	et	CCONJ	_	_	45	cc	_	_
+45	arts	art	NOUN	_	Number=Plur	42	conj	_	_
+46	associés	associer	VERB	_	Gender=Masc|Number=Plur|VerbForm=Part|Voice=Pass	45	amod	_	_
+47	"	"	PUNCT	_	_	42	punct	_	SpaceAfter=No
+48	.	.	PUNCT	_	_	9	punct	_	_
+
+#sent_id = RF_franceculture_a-aix-en-provence-les-jeux-de-digestion-graphique-de-camille-lavaud-benito-4977918-48
+#Timing=NR
+#Loc=NR
+#Occupation=NR
+#Age=NR
+#LieuNaissance=NR
+#NiveauEtudes=NR
+#Sexe=NR
+#FrançaisLangMat=NR
+1	Cette	ce	DET	_	Gender=Fem|Number=Sing|PronType=Dem	2	det	_	_
+2	exposition	exposition	NOUN	_	Number=Sing	5	nsubj	_	_
+3	est	être	AUX	_	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	5	cop	_	_
+4	à	à	ADP	_	_	5	mark	_	_
+5	voir	voir	VERB	_	VerbForm=Inf	0	root	_	_
+6	jusqu'	jusque	ADP	_	_	8	case	_	SpaceAfter=No
+7	au	au	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	8	det	_	_
+8	28	28	NUM	_	NumType=Card	5	obl:mod	_	_
+9	mai	mai	NOUN	_	Number=Sing	8	nmod	_	SpaceAfter=No
+10	.	.	PUNCT	_	_	5	punct	_	SpaceAfter=No
