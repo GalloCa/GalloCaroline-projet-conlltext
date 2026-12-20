@@ -1,0 +1,4 @@
+stanza
+spacy
+lxml
+regex
