@@ -112,7 +112,7 @@ Les fichiers `.conllu` et `metadata_documents.csv` seront générés dans `outpu
 
 ## 5. Outils employés
 
-- **Bibliothèques Python** : `stanza`, `spacy`, `lxml.etree`, `shelve`, `csv`, `re`, `regex`, `unicodedata`, `pathlib`, `collections`.
+- **Bibliothèques Python** : `stanza`, `spacy`, `lxml.etree`, `shelve`, `dbm`, `csv`, `re`, `regex`, `unicodedata`, `pathlib`, `collections`.
 
 - **Ressource lexicale** : LeXiK (`lexik_formes_mots.tsv`).   
 

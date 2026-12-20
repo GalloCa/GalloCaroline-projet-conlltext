@@ -10,6 +10,7 @@ Module Annotator : définit la classe mère Annotator.
 import re 
 import unicodedata
 import shelve
+import dbm
 import spacy 
 from spacy.tokens import Doc
 import stanza
@@ -87,10 +88,16 @@ class Annotator:
         lemmes probablement hallucinés à partir du dictionnaire shelve"""
         if not self.lexique_shelve_path:
             return
-
-        with shelve.open(self.lexique_shelve_path, flag='r') as db : 
+        
+        try : 
+            db = shelve.open(self.lexique_shelve_path, flag='r')
+        except dbm.error :
+            print(f"[Attention] Dictionnaire introuvable : {self.lexique_shelve_path}. "
+              "Lemmes non régularisés.")
+            return
+        
+        with db :
             all_lemmas = db.get("__ALL_LEMMAS__", set())
-
             for sentence in sentences :
                 for token in sentence :
                     form = token["FORM"]

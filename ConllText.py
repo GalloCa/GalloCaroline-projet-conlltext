@@ -196,11 +196,18 @@ class ConllText():
         objet._sentences = []
         objet._raw_text = []
 
+        FORMATS = ("OFROM-TEI", "RadioFrance")
+        if format not in FORMATS :
+            raise ValueError(f"Format inconnu : {format!r} (attendu : {' ou '.join(FORMATS)})")
+
         # Lecture fichier OFROM-TEI
         if format == "OFROM-TEI":
-            with open(filepath, mode="rb") as f:
-                root = etree.parse(f).getroot()
-
+            try: 
+                with open(filepath, mode="rb") as f:
+                    root = etree.parse(f).getroot()
+            except etree.XMLSyntaxeError as e:
+                raise ValueError(f"XML invalide dans {filepath} : {e}") from e
+            
             TEI = "{http://www.tei-c.org/ns/1.0}"
             XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
 

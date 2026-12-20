@@ -32,10 +32,14 @@ if __name__ == "__main__":
     ofrom_input = BASE_DIR / "input" / "OFROM"
     if ofrom_input.exists():
         for tei_file in sorted(ofrom_input.glob("*.tei")):
-            ofrom_doc = ConllText.importFrom(tei_file, format="OFROM-TEI", annotator=annotator) 
-            output_path = output_dir / f"{tei_file.stem}.conllu"
-            with open(output_path, mode="w", encoding="utf-8")  as f:
-                f.write(ofrom_doc.to_conllu())
+            try :
+                ofrom_doc = ConllText.importFrom(tei_file, format="OFROM-TEI", annotator=annotator) 
+                output_path = output_dir / f"{tei_file.stem}.conllu"
+                with open(output_path, mode="w", encoding="utf-8")  as f:
+                    f.write(ofrom_doc.to_conllu())
+            except (ValueError, OSError) as e:
+                print(f"[ERREUR] {tei_file.name} ignoré : {e}")
+                continue
             docs_metadata.append(ofrom_doc.metadata_doc)
             print(f"Fichier OFROM traité dans : {output_path.name}")
 
