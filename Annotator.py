@@ -74,13 +74,13 @@ class Annotator:
         return text
 
     @staticmethod
-    def strip_markup(self, text):
+    def strip_markup(text):
         """Remplace les balises XML/HTML par un nombre équivalent d'espaces pour préserver les offsets"""
         return re.sub(r"<[^>]+>", lambda m: " " * len(m.group(0)), text)
 
     def preprocess(self, text):
         """Applique le prétraitement texte avant les pipelines spaCy ou Stanza"""
-        return self.normaliser(self.strip_markup(self, text))
+        return self.normaliser(self.strip_markup(text))
 
     def post_process_lemma(self, sentences):
         """Parcourt la liste des phrases annotées et régularise en place les 
@@ -196,7 +196,7 @@ class SpacyAnnotator(Annotator):
     """Sous-classe Annotator utilisant spaCy"""
     language2model={
         "fr":"fr_core_news_sm",
-        "en":"en_core_news_sm",
+        "en":"en_core_web_sm",
     }
 
     def __init__(self, language, lexique_shelve_path=None):
@@ -208,7 +208,7 @@ class SpacyAnnotator(Annotator):
         self.tokenizer_only = spacy.blank(language)
 
 
-    def _load_complete_model(self):
+    def load_complete_model(self):
         """Chargement du modèle complet spaCy."""
         if self.language in SpacyAnnotator.language2model:
             self.complete_model= spacy.load(

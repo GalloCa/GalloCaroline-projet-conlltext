@@ -173,7 +173,7 @@ class ConllText():
 
         lines = []
         for sent in self._sentences :
-            txt = " ".join(tok["form"] for tok in sent)
+            txt = " ".join(tok["FORM"] for tok in sent)
             lines.append(txt)
         aff_line = "\n".join(lines)
         return(
@@ -335,6 +335,9 @@ class ConllText():
                         tok_sents, raw_sents = ConllText._default_segmentor(seg_text)
 
                     for toks, r_sent in zip(tok_sents, raw_sents):
+                        for tok in toks : 
+                            start, end = tok["Offset"]
+                            tok["Offset"] = (global_offset + start, global_offset + end) 
                         objet._sentences.append(toks)
                         objet._raw_text.append(r_sent)
                         objet.metadata_sent.append({
@@ -430,4 +433,4 @@ class ConllText():
                 lines.append("\t".join(colums))
             lines.append("")
                 
-        return "\n".join(lines)
+        return "\n".join(lines) + "\n"

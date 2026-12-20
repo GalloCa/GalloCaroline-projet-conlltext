@@ -13,8 +13,8 @@ projet-conll/
 ├── Annotator.py            # Classe mère Annotator + sous-classes StanzaAnnotator et SpacyAnnotator
 ├── ConllText.py            # Gestion du document, import OFROM-TEI / Radio France, export CoNLL-U
 ├── run.py                  # Script principal d'exécution par lot sur input/ -> output/
-├── readme.md               # Documentation du projet
-├── IA.log                  # Historique complet des interactions avec le LLM (.txt)
+├── README.md               # Documentation du projet
+├── IA_log.txt                  # Historique complet des interactions avec le LLM (.txt)
 ├── .gitignore              # Exclusion des bases lexicales volumineuses (.tsv, lexik_shelve*)
 ├── data/
 │   └── build_lexique.py    # Script de construction de la base shelve à partir de LeXiK
@@ -39,7 +39,8 @@ projet-conll/
 
     - Encapsulation de Stanza (`StanzaAnnotator`) et spaCy (`SpacyAnnotator`) en héritant de `Annotator`.
 
-    - Implémentation de la méthode `post_process_lemma(sentences)` pour régulariser les lemmes probablement hallucinés par Stanza à l'aide d'un hash persistant shelve construit depuis **LeXiK**. 
+    - `post_process_lemma` est implémentée mais désactivée par défaut dans `run.py` (construction de la base shelve trop longue, méthode non testée). Pour l'activer : générer la base avec `build_lexique.py` puis décommenter la ligne `annotator.lexique_shelve_path` dans `run.py`.
+
 
     *Attention : Cette méthode n'a pas été testée.*
 

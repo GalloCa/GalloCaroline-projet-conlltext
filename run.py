@@ -8,7 +8,6 @@ output/, et génère un fichier CSV récapitulatif des métadonnées de niveau
 document (output/metadata_documents.csv).
 """
 
-import os
 import csv
 from pathlib import Path
 from Annotator import StanzaAnnotator
