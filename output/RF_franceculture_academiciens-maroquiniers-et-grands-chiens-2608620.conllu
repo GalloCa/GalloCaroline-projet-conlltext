@@ -2286,3 +2286,4 @@
 40	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	41	det	_	_
 41	neige	neige	NOUN	_	Number=Sing	38	nmod	_	SpaceAfter=No
 42	.	.	PUNCT	_	_	15	punct	_	SpaceAfter=No
+

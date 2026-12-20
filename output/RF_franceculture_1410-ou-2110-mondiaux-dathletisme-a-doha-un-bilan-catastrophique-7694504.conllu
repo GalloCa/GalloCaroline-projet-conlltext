@@ -2641,3 +2641,4 @@
 28	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	29	det	_	_
 29	réalisation	réalisation	NOUN	_	Number=Sing	23	obl:arg	_	SpaceAfter=No
 30	.	.	PUNCT	_	_	6	punct	_	SpaceAfter=No
+

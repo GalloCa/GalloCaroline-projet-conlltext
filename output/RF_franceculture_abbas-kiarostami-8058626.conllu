@@ -9287,3 +9287,4 @@
 1	Abonnez	abonner	VERB	_	Mood=Imp|Number=Plur|Person=2|Tense=Pres|VerbForm=Fin	0	root	_	SpaceAfter=No
 2	-vous	vous	PRON	_	Case=Nom|Emph=No|Number=Plur|Person=2|PronType=Prs	1	obj	_	_
 3	!	!	PUNCT	_	_	1	punct	_	SpaceAfter=No
+

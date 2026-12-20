@@ -9994,3 +9994,4 @@
 9	notre	son	DET	_	Number=Sing|Number[psor]=Plur|Person[psor]=1|Poss=Yes|PronType=Prs	10	det	_	_
 10	conversation	conversation	NOUN	_	Number=Sing	7	obl:mod	_	SpaceAfter=No
 11	.	.	PUNCT	_	_	7	punct	_	SpaceAfter=No
+

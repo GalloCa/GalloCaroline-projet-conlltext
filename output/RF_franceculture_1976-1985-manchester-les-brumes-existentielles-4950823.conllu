@@ -7441,3 +7441,4 @@
 36	prochain	prochain	ADJ	_	Gender=Masc|Number=Sing	37	amod	_	_
 37	Juke-Box	Juke-Box	PROPN	_	Gender=Masc|Number=Sing	10	obl:mod	_	SpaceAfter=No
 38	.	.	PUNCT	_	_	10	punct	_	SpaceAfter=No
+

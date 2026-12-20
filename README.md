@@ -39,10 +39,9 @@ projet-conll/
 
     - Encapsulation de Stanza (`StanzaAnnotator`) et spaCy (`SpacyAnnotator`) en héritant de `Annotator`.
 
-    - `post_process_lemma` est implémentée mais désactivée par défaut dans `run.py` (construction de la base shelve trop longue, méthode non testée). Pour l'activer : générer la base avec `build_lexique.py` puis décommenter la ligne `annotator.lexique_shelve_path` dans `run.py`.
+    - Implémentation de la méthode `post_process_lemma(sentences)` pour régulariser les lemmes probablement hallucinés par Stanza à l'aide d'un hash persistant `shelve` construit depuis **LeXiK**. *Attention : cette méthode n'a pas été testée.*
 
 
-    *Attention : Cette méthode n'a pas été testée.*
 
 - **Importation, métadonnées et export (`ConllText.py`)** :
     - Ajout de la méthode de classe `ConllText.importFrom(filepath, format, annotator, tei_toks)` gérant les formats `'OFROM-TEI'` et `'RadioFrance'`.
@@ -59,13 +58,18 @@ projet-conll/
 
 ## 3. Choix effectués
 
-- Traitement minimal pour Radio France : aucune information d'alignement temporel ni de locuteur n'étant présente dans les fichiers texte sources, ces champs sont renseignés à `"NR"`. Le téléchargement du fichier audio `.mp3` et l'alignement temporel / diarisation (en bonus) n'ont pas été implémentés.
+- **Traitement minimal pour Radio France** : aucune information d'alignement temporel ni de locuteur n'étant présente dans les fichiers texte sources, ces champs sont renseignés à `"NR"`. Le téléchargement du fichier audio `.mp3` et l'alignement temporel / diarisation (en bonus) n'ont pas été implémentés.
 
-- Base lexicale shelve et dépôt Git : le script `data/build_lexique.py` lit `lexik_formes_mots.tsv`, trie les candidats `(lemme, pos)` par fréquence décroissante, stocke l'ensemble des lemmes valides sous la clé `"__ALL_LEMMAS__"`, et sauvegarde le hash dans `data/lexik_shelve`. Pour éviter de versionner de gros fichiers binaires dans Git, les `.tsv` et `lexik_shelve*` sont exclus via `.gitignore`.
+- **Régularisation des lemmes et dictionnaire `shelve`** : La régularisation des lemmes dans `Annotator.py` s'appuie sur un hash persistant `shelve` (`data/lexik_shelve*`) construit à partir du lexique **LeXiK** (`data/lexik_formes_mots.tsv`) via le script `data/build_lexique.py`.
 
-- Gestion de `SpaceAfter` avec Stanza : plutôt que de se fier uniquement à `token.misc` (parfois vide en mode `tokenize` seul), l'espace après chaque token est déduit directement de la différence entre les offsets (`start_char` / `end_char`) sur le texte prétraité.
+    * **Version tronquée dans le rendu :** Pour respecter la limite de poids de l'archive `.zip` et éviter de versionner des fichiers binaires lourds sur Git, le fichier source `.tsv` et la base `shelve` complète sont exclus via `.gitignore`. Seule une **version tronquée** (limitée aux 10 000 premières entrées via le paramètre `max_lines` de `build_dict_lexik`) est incluse dans le dossier `data/`.
+    * **Régénérer la base complète :** Placer `lexik_formes_mots.tsv` dans `data/`, retirer ou augmenter le paramètre `max_lines` dans `data/build_lexique.py`, puis lancer :
+```bash
+python data/build_lexique.py
+ ```
+- **Gestion de `SpaceAfter` avec Stanza** : plutôt que de se fier uniquement à `token.misc` (parfois vide en mode `tokenize` seul), l'espace après chaque token est déduit directement de la différence entre les offsets (`start_char` / `end_char`) sur le texte prétraité.
 
-- Option `tei_toks` : dans `importFrom()` pour `OFROM-TEI`, un booléen `tei_toks` permet de choisir entre la réutilisation des tokens déjà présents dans `<spanGrp>` et une re-tokenisation par `Annotator` sans re-segmenter (`no_seg=True`).
+- **Option `tei_toks`** : dans `importFrom()` pour `OFROM-TEI`, un booléen `tei_toks` permet de choisir entre la réutilisation des tokens déjà présents dans `<spanGrp>` et une re-tokenisation par `Annotator` sans re-segmenter (`no_seg=True`).
 
 ---
 
@@ -94,7 +98,7 @@ python -m spacy download fr_core_news_sm
 
     - Télécharger la base lexicale sur [LeXiK](https://lexique.lectura.world/lexik).
 
-    - Placer lexik_formes_mots.tsv dans data/.
+    - Placer `lexik_formes_mots.tsv` dans `data/`.
 
     - Lancer :
 ```bash

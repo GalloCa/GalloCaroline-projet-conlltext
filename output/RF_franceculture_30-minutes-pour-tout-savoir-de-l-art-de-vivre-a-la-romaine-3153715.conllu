@@ -7905,3 +7905,4 @@
 31	le	le	DET	_	Definite=Def|Gender=Masc|Number=Sing|PronType=Art	32	det	_	_
 32	site	site	NOUN	_	Number=Sing	22	obl:mod	_	_
 33	inrap.fr.	inrap.fr.	SYM	_	ExtPos=PROPN	32	appos	_	SpaceAfter=No
+

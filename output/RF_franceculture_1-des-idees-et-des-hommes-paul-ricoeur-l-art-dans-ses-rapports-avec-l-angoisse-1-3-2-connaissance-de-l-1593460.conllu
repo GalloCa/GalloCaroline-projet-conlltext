@@ -10959,3 +10959,4 @@
 30	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	31	det	_	_
 31	Sorbonne	Sorbonne	PROPN	_	Gender=Fem|Number=Sing	28	nmod	_	SpaceAfter=No
 32	.	.	PUNCT	_	_	20	punct	_	SpaceAfter=No
+

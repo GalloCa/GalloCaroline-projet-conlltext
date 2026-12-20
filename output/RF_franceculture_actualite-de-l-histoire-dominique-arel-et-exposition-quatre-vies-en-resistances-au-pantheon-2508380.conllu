@@ -13402,3 +13402,4 @@
 74	la	le	DET	_	Definite=Def|Gender=Fem|Number=Sing|PronType=Art	75	det	_	_
 75	connaissance	connaissance	NOUN	_	Number=Sing	72	nmod	_	SpaceAfter=No
 76	.	.	PUNCT	_	_	2	punct	_	SpaceAfter=No
+
