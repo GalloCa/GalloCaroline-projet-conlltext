@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Base lexicales lourdes
+data/*.tsv
+data/lexik_shelve*
